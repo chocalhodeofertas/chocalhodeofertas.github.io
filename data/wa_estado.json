@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-11-28",
-  "enviados": 64,
-  "ultimo": "2026-11-28T18:51:00.552Z",
+  "enviados": 65,
+  "ultimo": "2026-11-28T18:54:12.447Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,8 +17,8 @@
     "2026-11-27": 27,
     "2026-11-28": 27
   },
-  "membros_em": "2026-11-28T17:53:59.999Z",
-  "ultima_loja": "ml",
+  "membros_em": "2026-11-28T18:54:17.644Z",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -538,6 +538,14 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-11-28T18:54:12.447Z",
+        "n": "🧸 Sanrio Cinnamoroll Hello Kitty Purin Dog Doll Alívio De Estresse Brinquedos K",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/70M3ycfT1o",
+        "p": 0
       }
     ]
   },
@@ -777,8 +785,8 @@
       ]
     }
   },
-  "proximo_em": "2026-11-28T18:54:04.376Z",
-  "ultima_categoria": "escola",
+  "proximo_em": "2026-11-28T18:57:33.697Z",
+  "ultima_categoria": "brinquedo",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
 }
