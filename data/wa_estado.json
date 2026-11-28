@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-11-28",
-  "enviados": 63,
-  "ultimo": "2026-11-28T18:43:35.942Z",
+  "enviados": 64,
+  "ultimo": "2026-11-28T18:51:00.552Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-11-28": 27
   },
   "membros_em": "2026-11-28T17:53:59.999Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -530,6 +530,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/LpA1wktYj",
         "p": 0
+      },
+      {
+        "h": "2026-11-28T18:51:00.552Z",
+        "n": "⏰ Válido até 29/11",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
       }
     ]
   },
@@ -769,7 +777,7 @@
       ]
     }
   },
-  "proximo_em": "2026-11-28T18:50:56.062Z",
+  "proximo_em": "2026-11-28T18:54:04.376Z",
   "ultima_categoria": "escola",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
