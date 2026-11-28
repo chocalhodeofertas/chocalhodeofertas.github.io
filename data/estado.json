@@ -20343,6 +20343,12 @@
    "status": "encerrado",
    "validade": "2026-11-24T23:59-03:00"
   },
+  "MELIMODA": {
+   "criado": "2026-11-28T17:50-03:00",
+   "post": 2195,
+   "status": "ativo",
+   "validade": "2026-11-29T23:59-03:00"
+  },
   "MELINABLACK": {
    "criado": "2026-11-27T20:02-03:00",
    "post": 2107,
@@ -20872,7 +20878,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5825,
+ "cupons_extra_ultimo:cupombr": 5826,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6621,
  "cupons_shopee_enviado": "2026-11-28",
@@ -72318,7 +72324,7 @@
   "2026-11-28": {
    "com_cupom": 5,
    "copias": 14,
-   "cupons": 14,
+   "cupons": 15,
    "posts": 60,
    "shopee": 47
   }
@@ -79662,6 +79668,17 @@
     }
    ],
    "criado": "2026-11-28T15:49-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "2195": {
+   "blocos": [
+    {
+     "codigo": "MELIMODA",
+     "html": "<b>🎟️ MELIMODA</b> 👉 <b>15% OFF</b>\n📂 Moda\n⏰ Válido até 29/11"
+    }
+   ],
+   "criado": "2026-11-28T17:50-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
