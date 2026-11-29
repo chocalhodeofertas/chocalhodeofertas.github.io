@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-11-29",
-  "enviados": 29,
-  "ultimo": "2026-11-29T15:02:30.675Z",
+  "enviados": 31,
+  "ultimo": "2026-11-29T15:21:22.862Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,8 +17,8 @@
     "2026-11-28": 27,
     "2026-11-29": 26
   },
-  "membros_em": "2026-11-29T14:12:18.427Z",
-  "ultima_loja": "ml",
+  "membros_em": "2026-11-29T15:12:31.683Z",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -258,6 +258,22 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-11-29T15:14:26.971Z",
+        "n": "👕 Kit vestido 4 peças de bebe floral",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/3qP3YuJcFg",
+        "p": 0
+      },
+      {
+        "h": "2026-11-29T15:21:22.862Z",
+        "n": "👕 Conjunto De Canetas 3D Caneta De Impressão Filamento Presente De Bricolage Pa",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/6q2f8ta9AX",
+        "p": 0
       }
     ]
   },
@@ -504,7 +520,7 @@
       ]
     }
   },
-  "proximo_em": "2026-11-29T15:06:17.709Z",
+  "proximo_em": "2026-11-29T15:28:52.568Z",
   "ultima_categoria": "roupa",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
