@@ -20209,6 +20209,12 @@
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
   },
+  "PROMOFLASH15": {
+   "criado": "2026-11-29T10:02-03:00",
+   "post": 2234,
+   "status": "ativo",
+   "validade": "2026-12-20T23:59-03:00"
+  },
   "PROMOFLASH18": {
    "criado": "2026-11-28T09:56-03:00",
    "post": 2149,
@@ -20220,6 +20226,12 @@
    "post": 2009,
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
+  },
+  "PROMONOML30": {
+   "criado": "2026-11-29T10:02-03:00",
+   "post": 2234,
+   "status": "ativo",
+   "validade": "2026-12-20T23:59-03:00"
   },
   "PROMOSCERTAS30": {
    "criado": "2026-11-24T11:11-03:00",
@@ -20341,6 +20353,12 @@
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
   },
+  "SUPERPROMO15": {
+   "criado": "2026-11-29T10:02-03:00",
+   "post": 2234,
+   "status": "ativo",
+   "validade": "2026-12-20T23:59-03:00"
+  },
   "SUPERPROMO35": {
    "criado": "2026-11-26T10:19-03:00",
    "post": 1873,
@@ -20449,6 +20467,12 @@
    "status": "ativo",
    "validade": "2027-01-10T23:59-03:00"
   },
+  "VALEAPENANOMELI25": {
+   "criado": "2026-11-29T10:02-03:00",
+   "post": 2234,
+   "status": "ativo",
+   "validade": "2026-12-24T23:59-03:00"
+  },
   "VALEAPENANOMELI30": {
    "criado": "2026-11-26T10:11-03:00",
    "post": 1872,
@@ -20488,7 +20512,7 @@
  },
  "cupons_extra_ultimo:cupombr": 5831,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
- "cupons_ml_ultimo": 6621,
+ "cupons_ml_ultimo": 6622,
  "cupons_shopee_enviado": "2026-11-29",
  "descoberta_em": "2026-11-29T08:02-03:00",
  "descobertos": {
@@ -67463,6 +67487,7 @@
   },
   "2026-11-29": {
    "copias": 5,
+   "cupons": 4,
    "posts": 15,
    "shopee": 11
   }
@@ -74856,6 +74881,29 @@
    "criado": "2026-11-28T17:50-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "2234": {
+   "blocos": [
+    {
+     "codigo": "PROMONOML30",
+     "html": "<b>🎟️ PROMONOML30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 20/12\n👉 <a href=\"https://bit.ly/4Cq3AKb\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "SUPERPROMO15",
+     "html": "<b>🎟️ SUPERPROMO15</b> 👉 <b>15% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 20/12\n👉 <a href=\"https://bit.ly/4Add4Hl\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "PROMOFLASH15",
+     "html": "<b>🎟️ PROMOFLASH15</b> 👉 <b>15% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 20/12\n👉 <a href=\"https://bit.ly/49m1AoU\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "VALEAPENANOMELI25",
+     "html": "<b>🎟️ VALEAPENANOMELI25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 24/12\n👉 <a href=\"https://bit.ly/4zPsznI\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-11-29T10:02-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
  },
  "posts_dia": {
