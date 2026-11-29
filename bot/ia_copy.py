@@ -22,7 +22,7 @@ PAUSA_MIN = 15
 # Nada de promessa que o bot não pode provar, nem saúde, nem NBCAL
 # "x*" = começo de palavra (esgot* pega esgotado/esgotando); sem asterisco = palavra inteira (corre ≠ correria)
 PROIBIDAS = [
-    "ultima", "ultimas", "ultimo", "ultimos", "unidades restantes", "restam", "estoque", "acabando", "esgot*", "corre",
+    "ultima", "ultimas", "ultimo", "unidades restantes", "restam", "estoque", "acabando", "esgot*", "corre",
     "corram", "exclusiv*", "secret*", "so hoje", "somente hoje", "apenas hoje", "relampago", "garant*",
     "melhor do mercado", "melhor do brasil", "o melhor", "a melhor", "numero 1", "mais vendid*", "campea*",
     "recomendad*", "pediatra*", "medic*", "anvisa", "previne", "previnem", "cura", "curam", "trata", "tratam",
