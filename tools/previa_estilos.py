@@ -71,8 +71,16 @@ for o in escolhidas:
         linhas.append(f"• {mensagens.NOME_ESTILO[e]}: {frases[0]}")
         if com_ia:
             ia = ia_copy.chamada(o, e, mensagens.brl, forcar=True) if e in ia_copy.NOMES_ESTILO else None
-            linhas.append(f"   🤖 IA: {ia}" if ia else ("   🤖 IA: (reprovada na conferência: fica o modelo)"
-                                                         if e in ia_copy.NOMES_ESTILO else "   🤖 IA: não usa neste estilo"))
+            if ia:
+                linhas.append(f"   🤖 IA: {ia}")
+            elif e not in ia_copy.NOMES_ESTILO:
+                linhas.append("   🤖 IA: não usa neste estilo")
+            else:
+                try:
+                    bruta = ia_copy._pedir(e, ia_copy.fatos(o, e, mensagens.brl), ia_copy._modelos()[0])
+                except Exception as erro:  # só diagnóstico da prévia
+                    bruta = f"erro {type(erro).__name__}: {str(erro)[:150]}"
+                linhas.append(f"   🤖 IA (reprovada, fica o modelo): {bruta[:120]}")
         else:
             linhas += [f"   ou: {f}" for f in frases[1:3]]
     linhas += ["", "— Post completo (WhatsApp) —", "", mensagens.montar_whatsapp(o, rng)]

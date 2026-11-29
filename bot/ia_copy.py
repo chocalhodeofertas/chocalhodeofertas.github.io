@@ -12,7 +12,9 @@ import unicodedata
 import requests
 
 URL = "https://api.groq.com/openai/v1/chat/completions"
-MODELOS = ("llama-3.3-70b-versatile", "llama-3.1-8b-instant")  # o segundo só se o primeiro falhar
+# Preferência; o bot usa os que a conta tiver de fato (o Groq aposenta modelos: em 29/11 os llama já tinham saído)
+MODELOS = ("openai/gpt-oss-120b", "qwen/qwen3.8-27b", "openai/gpt-oss-20b")
+_disponiveis = []
 MAX_LETRAS = 80
 FALHAS_PARA_DESISTIR = 3  # na rodada: depois disso, só modelo pronto até o processo acabar
 
@@ -101,10 +103,26 @@ def _pedir(estilo, dados, modelo):
     )
     usuario = f"Estilo: {NOMES_ESTILO[estilo]}\nFatos verdadeiros:\n{linhas}"
     r = requests.post(URL, timeout=12, headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, json={
-        "model": modelo, "temperature": 0.9, "max_tokens": 60,
+        "model": modelo, "temperature": 0.9, "max_tokens": 600,
+        **({"reasoning_effort": "low", "include_reasoning": False} if "gpt-oss" in modelo else
+           {"reasoning_format": "hidden"} if "qwen" in modelo else {}),
         "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]})
     r.raise_for_status()
-    return r.json()["choices"][0]["message"]["content"]
+    texto = r.json()["choices"][0]["message"]["content"] or ""
+    return re.sub(r"<think>.*?</think>", "", texto, flags=re.S).strip()
+
+
+def _modelos():
+    """Os da preferência que a conta tem; se a lista não vier, tenta todos."""
+    if not _disponiveis:
+        try:
+            r = requests.get("https://api.groq.com/openai/v1/models", timeout=12,
+                             headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"})
+            ids = {m.get("id") for m in (r.json().get("data") or [])}
+            _disponiveis.extend([m for m in MODELOS if m in ids] or list(MODELOS))
+        except (requests.RequestException, ValueError):
+            return list(MODELOS)
+    return _disponiveis
 
 
 def chamada(oferta, estilo, brl, forcar=False):
@@ -116,7 +134,7 @@ def chamada(oferta, estilo, brl, forcar=False):
         return _cache[chave]
     dados = fatos(oferta, estilo, brl)
     frase = None
-    for modelo in MODELOS:
+    for modelo in _modelos():
         try:
             frase = conferir(_pedir(estilo, dados, modelo), dados)
         except (requests.RequestException, KeyError, IndexError, ValueError):
