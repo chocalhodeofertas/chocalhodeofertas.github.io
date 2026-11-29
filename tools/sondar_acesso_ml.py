@@ -26,7 +26,9 @@ pid = pids[0]
 itens = [i for i in list((estado.get("links_item") or {}).values())[-3:] if isinstance(i, str) and i.startswith("MLB")]
 extras = []
 if itens:
-    extras = [f"/items?ids={','.join(itens)}&attributes=id,price,original_price,status", f"/items/{itens[0]}"]
+    extras = [f"/items?ids={','.join(itens)}&attributes=id,price,original_price,status",
+              f"/items/bulk?ids={','.join(itens)}&attributes=body.id,body.price,body.original_price,body.status",
+              f"/items/{itens[0]}"]
 caminhos = extras + [
     f"/products/{pid}",
     f"/products/{pid}/items?limit=5",
@@ -45,7 +47,7 @@ for c in caminhos:
             r = requests.get(API + c, headers=h, timeout=20)
             corpo = r.text[:160].replace("\n", " ")
             print(f"{r.status_code} {nome:9} {c}  {corpo if r.status_code != 200 else ''}")
-            if r.status_code == 200 and c.startswith("/items?ids="):
+            if r.status_code == 200 and c.startswith(("/items?ids=", "/items/bulk")):
                 print("   CORPO", r.text[:900].replace("\n", " "))
         except Exception as e:  # noqa: BLE001
             print("ERRO", nome, c, type(e).__name__)
