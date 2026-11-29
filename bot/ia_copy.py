@@ -132,6 +132,13 @@ def chamada(oferta, estilo, brl, forcar=False):
 def diagnostico():
     """Uma chamada de teste por modelo: (modelo, status HTTP, começo da resposta). Nunca mostra a chave."""
     saida = []
+    try:
+        r = requests.get("https://api.groq.com/openai/v1/models", timeout=12,
+                         headers={"Authorization": f"Bearer {os.environ.get('GROQ_API_KEY', '')}"})
+        ids = sorted(m.get("id", "") for m in (r.json().get("data") or []))
+        saida.append(("lista", r.status_code, ", ".join(ids)))
+    except (requests.RequestException, ValueError) as e:
+        saida.append(("lista", None, str(e)[:200]))
     for modelo in MODELOS:
         try:
             r = requests.post(URL, timeout=12, headers={"Authorization": f"Bearer {os.environ.get('GROQ_API_KEY', '')}"},
