@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-11-29",
-  "enviados": 28,
-  "ultimo": "2026-11-29T14:44:13.805Z",
+  "enviados": 29,
+  "ultimo": "2026-11-29T15:02:30.675Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-11-29": 26
   },
   "membros_em": "2026-11-29T14:12:18.427Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -250,6 +250,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/3g5dKWWh3l",
         "p": 0
+      },
+      {
+        "h": "2026-11-29T15:02:30.675Z",
+        "n": "📂 Moda e Bem estar",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
       }
     ]
   },
@@ -496,7 +504,7 @@
       ]
     }
   },
-  "proximo_em": "2026-11-29T14:51:52.746Z",
+  "proximo_em": "2026-11-29T15:06:17.709Z",
   "ultima_categoria": "roupa",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
