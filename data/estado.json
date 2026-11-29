@@ -20108,6 +20108,12 @@
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
   },
+  "MELI33M": {
+   "criado": "2026-11-29T19:01-03:00",
+   "post": 2281,
+   "status": "ativo",
+   "validade": "2026-11-30T23:59-03:00"
+  },
   "MELI4Z8": {
    "criado": "2026-11-27T09:04-03:00",
    "post": 1999,
@@ -20197,6 +20203,12 @@
    "post": 1856,
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
+  },
+  "MELIS9D": {
+   "criado": "2026-11-29T19:01-03:00",
+   "post": 2281,
+   "status": "ativo",
+   "validade": "2026-11-30T23:59-03:00"
   },
   "MELIT94": {
    "criado": "2026-11-28T12:02-03:00",
@@ -20703,7 +20715,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5835,
+ "cupons_extra_ultimo:cupombr": 5836,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6623,
  "cupons_shopee_enviado": "2026-11-29",
@@ -63130,7 +63142,7 @@
   },
   "2026-11-29": {
    "copias": 14,
-   "cupons": 5,
+   "cupons": 7,
    "posts": 58,
    "shopee": 50
   }
@@ -70500,6 +70512,21 @@
    "criado": "2026-11-29T12:02-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "2281": {
+   "blocos": [
+    {
+     "codigo": "MELIS9D",
+     "html": "<b>🎟️ MELIS9D</b> 👉 <b>R$60 OFF</b>\nCompra mín.: R$399\n⏰ Válido até 30/11"
+    },
+    {
+     "codigo": "MELI33M",
+     "html": "<b>🎟️ MELI33M</b> 👉 <b>R$30 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 30/11"
+    }
+   ],
+   "criado": "2026-11-29T19:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
  },
  "posts_dia": {
