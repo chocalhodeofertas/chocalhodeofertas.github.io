@@ -6,6 +6,9 @@ on:
         default: inspecionar_categorias
       args:
         default: ""
+      nicho:
+        description: "Nicho (chocalho, moraconche)"
+        default: "chocalho"
 permissions:
   contents: write
 jobs:
@@ -24,6 +27,7 @@ jobs:
         env:
           SCRIPT: ${{ inputs.script || 'inspecionar_categorias' }}
           ARGS: ${{ inputs.args }}
+          NICHO: ${{ inputs.nicho || 'chocalho' }}
           ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
           GITHUB_TOKEN: ${{ github.token }}
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}

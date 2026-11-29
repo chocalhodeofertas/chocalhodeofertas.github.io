@@ -3472,3 +3472,118 @@ def test_nicho_recusa_nome_com_caminho(monkeypatch):
     monkeypatch.setenv("NICHO", "../data")
     with pytest.raises(ValueError):
         nicho.atual()
+
+
+# --- Moraconchê: filtros e busca da Shopee (29/11) ---
+
+@pytest.mark.parametrize("titulo", [
+    "Escorredor de Louça Dobrável de Silicone", "Kit 10 Potes Herméticos de Vidro com Tampa",
+    "Mop Giratório com Balde 360", "Organizador de Gaveta Ajustável", "Jogo de Cama Casal 4 Peças 400 Fios",
+    "Travesseiro Adulto Nasa Viscoelástico", "Espumador de Leite Elétrico para Café",
+    "Liquidificador 3L para Vitamina e Suco", "Mangueira de Jardim com Bico Regulável",
+    "Organizador de Brinquedos com 9 Caixas", "Luminária de Mesa LED Recarregável",
+    "Bico Para Confeitar Inox Kit 24 Peças", "Pistola com Bico para Mangueira de Jardim", "Leiteira Inox 1,5L",
+])
+def test_moraconche_aceita_coisas_de_casa(monkeypatch, titulo):
+    from bot import filtros
+    monkeypatch.setenv("NICHO", "moraconche")
+    assert filtros.motivo_bloqueio(titulo) is None, titulo
+    assert filtros.fora_da_faixa(titulo, "", "infantil") is None, titulo
+
+
+@pytest.mark.parametrize("titulo, motivo", [
+    ("Mamadeira Anticólica 260ml", "NBCAL"),
+    ("Kit Bicos de Mamadeira Ortodônticos", "NBCAL"),
+    ("Leite em Pó Infantil 800g", "NBCAL"),
+    ("Polivitamínico 60 Cápsulas", "Suplemento"),
+    ("Camiseta Básica Masculina Algodão", "não é de casa"),
+    ("Fone de Ouvido Bluetooth TWS", "não é de casa"),
+    ("Boneca Bebê Reborn", "infantil"),
+    ("Kit Maquiagem Completo", "não é de casa"),
+    ("Coleira Peitoral para Cachorro", "pet"),
+    ("Produto Misterioso Premium", "não parece de casa"),
+    ("Bico de Silicone Tamanho 2 para Bebê", "NBCAL"),
+    ("Bico Anatômico Látex", "NBCAL"),
+    ("Copo de Treinamento com Bico de Silicone", "NBCAL"),
+    ("Kit 2 Bicos Copo Garrafa", "NBCAL"),
+    ("Leite Materno Armazenador Copo", "NBCAL"),
+    ("Leite Pó Integral 800g Copo", "NBCAL"),
+    ("Cama para Cachorro Média", "pet"),
+    ("Casa de Boneca de Madeira", "infantil"),
+    ("Cama Infantil Bebê Montessoriana", "infantil"),
+])
+def test_moraconche_barra_o_que_nao_e_de_casa(monkeypatch, titulo, motivo):
+    from bot import filtros
+    monkeypatch.setenv("NICHO", "moraconche")
+    achado = filtros.motivo_bloqueio(titulo) or filtros.fora_da_faixa(titulo, "", "infantil")
+    assert achado and motivo in achado, (titulo, achado)
+
+
+def test_chocalho_continua_barrando_bico_e_leite(monkeypatch):
+    from bot import filtros
+    monkeypatch.delenv("NICHO", raising=False)
+    assert filtros.motivo_bloqueio("Bico de silicone") == "NBCAL: bico"
+    assert filtros.motivo_bloqueio("Leiteira de alumínio") is None  # "leite" é palavra inteira
+    assert filtros.motivo_bloqueio("Travesseiro adulto") == "Classificação acima de 14 anos"
+
+
+def test_shopee_moraconche_usa_termos_categorias_e_etiquetas_proprias(monkeypatch):
+    from bot import shopee_ofertas as so
+    monkeypatch.setenv("NICHO", "moraconche")
+    assert "organizador de cozinha" in so._termos()
+    assert so._categorias() == []
+    assert so.categoria_do_titulo("Escorredor de louça inox") == "cozinha"
+    assert so.categoria_do_titulo("Varal de chão dobrável") == "lavanderia"
+
+    class Falsa:
+        def __init__(self):
+            self.etiquetas = []
+
+        def link_curto(self, url, sub_ids=None):
+            self.etiquetas += sub_ids
+            return "https://s.shopee.com.br/x"
+
+    class P:
+        link_produto, link = "https://shopee.com.br/produto", "https://shopee.com.br/produto"
+
+    f = Falsa()
+    so.links(f, P())
+    assert f.etiquetas == ["mctelegram", "mcwhatsapp"]
+    monkeypatch.delenv("NICHO")
+    f = Falsa()
+    so.links(f, P())
+    assert f.etiquetas == ["telegram", "whatsapp"]  # Chocalho igual a antes
+    assert so._termos() is so.TERMOS
+
+
+def test_shopee_moraconche_nao_usa_palavra_da_epoca(monkeypatch):
+    from bot import shopee_ofertas as so
+
+    class Falsa:
+        def __init__(self):
+            self.termos = []
+
+        def buscar(self, termo, **kw):
+            self.termos.append(termo)
+            return []
+
+    monkeypatch.setenv("NICHO", "moraconche")
+    f = Falsa()
+    so.buscar_candidatos(f, {}, datetime(2026, 12, 10, 12, tzinfo=ZoneInfo("America/Sao_Paulo")), log=lambda *a: None)
+    assert len(f.termos) == so.TERMOS_POR_RODADA  # 3 palavras de casa, sem a do Natal e sem categoria
+    assert all(t in so._termos() for t in f.termos)
+
+
+def test_moraconche_posts_com_voz_de_casa(monkeypatch):
+    from bot import mensagens
+    from bot.ofertas import Oferta
+    monkeypatch.setenv("NICHO", "moraconche")
+    o = Oferta(id="SHP1", titulo="Travesseiro Nasa Viscoelástico", preco=59.9, preco_de=None, desconto=0.0,
+               abaixo_do_habitual=None, menor_preco_historico=False, link="https://s.shopee.com.br/x",
+               imagem=None, categoria="quarto")
+    o.loja, o.selo_dias, o.nota, o.vendas = "shopee", 20, 4.9, 1200
+    for semente in range(40):
+        txt = mensagens.montar_telegram(o, random.Random(semente)) + mensagens.montar_whatsapp(o, random.Random(semente))
+        assert "pequeno" not in txt and "bebê" not in txt and "Chocalho" not in txt and "🪇" not in txt
+    assert "Menor preço que o Moraconchê viu em 20 dias" in txt
+    assert mensagens.emoji_categoria("quarto") == "🛏️"

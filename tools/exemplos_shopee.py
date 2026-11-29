@@ -1,6 +1,9 @@
-"""Manda 3 posts de exemplo da Shopee SÓ para o admin (versão Telegram + versão WhatsApp).
+"""Manda posts de exemplo da Shopee SÓ para o admin (versão Telegram + versão WhatsApp).
 
-Não posta no canal nem no grupo e não grava nada no estado do bot.
+Não posta no canal nem no grupo e não grava nada no estado do bot. Vale para o nicho de NICHO
+(padrão chocalho): com NICHO=moraconche usa as palavras-chave, os filtros e a voz do Moraconchê.
+Uso: python -m tools.exemplos_shopee "termo, termo"   (sem termos: 6 palavras do nicho sorteadas; um exemplo por tipo de produto,
+3 no Chocalho e 5 nos outros nichos)
 """
 import os
 import random
@@ -9,16 +12,18 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from bot import estado as est
-from bot import mensagens, shopee_ofertas
+from bot import mensagens, nicho, shopee_ofertas
 from bot.ofertas import tipo_produto
 from bot.shopee import Shopee
 from bot.telegram import Telegram
 
 agora = datetime.now(ZoneInfo("America/Sao_Paulo"))
 shp = Shopee(os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET"))
-estado = est.carregar("data/estado.json")
+estado = est.carregar(nicho.caminho("estado.json"))
+PADRAO = {"chocalho": ["brinquedo educativo", "body bebê", "mochila infantil", "banheira bebê", "kit higiene bebê"]}
 termos = [t.strip() for t in (sys.argv[1] if len(sys.argv) > 1 else "").split(",") if t.strip()] or \
-    ["brinquedo educativo", "body bebê", "mochila infantil", "banheira bebê", "kit higiene bebê"]
+    PADRAO.get(nicho.atual()) or random.sample(shopee_ofertas._termos(), 6)
+QUANTOS = 3 if nicho.atual() == "chocalho" else 5
 candidatos = shopee_ofertas.buscar_candidatos(shp, estado, agora, termos=termos)
 escolhidos, tipos = [], set()
 for p in candidatos:
@@ -26,13 +31,13 @@ for p in candidatos:
     if tp not in tipos:
         escolhidos.append(p)
         tipos.add(tp)
-    if len(escolhidos) == 3:
+    if len(escolhidos) == QUANTOS:
         break
 tg = Telegram(os.environ["TELEGRAM_BOT_TOKEN"])
 admin = os.environ["TELEGRAM_ADMIN_CHAT_ID"]
 rng = random.Random()
-tg.enviar_texto(admin, f"🛍️ <b>3 exemplos de post da Shopee</b> (nada foi postado)\n"
-                f"{len(candidatos)} produtos passaram nas regras nesta busca.", html=True)
+tg.enviar_texto(admin, f"🛍️ <b>{len(escolhidos)} exemplos de post da Shopee · {nicho.nome()}</b> (nada foi postado)\n"
+                f"Busca: {', '.join(termos)}\n{len(candidatos)} produtos passaram nas regras nesta busca.", html=True)
 for p in escolhidos:
     link_tg, link_wa = shopee_ofertas.links(shp, p)
     o = shopee_ofertas.para_oferta(p, estado, agora, link_tg, link_wa)

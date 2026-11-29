@@ -201,6 +201,60 @@ def _categoria_confere(oferta):
     return cat in _CATEGORIA_LIVRE or (bool(cat) and categoria_do_titulo(oferta.titulo or "") == cat)
 
 
+# Voz de cada nicho além do Chocalho (29/11). Moraconchê: calorosa, curta, de casa ("mora com você",
+# "seu cantinho"), humor leve, sem gritar. Sem frases por produto: as do Chocalho falam de bebê.
+VOZ_NICHO = {
+    "moraconche": {
+        "aberturas_preco": [
+            "🏡 Baixou e já pode morar aí",
+            "📉 O preço desceu, a casa agradece",
+            "🏡 Caiu o preço, subiu o aconchego",
+            "✨ Preço bom pra levar pra casa",
+        ],
+        "aberturas": [
+            "🏡 Achado que mora com você",
+            "🛋️ Pro seu cantinho",
+            "✨ Achadinho pra casa",
+            "🏡 Olha o que o Moraconchê achou",
+            "🧺 Pra casa ficar do seu jeito",
+        ],
+        "chamadas": {
+            "cozinha": ["🍳 Pra cozinha ficar mais prática", "🥘 Pra cozinhar com gosto", "☕ Pro cantinho do café"],
+            "limpeza": ["🧽 Pra faxina render mais", "✨ Casa limpa com menos esforço"],
+            "lavanderia": ["🧺 Pro dia de lavar roupa", "👕 Pra lavanderia ficar em ordem"],
+            "banheiro": ["🛁 Pro banheiro ficar um charme", "🧴 Pra organizar o banheiro"],
+            "organizacao": ["📦 Cada coisa no seu lugar", "🗂️ Pra organizar sem complicar"],
+            "quarto": ["🛏️ Pra dormir gostoso", "🌙 Pro quarto ficar aconchegante"],
+            "decoracao": ["🪴 Pra casa ficar com a sua cara", "🖼️ Um toque a mais na decoração"],
+            "iluminacao": ["💡 Pra iluminar o seu cantinho", "🕯️ Luz que deixa tudo mais aconchegante"],
+            "eletro": ["🔌 Pra facilitar a rotina", "🌀 Pra casa ficar mais confortável"],
+        },
+        "emoji": {"cozinha": "🍳", "limpeza": "🧽", "lavanderia": "🧺", "banheiro": "🛁", "organizacao": "📦",
+                  "quarto": "🛏️", "decoracao": "🪴", "iluminacao": "💡", "eletro": "🔌"},
+    },
+}
+
+
+def _voz():
+    from . import nicho
+    return VOZ_NICHO.get(nicho.atual())
+
+
+def emoji_categoria(categoria):
+    voz = _voz()
+    tabela = voz["emoji"] if voz else EMOJI_CATEGORIA
+    return tabela.get(categoria, "✨")
+
+
+def _abertura_nicho(oferta, rng, voz):
+    tem_de = bool(oferta.preco_de)
+    marca = voz["aberturas"] + (voz["aberturas_preco"] if tem_de else [])
+    proprias = voz["chamadas"].get(oferta.categoria) if _categoria_confere(oferta) else None
+    if proprias and rng.random() < 0.6:
+        return rng.choice(proprias)
+    return rng.choice(marca)
+
+
 def _abertura(oferta, rng):
     """Frase de abertura que combina com o produto.
 
@@ -209,6 +263,9 @@ def _abertura(oferta, rng):
     Sem produto reconhecido: 60% chamada da categoria, 40% frase da marca.
     Frases de "preço caiu" só quando o anúncio mostra o preço "de".
     """
+    voz = _voz()
+    if voz:
+        return _abertura_nicho(oferta, rng, voz)
     tem_de = bool(oferta.preco_de)
     marca = ABERTURAS if tem_de else [a for a in ABERTURAS if a not in ABERTURAS_PRECO]
     alvo, frases = _frases_do_produto(oferta.titulo)
@@ -274,9 +331,9 @@ def _linhas_preco(oferta, negrito, riscado, codigo=lambda t: t):
     if getattr(oferta, "preco_pix", None):
         linhas.append(f"💠 {negrito(brl(oferta.preco_pix))} no Pix")
     if getattr(oferta, "preco_normal", None):
-        linhas.append(f"📉 Baixou: vinha custando {brl(oferta.preco_normal)} no histórico do Chocalho")
+        linhas.append(f"📉 Baixou: vinha custando {brl(oferta.preco_normal)} no histórico do {_nome_nicho()}")
     if getattr(oferta, "selo_dias", None):
-        linhas.append(f"📉 Menor preço que o Chocalho viu em {oferta.selo_dias} dias")
+        linhas.append(f"📉 Menor preço que o {_nome_nicho()} viu em {oferta.selo_dias} dias")
     por_un = None if getattr(oferta, "a_partir", False) else preco_por_unidade(oferta.titulo, oferta.preco)
     if por_un:
         linhas.append(f"🧮 Sai a {negrito(brl(por_un[0]))} {por_un[1]}")
@@ -316,7 +373,7 @@ def _nome_loja(oferta):
 
 def montar_telegram(oferta, rng=random):
     """Legenda em HTML para o canal do Telegram (limite de 1024 caracteres)."""
-    emoji = EMOJI_CATEGORIA.get(oferta.categoria, "✨")
+    emoji = emoji_categoria(oferta.categoria)
     partes = [
         f"<b>{html.escape(_abertura(oferta, rng))}</b>",
         "",
@@ -334,7 +391,7 @@ def montar_telegram(oferta, rng=random):
 
 def montar_whatsapp(oferta, rng=random):
     """Mesmo conteúdo, no formato do WhatsApp (para copiar e colar)."""
-    emoji = EMOJI_CATEGORIA.get(oferta.categoria, "✨")
+    emoji = emoji_categoria(oferta.categoria)
     partes = [
         f"*{_abertura(oferta, rng)}*",
         "",
@@ -368,3 +425,8 @@ def botoes_compartilhar(texto_whatsapp, texto_x):
         ("📲 Compartilhar no WhatsApp", "https://api.whatsapp.com/send?text=" + quote(texto_whatsapp)),
         ("✖️ Postar no X", "https://x.com/intent/tweet?text=" + quote(texto_x)),
     ]
+
+
+def _nome_nicho():
+    from . import nicho
+    return nicho.nome()

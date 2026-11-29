@@ -13,7 +13,7 @@ import os
 import re
 from datetime import datetime
 
-from . import espelho, mensagens, whatsapp
+from . import espelho, mensagens, nicho, whatsapp
 from .filtros import motivo_bloqueio
 from .ofertas import tipo_produto
 from .telegram import TelegramErro
@@ -260,14 +260,14 @@ def montar_top(escolhidas, agora, formato="telegram"):
     it = (lambda t: f"<i>{t}</i>") if tg else (lambda t: f"_{t}_")
     esc = html.escape if tg else (lambda t: t)
     n = len(escolhidas)
-    linhas = [b(f"🪇 As {n} melhores ofertas de hoje no Chocalho"), ""]
+    linhas = [b(f"{'🪇' if nicho.atual() == 'chocalho' else '🏡'} As {n} melhores ofertas de hoje no {nicho.nome()}"), ""]
     for k, item in enumerate(escolhidas):
-        emoji = mensagens.EMOJI_CATEGORIA.get(item.get("categoria"), "✨")
+        emoji = mensagens.emoji_categoria(item.get("categoria"))
         linhas.append(f"{_NUMEROS[k]} {emoji} {esc(mensagens._titulo_curto(item['titulo'], 70))}")
         loja = NOME_LOJA.get(item["loja"], "")
         linhas.append(_linha_preco(item, b, s) + ("" if tg else f" · {loja}"))  # no Telegram a loja vai no link
         if item.get("selo"):
-            linhas.append(f"📉 Menor preço que o Chocalho viu em {item['selo']} dias")
+            linhas.append(f"📉 Menor preço que o {nicho.nome()} viu em {item['selo']} dias")
         prep = "na" if item["loja"] == "shopee" else "no"
         if tg:
             linhas.append(f"👉 <a href=\"{html.escape(item['link'], quote=True)}\">Ver oferta {prep} {loja}</a>")

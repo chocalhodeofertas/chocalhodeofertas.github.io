@@ -17,7 +17,7 @@ from datetime import datetime, timedelta
 
 from . import estado as est
 from . import foto
-from . import grafico, horario, mensagens, resumos, sazonal, vitrine, whatsapp
+from . import grafico, horario, mensagens, nicho, resumos, sazonal, vitrine, whatsapp
 from .filtros import fora_da_faixa, motivo_bloqueio, normalizar
 from .ofertas import (Oferta, tipo_produto, tipos_do_dia, priorizar_tipos_novos, equilibrar_categorias, vagas_da_rodada,
                       contar_tipos_do_dia, cabe_no_dia, tipo_chave)
@@ -63,9 +63,32 @@ _CATEGORIAS = [
 _CATEGORIAS = [(c, re.compile(p)) for c, p in _CATEGORIAS]
 
 
+def _termos():
+    return nicho.config("termos_shopee") or TERMOS
+
+
+def _categorias():
+    cats = nicho.config("categorias_shopee")
+    return CATEGORIAS if cats is None else cats
+
+
+_CATS_NICHO = {}
+
+
+def _categorias_titulo():
+    """Padrões de categoria pelo título: os do Chocalho, ou os do nicho (compilados uma vez)."""
+    lista = nicho.config("categorias_titulo")
+    if not lista:
+        return _CATEGORIAS
+    n = nicho.atual()
+    if n not in _CATS_NICHO:
+        _CATS_NICHO[n] = [(c, re.compile(p)) for c, p in lista]
+    return _CATS_NICHO[n]
+
+
 def categoria_do_titulo(titulo):
     t = normalizar(titulo)
-    for cat, padrao in _CATEGORIAS:
+    for cat, padrao in _categorias_titulo():
         if padrao.search(t):
             return cat
     return ""
@@ -123,7 +146,7 @@ def aprovado(p, vendas_min=VENDAS_MIN):
         return "comissão baixa"
     if not p.preco or not p.link:
         return "sem preço ou link"
-    return motivo_bloqueio(p.titulo) or fora_da_faixa(p.titulo, "", "infantil")
+    return motivo_bloqueio(p.titulo) or fora_da_faixa(p.titulo, "", nicho.config("regra", "infantil"))
 
 
 def pontos(p, estado=None, agora=None):
@@ -135,7 +158,8 @@ def pontos(p, estado=None, agora=None):
             queda = 1 - p.preco / tipico
             base *= 1.3 if queda >= 0.10 else 1.0
     if agora is not None:
-        base *= sazonal.peso(p.titulo, agora, categoria_do_titulo(p.titulo))  # produto da época sobe um pouco
+        if nicho.config("sazonal", True):
+            base *= sazonal.peso(p.titulo, agora, categoria_do_titulo(p.titulo))  # produto da época sobe um pouco
     return base
 
 
@@ -227,10 +251,12 @@ def buscar_candidatos(shp, estado, agora, repost_dias=3, log=print, termos=None)
     s = _estado(estado)
     auto = termos is None
     if auto:
-        i = s["termo"] % len(TERMOS)
-        termos = (TERMOS + TERMOS)[i:i + TERMOS_POR_RODADA]
-        s["termo"] = (i + TERMOS_POR_RODADA) % len(TERMOS)
-        da_epoca = sazonal.termos_shopee(agora)  # uma palavra-chave da época por rodada, em rodízio
+        todos = _termos()
+        i = s["termo"] % len(todos)
+        termos = (todos + todos)[i:i + TERMOS_POR_RODADA]
+        s["termo"] = (i + TERMOS_POR_RODADA) % len(todos)
+        # uma palavra-chave da época por rodada, em rodízio (só nos nichos com calendário)
+        da_epoca = sazonal.termos_shopee(agora) if nicho.config("sazonal", True) else []
         if da_epoca:
             k = s.get("termo_epoca", 0) % len(da_epoca)
             if da_epoca[k] not in termos:
@@ -246,18 +272,20 @@ def buscar_candidatos(shp, estado, agora, repost_dias=3, log=print, termos=None)
     nomes_cat = []
     if auto:
         k = s.get("cat", 0)
-        total = len(CATEGORIAS) * PAGINAS_CATEGORIA
-        for j in range(CATEGORIAS_POR_RODADA):
+        cats = _categorias()
+        total = len(cats) * PAGINAS_CATEGORIA
+        for j in range(CATEGORIAS_POR_RODADA if cats else 0):
             idx = (k + j) % total
-            cid, nome = CATEGORIAS[idx % len(CATEGORIAS)]
-            pagina = idx // len(CATEGORIAS) + 1
+            cid, nome = cats[idx % len(cats)]
+            pagina = idx // len(cats) + 1
             try:
                 for p in shp.buscar("", ordem=MAIS_VENDIDOS, pagina=pagina, limite=50, categoria=cid):
                     achados.setdefault(p.id, p)
                 nomes_cat.append(f"{nome} p{pagina}")
             except ShopeeErro as e:
                 log(f"Shopee: categoria '{nome}' falhou: {e}")
-        s["cat"] = (k + CATEGORIAS_POR_RODADA) % total
+        if cats:
+            s["cat"] = (k + CATEGORIAS_POR_RODADA) % total
     corte = agora - timedelta(days=repost_dias)
     bons = []
     for p in achados.values():
@@ -300,7 +328,7 @@ def links(shp, p, log=print):
     saida = {}
     for canal in ("telegram", "whatsapp"):
         try:
-            saida[canal] = shp.link_curto(origem, [canal]) or p.link
+            saida[canal] = shp.link_curto(origem, [nicho.etiqueta(canal)]) or p.link
         except ShopeeErro as e:
             log(f"Shopee: link com etiqueta falhou ({e}); usando o link padrão.")
             saida[canal] = p.link
@@ -310,7 +338,7 @@ def links(shp, p, log=print):
 def link_site(shp, p, log=print):
     """Link de afiliado com a etiqueta "site", para medir as vendas que vêm da página."""
     try:
-        return shp.link_curto(p.link_produto or p.link, ["site"])
+        return shp.link_curto(p.link_produto or p.link, [nicho.etiqueta("site")])
     except ShopeeErro as e:
         log(f"Shopee: link do site falhou ({e}).")
         return None

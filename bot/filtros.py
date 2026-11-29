@@ -60,6 +60,42 @@ _REGRAS.append(("Fora do nicho (marca adulta)", r"\bnew era\b"))
 _REGRAS.append(("Possível réplica", r"\b(replica|tailandesa|1a linha|primeira linha|1 linha)\b"))
 _COMPILADAS = [(motivo, re.compile(p)) for motivo, p in _REGRAS]
 
+# Moraconchê (nicho de casa, 29/11): mesmas regras, ajustadas para não barrar coisa de casa à toa.
+# NBCAL continua valendo (vale para qualquer canal), mas "bico" e "leite" sozinhos pegariam bico de mangueira,
+# leiteira e espumador de leite; "vitamina" pegaria liquidificador "de vitamina"; "adulto" pegaria travesseiro adulto.
+# NBCAL não muda: "bico" e "leite" continuam barrados; o que muda é que antes de comparar o título perde só as
+# expressões de casa conhecidas (_LIBERA_CASA), e nunca quando há sinal de bebê (_SINAL_BEBE). Na dúvida, bloqueia.
+_TROCAS_CASA = {
+    "Suplemento": r"\b(suplementos?|polivitaminicos?|multivitaminicos?|omega ?3|probioticos?|colageno|whey|"
+                  r"capsulas? de vitamina|vitaminas? em capsulas?)\b",
+}
+_FORA_CASA = {"Classificação acima de 14 anos", "Fora do nicho (marca adulta)"}
+_COMPILADAS_CASA = [(motivo, re.compile(_TROCAS_CASA.get(motivo, p))) for motivo, p in _REGRAS if motivo not in _FORA_CASA]
+_SINAL_BEBE = re.compile(r"\b(bebes?|baby|neonatal|neonato|recem nascido|infantil|infantis|crianca|criancas|"
+                         r"anatomic[oa]s?|ortodontic[oa]s?|latex|mamar|amamentacao|tamanho [0-9])\b")
+_UTENSILIO_BICO = r"(mangueiras?|regador|torneiras?|confeit\w*|gas|fogao|aspirador|pistola|jardim|irrigacao|esguicho|bomba|lavadora)"
+_LIBERA_CASA = [
+    re.compile(r"\bbicos? (de |para |pra |p/ )?(\w+ )?" + _UTENSILIO_BICO + r"\b"),       # bico de mangueira, bico para confeitar
+    re.compile(r"\b" + _UTENSILIO_BICO + r"\b[^,;]*?\bbicos?\b"),                      # mangueira com bico regulável
+    re.compile(r"\b(espumador|fervedor|batedor|jarra|leiteira|panela|caneca|vaporizador) (de |para |pra |p/ )?leites?\b"),
+    re.compile(r"\bleites? (vaporizado|para cafe|pro cafe)\b"),
+]
+
+
+def _liberar_casa(alvo):
+    """Tira do título as expressões de casa que contêm "bico"/"leite" (nunca com sinal de bebê)."""
+    if _SINAL_BEBE.search(alvo):
+        return alvo
+    for padrao in _LIBERA_CASA:
+        alvo = padrao.sub(" ", alvo)
+    return alvo
+
+
+def _regras():
+    """Regras de bloqueio do nicho desta execução."""
+    from . import nicho
+    return _COMPILADAS_CASA if nicho.config("regra", "infantil") == "casa" else _COMPILADAS
+
 
 # Palavras que o dono do canal bloqueou pelo Telegram ("bloquear baby doll")
 _EXTRAS = []
@@ -76,7 +112,10 @@ def motivo_bloqueio(*textos: str):
     alvo = " ".join(normalizar(t) for t in textos if t)
     # "bicos" de aspirador nasal não são bicos de mamadeira
     alvo = re.sub(r"(aspirador nasal.*?)\bbicos?\b", r"\1", alvo)
-    for motivo, padrao in _COMPILADAS:
+    regras = _regras()
+    if regras is _COMPILADAS_CASA:
+        alvo = _liberar_casa(alvo)
+    for motivo, padrao in regras:
         if padrao.search(alvo):
             return motivo
     for palavra, padrao in _EXTRAS:
@@ -141,7 +180,11 @@ def fora_da_faixa(titulo, categoria, regra=None):
     """Motivo para pular produtos que não são do universo infantil (ou None).
 
     Vale para tudo (itens de casa/adulto que vazam das categorias de bebê) e,
-    nas áreas novas, exige sinal de produto infantil no título."""
+    nas áreas novas, exige sinal de produto infantil no título.
+    No nicho de casa (Moraconchê) a regra é outra: ver fora_da_casa."""
+    from . import nicho
+    if nicho.config("regra", "infantil") == "casa":
+        return fora_da_casa(titulo)
     t = _BABY_ADULTO.sub(" ", normalizar(titulo))
     if _ADULTO.search(t) and not _CRIANCA_CLARO.search(t):
         return "roupa/item adulto"
@@ -163,4 +206,55 @@ def fora_da_faixa(titulo, categoria, regra=None):
             return "game fora da lista infantil"
     elif regra in ("infantil", True) and not _INFANTIL.search(t):
         return "não parece infantil"
+    return None
+
+
+# --- Moraconchê (nicho de casa, 29/11) ---
+# Sinal de que o produto é da casa: cômodos, móveis, utensílios, cama/mesa/banho, limpeza, decoração, eletro, jardim.
+_CASA = re.compile(
+    r"\b(casa|lar|cozinha|banheiro|lavanderia|quarto|sala|varanda|jardim|quintal|escritorio em casa|"
+    r"panelas?|frigideiras?|facas?|tabuas?|potes?|tempero|escorredor|talher(es)?|pratos?|copos?|xicaras?|canecas?|"
+    r"garrafas?|airfryer|air fryer|formas?|assadeiras?|liquidificador|mixer|batedeira|cafeteira|chaleira|sanduicheira|"
+    r"torradeira|processador|espremedor|ralador|utensilios?|marmiteira|lancheira termica|espumador|moedor|leiteira|cafe|confeitar|confeitaria|"
+    r"mop|rodo|vassouras?|escovas? de limpeza|esponjas?|panos?|limpeza|aspirador|baldes?|lixeiras?|saco de lixo|"
+    r"varal|cestos?|prendedor|cabides?|tabua de passar|ferro de passar|"
+    r"toalhas?|tapetes?|capacho|chuveiro|ducha|saboneteira|porta (shampoo|papel|tempero|talher|escova|controle|retrato)|"
+    r"organizador(es|a|as)?|caixas? organizadoras?|gavetas?|sapateira|prateleiras?|nichos?|cabideiro|rack|estante|"
+    r"jogo de cama|lencol|lencois|edredom|cobertor|mantas?|travesseiros?|colchao|cortinas?|fronhas?|almofadas?|"
+    r"vasos?|quadros?|espelhos?|decorativ[oa]s?|decoracao|plantas?|arranjos?|velas?|difusor|relogio de parede|"
+    r"luminarias?|lampadas?|abajur|refletor|arandela|pendente|fita de led|"
+    r"ventilador|aquecedor|umidificador|purificador|geladeira|fogao|micro.?ondas|lava.?loucas|maquina de lavar|"
+    r"mesa|cadeiras?|sofa|poltrona|puff|comoda|guarda.?roupa|cama|banqueta|"
+    r"furadeira|parafusadeira|ferramentas?|mangueira|regador|torneira|fechadura|campainha)\b"
+)
+# O que não é de casa mesmo quando aparece num canal de achadinhos: moda, beleza, eletrônico pessoal, carro, pet.
+_NAO_CASA = re.compile(
+    r"\b(camisetas?|camisas?|calcas?|vestidos?|blusas?|saias?|shorts?|bermudas?|jaquetas?|moletom|tenis|sandalias?|"
+    r"chinelos?|sapatos?|botas?|meias?|cuecas?|calcinhas?|biquini|maio|bones?|relogio de pulso|smartwatch|pulseiras?|"
+    r"colar|brincos?|aneis?|bijuterias?|joias?|oculos|"
+    r"maquiagem|batom|perfumes?|esmaltes?|cilios|delineador|rimel|secador de cabelo|chapinha|prancha de cabelo|"
+    r"escova secadora|barbeador|depilador|"
+    r"celular|smartphone|iphone|capinhas?|pelicula|fones?|headset|notebook|tablet|videogame|console|controle de (ps|xbox)|"
+    r"carro|automotiv[oa]|moto|motocicleta|pneus?|capacete|bicicleta|"
+    r"cachorr[oa]s?|gatos?|pets?|racao|coleira)\b"
+)
+_PET = re.compile(r"\b(cachorr[oa]s?|caes|cao|gatos?|pets?|racao|coleira|caixa de areia|arranhador)\b")
+# Guardar/organizar coisas de criança é de casa (organizador de brinquedos pode sair nos dois)
+_GUARDA_COISAS = re.compile(r"\b(organizador(es|a|as)?|caixas?|bau|prateleiras?|cestos?|nichos?|estante)\b")
+# Coisa de criança é do Chocalho (pode sair nos dois só se também for de casa, ex.: organizador de brinquedos).
+_DE_CRIANCA = re.compile(r"\b(brinquedos?|bonecas?|infantil|infantis|bebes?|baby|fraldas?|kids)\b")
+
+
+def fora_da_casa(titulo):
+    """Motivo para pular produtos que não são de casa (ou None). Na dúvida, fica de fora."""
+    t = normalizar(titulo)
+    casa = _CASA.search(t)
+    if _PET.search(t):
+        return "produto para pet"
+    if _NAO_CASA.search(t) and not casa:
+        return "não é de casa (moda, beleza, eletrônico ou carro)"
+    if _DE_CRIANCA.search(t) and not _GUARDA_COISAS.search(t):
+        return "produto infantil (é do Chocalho)"
+    if not casa:
+        return "não parece de casa"
     return None

@@ -9,6 +9,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   Sobe junto `node wa/servico.mjs` (WhatsApp) e commita `data/` no fim.
 - `.github/workflows/inspecao.yml`: ferramenta de teste, roda `python -m tools.<script> "<args>"`.
   O que for gravado em `saida/` vai para o branch `tmp-saida`, para baixar com git clone.
+- O `inspecao.yml` tem o input `nicho` (padrão `chocalho`; `-f inputs[nicho]=moraconche`) que vira `NICHO` para a ferramenta.
 - Disparar workflow: `gh api -X POST repos/chocalhodeofertas/chocalhodeofertas.github.io/actions/workflows/<arq>.yml/dispatches -f ref=main -f 'inputs[script]=...'`.
   Pelo proxy do container não dá para criar variáveis nem segredos (403): padrões ficam no próprio workflow (`vars.X || 'padrão'`).
 - `.github/workflows/vigia.yml`: cron de 30 em 30 min; se não houver execução do ciclo rodando ou na fila, religa e avisa o admin
@@ -43,9 +44,22 @@ Textos para o dono do projeto sempre em português do Brasil.
   o Chocalho continua em `data/`, os outros em `data/<nicho>/` (`nicho.caminho`, `nicho.relativo`). Já seguem o nicho:
   `main.ARQ_ESTADO`, o `git add` do `ciclo.salvar_estado`, o `wa_estado.json` lido em `comandos`, e no WhatsApp
   (`wa/comum.mjs`: `NICHO`, `NOME`) a sessão, o estado, a pasta de login (`.wa_auth_<nicho>`) e o nome nos avisos.
-  Compartilhados em `data/`: sessão do Telegram e token do ML. Ainda NÃO seguem o nicho (próximas etapas, ver o briefing
-  `moraconche-briefing` no projeto): filtros, categorias e palavras-chave, canais do espelho, site/páginas (`docs/`),
-  `capas_usadas`, Instagram, workflows (`ciclo.yml` é só do Chocalho). Cada número de WhatsApp age só no próprio grupo
+  Compartilhados em `data/`: sessão do Telegram e token do ML.
+  `nicho.CONFIG` (etapa 2, 29/11): por nicho, `regra` ("infantil"/"casa"), `sazonal`, `etiqueta` (prefixo do subId da Shopee:
+  Moraconchê = `mctelegram`/`mcwhatsapp`/`mcsite`; Chocalho sem prefixo, como sempre), `termos_shopee`, `categorias_shopee`
+  (Moraconchê: vazio até descobrir os ids com `tools/sondar_shopee`) e `categorias_titulo`. Seguem o nicho: a busca da
+  Shopee (`shopee_ofertas._termos/_categorias/categoria_do_titulo`, sem palavra da época no Moraconchê), os filtros
+  (`filtros.motivo_bloqueio` e `fora_da_faixa` olham `nicho.config("regra")`), a voz dos posts (`mensagens.VOZ_NICHO`:
+  aberturas, chamadas e emojis de casa, sem frases de bebê; selo e "Baixou" com `nicho.nome()`) e o Top 5 (`resumos`).
+  Regra "casa" (`filtros._COMPILADAS_CASA` + `fora_da_casa`): NBCAL continua barrando "bico" e "leite"; só saem do título
+  expressões de casa conhecidas (`_LIBERA_CASA`: bico de mangueira/confeitar/torneira, espumador/fervedor/jarra de leite...)
+  e nunca com sinal de bebê (`_SINAL_BEBE`). Suplemento sem "vitamina" solta (liquidificador "de vitamina"); sem a regra
+  "+14 anos/adulto" (travesseiro adulto). `fora_da_casa`: pet sempre fora; coisa de criança fora (é do Chocalho), menos
+  organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
+  (`_CASA`), fora ("na dúvida, bloqueia").
+  Ainda NÃO seguem o nicho (próximas etapas, ver o briefing `moraconche-briefing` no projeto): ML (descoberta e categorias
+  são infantis), canais do espelho, reposição, sazonal de casa, site/páginas (`docs/`), `capas_usadas`, cartão da prévia do
+  WhatsApp, renderizador de carrossel, Instagram, etiquetas `busca`/`tiktok`, workflows (`ciclo.yml` é só do Chocalho). Cada número de WhatsApp age só no próprio grupo
   (o anti-link já ignora mensagens de outros grupos), então os números podem ser administradores de todos os grupos.
 - `main.py`: rodada do ML (descoberta, avaliação, ritmo, postagem); chama Shopee, cupons, vitrine e números.
 - `ofertas.py`: `Oferta`, `avaliar`, `pontuacao`, `tipo_produto`, ritmo (`limite_hora`, `meta_ate_agora`).
@@ -68,7 +82,7 @@ Textos para o dono do projeto sempre em português do Brasil.
 - Selo no post (`ofertas.selo_menor_preco`, ML e Shopee): "📉 Menor preço que o Chocalho viu em N dias" com 14+ dias de histórico,
   preço atual = mínimo da janela (até 30 dias, contando hoje mais cedo), preço já 3% mais alto na janela e esse nível de preço
   visto em no máximo 3 dias (quem alterna entre dois preços não ganha selo). O site (`vitrine.selo`) usa a mesma função e
-  mostra "Menor preço em N dias". Decisão do Leonardo apesar da cláusula 5.4 do ML.
+  mostra "Menor preço em N dias". Decisão do Leonardo apesar da cláusula 5.4 do ML (no Moraconchê o selo usa o mesmo cálculo com o nome do nicho; estender a decisão a ele está pendente de confirmação).
 - Repetição (`estado.checar_repeticao`, usada em `ofertas.avaliar`, na fila do ML e na da Shopee): `REPOST_DIAS` (6 no workflow,
   decisão do Leonardo em 21/11; era 4 desde 17/11 e 2/3 dos posts de 18-19/11 eram repetidos): mesmo anúncio, título parecido (`ofertas.parecido` → `comparar_titulos`, 21/11: título inteiro, palavras raras
   valem mais que as comuns, cor não conta, plural vira singular; medida/quantidade/código de modelo diferente = outro produto; as duas
@@ -226,7 +240,7 @@ Textos para o dono do projeto sempre em português do Brasil.
 
 ## Ferramentas (tools/, rodar pelo workflow inspecao)
 - `testar_shopee`: prévia de busca da Shopee só para o admin.
-- `exemplos_shopee`: 3 posts de exemplo da Shopee só para o admin.
+- `exemplos_shopee`: posts de exemplo da Shopee só para o admin (3 no Chocalho; 5 no Moraconchê com o input `nicho` do inspecao).
 - `produto_shopee <itemId>`: dados e foto de um produto da Shopee (foto vai para `saida/`).
 - `testar_instagram` / `coletar_instagram`: confere o token / roda a coleta uma vez em `saida/instagram`.
 - `publicar_carrossel <pasta>`: publica `docs/ig-tmp/<pasta>/` no Instagram (só com aprovação do Leonardo).
