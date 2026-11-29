@@ -208,7 +208,7 @@ def gerar_html(estado, canal, grupo_wa=None, agora=None):
     feed_itens = [i for i in itens if i.get("imagem")][:12]
     feed = "".join(_feed(i, n) for n, i in enumerate(feed_itens))
     cards = "".join(_card(i) for i in itens) or '<p class="vazio">As próximas ofertas aparecem aqui em breve.</p>'
-    botao = (f'<a class="cta" data-wa="{wa_codigo}" href="{wa_href}" target="_blank" rel="noopener">{ICONE_WA}<span>Entrar no grupo do WhatsApp</span></a>'
+    botao = (f'<a class="cta" data-wa="{wa_codigo}" href="{wa_href}" rel="noopener">{ICONE_WA}<span>Entrar no grupo do WhatsApp</span></a>'
              if wa_href else "")
     telegram = (f'<a class="tg" href="{html.escape(url_canal, quote=True)}" target="_blank" rel="noopener">'
                 f'Prefere Telegram? Entre no canal</a>' if url_canal else "")
