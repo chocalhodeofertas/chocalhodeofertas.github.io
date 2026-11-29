@@ -19711,12 +19711,6 @@
    "status": "ativo",
    "validade": "2026-12-31T23:59-03:00"
   },
-  "ECONOMIZEI30": {
-   "criado": "2026-11-18T11:03-03:00",
-   "post": 1052,
-   "status": "ativo",
-   "validade": "2026-12-18T23:59-03:00"
-  },
   "ELETRO300": {
    "criado": "2026-11-27T00:22-03:00",
    "post": 1982,
@@ -19807,12 +19801,6 @@
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
   },
-  "LEVEAGORA22": {
-   "criado": "2026-11-18T11:03-03:00",
-   "post": 1052,
-   "status": "ativo",
-   "validade": "2026-12-18T23:59-03:00"
-  },
   "LF4MELI": {
    "criado": "2026-11-28T08:04-03:00",
    "post": 2127,
@@ -19866,12 +19854,6 @@
    "post": 1886,
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
-  },
-  "MAISOFERTAS25": {
-   "criado": "2026-11-18T11:03-03:00",
-   "post": 1052,
-   "status": "ativo",
-   "validade": "2026-12-18T23:59-03:00"
   },
   "MAPQHFAPEIC": {
    "criado": "2026-11-27T00:02-03:00",
@@ -20094,12 +20076,6 @@
    "post": 2100,
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
-  },
-  "OFERTAJA25": {
-   "criado": "2026-11-18T11:03-03:00",
-   "post": 1052,
-   "status": "ativo",
-   "validade": "2026-12-18T23:59-03:00"
   },
   "OFERTAJA35": {
    "criado": "2026-11-26T21:05-03:00",
@@ -72933,29 +72909,6 @@
   }
  },
  "posts_cupom": {
-  "1052": {
-   "blocos": [
-    {
-     "codigo": "ECONOMIZEI30",
-     "html": "<b>🎟️ ECONOMIZEI30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 18/12\n👉 <a href=\"https://bit.ly/4zURMy2\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "OFERTAJA25",
-     "html": "<b>🎟️ OFERTAJA25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 18/12\n👉 <a href=\"https://bit.ly/48ZdpBj\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MAISOFERTAS25",
-     "html": "<b>🎟️ MAISOFERTAS25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 18/12\n👉 <a href=\"https://bit.ly/4toQcSJ\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "LEVEAGORA22",
-     "html": "<b>🎟️ LEVEAGORA22</b> 👉 <b>22% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 18/12\n👉 <a href=\"https://bit.ly/4zRwmBR\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-11-18T11:03-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1060": {
    "blocos": [
     {
