@@ -15,7 +15,7 @@ from datetime import datetime, timedelta
 import requests
 
 from . import estado as est
-from . import cupons, lote, mensagens, whatsapp
+from . import cupons, lote, mensagens, nicho, whatsapp
 from .filtros import motivo_bloqueio
 from .mercadolivre import AcessoNegado, ErroML
 from .ofertas import Oferta
@@ -472,7 +472,7 @@ def _resumo_whatsapp(agora, arquivo=None):
     import json
     from pathlib import Path
 
-    arq = Path(arquivo) if arquivo else Path(__file__).resolve().parent.parent / "data" / "wa_estado.json"
+    arq = Path(arquivo) if arquivo else nicho.caminho("wa_estado.json")
     try:
         wa = json.loads(arq.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -670,7 +670,7 @@ def ver_fila(agora, arquivo_wa=None):
     import json
     from pathlib import Path
 
-    arq = Path(arquivo_wa) if arquivo_wa else Path(__file__).resolve().parent.parent / "data" / "wa_estado.json"
+    arq = Path(arquivo_wa) if arquivo_wa else nicho.caminho("wa_estado.json")
     try:
         wa = json.loads(arq.read_text(encoding="utf-8"))
     except (OSError, ValueError):

@@ -10,7 +10,7 @@ import path from "node:path";
 import makeWASocket, { Browsers, DisconnectReason, prepareWAMessageMedia, useMultiFileAuthState } from "@whiskeysockets/baileys";
 import pino from "pino";
 
-import { PASTA_AUTH, RAIZ, abrirSessao, anotarHistorico, anotarRadar, avisar, codigoConvite, cotaAteAgora, dormir, gravarEstado,
+import { NOME, PASTA_AUTH, RAIZ, abrirSessao, anotarHistorico, anotarRadar, avisar, codigoConvite, cotaAteAgora, dormir, gravarEstado,
   guardarSessao, lerEstado, naMeiaNoite, ordenarFila, sortearIntervalo } from "./comum.mjs";
 
 const FILA = path.resolve(RAIZ, process.env.WA_FILA || "fila_wa");
@@ -123,7 +123,7 @@ function conectar() {
       estado.conectado = true;
       if (estado.avisou_queda && estado.caiu_em) {
         const fora = Math.round((Date.now() - Date.parse(estado.caiu_em)) / 60000);
-        await avisar(`✅ O WhatsApp do Chocalho voltou a conectar (ficou ${fora} min fora). Os posts no grupo seguem normais.`);
+        await avisar(`✅ O WhatsApp do ${NOME} voltou a conectar (ficou ${fora} min fora). Os posts no grupo seguem normais.`);
       }
       estado.caiu_em = null;
       estado.avisou_queda = false;
@@ -143,7 +143,7 @@ function conectar() {
         estado.conectado = false;
         if (estado.avisou_desconexao !== hoje()) {
           estado.avisou_desconexao = hoje();
-          await avisar("⚠️ O WhatsApp do Chocalho foi desconectado. Para voltar, rode o workflow “Conectar WhatsApp”.");
+          await avisar(`⚠️ O WhatsApp do ${NOME} foi desconectado. Para voltar, rode o workflow “Conectar WhatsApp”.`);
         }
         fs.rmSync(path.join(RAIZ, "data", "wa_sessao.enc"), { force: true });
         gravarEstado({ ...estado, grupo });
@@ -308,7 +308,7 @@ async function cuidarDaFila() {
       anotarHistorico(estado, item, "erro", hoje());
       if (/463|timelock|restrict|forbidden|403/i.test(String(e?.message) + String(e?.output?.statusCode))) {
         estado.pausado_ate = new Date(Date.now() + 48 * 3600 * 1000).toISOString();
-        await avisar("🛑 O WhatsApp sinalizou uma <b>restrição</b> no número do Chocalho. Pausei os posts no grupo " +
+        await avisar(`🛑 O WhatsApp sinalizou uma <b>restrição</b> no número do ${NOME}. Pausei os posts no grupo ` +
           "por 48h por segurança. Não use automação nem mande muitas mensagens nesse número enquanto isso.");
       }
     }
@@ -362,7 +362,7 @@ while (Date.now() < FIM && !fs.existsSync(path.join(FILA, "PARAR"))) {
   }
   if (!aberto && estado.caiu_em && !estado.avisou_queda && Date.now() - Date.parse(estado.caiu_em) > 10 * 60000) {
     estado.avisou_queda = true; // caiu e não voltou em 10 min: avisa uma vez; quando voltar, avisa de novo
-    await avisar("⚠️ O WhatsApp do Chocalho caiu há mais de 10 min e está tentando reconectar sozinho. " +
+    await avisar(`⚠️ O WhatsApp do ${NOME} caiu há mais de 10 min e está tentando reconectar sozinho. ` +
       "Aviso quando voltar. Se passar de 1 h, rode o workflow “Conectar WhatsApp”.");
   }
   if (estado.pausado_ate && Date.now() >= Date.parse(estado.pausado_ate)) {

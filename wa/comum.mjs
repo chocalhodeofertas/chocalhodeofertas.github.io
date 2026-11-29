@@ -6,9 +6,15 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-export const ARQ_SESSAO = path.join(RAIZ, "data", "wa_sessao.enc");
-export const ARQ_ESTADO = path.join(RAIZ, "data", "wa_estado.json");
-export const PASTA_AUTH = path.join(RAIZ, ".wa_auth");
+// Nicho desta execução (mesma regra do bot/nicho.py): o Chocalho fica em data/, os outros em data/<nicho>/.
+export const NICHO = (process.env.NICHO || "chocalho").trim().toLowerCase();
+if (!/^[a-z0-9]+$/.test(NICHO)) throw new Error(`NICHO inválido: ${NICHO}`);
+const NOMES = { chocalho: "Chocalho", moraconche: "Moraconchê" };
+export const NOME = NOMES[NICHO] || NICHO;
+const PASTA_DADOS = NICHO === "chocalho" ? path.join(RAIZ, "data") : path.join(RAIZ, "data", NICHO);
+export const ARQ_SESSAO = path.join(PASTA_DADOS, "wa_sessao.enc");
+export const ARQ_ESTADO = path.join(PASTA_DADOS, "wa_estado.json");
+export const PASTA_AUTH = path.join(RAIZ, NICHO === "chocalho" ? ".wa_auth" : `.wa_auth_${NICHO}`);
 
 function chave() {
   const base = process.env.TELEGRAM_BOT_TOKEN;
@@ -32,7 +38,7 @@ export function abrirSessao() {
   return true;
 }
 
-/** Criptografa a pasta de autenticação de volta para data/wa_sessao.enc. */
+/** Criptografa a pasta de autenticação de volta para o wa_sessao.enc do nicho. */
 export function guardarSessao() {
   if (!fs.existsSync(PASTA_AUTH)) return;
   const arquivos = {};

@@ -14,7 +14,7 @@ import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import horario
+from . import horario, nicho
 
 FUSO = ZoneInfo("America/Sao_Paulo")
 INTERVALO = timedelta(minutes=20)
@@ -49,10 +49,10 @@ def sincronizar_antes():
 
 
 def salvar_estado():
-    git("add", "data/estado.json")
+    git("add", nicho.relativo("estado.json"))
     git("add", "-A", "data/instagram")  # números do Instagram (coleta diária + stories)
     git("add", "docs")  # separado: se a pasta não existir, não atrapalha o resto
-    for arq in ("data/wa_sessao.enc", "data/wa_estado.json"):  # sessão do WhatsApp (criptografada)
+    for arq in (nicho.relativo("wa_sessao.enc"), nicho.relativo("wa_estado.json")):  # sessão do WhatsApp (criptografada)
         git("add", "-A", arq)
     if git("diff", "--cached", "--quiet").returncode == 0:
         return

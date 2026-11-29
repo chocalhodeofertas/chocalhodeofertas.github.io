@@ -3444,3 +3444,31 @@ def test_cupom_que_zeraria_o_preco_nao_entra():
     com_minimo = info_do_bloco("<b>🎟️ X</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$99\n⭐ Vale para o site todo")
     assert economia(110.0, com_minimo) == 40.0
     assert economia(70.0, info_do_bloco("<b>🎟️ Y</b> 👉 <b>20% OFF</b>\n⭐ Vale para o site todo")) == 14.0
+
+
+# --- Nicho (27/11: um código para Chocalho, Moraconchê e os próximos) ---
+
+def test_nicho_padrao_e_chocalho_em_data(monkeypatch):
+    from bot import nicho
+    monkeypatch.delenv("NICHO", raising=False)
+    assert nicho.atual() == "chocalho"
+    assert nicho.nome() == "Chocalho"
+    assert nicho.relativo("estado.json") == "data/estado.json"
+    assert nicho.relativo("wa_sessao.enc") == "data/wa_sessao.enc"
+
+
+def test_nicho_moraconche_tem_pasta_propria(monkeypatch):
+    from bot import nicho
+    monkeypatch.setenv("NICHO", "Moraconche")
+    assert nicho.atual() == "moraconche"
+    assert nicho.nome() == "Moraconchê"
+    assert nicho.relativo("estado.json") == "data/moraconche/estado.json"
+    assert nicho.relativo("wa_estado.json") == "data/moraconche/wa_estado.json"
+
+
+def test_nicho_recusa_nome_com_caminho(monkeypatch):
+    import pytest
+    from bot import nicho
+    monkeypatch.setenv("NICHO", "../data")
+    with pytest.raises(ValueError):
+        nicho.atual()

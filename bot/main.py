@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Optional
 from zoneinfo import ZoneInfo
 
-from . import afiliado, cofre, comandos, cupom_oferta, cupons_ml, espelho, foto, grafico, horario, lote, resumos, vitrine, whatsapp
+from . import afiliado, cofre, comandos, cupom_oferta, cupons_ml, espelho, foto, grafico, horario, lote, nicho, resumos, vitrine, whatsapp
 from . import estado as est
 from . import mensagens
 from .descoberta import descobrir, descobrir_areas
@@ -31,7 +31,7 @@ from .telegram import Telegram, TelegramErro
 
 RAIZ = Path(__file__).resolve().parent.parent
 ARQ_PRODUTOS = RAIZ / "produtos.csv"
-ARQ_ESTADO = RAIZ / "data" / "estado.json"
+ARQ_ESTADO = nicho.caminho("estado.json", RAIZ)
 FUSO = ZoneInfo("America/Sao_Paulo")
 GRUPO_WHATSAPP = "https://chat.whatsapp.com/FOwEWWIjfKoFWmD8Xsv5lq"
 

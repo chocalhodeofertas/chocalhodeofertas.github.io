@@ -1,14 +1,14 @@
-// Conecta o WhatsApp do Chocalho como "aparelho conectado" usando código de
+// Conecta o WhatsApp do nicho (NICHO, padrão Chocalho) como "aparelho conectado" usando código de
 // pareamento (sem QR). O código vai para você pelo Telegram; você digita no
 // celular em Aparelhos conectados → Conectar com número de telefone.
 import makeWASocket, { Browsers, DisconnectReason, useMultiFileAuthState } from "@whiskeysockets/baileys";
 import pino from "pino";
 
-import { PASTA_AUTH, apagarSessao, avisar, codigoConvite, dormir, guardarSessao } from "./comum.mjs";
+import { NOME, PASTA_AUTH, apagarSessao, avisar, codigoConvite, dormir, guardarSessao } from "./comum.mjs";
 
 const numero = (process.env.WA_NUMERO || "").replace(/\D/g, "");
 if (numero.length < 12) {
-  await avisar("⚠️ Para conectar o WhatsApp, crie o segredo <b>WA_NUMERO</b> no GitHub com o número do Chocalho (ex.: 5511999998888).");
+  await avisar(`⚠️ Para conectar o WhatsApp, crie o segredo <b>WA_NUMERO</b> no GitHub com o número do ${NOME} (ex.: 5511999998888).`);
   console.log("Falta o segredo WA_NUMERO.");
   process.exit(1);
 }
@@ -31,8 +31,8 @@ function conectar() {
         const codigo = await sock.requestPairingCode(numero);
         const bonito = codigo.length === 8 ? `${codigo.slice(0, 4)}-${codigo.slice(4)}` : codigo;
         await avisar(
-          `📲 <b>Código para conectar o WhatsApp do Chocalho:</b>\n\n<code>${bonito}</code>\n\n` +
-          "No celular do Chocalho: WhatsApp → ⋮ (ou Configurações) → <b>Aparelhos conectados</b> → " +
+          `📲 <b>Código para conectar o WhatsApp do ${NOME}:</b>\n\n<code>${bonito}</code>\n\n` +
+          `No celular do ${NOME}: WhatsApp → ⋮ (ou Configurações) → <b>Aparelhos conectados</b> → ` +
           "<b>Conectar um aparelho</b> → <b>Conectar com número de telefone</b> e digite o código.\n" +
           "Ele vale por poucos minutos.");
         console.log("Código de pareamento enviado para você no Telegram.");

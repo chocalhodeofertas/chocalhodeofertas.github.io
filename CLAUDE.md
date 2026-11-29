@@ -39,6 +39,14 @@ Textos para o dono do projeto sempre em português do Brasil.
   é público e a estratégia é privada); o contexto vem do briefing do projeto.
 
 ## Módulos principais (bot/)
+- `nicho.py` (29/11, Promo pra Tudo): um código só, rodando uma vez por nicho. `NICHO` (padrão `chocalho`) diz qual;
+  o Chocalho continua em `data/`, os outros em `data/<nicho>/` (`nicho.caminho`, `nicho.relativo`). Já seguem o nicho:
+  `main.ARQ_ESTADO`, o `git add` do `ciclo.salvar_estado`, o `wa_estado.json` lido em `comandos`, e no WhatsApp
+  (`wa/comum.mjs`: `NICHO`, `NOME`) a sessão, o estado, a pasta de login (`.wa_auth_<nicho>`) e o nome nos avisos.
+  Compartilhados em `data/`: sessão do Telegram e token do ML. Ainda NÃO seguem o nicho (próximas etapas, ver o briefing
+  `moraconche-briefing` no projeto): filtros, categorias e palavras-chave, canais do espelho, site/páginas (`docs/`),
+  `capas_usadas`, Instagram, workflows (`ciclo.yml` é só do Chocalho). Cada número de WhatsApp age só no próprio grupo
+  (o anti-link já ignora mensagens de outros grupos), então os números podem ser administradores de todos os grupos.
 - `main.py`: rodada do ML (descoberta, avaliação, ritmo, postagem); chama Shopee, cupons, vitrine e números.
 - `ofertas.py`: `Oferta`, `avaliar`, `pontuacao`, `tipo_produto`, ritmo (`limite_hora`, `meta_ate_agora`).
 - `horario.py`: horário de postagem (`ativo`) + janela da meia-noite (`DATAS_MEIA_NOITE`, padrão Black Friday 27/11 e 12.12):
