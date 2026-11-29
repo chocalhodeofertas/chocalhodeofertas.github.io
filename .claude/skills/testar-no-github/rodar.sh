@@ -3,6 +3,7 @@
 # Uso: .claude/skills/testar-no-github/rodar.sh <script> ["<args>"]
 #   ex.: .claude/skills/testar-no-github/rodar.sh sondar_shopee
 #        .claude/skills/testar-no-github/rodar.sh previa_busca "fralda g; lego"
+#        NICHO=moraconche .claude/skills/testar-no-github/rodar.sh exemplos_shopee   (outro nicho; padrão chocalho)
 # O que a ferramenta gravar em saida/ fica em /tmp/saida (clone do branch tmp-saida).
 set -euo pipefail
 R=chocalhodeofertas/chocalhodeofertas.github.io
@@ -16,8 +17,8 @@ fi
 
 ANTES=$(gh run list -R "$R" --workflow inspecao.yml -L 1 --json databaseId -q '.[0].databaseId' 2>/dev/null || echo 0)
 gh api -X POST "repos/$R/actions/workflows/inspecao.yml/dispatches" -f ref=main \
-  -f "inputs[script]=$SCRIPT" -f "inputs[args]=$ARGS" >/dev/null
-echo "Disparado: $SCRIPT ${ARGS:+($ARGS)}"
+  -f "inputs[script]=$SCRIPT" -f "inputs[args]=$ARGS" -f "inputs[nicho]=${NICHO:-chocalho}" >/dev/null
+echo "Disparado: $SCRIPT ${ARGS:+($ARGS)} [nicho ${NICHO:-chocalho}]"
 
 ID=""
 for _ in $(seq 1 30); do  # espera a execução nova aparecer (até ~1 min)
