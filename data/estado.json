@@ -20244,12 +20244,6 @@
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
   },
-  "MOMENTOPROMO": {
-   "criado": "2026-11-18T18:08-03:00",
-   "post": 1103,
-   "status": "ativo",
-   "validade": "2026-12-31T23:59-03:00"
-  },
   "MOVEIS150": {
    "criado": "2026-11-26T19:05-03:00",
    "post": 1933,
@@ -20555,12 +20549,6 @@
    "post": 1873,
    "status": "ativo",
    "validade": "2026-12-23T23:59-03:00"
-  },
-  "SUPERVANTAGEM": {
-   "criado": "2026-11-18T18:08-03:00",
-   "post": 1103,
-   "status": "ativo",
-   "validade": "2026-12-31T23:59-03:00"
   },
   "TDS50BF26": {
    "criado": "2026-11-26T18:30-03:00",
@@ -69477,21 +69465,6 @@
   }
  },
  "posts_cupom": {
-  "1103": {
-   "blocos": [
-    {
-     "codigo": "MOMENTOPROMO",
-     "html": "<b>🎟️ MOMENTOPROMO</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/12\n👉 <a href=\"https://bit.ly/4Cf6LEE\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "SUPERVANTAGEM",
-     "html": "<b>🎟️ SUPERVANTAGEM</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/12\n👉 <a href=\"https://bit.ly/4AF916r\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-11-18T18:08-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1110": {
    "blocos": [
     {
