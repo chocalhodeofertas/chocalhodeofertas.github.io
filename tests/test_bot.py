@@ -3655,3 +3655,38 @@ def test_estilos_sem_promessa_falsa_e_sem_repetir(monkeypatch):
         assert e != anterior
         anterior = e
     assert mensagens._abertura(o, rng)
+
+
+def test_ia_copy_conferencia():
+    from bot import ia_copy
+    dados = {"produto": "Fralda Pampers Confort Sec G 60 unidades", "economia": "R$ 21,47"}
+    assert ia_copy.conferir("💸 R$ 21,47 a menos na fralda do mês", dados)
+    assert ia_copy.conferir("💸 Economia de R$ 30 na fralda", dados) is None          # número inventado
+    assert ia_copy.conferir("🔥 Últimas unidades com esse preço!", dados) is None     # estoque
+    assert ia_copy.conferir("💸 Fralda com 40% off", dados) is None                   # porcentagem
+    assert ia_copy.conferir("👶 Recomendada por pediatras", dados) is None
+    assert ia_copy.conferir("🍼 Combina com a mamadeira", dados) is None              # NBCAL
+    assert ia_copy.conferir("🏃 Bom pra quem corre atrás de criança", dados) is None
+    assert ia_copy.conferir("🏃‍♀️ Pra acompanhar a correria da rotina", dados)          # "correria" não é "corre"
+    assert ia_copy.conferir("linha 1\nlinha 2", dados) is None
+    assert ia_copy.conferir("x" * 90, dados) is None
+
+
+def test_ia_copy_falha_volta_para_modelo(monkeypatch):
+    import random
+    from bot import ia_copy
+    monkeypatch.setenv("COPY_ESTILOS", "1")
+    monkeypatch.setenv("COPY_IA", "1")
+    monkeypatch.setenv("GROQ_API_KEY", "teste")
+    monkeypatch.setattr(ia_copy, "_cache", {})
+    monkeypatch.setattr(ia_copy, "_falhas", [0])
+
+    def cai(*a, **k):
+        raise ia_copy.requests.ConnectionError("fora do ar")
+    monkeypatch.setattr(ia_copy.requests, "post", cai)
+    monkeypatch.setattr(mensagens, "_aberturas_feitas", {})
+    o = _oferta_estilo(40, 100, titulo="Kit atividades pintura")
+    frase = mensagens._abertura(o, random.Random(1))
+    assert frase  # saiu com o modelo pronto
+    assert mensagens._abertura(o, random.Random(99)) == frase  # Telegram e WhatsApp com a mesma frase
+    assert ia_copy.chamada(_oferta_estilo(30, 100, titulo="Outro"), "beneficio", mensagens.brl) is None

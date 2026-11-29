@@ -95,6 +95,9 @@ jobs:
           ATRASO_MAX: ${{ vars.ATRASO_MAX }}
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          COPY_ESTILOS: ${{ vars.COPY_ESTILOS || '0' }}
+          COPY_IA: ${{ vars.COPY_IA || '0' }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           # Pausa as chamadas automáticas à API do Instagram enquanto a Meta revisa a conta (15/11). Para religar: vars.INSTAGRAM_PAUSADO=0

@@ -1,0 +1,129 @@
+"""Frase de chamada escrita por IA (Groq, plano grátis), presa aos fatos verdadeiros da oferta (29/11).
+
+Só a frase de abertura (1 linha). Preço, cupom, link e frete continuam montados pelo código.
+Liga com COPY_IA=1 + segredo GROQ_API_KEY (e COPY_ESTILOS=1, que escolhe o estilo). Qualquer falha
+(sem chave, limite do plano, fora do ar, frase reprovada na conferência) devolve None e o post usa o
+modelo pronto de `mensagens.frases_estilo`. A chave nunca vai para o log.
+"""
+import os
+import re
+import unicodedata
+
+import requests
+
+URL = "https://api.groq.com/openai/v1/chat/completions"
+MODELOS = ("llama-3.3-70b-versatile", "llama-3.1-8b-instant")  # o segundo só se o primeiro falhar
+MAX_LETRAS = 80
+FALHAS_PARA_DESISTIR = 3  # na rodada: depois disso, só modelo pronto até o processo acabar
+
+# Nada de promessa que o bot não pode provar, nem saúde, nem NBCAL
+# "x*" = começo de palavra (esgot* pega esgotado/esgotando); sem asterisco = palavra inteira (corre ≠ correria)
+PROIBIDAS = [
+    "ultima", "ultimas", "ultimo", "ultimos", "unidades restantes", "restam", "estoque", "acabando", "esgot*", "corre",
+    "corram", "exclusiv*", "secret*", "so hoje", "somente hoje", "apenas hoje", "relampago", "garant*",
+    "melhor do mercado", "melhor do brasil", "o melhor", "a melhor", "numero 1", "mais vendid*", "campea*",
+    "recomendad*", "pediatra*", "medic*", "anvisa", "previne", "previnem", "cura", "curam", "trata", "tratam",
+    "alivia", "aliviam", "saudave*", "seguro para", "hipoalergenic*", "antialergic*", "dermatologic*", "certificad*",
+    "inmetro", "gratis", "frete", "mamadeira*", "chupeta*", "bico*", "formula*", "leite", "cupom", "cupons", "pix",
+    "http", "www",
+]
+SIMBOLOS = "%@#\"*_~"  # porcentagem, menção, hashtag, aspas e marcação do WhatsApp
+NOMES_ESTILO = {
+    "beneficio": "benefício: destaque a economia real (use só os valores dados)",
+    "prova_social": "prova social: destaque a nota e as vendas (use só os valores dados)",
+    "menor_preco": "menor preço: diga que é o menor preço visto pelo Chocalho no período dado",
+    "curiosidade": "curiosidade: desperte interesse pelo produto, sem afirmar nada sobre ele",
+    "humor": "humor leve sobre a rotina de pais e filhos, sem prometer nada sobre o produto",
+}
+_falhas = [0]
+_cache = {}
+
+
+def ligada():
+    return os.environ.get("COPY_IA") == "1" and bool(os.environ.get("GROQ_API_KEY"))
+
+
+def _sem_acento(texto):
+    t = unicodedata.normalize("NFKD", texto.lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def _numeros(texto):
+    return {n.replace(".", "").replace(",", ".").rstrip(".") for n in re.findall(r"\d[\d.,]*", texto)}
+
+
+def fatos(oferta, estilo, brl):
+    """Só o que é verdade e serve ao estilo. A IA não recebe nada além disto."""
+    from .mensagens import _titulo_curto, _vendidos
+    f = {"produto": _titulo_curto(oferta.titulo, 70)}
+    if estilo == "beneficio":
+        base = oferta.preco_de or getattr(oferta, "preco_normal", None)
+        if base and base > oferta.preco:
+            f["economia"] = brl(base - oferta.preco)
+            if 1 - oferta.preco / base >= 0.45:
+                f["observacao"] = "sai por cerca de metade do preço" if 1 - oferta.preco / base < 0.5 \
+                    else "sai pela metade do preço ou menos"
+    elif estilo == "prova_social":
+        f["nota"] = str(round(getattr(oferta, "nota", 0) or 0, 1)).replace(".", ",")
+        f["vendas"] = _vendidos(getattr(oferta, "vendas", 0) or 0)
+    elif estilo == "menor_preco":
+        f["dias"] = str(getattr(oferta, "selo_dias", "") or "")
+    return f
+
+
+def conferir(frase, dados):
+    """None se a frase reprovar: número inventado, palavra proibida, várias linhas, longa demais."""
+    if not frase:
+        return None
+    frase = frase.strip().strip('"“”\'').strip()
+    if "\n" in frase or len(frase) > MAX_LETRAS or len(frase) < 8:
+        return None
+    t = _sem_acento(frase)
+    if any(re.search(r"\b" + re.escape(p.rstrip("*")) + ("" if p.endswith("*") else r"\b"), t) for p in PROIBIDAS) \
+            or any(c in frase for c in SIMBOLOS):
+        return None
+    permitidos = set()
+    for v in dados.values():
+        permitidos |= _numeros(str(v))
+    if not _numeros(frase) <= permitidos:
+        return None
+    return frase
+
+
+def _pedir(estilo, dados, modelo):
+    linhas = "\n".join(f"- {k}: {v}" for k, v in dados.items())
+    sistema = (
+        "Você escreve a frase de chamada de posts de ofertas do Chocalho de Ofertas, canal de achados para bebês e "
+        "crianças, em português do Brasil, tom carinhoso e leve, para mães, pais, tias e avós. Regras: UMA frase só, "
+        f"até {MAX_LETRAS - 10} caracteres, começando com 1 emoji. Use SOMENTE os fatos fornecidos; não invente números, "
+        "estoque, prazo, qualidade, benefício de saúde, segurança ou certificação. Não cite preço final, cupom, Pix, frete, "
+        "link nem porcentagem. Não use aspas nem hashtag. Responda só com a frase."
+    )
+    usuario = f"Estilo: {NOMES_ESTILO[estilo]}\nFatos verdadeiros:\n{linhas}"
+    r = requests.post(URL, timeout=12, headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, json={
+        "model": modelo, "temperature": 0.9, "max_tokens": 60,
+        "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]})
+    r.raise_for_status()
+    return r.json()["choices"][0]["message"]["content"]
+
+
+def chamada(oferta, estilo, brl, forcar=False):
+    """Frase da IA conferida, ou None (o post usa o modelo pronto). Mesma oferta = mesma frase no TG e no WA."""
+    if estilo not in NOMES_ESTILO or not (forcar or ligada()) or _falhas[0] >= FALHAS_PARA_DESISTIR:
+        return None
+    chave = (getattr(oferta, "id", ""), estilo)
+    if chave in _cache:
+        return _cache[chave]
+    dados = fatos(oferta, estilo, brl)
+    frase = None
+    for modelo in MODELOS:
+        try:
+            frase = conferir(_pedir(estilo, dados, modelo), dados)
+        except (requests.RequestException, KeyError, IndexError, ValueError):
+            _falhas[0] += 1
+            continue
+        break
+    if len(_cache) > 500:
+        _cache.clear()
+    _cache[chave] = frase
+    return frase

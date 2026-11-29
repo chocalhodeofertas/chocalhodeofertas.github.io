@@ -362,11 +362,24 @@ def escolher_estilo(oferta, rng, agora=None):
     return estilo
 
 
+_aberturas_feitas = {}
+
+
 def _abertura(oferta, rng):
     if estilos_ligados() and not _voz():
+        chave = (getattr(oferta, "id", None), round(oferta.preco, 2))
+        if chave[0] and chave in _aberturas_feitas:  # mesma oferta = mesma frase no Telegram e no WhatsApp
+            return _aberturas_feitas[chave]
         estilo = escolher_estilo(oferta, rng)
-        if estilo != "padrao":
-            return rng.choice(frases_estilo(oferta, estilo))
+        if estilo == "padrao":
+            frase = _abertura_padrao(oferta, rng)
+        else:
+            from . import ia_copy
+            frase = ia_copy.chamada(oferta, estilo, brl) or rng.choice(frases_estilo(oferta, estilo))
+        if len(_aberturas_feitas) > 500:
+            _aberturas_feitas.clear()
+        _aberturas_feitas[chave] = frase
+        return frase
     return _abertura_padrao(oferta, rng)
 
 

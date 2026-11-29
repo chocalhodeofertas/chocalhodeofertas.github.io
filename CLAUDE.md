@@ -136,8 +136,13 @@ Textos para o dono do projeto sempre em português do Brasil.
   verdadeiro: benefício (economia real do "de"/histórico, nunca em "a partir de"; "no Pix"), prova social (só Shopee, 1000+ vendas
   e nota 4,7+), menor preço (selo), urgência (só cupom com `validade` hoje; `cupom_oferta.melhor_cupom` passou a devolver a
   validade), curiosidade e humor (por produto, `HUMOR` com exclusões). Proibido: estoque, "últimas", exclusivo, secreto.
-  Padrão = `_abertura_padrao` (a de sempre). Próximo passo combinado: IA grátis (Groq, segredo `GROQ_API_KEY`) só na frase de
-  chamada, com conferência de números e palavras proibidas e volta para o modelo quando falhar.
+  Padrão = `_abertura_padrao` (a de sempre). Mesma oferta = mesma frase no Telegram e no WhatsApp (`_aberturas_feitas`).
+  IA (`bot/ia_copy.py`, 29/11, DESLIGADA: `COPY_IA=1` + segredo `GROQ_API_KEY`, que o Leonardo cria no console.groq.com): Groq
+  grátis (llama-3.3-70b, reserva llama-3.1-8b) escreve SÓ a frase de chamada dos estilos (menos urgência e padrão), recebendo só
+  os fatos verdadeiros (`ia_copy.fatos`). `ia_copy.conferir` reprova número que não veio nos fatos, palavra proibida
+  (`PROIBIDAS`: estoque/últimas/exclusivo/saúde/certificação/NBCAL/cupom/pix/frete; "x*" = prefixo, sem * = palavra inteira),
+  %/@/#/aspas, mais de 1 linha ou mais de 80 letras; reprovou/caiu/sem chave → modelo pronto. 3 falhas → desiste na rodada.
+  Os dois `COPY_*` ficam no ciclo.yml como `vars.X || '0'`: para ligar, trocar o padrão para '1' no workflow (o proxy não cria vars).
 - Bloqueio do ML (desde 23/11/2026): `/products/{id}/items` responde 403 `PA_UNAUTHORIZED_RESULT_FROM_POLICIES` (PolicyAgent),
   com e sem token, e `/products/{id}` passou a vir com `buy_box_winner: null` → a API não dá mais preço de catálogo ao app.
   Funciona: `/products/{id}` (ficha), `/products/search`, `/highlights`, categorias, `/users`. Outros apps viram o mesmo na mesma noite.
@@ -263,7 +268,8 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `testar_fotos [dias]`: calibra a comparação pela foto com os posts reais (pares de foto igual/parecida e o que o título diz).
 - `sondar_shopee`: mostra categorias (productCatIds) e tipos de lista que a API da Shopee devolve (só leitura).
 - `achar_canais_tg "termo; termo"`: procura canais públicos de ofertas de bebê no Telegram e mede links/posts infantis (saida/canais_tg.md).
-- `previa_estilos [N]`: manda só para o admin as frases de cada estilo de copy e um post completo, com as ofertas de hoje (sem links).
+- `previa_estilos [N] [ia]`: manda só para o admin as frases de cada estilo de copy e um post completo, com as ofertas de hoje
+  (sem links); com `ia`, põe ao lado a frase da IA de cada estilo (precisa do segredo `GROQ_API_KEY`).
 - `previa_cartao_wa`: manda só para o admin o cartão da prévia do WhatsApp das 3 últimas ofertas do dia.
 - `baixar nome=url ...`: baixa arquivos para `saida/` (o container não alcança mlstatic/Shopee/Canva).
 
