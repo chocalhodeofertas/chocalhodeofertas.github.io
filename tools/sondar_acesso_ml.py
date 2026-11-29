@@ -27,7 +27,7 @@ itens = [i for i in list((estado.get("links_item") or {}).values())[-3:] if isin
 extras = []
 if itens:
     extras = [f"/items?ids={','.join(itens)}&attributes=id,price,original_price,status",
-              f"/items/bulk?ids={','.join(itens)}&attributes=body.id,body.price,body.original_price,body.status",
+              f"/items/bulk?ids={','.join(itens)}",
               f"/items/{itens[0]}"]
 caminhos = extras + [
     f"/products/{pid}",
