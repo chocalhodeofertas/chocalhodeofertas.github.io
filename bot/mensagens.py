@@ -255,7 +255,122 @@ def _abertura_nicho(oferta, rng, voz):
     return rng.choice(marca)
 
 
+# ---------- Estilos de copy (29/11, prévia para o Leonardo; liga com COPY_ESTILOS=1) ----------
+# Cada estilo só entra quando o fato que ele usa é verdadeiro para a oferta. Nada de "últimas unidades",
+# "estoque acabando", "exclusivo" ou "secreto": o bot não sabe estoque e a oferta é pública.
+ESTILOS = ("beneficio", "prova_social", "menor_preco", "urgencia", "curiosidade", "humor", "padrao")
+NOME_ESTILO = {"beneficio": "Benefício", "prova_social": "Prova social", "menor_preco": "Menor preço",
+               "urgencia": "Urgência real", "curiosidade": "Curiosidade", "humor": "Humor", "padrao": "Padrão"}
+CURIOSIDADE = ["👀 Já conhecia esse?", "🤔 Olha que achado", "👀 Esse aqui chamou a atenção do chocalho",
+               "🔎 Achadinho que você talvez não conhecia"]
+# Humor só com produto reconhecido pelo título; brincadeira com a rotina, nunca promessa sobre o produto
+HUMOR = [
+    (r"\bfraldas?\b", ["🧷 Fralda: some mais rápido que o fim de semana",
+                       "🧷 O item mais consumido da casa (depois do café)"]),
+    (r"lencos? umedecid|toalhas? umedecid", ["🧻 Lencinho: serve pra tudo, até pro que não é do bebê"]),
+    (r"\bmochila|lancheira|estojo", ["🎒 Pra mochila chegar inteira até o fim do ano (o lanche, a gente não garante)"]),
+    (r"\bbody|macacao|macaquinho|pijama|conjunto|vestido|camiseta|short|calca", [
+        "👕 Eles crescem mais rápido do que a gente compra roupa"]),
+    (r"\b(tenis|sapato|sandalia|chinelo|pantufa)\b", ["👟 Pezinho cresce, sapato não: melhor pagar menos"],
+     r"raquete|frescobol|bolinha|peteca|de mesa"),
+    (r"banheira|kit banho|shampoo|sabonete|toalha (de )?banho", ["🛁 Hora do banho: molhar o banheiro é com eles"]),
+    (r"\bberco|travesseiro|colchao|luz noturna|baba eletronica", ["😴 Investimento oficial em noites de sono (dos pais)"]),
+    (r"pelucia|ursinho|boneca|carrinho de controle|dinossauro|\blego\b|blocos de montar|quebra cabeca", [
+        "🧸 Aprovado pelo comitê oficial da diversão: as crianças"]),
+]
+_ultimo_estilo = [None]
+
+
+def estilos_ligados():
+    import os
+    return os.environ.get("COPY_ESTILOS") == "1"
+
+
+def _humor(titulo):
+    import re
+    from .filtros import normalizar
+    t = normalizar(titulo or "")
+    for padrao, frases, *fora in HUMOR:
+        if re.search(padrao, t) and not (fora and re.search(fora[0], t)):
+            return frases
+    return []
+
+
+def _cupom_vence_hoje(oferta, agora=None):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    val = (getattr(oferta, "cupom", None) or {}).get("validade")
+    if not val:
+        return False
+    try:
+        fim = datetime.fromisoformat(val)
+    except ValueError:
+        return False
+    agora = agora or datetime.now(ZoneInfo("America/Sao_Paulo"))
+    if fim.tzinfo is None:
+        fim = fim.replace(tzinfo=agora.tzinfo)
+    return agora <= fim and fim.astimezone(agora.tzinfo).date() == agora.date()
+
+
+def frases_estilo(oferta, estilo, agora=None):
+    """Frases do estilo para ESTA oferta; lista vazia quando o fato que o estilo usa não existe."""
+    if estilo == "beneficio":
+        base = oferta.preco_de or getattr(oferta, "preco_normal", None)
+        saida = []
+        if base and base > oferta.preco and not getattr(oferta, "a_partir", False):
+            economia, desc = base - oferta.preco, 1 - oferta.preco / base
+            if desc >= 0.5:
+                saida.append("💸 Pela metade do preço (ou menos)!")
+            elif desc >= 0.45:
+                saida.append("💸 Quase pela metade do preço")
+            if economia >= 5:
+                saida += [f"💸 {brl(economia)} a menos no carrinho", f"💸 Economia de {brl(economia)} nessa"]
+        if getattr(oferta, "preco_pix", None):
+            saida.append("💠 E no Pix fica ainda mais barato")
+        return saida
+    if estilo == "prova_social":
+        nota, vendas = getattr(oferta, "nota", 0) or 0, getattr(oferta, "vendas", 0) or 0
+        if getattr(oferta, "loja", "") != "shopee" or vendas < 1000 or nota < 4.7:
+            return []
+        n = str(round(nota, 1)).replace(".", ",")
+        saida = [f"⭐ {_vendidos(vendas)} com nota {n}"]
+        if nota >= 4.8:
+            saida.append(f"⭐ Queridinho de quem já comprou: nota {n}")
+        return saida
+    if estilo == "menor_preco":
+        dias = getattr(oferta, "selo_dias", None)
+        return [f"📉 Melhor preço dos últimos {dias} dias por aqui", "📉 Tava esperando baixar? Baixou"] if dias else []
+    if estilo == "urgencia":
+        return ["⏰ O cupom vale só até hoje"] if _cupom_vence_hoje(oferta, agora) else []
+    if estilo == "curiosidade":
+        return list(CURIOSIDADE)
+    if estilo == "humor":
+        return _humor(oferta.titulo)
+    return []
+
+
+def estilos_possiveis(oferta, agora=None):
+    return [e for e in ESTILOS if e == "padrao" or frases_estilo(oferta, e, agora)]
+
+
+def escolher_estilo(oferta, rng, agora=None):
+    """Sorteia entre os estilos que valem para a oferta, sem repetir o da oferta anterior."""
+    possiveis = estilos_possiveis(oferta, agora)
+    sem_repetir = [e for e in possiveis if e != _ultimo_estilo[0]] or possiveis
+    estilo = rng.choice(sem_repetir)
+    _ultimo_estilo[0] = estilo
+    return estilo
+
+
 def _abertura(oferta, rng):
+    if estilos_ligados() and not _voz():
+        estilo = escolher_estilo(oferta, rng)
+        if estilo != "padrao":
+            return rng.choice(frases_estilo(oferta, estilo))
+    return _abertura_padrao(oferta, rng)
+
+
+def _abertura_padrao(oferta, rng):
     """Frase de abertura que combina com o produto.
 
     Com produto reconhecido: 55% frase do produto, 30% frase da marca com o

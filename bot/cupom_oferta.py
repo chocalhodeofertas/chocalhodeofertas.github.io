@@ -132,7 +132,8 @@ def melhor_cupom(estado, oferta, agora):
         if e >= ECONOMIA_MIN and (melhor is None or e > melhor["economia"]):
             desc = re.search(r"👉\s*<b>([^<]*)</b>", bloco)
             melhor = {"codigo": codigo, "economia": e, "preco": round(oferta.preco - e, 2),
-                      "desconto": html.unescape(desc.group(1)).strip() if desc else ""}
+                      "desconto": html.unescape(desc.group(1)).strip() if desc else "",
+                      "validade": c.get("validade")}
     return melhor
 
 

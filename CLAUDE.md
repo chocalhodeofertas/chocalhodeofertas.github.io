@@ -131,6 +131,13 @@ Textos para o dono do projeto sempre em português do Brasil.
   `mensagens._linhas_preco` mostra "🚚 Frete grátis · ⚡ Full (entrega rápida)" só quando é verdade. Sem anúncio conhecido, não mostra.
 - `mensagens.py`: frase da categoria do ML (`CHAMADAS`) só quando o título confirma a categoria (`_categoria_confere`;
   brinquedo/jogo/game livres): 20/11, porta-dentes da categoria "quarto" saiu com "quarto do bebê pronto". `preco_por_unidade` (fralda descartável: por fralda; lenço umedecido: a cada 100; só com quantidade clara no título). Textos do Telegram/WhatsApp, frases de abertura por produto, linha de cupom, Shopee ("A partir de", nota e vendas).
+  Estilos de copy (29/11, DESLIGADOS até o Leonardo aprovar; `COPY_ESTILOS=1` liga, só no Chocalho): `escolher_estilo` sorteia entre
+  os estilos que valem para a oferta (`estilos_possiveis`) sem repetir o anterior; `frases_estilo` só devolve frase com o fato
+  verdadeiro: benefício (economia real do "de"/histórico, nunca em "a partir de"; "no Pix"), prova social (só Shopee, 1000+ vendas
+  e nota 4,7+), menor preço (selo), urgência (só cupom com `validade` hoje; `cupom_oferta.melhor_cupom` passou a devolver a
+  validade), curiosidade e humor (por produto, `HUMOR` com exclusões). Proibido: estoque, "últimas", exclusivo, secreto.
+  Padrão = `_abertura_padrao` (a de sempre). Próximo passo combinado: IA grátis (Groq, segredo `GROQ_API_KEY`) só na frase de
+  chamada, com conferência de números e palavras proibidas e volta para o modelo quando falhar.
 - Bloqueio do ML (desde 23/11/2026): `/products/{id}/items` responde 403 `PA_UNAUTHORIZED_RESULT_FROM_POLICIES` (PolicyAgent),
   com e sem token, e `/products/{id}` passou a vir com `buy_box_winner: null` → a API não dá mais preço de catálogo ao app.
   Funciona: `/products/{id}` (ficha), `/products/search`, `/highlights`, categorias, `/users`. Outros apps viram o mesmo na mesma noite.
@@ -256,6 +263,7 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `testar_fotos [dias]`: calibra a comparação pela foto com os posts reais (pares de foto igual/parecida e o que o título diz).
 - `sondar_shopee`: mostra categorias (productCatIds) e tipos de lista que a API da Shopee devolve (só leitura).
 - `achar_canais_tg "termo; termo"`: procura canais públicos de ofertas de bebê no Telegram e mede links/posts infantis (saida/canais_tg.md).
+- `previa_estilos [N]`: manda só para o admin as frases de cada estilo de copy e um post completo, com as ofertas de hoje (sem links).
 - `previa_cartao_wa`: manda só para o admin o cartão da prévia do WhatsApp das 3 últimas ofertas do dia.
 - `baixar nome=url ...`: baixa arquivos para `saida/` (o container não alcança mlstatic/Shopee/Canva).
 

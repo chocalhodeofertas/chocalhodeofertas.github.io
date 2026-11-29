@@ -3589,3 +3589,69 @@ def test_moraconche_posts_com_voz_de_casa(monkeypatch):
         assert "pequeno" not in txt and "bebê" not in txt and "Chocalho" not in txt and "🪇" not in txt
     assert "Menor preço que o Moraconchê viu em 20 dias" in txt
     assert mensagens.emoji_categoria("quarto") == "🛏️"
+
+
+# ---------- estilos de copy (29/11) ----------
+
+def _oferta_estilo(preco=50.0, de=None, titulo="Fralda Pampers Confort Sec G 60 unidades", **extra):
+    from bot.ofertas import Oferta
+    o = Oferta(id="MLB1", titulo=titulo, preco=preco, preco_de=de, desconto=(1 - preco / de) if de else 0.0,
+               abaixo_do_habitual=None, menor_preco_historico=False, link="https://meli.la/a", imagem=None,
+               categoria="fralda")
+    for k, v in extra.items():
+        setattr(o, k, v)
+    return o
+
+
+def test_estilos_desligados_nao_mudam_abertura(monkeypatch):
+    import random
+    monkeypatch.delenv("COPY_ESTILOS", raising=False)
+    o = _oferta_estilo(50, 100)
+    assert mensagens._abertura(o, random.Random(3)) == mensagens._abertura_padrao(o, random.Random(3))
+
+
+def test_estilos_so_com_fato_verdadeiro():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    sem_nada = _oferta_estilo(50, None, titulo="Kit atividades pintura")
+    assert mensagens.frases_estilo(sem_nada, "beneficio") == []
+    assert mensagens.frases_estilo(sem_nada, "prova_social") == []
+    assert mensagens.frases_estilo(sem_nada, "menor_preco") == []
+    assert mensagens.frases_estilo(sem_nada, "urgencia") == []
+    assert mensagens.frases_estilo(sem_nada, "humor") == []
+    assert mensagens.estilos_possiveis(sem_nada) == ["curiosidade", "padrao"]
+    metade = _oferta_estilo(49, 100)
+    assert "💸 Pela metade do preço (ou menos)!" in mensagens.frases_estilo(metade, "beneficio")
+    assert "💸 R$ 51,00 a menos no carrinho" in mensagens.frases_estilo(metade, "beneficio")
+    ml = _oferta_estilo(50, 100, nota=4.9, vendas=5000)  # nota/vendas só valem na Shopee
+    assert mensagens.frases_estilo(ml, "prova_social") == []
+    shp = _oferta_estilo(50, None, loja="shopee", nota=4.9, vendas=5000)
+    assert mensagens.frases_estilo(shp, "prova_social")[0] == "⭐ +5 mil vendidos com nota 4,9"
+    assert mensagens.frases_estilo(_oferta_estilo(selo_dias=30), "menor_preco")[0].endswith("30 dias por aqui")
+    fuso = ZoneInfo("America/Sao_Paulo")
+    agora = datetime(2026, 11, 29, 10, 0, tzinfo=fuso)
+    hoje = _oferta_estilo(cupom={"codigo": "X", "preco": 40, "validade": "2026-11-29T23:59:00-03:00"})
+    amanha = _oferta_estilo(cupom={"codigo": "X", "preco": 40, "validade": "2026-11-30T23:59:00-03:00"})
+    assert mensagens.frases_estilo(hoje, "urgencia", agora) == ["⏰ O cupom vale só até hoje"]
+    assert mensagens.frases_estilo(amanha, "urgencia", agora) == []
+    assert mensagens.frases_estilo(_oferta_estilo(cupom={"codigo": "X", "preco": 40}), "urgencia", agora) == []
+
+
+def test_estilos_sem_promessa_falsa_e_sem_repetir(monkeypatch):
+    import random
+    proibidas = ("unidades restantes", "últimas", "estoque", "exclusiv", "secret", "acabando", "corre")
+    todas = list(mensagens.CURIOSIDADE) + [f for _, fs, *_ in mensagens.HUMOR for f in fs]
+    assert mensagens.frases_estilo(_oferta_estilo(titulo="Kit Raquete Frescobol Peteca Tênis C/ Bolinha"), "humor") == []
+    assert mensagens.frases_estilo(_oferta_estilo(titulo="Tênis infantil de led"), "humor")
+    assert mensagens.frases_estilo(_oferta_estilo(50, 100, a_partir=True), "beneficio") == []
+    o = _oferta_estilo(40, 100, loja="shopee", nota=4.9, vendas=2000, selo_dias=20, preco_pix=38.0)
+    for e in mensagens.ESTILOS:
+        todas += mensagens.frases_estilo(o, e)
+    assert not [f for f in todas if any(p in f.lower() for p in proibidas)]
+    monkeypatch.setenv("COPY_ESTILOS", "1")
+    rng, anterior = random.Random(7), None
+    for _ in range(30):
+        e = mensagens.escolher_estilo(o, rng)
+        assert e != anterior
+        anterior = e
+    assert mensagens._abertura(o, rng)
