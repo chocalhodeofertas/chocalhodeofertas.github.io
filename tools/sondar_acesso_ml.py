@@ -22,7 +22,12 @@ except Exception as e:  # noqa: BLE001
     print("token do app: FALHOU", type(e).__name__, str(e)[:200])
 
 pid = pids[0]
-caminhos = [
+# Anúncios conhecidos (do lote): testa o /items, que a doc "Itens e buscas" diz que "se mantém"
+itens = [i for i in list((estado.get("links_item") or {}).values())[-3:] if isinstance(i, str) and i.startswith("MLB")]
+extras = []
+if itens:
+    extras = [f"/items?ids={','.join(itens)}&attributes=id,price,original_price,status", f"/items/{itens[0]}"]
+caminhos = extras + [
     f"/products/{pid}",
     f"/products/{pid}/items?limit=5",
     "/products/search?status=active&site_id=MLB&q=fralda&limit=2",
