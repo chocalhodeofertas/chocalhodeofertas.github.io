@@ -3509,6 +3509,8 @@ def test_moraconche_aceita_coisas_de_casa(monkeypatch, titulo):
     ("Leite Materno Armazenador Copo", "NBCAL"),
     ("Leite Pó Integral 800g Copo", "NBCAL"),
     ("Cama para Cachorro Média", "pet"),
+    ("Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros", "carro"),
+    ("Aspirador de Pó Portátil Automotivo", "carro"),
     ("Casa de Boneca de Madeira", "infantil"),
     ("Cama Infantil Bebê Montessoriana", "infantil"),
 ])

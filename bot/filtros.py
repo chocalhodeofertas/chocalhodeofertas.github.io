@@ -235,9 +235,12 @@ _NAO_CASA = re.compile(
     r"maquiagem|batom|perfumes?|esmaltes?|cilios|delineador|rimel|secador de cabelo|chapinha|prancha de cabelo|"
     r"escova secadora|barbeador|depilador|"
     r"celular|smartphone|iphone|capinhas?|pelicula|fones?|headset|notebook|tablet|videogame|console|controle de (ps|xbox)|"
-    r"carro|automotiv[oa]|moto|motocicleta|pneus?|capacete|bicicleta|"
+    r"capacete|bicicleta|"
     r"cachorr[oa]s?|gatos?|pets?|racao|coleira)\b"
 )
+# Carro e moto ficam fora mesmo com palavra de casa ("caixa de ferramentas para reparo de carros")
+_VEICULO = re.compile(r"\b(carros?|automotiv[oa]s?|automoveis|veicular|veiculos?|motos?|motocicletas?|pneus?|"
+                      r"estepe|para.?brisa|retrovisor)\b")
 _PET = re.compile(r"\b(cachorr[oa]s?|caes|cao|gatos?|pets?|racao|coleira|caixa de areia|arranhador)\b")
 # Guardar/organizar coisas de criança é de casa (organizador de brinquedos pode sair nos dois)
 _GUARDA_COISAS = re.compile(r"\b(organizador(es|a|as)?|caixas?|bau|prateleiras?|cestos?|nichos?|estante)\b")
@@ -251,6 +254,8 @@ def fora_da_casa(titulo):
     casa = _CASA.search(t)
     if _PET.search(t):
         return "produto para pet"
+    if _VEICULO.search(t):
+        return "produto de carro ou moto"
     if _NAO_CASA.search(t) and not casa:
         return "não é de casa (moda, beleza, eletrônico ou carro)"
     if _DE_CRIANCA.search(t) and not _GUARDA_COISAS.search(t):
