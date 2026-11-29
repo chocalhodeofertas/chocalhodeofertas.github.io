@@ -20403,6 +20403,12 @@
    "status": "ativo",
    "validade": "2027-05-31T23:59-03:00"
   },
+  "TJ4MELI": {
+   "criado": "2026-11-29T12:02-03:00",
+   "post": 2245,
+   "status": "ativo",
+   "validade": "2026-11-30T23:59-03:00"
+  },
   "TODO2011SITE": {
    "criado": "2026-11-20T08:04-03:00",
    "post": 1250,
@@ -20530,7 +20536,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5831,
+ "cupons_extra_ultimo:cupombr": 5832,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6623,
  "cupons_shopee_enviado": "2026-11-29",
@@ -66691,7 +66697,7 @@
   },
   "2026-11-29": {
    "copias": 8,
-   "cupons": 4,
+   "cupons": 5,
    "posts": 25,
    "shopee": 20
   }
@@ -74091,6 +74097,17 @@
    "criado": "2026-11-29T10:02-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "2245": {
+   "blocos": [
+    {
+     "codigo": "TJ4MELI",
+     "html": "<b>🎟️ TJ4MELI</b> 👉 <b>15% OFF</b>\n📂 Moda e Bem estar\n⏰ Válido até 30/11"
+    }
+   ],
+   "criado": "2026-11-29T12:02-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
