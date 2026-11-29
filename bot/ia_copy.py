@@ -16,7 +16,8 @@ URL = "https://api.groq.com/openai/v1/chat/completions"
 MODELOS = ("openai/gpt-oss-120b", "qwen/qwen3.8-27b", "openai/gpt-oss-20b")
 _disponiveis = []
 MAX_LETRAS = 80
-FALHAS_PARA_DESISTIR = 3  # na rodada: depois disso, só modelo pronto até o processo acabar
+FALHAS_PARA_PAUSAR = 3  # seguidas: depois disso, só modelo pronto por PAUSA_MIN minutos (limite do plano grátis etc.)
+PAUSA_MIN = 15
 
 # Nada de promessa que o bot não pode provar, nem saúde, nem NBCAL
 # "x*" = começo de palavra (esgot* pega esgotado/esgotando); sem asterisco = palavra inteira (corre ≠ correria)
@@ -29,15 +30,17 @@ PROIBIDAS = [
     "inmetro", "gratis", "frete", "mamadeira*", "chupeta*", "bico*", "formula*", "leite", "cupom", "cupons", "pix",
     "http", "www",
 ]
-SIMBOLOS = "%@#\"*_~"  # porcentagem, menção, hashtag, aspas e marcação do WhatsApp
+SIMBOLOS = "%@#\"*_~🍼"  # porcentagem, menção, hashtag, aspas, marcação do WhatsApp e mamadeira (NBCAL)
+INGLES = ("ready", "sale", "off", "deal", "best", "kids", "baby ", "cute", "must", "wow")
 NOMES_ESTILO = {
     "beneficio": "benefício: destaque a economia real (use só os valores dados)",
     "prova_social": "prova social: destaque a nota e as vendas (use só os valores dados)",
-    "menor_preco": "menor preço: diga que é o menor preço visto pelo Chocalho no período dado",
+    "menor_preco": "menor preço: diga que este é o preço mais baixo que o Chocalho viu nos últimos dias informados",
     "curiosidade": "curiosidade: desperte interesse pelo produto, sem afirmar nada sobre ele",
     "humor": "humor leve sobre a rotina de pais e filhos, sem prometer nada sobre o produto",
 }
 _falhas = [0]
+_pausa_ate = [0.0]
 _cache = {}
 
 
@@ -57,7 +60,8 @@ def _numeros(texto):
 def fatos(oferta, estilo, brl):
     """Só o que é verdade e serve ao estilo. A IA não recebe nada além disto."""
     from .mensagens import _titulo_curto, _vendidos
-    f = {"produto": _titulo_curto(oferta.titulo, 70)}
+    from .ofertas import tipo_produto
+    f = {"tipo de produto": tipo_produto(oferta.titulo) or _titulo_curto(oferta.titulo, 40)}
     if estilo == "beneficio":
         base = oferta.preco_de or getattr(oferta, "preco_normal", None)
         if base and base > oferta.preco:
@@ -70,11 +74,12 @@ def fatos(oferta, estilo, brl):
         f["vendas"] = _vendidos(getattr(oferta, "vendas", 0) or 0)
     elif estilo == "menor_preco":
         f["dias"] = str(getattr(oferta, "selo_dias", "") or "")
+        f["significado"] = f"o preço de agora é o mais baixo que o Chocalho registrou nos últimos {f['dias']} dias"
     return f
 
 
-def conferir(frase, dados):
-    """None se a frase reprovar: número inventado, palavra proibida, várias linhas, longa demais."""
+def conferir(frase, dados, titulo=""):
+    """None se a frase reprovar: número inventado, palavra proibida, várias linhas, longa demais, repete o nome."""
     if not frase:
         return None
     frase = frase.strip().strip('"“”\'').strip()
@@ -82,8 +87,12 @@ def conferir(frase, dados):
         return None
     t = _sem_acento(frase)
     if any(re.search(r"\b" + re.escape(p.rstrip("*")) + ("" if p.endswith("*") else r"\b"), t) for p in PROIBIDAS) \
-            or any(c in frase for c in SIMBOLOS):
+            or any(c in frase for c in SIMBOLOS) or any(re.search(r"\b" + w.strip() + r"\b", t) for w in INGLES):
         return None
+    if titulo:  # repetir 4+ palavras seguidas do título = repetir o nome que já está no post
+        palavras = _sem_acento(titulo).split()
+        if any(" ".join(palavras[k:k + 4]) in t for k in range(max(len(palavras) - 3, 0))):
+            return None
     permitidos = set()
     for v in dados.values():
         permitidos |= _numeros(str(v))
@@ -96,10 +105,15 @@ def _pedir(estilo, dados, modelo):
     linhas = "\n".join(f"- {k}: {v}" for k, v in dados.items())
     sistema = (
         "Você escreve a frase de chamada de posts de ofertas do Chocalho de Ofertas, canal de achados para bebês e "
-        "crianças, em português do Brasil, tom carinhoso e leve, para mães, pais, tias e avós. Regras: UMA frase só, "
-        f"até {MAX_LETRAS - 10} caracteres, começando com 1 emoji. Use SOMENTE os fatos fornecidos; não invente números, "
-        "estoque, prazo, qualidade, benefício de saúde, segurança ou certificação. Não cite preço final, cupom, Pix, frete, "
-        "link nem porcentagem. Não use aspas nem hashtag. Responda só com a frase."
+        "crianças, em português do Brasil, tom carinhoso, leve e natural, para mães, pais, tias e avós. "
+        f"Regras: UMA frase curta (até {MAX_LETRAS - 20} caracteres) começando com 1 emoji. O nome completo do produto já "
+        "aparece logo abaixo no post: NÃO repita o nome nem a marca; no máximo cite o tipo de produto. Use SOMENTE os fatos "
+        "fornecidos e não mude o sentido deles; não invente números, estoque, prazo, qualidade, benefício de saúde, "
+        "segurança ou certificação. Não cite preço final, cupom, Pix, frete, link nem porcentagem. Sem palavras em inglês, "
+        "sem aspas, sem hashtag, sem o emoji de mamadeira. Responda só com a frase.\n"
+        "Exemplos do tom: '💸 R$ 22,30 a menos na conta do mês', '⭐ Nota 4,9 com mais de 3 mil vendidos', "
+        "'📉 O preço mais baixo dos últimos 18 dias por aqui', '👀 Já tinha visto um desses?', "
+        "'😴 Pra noite render mais (pros pais também)'."
     )
     usuario = f"Estilo: {NOMES_ESTILO[estilo]}\nFatos verdadeiros:\n{linhas}"
     r = requests.post(URL, timeout=12, headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, json={
@@ -127,7 +141,8 @@ def _modelos():
 
 def chamada(oferta, estilo, brl, forcar=False):
     """Frase da IA conferida, ou None (o post usa o modelo pronto). Mesma oferta = mesma frase no TG e no WA."""
-    if estilo not in NOMES_ESTILO or not (forcar or ligada()) or _falhas[0] >= FALHAS_PARA_DESISTIR:
+    import time
+    if estilo not in NOMES_ESTILO or not (forcar or ligada()) or time.time() < _pausa_ate[0]:
         return None
     chave = (getattr(oferta, "id", ""), estilo)
     if chave in _cache:
@@ -136,10 +151,14 @@ def chamada(oferta, estilo, brl, forcar=False):
     frase = None
     for modelo in _modelos():
         try:
-            frase = conferir(_pedir(estilo, dados, modelo), dados)
+            frase = conferir(_pedir(estilo, dados, modelo), dados, oferta.titulo)
         except (requests.RequestException, KeyError, IndexError, ValueError):
             _falhas[0] += 1
+            if _falhas[0] >= FALHAS_PARA_PAUSAR:
+                _falhas[0], _pausa_ate[0] = 0, time.time() + PAUSA_MIN * 60
+                break
             continue
+        _falhas[0] = 0
         break
     if len(_cache) > 500:
         _cache.clear()

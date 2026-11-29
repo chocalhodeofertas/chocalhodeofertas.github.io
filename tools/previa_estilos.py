@@ -7,6 +7,7 @@ Uso: python -m tools.previa_estilos [quantas] [ia]   (padrão 8; com "ia", mostr
 import os
 import random
 import sys
+import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -70,6 +71,8 @@ for o in escolhidas:
         frases = mensagens.frases_estilo(o, e, agora) if e != "padrao" else [mensagens._abertura_padrao(o, rng)]
         linhas.append(f"• {mensagens.NOME_ESTILO[e]}: {frases[0]}")
         if com_ia:
+            if e in ia_copy.NOMES_ESTILO:
+                time.sleep(4)  # o plano grátis limita pedidos por minuto
             ia = ia_copy.chamada(o, e, mensagens.brl, forcar=True) if e in ia_copy.NOMES_ESTILO else None
             if ia:
                 linhas.append(f"   🤖 IA: {ia}")
@@ -77,6 +80,7 @@ for o in escolhidas:
                 linhas.append("   🤖 IA: não usa neste estilo")
             else:
                 try:
+                    time.sleep(4)
                     bruta = ia_copy._pedir(e, ia_copy.fatos(o, e, mensagens.brl), ia_copy._modelos()[0])
                 except Exception as erro:  # só diagnóstico da prévia
                     bruta = f"erro {type(erro).__name__}: {str(erro)[:150]}"

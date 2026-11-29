@@ -3670,6 +3670,11 @@ def test_ia_copy_conferencia():
     assert ia_copy.conferir("🏃‍♀️ Pra acompanhar a correria da rotina", dados)          # "correria" não é "corre"
     assert ia_copy.conferir("linha 1\nlinha 2", dados) is None
     assert ia_copy.conferir("x" * 90, dados) is None
+    assert ia_copy.conferir("🧷 Fralda pra rotina", dados)
+    assert ia_copy.conferir("🍼 Fralda pra rotina", dados) is None                     # emoji de mamadeira
+    assert ia_copy.conferir("🧷 Sua filha ready pro dia", dados) is None              # inglês
+    assert ia_copy.conferir("🧷 Fralda Pampers Confort Sec G pra rotina", dados,
+                            "Fralda Pampers Confort Sec G 60 unidades") is None       # repete o nome do post
 
 
 def test_ia_copy_falha_volta_para_modelo(monkeypatch):
@@ -3680,6 +3685,8 @@ def test_ia_copy_falha_volta_para_modelo(monkeypatch):
     monkeypatch.setenv("GROQ_API_KEY", "teste")
     monkeypatch.setattr(ia_copy, "_cache", {})
     monkeypatch.setattr(ia_copy, "_falhas", [0])
+    monkeypatch.setattr(ia_copy, "_pausa_ate", [0.0])
+    monkeypatch.setattr(ia_copy, "_disponiveis", ["m1", "m2"])
 
     def cai(*a, **k):
         raise ia_copy.requests.ConnectionError("fora do ar")

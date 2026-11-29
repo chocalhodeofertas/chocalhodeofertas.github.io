@@ -138,10 +138,11 @@ Textos para o dono do projeto sempre em português do Brasil.
   validade), curiosidade e humor (por produto, `HUMOR` com exclusões). Proibido: estoque, "últimas", exclusivo, secreto.
   Padrão = `_abertura_padrao` (a de sempre). Mesma oferta = mesma frase no Telegram e no WhatsApp (`_aberturas_feitas`).
   IA (`bot/ia_copy.py`, 29/11, DESLIGADA: `COPY_IA=1` + segredo `GROQ_API_KEY`, que o Leonardo cria no console.groq.com): Groq
-  grátis (llama-3.3-70b, reserva llama-3.1-8b) escreve SÓ a frase de chamada dos estilos (menos urgência e padrão), recebendo só
+  grátis escreve SÓ a frase de chamada dos estilos (menos urgência e padrão), recebendo só
   os fatos verdadeiros (`ia_copy.fatos`). `ia_copy.conferir` reprova número que não veio nos fatos, palavra proibida
   (`PROIBIDAS`: estoque/últimas/exclusivo/saúde/certificação/NBCAL/cupom/pix/frete; "x*" = prefixo, sem * = palavra inteira),
-  %/@/#/aspas, mais de 1 linha ou mais de 80 letras; reprovou/caiu/sem chave → modelo pronto. 3 falhas → desiste na rodada.
+  %/@/#/aspas/🍼, inglês, 4+ palavras seguidas do título (o nome já está no post), mais de 1 linha ou 80 letras; reprovou/caiu/sem
+  chave → modelo pronto. 3 falhas seguidas → 15 min só com modelo. Modelos: os de `MODELOS` que `/models` lista (gpt-oss-120b, qwen3.8).
   Os dois `COPY_*` ficam no ciclo.yml como `vars.X || '0'`: para ligar, trocar o padrão para '1' no workflow (o proxy não cria vars).
 - Bloqueio do ML (desde 23/11/2026): `/products/{id}/items` responde 403 `PA_UNAUTHORIZED_RESULT_FROM_POLICIES` (PolicyAgent),
   com e sem token, e `/products/{id}` passou a vir com `buy_box_winner: null` → a API não dá mais preço de catálogo ao app.
