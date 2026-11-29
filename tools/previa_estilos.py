@@ -25,6 +25,8 @@ if com_ia:
     os.environ["COPY_IA"] = "1"
     if not os.environ.get("GROQ_API_KEY"):
         sys.exit("Sem o segredo GROQ_API_KEY no GitHub: a prévia da IA não tem como rodar.")
+    for modelo, status, resposta in ia_copy.diagnostico():
+        print(f"IA teste {modelo}: {status} {resposta}")
 
 
 def para_oferta(p):

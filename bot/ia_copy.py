@@ -127,3 +127,17 @@ def chamada(oferta, estilo, brl, forcar=False):
         _cache.clear()
     _cache[chave] = frase
     return frase
+
+
+def diagnostico():
+    """Uma chamada de teste por modelo: (modelo, status HTTP, começo da resposta). Nunca mostra a chave."""
+    saida = []
+    for modelo in MODELOS:
+        try:
+            r = requests.post(URL, timeout=12, headers={"Authorization": f"Bearer {os.environ.get('GROQ_API_KEY', '')}"},
+                              json={"model": modelo, "max_tokens": 20,
+                                    "messages": [{"role": "user", "content": "Diga oi em português."}]})
+            saida.append((modelo, r.status_code, r.text[:300]))
+        except requests.RequestException as e:
+            saida.append((modelo, None, f"{type(e).__name__}: {str(e)[:200]}"))
+    return saida
