@@ -330,21 +330,142 @@ NOME_ESTILO = {"beneficio": "Benefício", "prova_social": "Prova social", "menor
                "urgencia": "Urgência real", "curiosidade": "Curiosidade", "humor": "Humor", "padrao": "Padrão"}
 CURIOSIDADE = ["👀 Já conhecia esse?", "🤔 Olha que achado", "👀 Esse aqui chamou a atenção do chocalho",
                "🔎 Achadinho que você talvez não conhecia"]
-# Humor só com produto reconhecido pelo título; brincadeira com a rotina, nunca promessa sobre o produto
-HUMOR = [
-    (r"\bfraldas?\b", ["🧷 Fralda: some mais rápido que o fim de semana",
-                       "🧷 O item mais consumido da casa (depois do café)"]),
-    (r"lencos? umedecid|toalhas? umedecid", ["🧻 Lencinho: serve pra tudo, até pro que não é do bebê"]),
-    (r"\bmochila|lancheira|estojo", ["🎒 Pra mochila chegar inteira até o fim do ano (o lanche, a gente não garante)"]),
-    (r"\bbody|macacao|macaquinho|pijama|conjunto|vestido|camiseta|short|calca", [
-        "👕 Eles crescem mais rápido do que a gente compra roupa"]),
-    (r"\b(tenis|sapato|sandalia|chinelo|pantufa)\b", ["👟 Pezinho cresce, sapato não: melhor pagar menos"],
-     r"raquete|frescobol|bolinha|peteca|de mesa"),
-    (r"banheira|kit banho|shampoo|sabonete|toalha (de )?banho", ["🛁 Hora do banho: molhar o banheiro é com eles"]),
-    (r"\bberco|travesseiro|colchao|luz noturna|baba eletronica", ["😴 Investimento oficial em noites de sono (dos pais)"]),
-    (r"pelucia|ursinho|boneca|carrinho de controle|dinossauro|\blego\b|blocos de montar|quebra cabeca", [
-        "🧸 Aprovado pelo comitê oficial da diversão: as crianças"]),
+# Banco de frases por grupo de produto (29/11, escrito pelo Claude para o Leonardo aprovar).
+# (padrão no título normalizado, exclusões ou None, humor, curiosidade). O primeiro grupo que casa vale.
+# Regra das frases: brincadeira com a rotina da família; nada de promessa sobre o produto (saúde, segurança,
+# durabilidade, qualidade), número, estoque, "todo mundo" ou exclusividade. Sem 🍼 e sem mamadeira/chupeta/bico/leite.
+BANCO = [
+    (r"baba eletronica|camera (de )?(seguranca )?(bebe|baba)", None,
+     ["😴 Pra você dormir de olho no bebê (quase literalmente)", "👀 Espiar o soninho sem abrir a porta",
+      "🕵️ Modo detetive da madrugada: ativado"],
+     ["👀 Já pensou em olhar o bebê de outro cômodo?", "📱 E se o soninho coubesse na tela do celular?"]),
+    (r"\bfraldas?\b", r"trocador|lixeira|porta|bolsa|pano|bolo de fralda|organizador",
+     ["🧷 Fralda: some mais rápido que o fim de semana", "🧷 O item mais consumido da casa (depois do café)",
+      "🧷 Gaveta de fralda cheia é paz de espírito", "🧷 Contador de fraldas: perdemos a conta faz tempo"],
+     ["🧷 Já fez a conta de quantas fraldas vão por mês?", "🧷 Tá na hora de reabastecer a gaveta?"]),
+    (r"lencos? umedecid|toalhas? umedecid", None,
+     ["🧻 Lencinho: serve pra tudo, até pro que não é do bebê", "🧻 Mão de iogurte, cara de chocolate: chama o lencinho",
+      "🧻 Bolsa sem lencinho? Nunca vi", "🧻 Do bumbum ao sofá: o curinga da casa"],
+     ["🧻 Quantos pacotes vão por semana aí?", "🧻 A gaveta de lencinho tá cheia?"]),
+    (r"assento redutor|redutor de vaso|troninho|penico", None,
+     ["🚽 Desfralde: missão em andamento", "🚽 Tchau fralda, oi vaso sanitário", "🏆 Cada ida ao banheiro é uma vitória"],
+     ["🚽 A fase do desfralde já chegou aí?", "🚽 Já começou o treino do banheiro?"]),
+    (r"banheira|kit banho|shampoo|condicionador|sabonete|saboneteira|toalha|roupao|hidratante|creme|oleo|colonia|perfume",
+     r"assadura|dental|dente",
+     ["🛁 Hora do banho: molhar o banheiro é com eles", "🫧 Mais espuma, menos choro (a gente torce)",
+      "🛁 O banheiro vira piscina e tá tudo bem", "🛁 Banho tomado, cheirinho de bebê no ar"],
+     ["🫧 Como é a hora do banho aí: festa ou batalha?", "🛁 Já renovou o kit do banho?"]),
+    (r"escova de dente|escova dental|creme dental|pasta de dente|dedeira", None,
+     ["🪥 Escovar os dentes sem drama? A gente torce", "🪥 Missão dentinho limpo: aceita?"],
+     ["🪥 Como anda a hora de escovar os dentes aí?"]),
+    (r"\bberco|mini berco|colchao|grade de cama|grade de protecao|mosquiteiro|\bninho|naninha|moises|colchonete|travesseiro|luz noturna|"
+     r"abajur|kit berco|protetor de berco", None,
+     ["😴 Investimento oficial em noites de sono (dos pais)", "🌙 Boa noite pro bebê, boa noite pros pais (tomara)",
+      "😴 O sonho de toda família: dormir", "🌙 O cantinho do soninho agradece"],
+     ["🌙 Como anda o cantinho do sono aí?", "🌙 Já montou o quarto do bebê?"]),
+    (r"\bmanta|cobertor|edredom|enxoval|lencol|fronha|cueiro", None,
+     ["🧸 Cheirinho de enxoval novo", "🌙 Pra deixar o cantinho ainda mais aconchegante",
+      "🤗 Aconchego em forma de enxoval"],
+     ["🧸 Já começou a montar o enxoval?", "🌙 Falta alguma coisa no enxoval?"]),
+    (r"trocador", None,
+     ["🧷 Pit stop de troca: aberto 24 horas", "🧷 Estação de troca montada, equipe a postos"],
+     ["🧷 Onde fica a troca de fralda aí em casa?"]),
+    (r"cadeirinha (de|para|pra) (carro|auto)|bebe conforto|assento de elevacao|booster|cadeira (de|para) auto", None,
+     ["🚗 Passageiro mais importante no banco de trás", "🚗 Pé na estrada com toda a família no lugar",
+      "🚗 Quem escolhe a música da viagem agora?"],
+     ["🚗 Vai pegar estrada nas férias?", "🚗 Tá na hora de trocar a cadeirinha?"]),
+    (r"triciclo|bicicleta|bike|patinete|motoca|velotrol|bicicleta de equilibrio|skate|patins|jipe|carr\w* eletric|moto eletric|quadriciclo|capacete", None,
+     ["🚲 Pra gastar energia no quintal (deles, não a sua)", "🛴 O corredor de casa vira pista",
+      "🚲 Os primeiros pedais a gente nunca esquece"],
+     ["🚲 Já pensou nos primeiros pedais no parque?", "🛴 Quem aí já pede pra brincar lá fora?"]),
+    (r"carrinho de bebe|carrinho de passeio|travel system|canguru|sling|carregador de bebe", r"eletric|jipe|motorizad|bateria",
+     ["🌳 Passeio no parque: agora vai", "🚼 Bora dar uma volta no quarteirão?", "🌳 O bebê passeia, os pais respiram"],
+     ["🌳 Qual vai ser o primeiro passeio?", "🚼 Já planejou o passeio do fim de semana?"]),
+    (r"bolsa maternidade|mochila maternidade|frasqueira", None,
+     ["👜 Bolsa de mãe: cabe tudo e mais um pouco", "👜 Pra sair de casa sem levar a casa inteira",
+      "👜 Lencinho, troca de roupa, brinquedo... e ainda sobra espaço"],
+     ["👜 O que não pode faltar na sua bolsa?"]),
+    (r"cadeira de alimentacao|cadeirao|babador|pratinho|prato|talher|colher|\bcopo|"
+     r"kit alimentacao|alimentacao|porta papinha|marmitinha", r"mamadeira|chupeta|bico",
+     ["🍽️ Pra hora da comida não virar batalha campal", "🥄 Metade na boca, metade no chão: faz parte",
+      "🍽️ O chão da cozinha também almoça"],
+     ["🍽️ Como anda a hora da comida aí?", "🥄 Já tem o kit da mesa do pequeno?"]),
+    (r"mordedor", None,
+     ["🦷 Dentinho chegando, paciência também", "🦷 Pra fase do tudo na boca"],
+     ["🦷 Os dentinhos já deram sinal aí?"]),
+    (r"tapete de atividades|ginasio|tapete (de )?eva|tapete infantil|mobile|centro de atividades|cadeir\w* de descanso|bouncer|espreguicadeira", None,
+     ["👶 O primeiro playground a gente monta na sala", "👶 Barriguinha pra baixo, curiosidade pra cima",
+      "🧸 Um cantinho só deles no meio da sala"],
+     ["👶 Já montou o cantinho de brincar?", "🧸 Onde o pequeno passa a maior parte do dia?"]),
+    (r"\bandador|primeiros passos|empurrador", None,
+     ["👣 Os primeiros passeios pela casa", "👣 Lá vem ele (ou ela) pela sala"],
+     ["👣 Os primeiros passinhos já começaram aí?"]),
+    (r"lixa de unha|cortador de unha|tesourinha|aspirador nasal|termometro|pomada|assadura|hipoglos|kit higiene|"
+     r"kit de higiene", r"mamadeira|chupeta|bico",
+     [],
+     ["🧷 Já tem o kit de cuidados do bebê completo?", "🧸 Faltava esse no kit de cuidados?"]),
+    (r"mochila|lancheira|estojo|caderno|lapis|material escolar|garrafinha|squeeze", r"maternidade|lixa|unha",
+     ["🎒 Pra mochila chegar inteira até o fim do ano (o lanche, a gente não garante)",
+      "🎒 Volta às aulas: a contagem regressiva começou", "📚 Pra lição de casa ter um pouco mais de charme"],
+     ["🎒 A lista de material já chegou aí?", "🎒 Já escolheram a mochila do ano?"]),
+    (r"cozinha|mercadinho|panelinha|comidinha|maquina de cafe|chazinho|caixa registradora", r"organizador",
+     ["🍳 Chef mirim na área: prepare-se pra provar tudo", "☕ Cafezinho de mentirinha servido o dia todo",
+      "🍳 O restaurante mais disputado da casa"],
+     ["🍳 Qual vai ser o prato do dia do chef mirim?", "☕ Já tomou um cafezinho de faz de conta hoje?"]),
+    (r"boneca|casa de boneca|barbie|bebe reborn|ursinho|pelucia|bichinho de pelucia", None,
+     ["🧸 Aprovado pelo comitê oficial da diversão: as crianças", "🎀 Faz de conta liberado o dia inteiro",
+      "🧸 Mais um membro pra família (de brinquedo)"],
+     ["🎀 Qual vai ser a próxima história inventada?", "🧸 Já tem nome pra nova companhia?"]),
+    (r"instrumento|teclado|piano|bateria|xilofone|violao|guitarra|microfone|chocalho|tambor|flauta", r"carro",
+     ["🥁 Show ao vivo na sala, todos os dias", "🎶 A trilha sonora da casa vai mudar",
+      "🪇 Barulho bom é barulho de criança brincando"],
+     ["🎶 Já tem um pequeno músico aí?", "🪇 Qual vai ser o primeiro hit da casa?"]),
+    (r"lego|blocos? de montar|pecas de montar|quebra cabeca|massinha|massa de modelar|kit de montar", None,
+     ["🧱 Aviso aos pais: cuidado com a pecinha no chão", "🧩 Pra montar, desmontar e montar de novo",
+      "🧱 Engenheiro mirim trabalhando na sala"],
+     ["🧩 Qual vai ser a primeira construção?", "🧱 Já viu o que sai de uma caixa de pecinhas?"]),
+    (r"carrinho|hot wheels|pista|caminhao|trator|garagem|carro de controle|carro controle", r"bebe|passeio|compras|moises|colchonete",
+     ["🚗 Corrida no tapete da sala: largada autorizada", "🚗 Cuidado onde pisa: tem carrinho no chão",
+      "🚗 Vrum vrum: o barulho oficial da casa"],
+     ["🏁 Já tem garagem pra tanto carrinho?", "🚗 Qual vai ser o próximo da coleção?"]),
+    (r"piscina|boia|praia|baldinho", None,
+     ["💦 O quintal vira clube no fim de semana", "☀️ Calor chegou, a criançada agradece", "☀️ Pro verão render no quintal"],
+     ["💦 Já planejou o verão da criançada?", "☀️ E se o quintal virasse praia?"]),
+    (r"barraca|cabana|tenda|toca", None,
+     ["🏕️ A sala acaba de virar acampamento", "🏕️ Esconderijo oficial da casa: inaugurado"],
+     ["🏕️ Já pensou num acampamento sem sair da sala?"]),
+    (r"pula pula|cama elastica|escorregador|gangorra|balanco|playground|piscina de bolinha", r"descanso|cadeir",
+     ["🤸 Energia infinita, finalmente um lugar pra gastar", "🤸 Pula, pula, pula... e os pais descansam um pouquinho"],
+     ["🤸 Quanta energia tem aí pra gastar?"]),
+    (r"trava|protetor de tomada|protetor de quina|portao|grade de escada|cantoneira", None,
+     ["🔍 Explorador em ação: a casa precisa acompanhar", "🧒 Eles descobrem tudo, a gente se adianta"],
+     ["🔍 O pequeno já começou a explorar a casa toda?"]),
+    (r"\blivro|livrinho|historinha|biblia infantil|gibi", None,
+     ["📖 Mais uma vez? Mais uma vez.", "📖 Hora da historinha antes de dormir", "📖 Uma história nova pro repertório"],
+     ["📖 Qual é a história favorita aí?", "📖 Já tem um livro novo pra hora de dormir?"]),
+    (r"fantasia", None,
+     ["🦸 Super-herói em casa a partir de hoje", "👑 O personagem favorito agora mora aí"],
+     ["🦸 Quem vai ser o personagem da vez?"]),
+    (r"\b(tenis|sapato|sandalia|chinelo|pantufa|babuche|bota|sapatilha|crocs|meias?)\b",
+     r"raquete|frescobol|bolinha|peteca|de mesa",
+     ["👟 Pezinho cresce, sapato não: melhor pagar menos", "👟 Pé de criança cresce de um dia pro outro",
+      "👣 Pros pezinhos que não param um minuto"],
+     ["👟 Já mediu o pezinho esse mês?", "👣 Qual número tá agora aí?"]),
+    (r"\bbody|macacao|macaquinho|pijama|conjunto|vestido|camiseta|camisa|short|calca|legging|jaqueta|moletom|"
+     r"saia|blusa|cueca|calcinha|roupa|maio|sunga|biquini", None,
+     ["👕 Eles crescem mais rápido do que a gente compra roupa", "👕 Troca de roupa número 3 do dia: normal",
+      "🧺 Roupa limpa dura até o primeiro lanche"],
+     ["👕 Já separou as roupas da próxima estação?", "👕 O guarda-roupa já ficou pequeno?"]),
+    (r"mesinha|mesa infantil|cadeira infantil|lousa|quadro|desenho|colorir|giz|canetinha|caneta", None,
+     ["🖍️ Cantinho do artista: inaugurado", "🖍️ Melhor na folha do que na parede (a gente torce)"],
+     ["🖍️ Já tem um cantinho de desenhar aí?"]),
+    (r"brinquedo|\bjogo|laptop|tablet|pistola|lanca|bolha de sabao|slime|\bbola\b", None,
+     ["🧸 Aprovado pelo comitê oficial da diversão: as crianças", "🎲 Pra tarde de chuva ter outra cara",
+      "🧸 Mais um integrante pra caixa de brinquedos"],
+     ["🎲 Qual é o brinquedo da vez aí?", "🧸 Já conhecia esse brinquedo?"]),
 ]
+# Mantido para quem ainda lê a lista antiga (testes e prévias): só os grupos com humor
+HUMOR = [(padrao, humor, fora) if fora else (padrao, humor) for padrao, fora, humor, _ in BANCO if humor]
 _ultimo_estilo = [None]
 
 
@@ -353,14 +474,19 @@ def estilos_ligados():
     return os.environ.get("COPY_ESTILOS") == "1"
 
 
-def _humor(titulo):
+def _grupo(titulo):
+    """(humor, curiosidade) do primeiro grupo do BANCO que casa com o título; ([], []) se nenhum."""
     import re
     from .filtros import normalizar
     t = normalizar(titulo or "")
-    for padrao, frases, *fora in HUMOR:
-        if re.search(padrao, t) and not (fora and re.search(fora[0], t)):
-            return frases
-    return []
+    for padrao, fora, humor, curiosidade in BANCO:
+        if re.search(padrao, t) and not (fora and re.search(fora, t)):
+            return humor, curiosidade
+    return [], []
+
+
+def _humor(titulo):
+    return _grupo(titulo)[0]
 
 
 def _cupom_vence_hoje(oferta, agora=None):
@@ -410,7 +536,7 @@ def frases_estilo(oferta, estilo, agora=None):
     if estilo == "urgencia":
         return ["⏰ O cupom vale só até hoje"] if _cupom_vence_hoje(oferta, agora) else []
     if estilo == "curiosidade":
-        return list(CURIOSIDADE)
+        return list(_grupo(oferta.titulo)[1]) or list(CURIOSIDADE)
     if estilo == "humor":
         return _humor(oferta.titulo)
     return []

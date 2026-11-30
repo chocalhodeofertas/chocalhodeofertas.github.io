@@ -3639,8 +3639,14 @@ def test_estilos_so_com_fato_verdadeiro():
 
 def test_estilos_sem_promessa_falsa_e_sem_repetir(monkeypatch):
     import random
-    proibidas = ("unidades restantes", "últimas", "estoque", "exclusiv", "secret", "acabando", "corre")
-    todas = list(mensagens.CURIOSIDADE) + [f for _, fs, *_ in mensagens.HUMOR for f in fs]
+    proibidas = ("unidades restantes", "últimas", "estoque", "exclusiv", "secret", "acabando", "corre!", "corram",
+                 "todo mundo", "mamadeira", "chupeta", "bico", "leite", "🍼", "previne", "seguro", "seguran")
+    todas = list(mensagens.CURIOSIDADE) + [f for _, _, h, c in mensagens.BANCO for f in h + c]
+    assert all(len(f) <= 90 for f in todas)
+    curi = mensagens.frases_estilo(_oferta_estilo(titulo="Babá Eletrônica Wi-fi Câmera 360"), "curiosidade")
+    assert curi[0].startswith("👀 Já pensou em olhar o bebê")          # curiosidade do grupo
+    assert mensagens.frases_estilo(_oferta_estilo(titulo="Kit atividades pintura"), "curiosidade") == mensagens.CURIOSIDADE
+    assert mensagens.frases_estilo(_oferta_estilo(titulo="Trocador portátil de fralda"), "humor")[0].startswith("🧷 Pit stop")
     assert mensagens.frases_estilo(_oferta_estilo(titulo="Kit Raquete Frescobol Peteca Tênis C/ Bolinha"), "humor") == []
     assert mensagens.frases_estilo(_oferta_estilo(titulo="Tênis infantil de led"), "humor")
     assert mensagens.frases_estilo(_oferta_estilo(50, 100, a_partir=True), "beneficio") == []
