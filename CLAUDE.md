@@ -280,9 +280,9 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `testar_shopee`: prévia de busca da Shopee só para o admin.
 - `exemplos_shopee`: posts de exemplo da Shopee só para o admin (3 no Chocalho; 5 no Moraconchê com o input `nicho` do inspecao).
 - `produto_shopee <itemId>`: dados e foto de um produto da Shopee (foto vai para `saida/`).
-- `lista_promocoes "N; termo, termo"` (29/11, segue `NICHO`): N produtos da Shopee (padrão 20, todas as palavras do nicho) que passam
+- `lista_promocoes "N; termo, termo; vendas"` (29/11, segue `NICHO`): N produtos da Shopee (padrão 20, todas as palavras do nicho) que passam
   em `shopee_ofertas.aprovado` com desconto da própria Shopee entre 20% e 60%, preço único,
-  ordem de `shopee_ofertas.pontos`, 1 por tipo e até 4 por cômodo, para montar post/carrossel.
+  ordem de `shopee_ofertas.pontos`, 1 por tipo e até 4 por cômodo, para montar post/carrossel. O 3º pedaço baixa o mínimo de vendas só na lista.
   `saida/lista.json` (com a página comum do produto, `pagina`), `saida/lista.md` e `saida/fotos/NN.jpg` (sem links de afiliado: repo público;
   com termos pedidos, produto sem cômodo reconhecido entra como "outros", até 6 por tipo e sem teto por cômodo); links com etiqueta `tiktok` do nicho só
   no Telegram do admin. Não posta nem grava estado.

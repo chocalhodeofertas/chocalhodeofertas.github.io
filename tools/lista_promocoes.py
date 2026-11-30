@@ -6,7 +6,8 @@ e exige desconto da própria Shopee (priceDiscountRate) entre DESC_MIN e DESC_MA
 pelo vendedor) e preço único (sem "a partir de"). Ordem pela pontuação do bot (vendas, nota, comissão). Um produto por
 tipo e no máximo POR_CATEGORIA por cômodo, para a lista não virar só cozinha; produto sem cômodo reconhecido fica de fora.
 
-Uso: python -m tools.lista_promocoes "N; termo, termo"   (padrão: 20 produtos, todas as palavras-chave do nicho)
+Uso: python -m tools.lista_promocoes "N; termo, termo; vendas"   (padrão: 20 produtos, todas as palavras-chave do nicho,
+vendas mínimas do bot; o 3º pedaço baixa o mínimo de vendas só nesta lista, para itens que vendem pouco, como cabeceira)
 Saída: saida/lista.json e saida/lista.md (sem links de afiliado; o repositório é público; vai a página comum do produto) e saida/fotos/NN.jpg.
 Os links de afiliado (etiqueta "tiktok" do nicho, a mesma dos carrosséis) vão só para o Telegram do admin.
 """
@@ -34,6 +35,9 @@ def brl(v):
 
 def ler_args(texto):
     texto = texto.strip()
+    partes = texto.split(";")
+    vendas = int(partes[2]) if len(partes) > 2 and partes[2].strip().isdigit() else None
+    texto = ";".join(partes[:2])
     if ";" in texto:
         quantos, _, termos = texto.partition(";")
     elif texto.isdigit():
@@ -42,7 +46,7 @@ def ler_args(texto):
         quantos, termos = "", texto
     n = int(quantos) if quantos.strip().isdigit() else 20
     lista = [t.strip() for t in termos.split(",") if t.strip()]
-    return n, lista
+    return n, lista, vendas
 
 
 def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA, sem_comodo=False, por_tipo=1):
@@ -64,7 +68,7 @@ def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=PO
 
 
 def main():
-    n, termos = ler_args(sys.argv[1] if len(sys.argv) > 1 else "")
+    n, termos, vendas_min = ler_args(sys.argv[1] if len(sys.argv) > 1 else "")
     pedidos = bool(termos)  # termos pedidos: aceita produto sem cômodo reconhecido (móveis, por exemplo)
     termos = termos or shopee_ofertas._termos()
     shp = Shopee(os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET"))
@@ -80,7 +84,7 @@ def main():
         return "a API não respondeu em nenhuma busca"
     bons = []
     for p in vistos.values():
-        motivo = shopee_ofertas.aprovado(p)
+        motivo = shopee_ofertas.aprovado(p, vendas_min) if vendas_min is not None else shopee_ofertas.aprovado(p)
         if motivo:
             fora[motivo] = fora.get(motivo, 0) + 1
         else:
