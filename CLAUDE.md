@@ -164,6 +164,10 @@ Textos para o dono do projeto sempre em português do Brasil.
   curiosidade geral `CURIOSIDADE`; `HUMOR` = derivado do
   BANCO). Preferência do Leonardo (29/11): frases do banco do Claude em vez da IA grátis ao vivo. Proibido: estoque, "últimas", exclusivo, secreto.
   Padrão = `_abertura_padrao` (a de sempre). Mesma oferta = mesma frase no Telegram e no WhatsApp (`_aberturas_feitas`).
+  Sem frase repetida (30/11): `_frases_recentes` guarda as últimas `FRASES_SEM_REPETIR` (40) frases (estilo e padrão, por processo
+  = ciclo); frase já usada → outra do estilo → outro estilo → padrão sorteada de novo. "Não é roupa" (30/11, `filtros.NAO_E_ROUPA`:
+  lava-roupas, guarda-roupa, body splash, bebê conforto, saquinho de roupa molhada, mesa tênis, laço de cabelo...) vale no emoji
+  (`shopee_ofertas.categoria_do_titulo`) e nas frases de roupa/calçado do BANCO; grupo novo de lava-roupas/sabão/amaciante.
   IA (`bot/ia_copy.py`, 29/11, DESLIGADA: `COPY_IA=1` + segredo `GROQ_API_KEY`, que o Leonardo cria no console.groq.com): Groq
   grátis escreve SÓ a frase de chamada dos estilos (menos urgência e padrão), com o título completo como contexto (`SISTEMA` = prompt) e
   os fatos verdadeiros (`ia_copy.fatos`). `ia_copy.conferir` reprova número que não veio nos fatos, palavra proibida

@@ -3911,3 +3911,25 @@ def test_titulo_ambiguo_nao_usa_frase_de_grupo():
     assert mensagens._grupo("Kit Mordedor para Bebê Sensorial com Chocalho")[0]                  # bebê + brinquedo combinam
     assert mensagens._grupo("Toalha de Banho Fralda Soft com Capuz")[0][0].startswith("🛁")      # toalha "fralda" é banho
     assert all(mensagens.familia(p) != p for p, _, _, _ in mensagens.BANCO)                      # todo grupo tem família
+
+
+def test_nao_e_roupa_e_sem_frase_repetida(monkeypatch):
+    import random
+    from bot import shopee_ofertas
+    from bot.ofertas import Oferta
+    saquinho = "Kit 7 Saquinhos Maternidade Organizador Mala Bebê Mala/Viagem/Roupa Molhada e Seca"
+    assert shopee_ofertas.categoria_do_titulo(saquinho) != "roupa"
+    assert mensagens._grupo(saquinho)[0][0].startswith("👜")
+    assert mensagens._grupo("Lava Roupas Ola Bebê 3,8l")[0][0].startswith("🧺")
+    assert shopee_ofertas.categoria_do_titulo("Quarto De Bebê Completo Guarda Roupas Cômoda") != "roupa"
+    assert shopee_ofertas.categoria_do_titulo("Kit Roupa de Bebê Natal Short e Body Mesversário") == "roupa"
+    monkeypatch.setenv("COPY_ESTILOS", "1")
+    monkeypatch.setattr(mensagens, "_aberturas_feitas", {})
+    monkeypatch.setattr(mensagens, "_frases_recentes", [])
+    rng, frases = random.Random(1), []
+    for i in range(10):
+        o = Oferta(id=f"X{i}", titulo=f"Kit Roupa Infantil Menina Conjunto Verão {i}", preco=30.0, preco_de=None,
+                   desconto=0, abaixo_do_habitual=None, menor_preco_historico=False, link="l", imagem=None,
+                   categoria="roupa")
+        frases.append(mensagens._abertura(o, rng))
+    assert len(frases) == len(set(frases))  # nenhuma frase repetida em 10 roupas seguidas

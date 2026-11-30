@@ -4,6 +4,8 @@ import random
 import re
 from urllib.parse import quote
 
+from .filtros import NAO_E_ROUPA
+
 NOME_CANAL = "Chocalho de Ofertas"
 
 # Frases da marca (o chocalho). As que falam de preço caindo só entram quando
@@ -374,14 +376,15 @@ BANCO = [
      ["🚗 Passageiro mais importante no banco de trás", "🚗 Pé na estrada com toda a família no lugar",
       "🚗 Quem escolhe a música da viagem agora?"],
      ["🚗 Vai pegar estrada nas férias?", "🚗 Tá na hora de trocar a cadeirinha?"]),
-    (r"triciclo|bicicleta|bike|patinete|motoca|velotrol|bicicleta de equilibrio|skate|patins|jipe|carr\w* eletric|moto eletric|quadriciclo|capacete", None,
+    (r"triciclo|bicicleta|bike|patinete|motoca|velotrol|bicicleta de equilibrio|skate|patins|jipe|carr\w* eletric|moto eletric|quadriciclo|capacete", r"fingerboard|skate de dedo",
      ["🚲 Pra gastar energia no quintal (deles, não a sua)", "🛴 O corredor de casa vira pista",
       "🚲 Os primeiros pedais a gente nunca esquece"],
      ["🚲 Já pensou nos primeiros pedais no parque?", "🛴 Quem aí já pede pra brincar lá fora?"]),
     (r"carrinho de bebe|carrinho de passeio|travel system|canguru|sling|carregador de bebe", r"eletric|jipe|motorizad|bateria",
      ["🌳 Passeio no parque: agora vai", "🚼 Bora dar uma volta no quarteirão?", "🌳 O bebê passeia, os pais respiram"],
      ["🌳 Qual vai ser o primeiro passeio?", "🚼 Já planejou o passeio do fim de semana?"]),
-    (r"bolsa maternidade|mochila maternidade|frasqueira", None,
+    (r"bolsa maternidade|mochila maternidade|frasqueira|saquinhos?|saco envelope|mala maternidade|organizador de mala|"
+     r"mala (de )?(bebe|viagem)", None,
      ["👜 Bolsa de mãe: cabe tudo e mais um pouco", "👜 Pra sair de casa sem levar a casa inteira",
       "👜 Lencinho, troca de roupa, brinquedo... e ainda sobra espaço"],
      ["👜 O que não pode faltar na sua bolsa?"]),
@@ -425,7 +428,7 @@ BANCO = [
      ["🧱 Aviso aos pais: cuidado com a pecinha no chão", "🧩 Pra montar, desmontar e montar de novo",
       "🧱 Engenheiro mirim trabalhando na sala"],
      ["🧩 Qual vai ser a primeira construção?", "🧱 Já viu o que sai de uma caixa de pecinhas?"]),
-    (r"carrinho|hot wheels|pista|caminhao|trator|garagem|carro de controle|carro controle", r"bebe|passeio|compras|moises|colchonete",
+    (r"carrinho|hot wheels|pista|caminhao|trator|garagem|carro de controle|carro controle", r"bebe|passeio|compras|moises|colchonete|fingerboard|skate de dedo",
      ["🚗 Corrida no tapete da sala: largada autorizada", "🚗 Cuidado onde pisa: tem carrinho no chão",
       "🚗 Vrum vrum: o barulho oficial da casa"],
      ["🏁 Já tem garagem pra tanto carrinho?", "🚗 Qual vai ser o próximo da coleção?"]),
@@ -448,15 +451,18 @@ BANCO = [
      ["🦸 Super-herói em casa a partir de hoje", "👑 O personagem favorito agora mora aí"],
      ["🦸 Quem vai ser o personagem da vez?"]),
     (r"\b(tenis|sapato|sandalia|chinelo|pantufa|babuche|bota|sapatilha|crocs|meias?)\b",
-     r"raquete|frescobol|bolinha|peteca|de mesa",
+     NAO_E_ROUPA + r"|bolinha|de mesa",
      ["👟 Pezinho cresce, sapato não: melhor pagar menos", "👟 Pé de criança cresce de um dia pro outro",
       "👣 Pros pezinhos que não param um minuto"],
      ["👟 Já mediu o pezinho esse mês?", "👣 Qual número tá agora aí?"]),
+    (r"lava roupas?|sabao (liquido|em po|de coco|para roupa)|amaciante", None,
+     ["🧺 Máquina de lavar: a funcionária do mês", "🧺 A pilha de roupinha não para, né?"],
+     ["🧺 Quantas máquinas de roupinha vão por semana aí?"]),
     (r"\bbody|macacao|macaquinho|pijama|conjunto|vestido|camiseta|camisa|short|calca|legging|jaqueta|moletom|"
-     r"saia|blusa|cueca|calcinha|roupa|maio|sunga|biquini", r"brinquedo|montar|blocos?|lego|boneca|personage",
+     r"saia|blusa|cueca|calcinha|roupas?\b|maio|sunga|biquini", NAO_E_ROUPA,
      ["👕 Eles crescem mais rápido do que a gente compra roupa", "👕 Troca de roupa número 3 do dia: normal",
       "🧺 Roupa limpa dura até o primeiro lanche"],
-     ["👕 Já separou as roupas da próxima estação?", "👕 O guarda-roupa já ficou pequeno?"]),
+     ["👕 A gaveta de roupinha tá pedindo reforço?", "👕 O guarda-roupa já ficou pequeno?"]),
     (r"mesinha|mesa infantil|cadeira infantil|lousa|quadro|desenho|colorir|giz|canetinha|caneta", None,
      ["🖍️ Cantinho do artista: inaugurado", "🖍️ Melhor na folha do que na parede (a gente torce)"],
      ["🖍️ Já tem um cantinho de desenhar aí?"]),
@@ -488,7 +494,7 @@ FAMILIAS = {
     "triciclo": "brinquedo", "carrinho|hot wheels": "brinquedo", "piscina": "brinquedo", "barraca": "brinquedo",
     "pula pula": "brinquedo", "brinquedo": "brinquedo",
     "trava": "casa", "mochila": "escola", "\\blivro": "escola", "mesinha": "escola",
-    "fantasia": "roupa", "\\b(tenis": "roupa", "\\bbody": "roupa",
+    "fantasia": "roupa", "lava roupa": "cuidado", "\\b(tenis": "roupa", "\\bbody": "roupa",
 }
 COMBINAM = [{"brinquedo", "bebe"}, {"cuidado", "sono"}]  # mordedor com chocalho, tapete com piano; travesseiro com fronha
 
@@ -584,6 +590,19 @@ def escolher_estilo(oferta, rng, agora=None):
 
 
 _aberturas_feitas = {}
+_frases_recentes = []  # últimas frases de estilo usadas: a mesma frase não volta antes de FRASES_SEM_REPETIR posts
+FRASES_SEM_REPETIR = 40
+
+
+def _frase_nova(frases, rng):
+    """Uma frase que não saiu nos últimos posts; None se todas saíram há pouco."""
+    novas = [f for f in frases if f not in _frases_recentes]
+    return rng.choice(novas) if novas else None
+
+
+def _lembrar_frase(frase):
+    _frases_recentes.append(frase)
+    del _frases_recentes[:-FRASES_SEM_REPETIR]
 
 
 def _abertura(oferta, rng):
@@ -592,11 +611,22 @@ def _abertura(oferta, rng):
         if chave[0] and chave in _aberturas_feitas:  # mesma oferta = mesma frase no Telegram e no WhatsApp
             return _aberturas_feitas[chave]
         estilo = escolher_estilo(oferta, rng)
-        if estilo == "padrao":
-            frase = _abertura_padrao(oferta, rng)
-        else:
+        frase = None
+        if estilo != "padrao":
             from . import ia_copy
-            frase = ia_copy.chamada(oferta, estilo, brl) or rng.choice(frases_estilo(oferta, estilo))
+            frase = ia_copy.chamada(oferta, estilo, brl) or _frase_nova(frases_estilo(oferta, estilo), rng)
+            if not frase:  # as frases desse estilo saíram há pouco: tenta outro estilo antes da padrão
+                outros = [e for e in estilos_possiveis(oferta) if e not in ("padrao", estilo)]
+                rng.shuffle(outros)
+                frase = next((f for f in (_frase_nova(frases_estilo(oferta, e), rng) for e in outros) if f), None)
+            if frase:
+                _lembrar_frase(frase)
+        if not frase:  # padrão: sorteia de novo algumas vezes para não repetir a de há pouco
+            for _ in range(6):
+                frase = _abertura_padrao(oferta, rng)
+                if frase not in _frases_recentes:
+                    break
+            _lembrar_frase(frase)
         if len(_aberturas_feitas) > 500:
             _aberturas_feitas.clear()
         _aberturas_feitas[chave] = frase

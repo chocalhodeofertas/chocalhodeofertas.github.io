@@ -263,3 +263,13 @@ def fora_da_casa(titulo):
     if not casa:
         return "não parece de casa"
     return None
+
+
+# Palavras de roupa que aparecem em títulos que NÃO são roupa (30/11): lava-roupas, guarda-roupa, colônia "body splash",
+# "conjunto bebê conforto", saquinho de roupa molhada, "mesa tênis", laço de cabelo... Usado no emoji/categoria da Shopee
+# (`shopee_ofertas.categoria_do_titulo`) e nas frases de roupa/calçado (`mensagens.BANCO`).
+NAO_E_ROUPA = (r"lava roupa|sabao|amaciante|porta roupa|guarda roupa|cesto|organizador|saquinhos?|saco|envelope|"
+               r"bolsa maternidade|mala|body splash|colonia|alimentacao|ferramenta|caneta|cabelo|xuxinha|pulseira|"
+               r"faixinha|joelheira|papel de parede|bebe conforto|cadeirinha|ping pong|raquete|frescobol|peteca|"
+               r"fingerboard|skate de dedo|hot wheels|mesa tenis|tenis de mesa|trava|cadeado|para montar|de montar|"
+               r"brinquedo|blocos?|lego|roupao|toalha")

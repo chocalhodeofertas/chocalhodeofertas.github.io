@@ -58,7 +58,7 @@ _CATEGORIAS = [
     ("passeio", r"\b(carrinho de bebe|canguru|sling|bolsa maternidade|cadeirinha auto)"),
     # brinquedo "forte" antes de roupa: "conjunto de peças para montar" não é conjunto de roupa (30/11)
     ("brinquedo", r"\b(brinquedo|para montar|de montar|blocos? de montar|lego|quebra.?cabeca)"),
-    ("roupa", r"\b(body|bodies|pijama|camiseta|calca|vestido|conjunto|meia|tenis|sandalia|sapato|macacao|roupa)"),
+    ("roupa", r"\b(body|bodies|pijama|camiseta|calca|vestido|conjunto|meias?\b|tenis|sandalia|sapato|macacao|roupas?\b)"),
     ("brinquedo", r"\b(brinquedo|boneca|blocos?|quebra.?cabeca|massinha|pelucia|carrinho|jogo|montessori|"
                   r"educativo|chocalho|mordedor|tapete)"),
 ]
@@ -89,9 +89,10 @@ def _categorias_titulo():
 
 
 def categoria_do_titulo(titulo):
+    from .filtros import NAO_E_ROUPA
     t = normalizar(titulo)
     for cat, padrao in _categorias_titulo():
-        if padrao.search(t):
+        if padrao.search(t) and not (cat == "roupa" and re.search(NAO_E_ROUPA, t)):
             return cat
     return ""
 
