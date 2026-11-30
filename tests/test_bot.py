@@ -3894,3 +3894,12 @@ def test_ambiente_fila_wa_so_com_sessao(tmp_path, monkeypatch):
     (tmp_path / "data" / "moraconche").mkdir(parents=True)
     (tmp_path / "data" / "moraconche" / "wa_sessao.enc").write_text("x")
     assert nicho.ambiente_de("moraconche")["WA_FILA"] == "fila_wa_moraconche"
+
+
+def test_conjunto_de_montar_nao_e_roupa():
+    from bot import shopee_ofertas
+    t = "Conjunto de mini pe?as e personagens para montar, brinquedo educativo infantil."
+    assert shopee_ofertas.categoria_do_titulo(t) == "brinquedo"
+    assert mensagens._grupo(t)[0][0].startswith("🧱")
+    assert shopee_ofertas.categoria_do_titulo("Conjunto Infantil Menina Regata e Short") == "roupa"
+    assert mensagens._grupo("Conjunto Infantil Menina Regata e Short")[0][0].startswith("👕")

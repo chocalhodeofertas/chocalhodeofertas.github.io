@@ -56,6 +56,8 @@ _CATEGORIAS = [
     ("alimentacao", r"\b(prato|pratinho|copo|talher|babador|cadeirinha de alimentacao|cadeira de alimentacao)"),
     ("quarto", r"\b(berco|ninho|naninha|travesseiro|lencol|protetor de berco|abajur|mosquiteiro)"),
     ("passeio", r"\b(carrinho de bebe|canguru|sling|bolsa maternidade|cadeirinha auto)"),
+    # brinquedo "forte" antes de roupa: "conjunto de peças para montar" não é conjunto de roupa (30/11)
+    ("brinquedo", r"\b(brinquedo|para montar|de montar|blocos? de montar|lego|quebra.?cabeca)"),
     ("roupa", r"\b(body|bodies|pijama|camiseta|calca|vestido|conjunto|meia|tenis|sandalia|sapato|macacao|roupa)"),
     ("brinquedo", r"\b(brinquedo|boneca|blocos?|quebra.?cabeca|massinha|pelucia|carrinho|jogo|montessori|"
                   r"educativo|chocalho|mordedor|tapete)"),

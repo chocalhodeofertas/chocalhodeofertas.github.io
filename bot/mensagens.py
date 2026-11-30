@@ -420,7 +420,8 @@ BANCO = [
      ["🥁 Show ao vivo na sala, todos os dias", "🎶 A trilha sonora da casa vai mudar",
       "🪇 Barulho bom é barulho de criança brincando"],
      ["🎶 Já tem um pequeno músico aí?", "🪇 Qual vai ser o primeiro hit da casa?"]),
-    (r"lego|blocos? de montar|pecas de montar|quebra cabeca|massinha|massa de modelar|kit de montar", None,
+    (r"lego|blocos? de montar|pecas de montar|para montar|de montar|quebra cabeca|massinha|massa de modelar|kit de montar",
+     None,
      ["🧱 Aviso aos pais: cuidado com a pecinha no chão", "🧩 Pra montar, desmontar e montar de novo",
       "🧱 Engenheiro mirim trabalhando na sala"],
      ["🧩 Qual vai ser a primeira construção?", "🧱 Já viu o que sai de uma caixa de pecinhas?"]),
@@ -452,7 +453,7 @@ BANCO = [
       "👣 Pros pezinhos que não param um minuto"],
      ["👟 Já mediu o pezinho esse mês?", "👣 Qual número tá agora aí?"]),
     (r"\bbody|macacao|macaquinho|pijama|conjunto|vestido|camiseta|camisa|short|calca|legging|jaqueta|moletom|"
-     r"saia|blusa|cueca|calcinha|roupa|maio|sunga|biquini", None,
+     r"saia|blusa|cueca|calcinha|roupa|maio|sunga|biquini", r"brinquedo|montar|blocos?|lego|boneca|personage",
      ["👕 Eles crescem mais rápido do que a gente compra roupa", "👕 Troca de roupa número 3 do dia: normal",
       "🧺 Roupa limpa dura até o primeiro lanche"],
      ["👕 Já separou as roupas da próxima estação?", "👕 O guarda-roupa já ficou pequeno?"]),
