@@ -3720,15 +3720,16 @@ def test_moraconche_frase_do_produto(monkeypatch, titulo, pedaco):
 
 # --- Ciclo A (30/11): Moraconchê roda depois do Chocalho, com a caixa de entrada ---
 
-def test_nichos_extras_e_ambiente(monkeypatch):
+def test_nichos_extras_e_ambiente(monkeypatch, tmp_path):
     from bot import nicho
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)  # sem sessão do WhatsApp do nicho (a real está em data/moraconche)
     monkeypatch.setenv("NICHOS_EXTRAS", "moraconche, chocalho, ../x, naoexiste")
     assert nicho.extras() == ["moraconche"]
     monkeypatch.delenv("NICHOS_EXTRAS")
     assert nicho.extras() == []  # padrão: nenhum
     amb = nicho.ambiente_de("moraconche")
     assert amb["NICHO"] == "moraconche" and amb["TELEGRAM_CANAL"] == "@moraconche"
-    assert amb["WA_FILA"] == "" and amb["FRALDAS_ATIVO"] == "0"  # WhatsApp do nicho só na etapa 4
+    assert amb["WA_FILA"] == "" and amb["FRALDAS_ATIVO"] == "0"  # sem sessão, sem fila
     assert "shopachadinhos" in amb["FONTES_OFERTAS_TG"]
 
 
@@ -3844,8 +3845,9 @@ def test_link_solto_com_lote_do_moraconche_pendente_nao_vai_para_o_chocalho(monk
     assert chamados == ["https://meli.la/XyZ9"]  # só o que veio com "ch" foi para o Chocalho
 
 
-def test_moraconche_desliga_formatos_com_marca_do_chocalho():
+def test_moraconche_desliga_formatos_com_marca_do_chocalho(monkeypatch, tmp_path):
     from bot import nicho
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)
     amb = nicho.ambiente_de("moraconche")
     for chave in ("GRAFICO_ATIVO", "PREVIA_MARCA", "TOP5_ATIVO", "FRALDAS_ATIVO", "CUPONS_SHOPEE_ATIVO", "BUSCA_PUBLICA"):
         assert amb[chave] == "0", chave
