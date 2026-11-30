@@ -7,7 +7,8 @@ pelo vendedor) e preço único (sem "a partir de"). Ordem pela pontuação do bo
 tipo e no máximo POR_CATEGORIA por cômodo, para a lista não virar só cozinha; produto sem cômodo reconhecido fica de fora.
 
 Uso: python -m tools.lista_promocoes "N; termo, termo; vendas"   (padrão: 20 produtos, todas as palavras-chave do nicho,
-vendas mínimas do bot; o 3º pedaço baixa o mínimo de vendas só nesta lista, para itens que vendem pouco, como cabeceira)
+vendas mínimas do bot; o 3º pedaço baixa o mínimo de vendas só nesta lista, para itens que vendem pouco, como cabeceira;
+um 4º pedaço "variacao" aceita preço "a partir de", para itens vendidos em vários tamanhos)
 Saída: saida/lista.json e saida/lista.md (sem links de afiliado; o repositório é público; vai a página comum do produto) e saida/fotos/NN.jpg.
 Os links de afiliado (etiqueta "tiktok" do nicho, a mesma dos carrosséis) vão só para o Telegram do admin.
 """
@@ -37,6 +38,7 @@ def ler_args(texto):
     texto = texto.strip()
     partes = texto.split(";")
     vendas = int(partes[2]) if len(partes) > 2 and partes[2].strip().isdigit() else None
+    variacao = len(partes) > 3 and partes[3].strip().lower() == "variacao"
     texto = ";".join(partes[:2])
     if ";" in texto:
         quantos, _, termos = texto.partition(";")
@@ -46,14 +48,14 @@ def ler_args(texto):
         quantos, termos = "", texto
     n = int(quantos) if quantos.strip().isdigit() else 20
     lista = [t.strip() for t in termos.split(",") if t.strip()]
-    return n, lista, vendas
+    return n, lista, vendas, variacao
 
 
-def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA, sem_comodo=False, por_tipo=1):
+def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA, sem_comodo=False, por_tipo=1, variacao=False):
     """Melhor pontuação primeiro; até por_tipo por tipo de produto e no máximo por_categoria por cômodo."""
     tipos, cats, saida = {}, {}, []
     for p in sorted(produtos, key=shopee_ofertas.pontos, reverse=True):
-        if not desc_min <= p.desconto <= desc_max or (p.preco_max and p.preco_max > p.preco * 1.02):
+        if not desc_min <= p.desconto <= desc_max or (not variacao and p.preco_max and p.preco_max > p.preco * 1.02):
             continue
         tp = tipo_produto(p.titulo)
         cat = shopee_ofertas.categoria_do_titulo(p.titulo) or ("outros" if sem_comodo else "")
@@ -68,7 +70,7 @@ def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=PO
 
 
 def main():
-    n, termos, vendas_min = ler_args(sys.argv[1] if len(sys.argv) > 1 else "")
+    n, termos, vendas_min, variacao = ler_args(sys.argv[1] if len(sys.argv) > 1 else "")
     pedidos = bool(termos)  # termos pedidos: aceita produto sem cômodo reconhecido (móveis, por exemplo)
     termos = termos or shopee_ofertas._termos()
     shp = Shopee(os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET"))
@@ -90,7 +92,8 @@ def main():
         else:
             bons.append(p)
     # termos pedidos: o admin quer opções do que pediu (vários abajures), então até 6 por tipo e sem teto por cômodo
-    lista = escolher(bons, n, sem_comodo=pedidos, por_tipo=6 if pedidos else 1, por_categoria=n if pedidos else POR_CATEGORIA)
+    lista = escolher(bons, n, sem_comodo=pedidos, por_tipo=6 if pedidos else 1, por_categoria=n if pedidos else POR_CATEGORIA,
+                     variacao=variacao)
     print(f"{len(vistos)} vistos, {len(bons)} aprovados, {len(lista)} escolhidos; fora: {fora}; erros: {erros}")
 
     saida = Path("saida")
