@@ -151,7 +151,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   `mensagens._linhas_preco` mostra "🚚 Frete grátis · ⚡ Full (entrega rápida)" só quando é verdade. Sem anúncio conhecido, não mostra.
 - `mensagens.py`: frase da categoria do ML (`CHAMADAS`) só quando o título confirma a categoria (`_categoria_confere`;
   brinquedo/jogo/game livres): 20/11, porta-dentes da categoria "quarto" saiu com "quarto do bebê pronto". `preco_por_unidade` (fralda descartável: por fralda; lenço umedecido: a cada 100; só com quantidade clara no título). Textos do Telegram/WhatsApp, frases de abertura por produto, linha de cupom, Shopee ("A partir de", nota e vendas).
-  Estilos de copy (29/11, DESLIGADOS até o Leonardo aprovar; `COPY_ESTILOS=1` liga, só no Chocalho): `escolher_estilo` sorteia entre
+  Estilos de copy (29/11; LIGADOS em 29/11 com aprovação do Leonardo: `COPY_ESTILOS` padrão '1' no ciclo.yml, só no Chocalho): `escolher_estilo` sorteia entre
   os estilos que valem para a oferta (`estilos_possiveis`) sem repetir o anterior; `frases_estilo` só devolve frase com o fato
   verdadeiro: benefício (economia real do "de"/histórico, nunca em "a partir de"; "no Pix"), prova social (só Shopee, 1000+ vendas
   e nota 4,7+), menor preço (selo), urgência (só cupom com `validade` hoje; `cupom_oferta.melhor_cupom` passou a devolver a
@@ -165,7 +165,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   (`PROIBIDAS`: estoque/últimas/exclusivo/saúde/certificação/NBCAL/cupom/pix/frete; "x*" = prefixo, sem * = palavra inteira),
   %/@/#/aspas/🍼, inglês, 4+ palavras seguidas do título (o nome já está no post), mais de 1 linha ou 80 letras; reprovou/caiu/sem
   chave → modelo pronto. 3 falhas seguidas → 15 min só com modelo. Modelos: os de `MODELOS` que `/models` lista (gpt-oss-120b, qwen3.8).
-  Os dois `COPY_*` ficam no ciclo.yml como `vars.X || '0'`: para ligar, trocar o padrão para '1' no workflow (o proxy não cria vars).
+  `COPY_IA` segue '0' no ciclo.yml (decisão de 29/11: banco do Claude em vez da IA ao vivo); para ligar, trocar o padrão para '1'.
 - Bloqueio do ML (desde 23/11/2026): `/products/{id}/items` responde 403 `PA_UNAUTHORIZED_RESULT_FROM_POLICIES` (PolicyAgent),
   com e sem token, e `/products/{id}` passou a vir com `buy_box_winner: null` → a API não dá mais preço de catálogo ao app.
   Funciona: `/products/{id}` (ficha), `/products/search`, `/highlights`, categorias, `/users`. Outros apps viram o mesmo na mesma noite.

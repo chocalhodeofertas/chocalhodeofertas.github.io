@@ -99,7 +99,7 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          COPY_ESTILOS: ${{ vars.COPY_ESTILOS || '0' }}
+          COPY_ESTILOS: ${{ vars.COPY_ESTILOS || '1' }}
           COPY_IA: ${{ vars.COPY_IA || '0' }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
