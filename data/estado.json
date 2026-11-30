@@ -18992,12 +18992,6 @@
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
   },
-  "MAISCUPONS30": {
-   "criado": "2026-11-19T10:59-03:00",
-   "post": 1163,
-   "status": "ativo",
-   "validade": "2027-01-11T23:59-03:00"
-  },
   "MAISDESCONTODEZ": {
    "criado": "2026-11-26T11:31-03:00",
    "post": 1886,
@@ -19021,12 +19015,6 @@
    "post": 2123,
    "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
-  },
-  "MELHORESPROMOS30": {
-   "criado": "2026-11-19T10:59-03:00",
-   "post": 1163,
-   "status": "ativo",
-   "validade": "2027-01-11T23:59-03:00"
   },
   "MELHORNOML25": {
    "criado": "2026-11-25T11:03-03:00",
@@ -19334,12 +19322,6 @@
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
   },
-  "POUPAAGORA22": {
-   "criado": "2026-11-19T10:59-03:00",
-   "post": 1163,
-   "status": "ativo",
-   "validade": "2027-01-11T23:59-03:00"
-  },
   "PRECINHO30": {
    "criado": "2026-11-25T11:03-03:00",
    "post": 1753,
@@ -19495,12 +19477,6 @@
    "post": 1995,
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
-  },
-  "SOUVIP25": {
-   "criado": "2026-11-19T10:59-03:00",
-   "post": 1163,
-   "status": "ativo",
-   "validade": "2027-01-11T23:59-03:00"
   },
   "SOUVIP30": {
    "criado": "2026-11-25T11:03-03:00",
@@ -19683,7 +19659,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5844,
+ "cupons_extra_ultimo:cupombr": 5845,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6624,
  "cupons_shopee_enviado": "2026-11-30",
@@ -65858,29 +65834,6 @@
   }
  },
  "posts_cupom": {
-  "1163": {
-   "blocos": [
-    {
-     "codigo": "MAISCUPONS30",
-     "html": "<b>🎟️ MAISCUPONS30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 11/01\n👉 <a href=\"https://bit.ly/4khLHXr\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MELHORESPROMOS30",
-     "html": "<b>🎟️ MELHORESPROMOS30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 11/01\n👉 <a href=\"https://bit.ly/4C77ck8\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "SOUVIP25",
-     "html": "<b>🎟️ SOUVIP25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 11/01\n👉 <a href=\"https://bit.ly/4CaNN1C\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "POUPAAGORA22",
-     "html": "<b>🎟️ POUPAAGORA22</b> 👉 <b>22% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 11/01\n👉 <a href=\"https://bit.ly/4C6tiDv\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-11-19T10:59-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1167": {
    "blocos": [
     {
