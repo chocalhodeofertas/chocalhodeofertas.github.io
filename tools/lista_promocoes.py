@@ -2,8 +2,9 @@
 
 Não posta nada no canal nem no grupo e não grava o estado do bot. Segue o nicho de NICHO (moraconche: palavras-chave,
 filtros e etiqueta do Moraconchê). Usa as regras de sempre da Shopee (nota, vendas, comissão, NBCAL, regra do nicho)
-e exige desconto da própria Shopee (priceDiscountRate) de pelo menos DESC_MIN. Um produto por tipo e no máximo
-POR_CATEGORIA por cômodo, para a lista não virar só cozinha.
+e exige desconto da própria Shopee (priceDiscountRate) entre DESC_MIN e DESC_MAX (acima disso o "de" costuma ser inflado
+pelo vendedor) e preço único (sem "a partir de"). Ordem pela pontuação do bot (vendas, nota, comissão). Um produto por
+tipo e no máximo POR_CATEGORIA por cômodo, para a lista não virar só cozinha; produto sem cômodo reconhecido fica de fora.
 
 Uso: python -m tools.lista_promocoes "N; termo, termo"   (padrão: 20 produtos, todas as palavras-chave do nicho)
 Saída: saida/lista.json e saida/lista.md (sem links; o repositório é público) e saida/fotos/NN.jpg.
@@ -23,6 +24,7 @@ from bot.shopee import MAIS_VENDIDOS, Shopee, ShopeeErro
 from bot.telegram import Telegram
 
 DESC_MIN = 0.20
+DESC_MAX = 0.60
 POR_CATEGORIA = 4
 
 
@@ -43,15 +45,15 @@ def ler_args(texto):
     return n, lista
 
 
-def escolher(produtos, n, desc_min=DESC_MIN, por_categoria=POR_CATEGORIA):
-    """Maiores descontos primeiro; um por tipo de produto e no máximo por_categoria por cômodo."""
+def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA):
+    """Melhor pontuação primeiro; um por tipo de produto e no máximo por_categoria por cômodo."""
     tipos, cats, saida = set(), {}, []
-    for p in sorted(produtos, key=lambda p: (p.desconto, p.vendas), reverse=True):
-        if p.desconto < desc_min:
+    for p in sorted(produtos, key=shopee_ofertas.pontos, reverse=True):
+        if not desc_min <= p.desconto <= desc_max or (p.preco_max and p.preco_max > p.preco * 1.02):
             continue
         tp = tipo_produto(p.titulo)
         cat = shopee_ofertas.categoria_do_titulo(p.titulo)
-        if tp in tipos or cats.get(cat, 0) >= por_categoria:
+        if not cat or tp in tipos or cats.get(cat, 0) >= por_categoria:
             continue
         tipos.add(tp)
         cats[cat] = cats.get(cat, 0) + 1
