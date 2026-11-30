@@ -45,17 +45,17 @@ def ler_args(texto):
     return n, lista
 
 
-def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA, sem_comodo=False):
-    """Melhor pontuação primeiro; um por tipo de produto e no máximo por_categoria por cômodo."""
-    tipos, cats, saida = set(), {}, []
+def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA, sem_comodo=False, por_tipo=1):
+    """Melhor pontuação primeiro; até por_tipo por tipo de produto e no máximo por_categoria por cômodo."""
+    tipos, cats, saida = {}, {}, []
     for p in sorted(produtos, key=shopee_ofertas.pontos, reverse=True):
         if not desc_min <= p.desconto <= desc_max or (p.preco_max and p.preco_max > p.preco * 1.02):
             continue
         tp = tipo_produto(p.titulo)
         cat = shopee_ofertas.categoria_do_titulo(p.titulo) or ("outros" if sem_comodo else "")
-        if not cat or tp in tipos or cats.get(cat, 0) >= por_categoria:
+        if not cat or tipos.get(tp, 0) >= por_tipo or cats.get(cat, 0) >= por_categoria:
             continue
-        tipos.add(tp)
+        tipos[tp] = tipos.get(tp, 0) + 1
         cats[cat] = cats.get(cat, 0) + 1
         saida.append(p)
         if len(saida) == n:
@@ -85,7 +85,8 @@ def main():
             fora[motivo] = fora.get(motivo, 0) + 1
         else:
             bons.append(p)
-    lista = escolher(bons, n, sem_comodo=pedidos)
+    # termos pedidos: o admin quer opções do que pediu (vários abajures), então até 6 por tipo e sem teto por cômodo
+    lista = escolher(bons, n, sem_comodo=pedidos, por_tipo=6 if pedidos else 1, por_categoria=n if pedidos else POR_CATEGORIA)
     print(f"{len(vistos)} vistos, {len(bons)} aprovados, {len(lista)} escolhidos; fora: {fora}; erros: {erros}")
 
     saida = Path("saida")
