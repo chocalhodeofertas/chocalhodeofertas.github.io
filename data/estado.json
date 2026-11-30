@@ -19755,7 +19755,7 @@
   "AQEYPDSA": {
    "criado": "2026-11-28T08:04-03:00",
    "post": 2124,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "AQUITEMCUPOM30": {
@@ -19977,7 +19977,7 @@
   "DESCONTOMELIDEZ": {
    "criado": "2026-11-28T15:49-03:00",
    "post": 2188,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "DESCONTOSMELI": {
@@ -20085,7 +20085,7 @@
   "LF4MELI": {
    "criado": "2026-11-28T08:04-03:00",
    "post": 2127,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "LIVREHOJE": {
@@ -20145,7 +20145,7 @@
   "MELHORDABLACK": {
    "criado": "2026-11-28T08:04-03:00",
    "post": 2123,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "MELHORESPROMOS30": {
@@ -20226,6 +20226,12 @@
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
   },
+  "MELIG11": {
+   "criado": "2026-11-30T08:00-03:00",
+   "post": 2299,
+   "status": "ativo",
+   "validade": "2026-12-01T23:59-03:00"
+  },
   "MELIGARANTE22": {
    "criado": "2026-11-21T10:04-03:00",
    "post": 1371,
@@ -20247,7 +20253,7 @@
   "MELIMODA": {
    "criado": "2026-11-28T17:50-03:00",
    "post": 2195,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "MELINABLACK": {
@@ -20283,7 +20289,7 @@
   "MELIT94": {
    "criado": "2026-11-28T12:02-03:00",
    "post": 2165,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "MELITEMCUPOM": {
@@ -20547,7 +20553,7 @@
   "R3ZMELI": {
    "criado": "2026-11-28T08:04-03:00",
    "post": 2124,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "RELAMPAGO": {
@@ -20733,7 +20739,7 @@
   "ULTIMACHANCE": {
    "criado": "2026-11-28T08:04-03:00",
    "post": 2126,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-29T23:59-03:00"
   },
   "VALEAGORA20": {
@@ -20785,7 +20791,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5838,
+ "cupons_extra_ultimo:cupombr": 5840,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6623,
  "cupons_shopee_enviado": "2026-11-29",
@@ -61865,6 +61871,9 @@
    "cupons": 7,
    "posts": 74,
    "shopee": 66
+  },
+  "2026-11-30": {
+   "cupons": 1
   }
  },
  "links": {
@@ -69232,6 +69241,17 @@
    "criado": "2026-11-29T19:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "2299": {
+   "blocos": [
+    {
+     "codigo": "MELIG11",
+     "html": "<b>🎟️ MELIG11</b> 👉 <b>30% OFF</b>\n⏰ Válido até 01/12"
+    }
+   ],
+   "criado": "2026-11-30T08:00-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
