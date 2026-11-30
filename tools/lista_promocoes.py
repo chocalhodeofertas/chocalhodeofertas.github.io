@@ -7,7 +7,7 @@ pelo vendedor) e preço único (sem "a partir de"). Ordem pela pontuação do bo
 tipo e no máximo POR_CATEGORIA por cômodo, para a lista não virar só cozinha; produto sem cômodo reconhecido fica de fora.
 
 Uso: python -m tools.lista_promocoes "N; termo, termo"   (padrão: 20 produtos, todas as palavras-chave do nicho)
-Saída: saida/lista.json e saida/lista.md (sem links; o repositório é público) e saida/fotos/NN.jpg.
+Saída: saida/lista.json e saida/lista.md (sem links de afiliado; o repositório é público; vai a página comum do produto) e saida/fotos/NN.jpg.
 Os links de afiliado (etiqueta "tiktok" do nicho, a mesma dos carrosséis) vão só para o Telegram do admin.
 """
 import html
@@ -45,14 +45,14 @@ def ler_args(texto):
     return n, lista
 
 
-def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA):
+def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=POR_CATEGORIA, sem_comodo=False):
     """Melhor pontuação primeiro; um por tipo de produto e no máximo por_categoria por cômodo."""
     tipos, cats, saida = set(), {}, []
     for p in sorted(produtos, key=shopee_ofertas.pontos, reverse=True):
         if not desc_min <= p.desconto <= desc_max or (p.preco_max and p.preco_max > p.preco * 1.02):
             continue
         tp = tipo_produto(p.titulo)
-        cat = shopee_ofertas.categoria_do_titulo(p.titulo)
+        cat = shopee_ofertas.categoria_do_titulo(p.titulo) or ("outros" if sem_comodo else "")
         if not cat or tp in tipos or cats.get(cat, 0) >= por_categoria:
             continue
         tipos.add(tp)
@@ -65,6 +65,7 @@ def escolher(produtos, n, desc_min=DESC_MIN, desc_max=DESC_MAX, por_categoria=PO
 
 def main():
     n, termos = ler_args(sys.argv[1] if len(sys.argv) > 1 else "")
+    pedidos = bool(termos)  # termos pedidos: aceita produto sem cômodo reconhecido (móveis, por exemplo)
     termos = termos or shopee_ofertas._termos()
     shp = Shopee(os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET"))
     vistos, erros, fora = {}, [], {}
@@ -84,7 +85,7 @@ def main():
             fora[motivo] = fora.get(motivo, 0) + 1
         else:
             bons.append(p)
-    lista = escolher(bons, n)
+    lista = escolher(bons, n, sem_comodo=pedidos)
     print(f"{len(vistos)} vistos, {len(bons)} aprovados, {len(lista)} escolhidos; fora: {fora}; erros: {erros}")
 
     saida = Path("saida")
@@ -110,7 +111,8 @@ def main():
         registros.append({"n": i, "id": p.id, "titulo": p.titulo, "categoria": cat, "preco": p.preco,
                           "preco_de": p.preco_de, "desconto": round(p.desconto, 3), "a_partir": p.preco_max > p.preco * 1.02,
                           "nota": p.nota, "vendas": p.vendas, "comissao": p.comissao, "loja": p.loja,
-                          "loja_oficial": p.loja_oficial, "foto": foto})
+                          "loja_oficial": p.loja_oficial, "foto": foto,
+                          "pagina": p.link_produto})  # página do produto, sem afiliado: para o admin olhar
         md.append(f"{i}. **{p.titulo}** ({cat})  \n   de {brl(p.preco_de)} por **{brl(p.preco)}**"
                   f"{' (a partir de)' if registros[-1]['a_partir'] else ''} · {p.desconto * 100:.0f}% · ⭐ {p.nota:.1f} · "
                   f"{p.vendas} vendidos · comissão {p.comissao * 100:.0f}% · {p.loja}")

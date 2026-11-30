@@ -283,7 +283,8 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `lista_promocoes "N; termo, termo"` (29/11, segue `NICHO`): N produtos da Shopee (padrão 20, todas as palavras do nicho) que passam
   em `shopee_ofertas.aprovado` com desconto da própria Shopee entre 20% e 60%, preço único,
   ordem de `shopee_ofertas.pontos`, 1 por tipo e até 4 por cômodo, para montar post/carrossel.
-  `saida/lista.json`, `saida/lista.md` e `saida/fotos/NN.jpg` (sem links: repo público); links com etiqueta `tiktok` do nicho só
+  `saida/lista.json` (com a página comum do produto, `pagina`), `saida/lista.md` e `saida/fotos/NN.jpg` (sem links de afiliado: repo público;
+  com termos pedidos, produto sem cômodo reconhecido entra como "outros"); links com etiqueta `tiktok` do nicho só
   no Telegram do admin. Não posta nem grava estado.
 - `testar_instagram` / `coletar_instagram`: confere o token / roda a coleta uma vez em `saida/instagram`.
 - `publicar_carrossel <pasta>`: publica `docs/ig-tmp/<pasta>/` no Instagram (só com aprovação do Leonardo).
