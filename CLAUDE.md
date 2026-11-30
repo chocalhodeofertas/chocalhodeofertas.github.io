@@ -255,6 +255,10 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `testar_shopee`: prévia de busca da Shopee só para o admin.
 - `exemplos_shopee`: posts de exemplo da Shopee só para o admin (3 no Chocalho; 5 no Moraconchê com o input `nicho` do inspecao).
 - `produto_shopee <itemId>`: dados e foto de um produto da Shopee (foto vai para `saida/`).
+- `lista_promocoes "N; termo, termo"` (29/11, segue `NICHO`): N produtos da Shopee (padrão 20, todas as palavras do nicho) que passam
+  em `shopee_ofertas.aprovado` com desconto da própria Shopee ≥ 20%, 1 por tipo e até 4 por cômodo, para montar post/carrossel.
+  `saida/lista.json`, `saida/lista.md` e `saida/fotos/NN.jpg` (sem links: repo público); links com etiqueta `tiktok` do nicho só
+  no Telegram do admin. Não posta nem grava estado.
 - `testar_instagram` / `coletar_instagram`: confere o token / roda a coleta uma vez em `saida/instagram`.
 - `publicar_carrossel <pasta>`: publica `docs/ig-tmp/<pasta>/` no Instagram (só com aprovação do Leonardo).
 - `previa_resumos "fraldas top5 grafico"`: manda só para o admin a prévia da tabela de fraldas, das 5 melhores do dia e do gráfico.
