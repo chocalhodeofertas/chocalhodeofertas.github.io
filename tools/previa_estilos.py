@@ -2,7 +2,7 @@
 
 Não posta nada, não grava estado e não abre link nenhum (o link do exemplo vira "(link da oferta)").
 Para cada oferta: as frases de cada estilo que vale para ela + o post completo do WhatsApp com um estilo sorteado.
-Uso: python -m tools.previa_estilos [quantas] [ia]   (padrão 8; com "ia", mostra também a frase da IA de cada estilo)
+Uso: python -m tools.previa_estilos [quantas] [ia|modelos]   (padrão 8; com "ia", mostra também a frase da IA de cada estilo)
 """
 import os
 import random
@@ -21,7 +21,9 @@ agora = datetime.now(ZoneInfo("America/Sao_Paulo"))
 estado = est.carregar(nicho.caminho("estado.json"))
 args = " ".join(sys.argv[1:]).split()
 quantas = next((int(a) for a in args if a.isdigit()), 8)
-com_ia = "ia" in args
+com_ia = "ia" in args or "modelos" in args
+tres = "modelos" in args  # os três modelos grátis lado a lado
+CURTO = {"openai/gpt-oss-120b": "gpt-oss-120b", "qwen/qwen3.8-27b": "qwen3.8-27b", "openai/gpt-oss-20b": "gpt-oss-20b"}
 if com_ia:
     os.environ["COPY_IA"] = "1"
     if not os.environ.get("GROQ_API_KEY"):
@@ -61,7 +63,7 @@ for o in ofertas:
 tg = Telegram(os.environ["TELEGRAM_BOT_TOKEN"])
 admin = os.environ["TELEGRAM_ADMIN_CHAT_ID"]
 rng = random.Random()
-tg.enviar_texto(admin, f"✍️ PRÉVIA DOS ESTILOS DE COPY{' COM IA' if com_ia else ''} · {len(escolhidas)} ofertas de hoje "
+tg.enviar_texto(admin, f"✍️ PRÉVIA DOS ESTILOS DE COPY{' · 3 MODELOS DE IA' if tres else ' COM IA' if com_ia else ''} · {len(escolhidas)} ofertas de hoje "
                 "(nada foi postado)\n\n"
                 "Cada estilo só aparece quando o dado é verdadeiro para aquela oferta. "
                 "Embaixo de cada uma, um post completo do WhatsApp com um estilo sorteado.")
@@ -70,7 +72,13 @@ for o in escolhidas:
     for e in mensagens.estilos_possiveis(o, agora):
         frases = mensagens.frases_estilo(o, e, agora) if e != "padrao" else [mensagens._abertura_padrao(o, rng)]
         linhas.append(f"• {mensagens.NOME_ESTILO[e]}: {frases[0]}")
-        if com_ia:
+        if tres and e in ia_copy.NOMES_ESTILO:
+            for modelo, frase, ok in ia_copy.comparar(o, e, mensagens.brl):
+                linhas.append(f"   🤖 {CURTO.get(modelo, modelo)}: {frase[:110]}{'' if ok else '  ❌ reprovada'}")
+                time.sleep(3)  # o plano grátis limita pedidos por minuto
+        elif tres:
+            linhas.append("   🤖 IA não usa neste estilo")
+        elif com_ia:
             if e in ia_copy.NOMES_ESTILO:
                 time.sleep(4)  # o plano grátis limita pedidos por minuto
             ia = ia_copy.chamada(o, e, mensagens.brl, forcar=True) if e in ia_copy.NOMES_ESTILO else None
@@ -87,7 +95,8 @@ for o in escolhidas:
                 linhas.append(f"   🤖 IA (reprovada, fica o modelo): {bruta[:120]}")
         else:
             linhas += [f"   ou: {f}" for f in frases[1:3]]
-    linhas += ["", "— Post completo (WhatsApp) —", "", mensagens.montar_whatsapp(o, rng)]
+    if not tres:
+        linhas += ["", "— Post completo (WhatsApp) —", "", mensagens.montar_whatsapp(o, rng)]
     texto = "\n".join(linhas)
     print(texto, "\n=====")
     tg.enviar_texto(admin, texto)

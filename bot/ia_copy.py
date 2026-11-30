@@ -25,6 +25,7 @@ PROIBIDAS = [
     "ultima", "ultimas", "ultimo", "unidades restantes", "restam", "estoque", "acabando", "esgot*", "corre",
     "corram", "exclusiv*", "secret*", "so hoje", "somente hoje", "apenas hoje", "relampago", "garant*",
     "melhor do mercado", "melhor do brasil", "o melhor", "a melhor", "numero 1", "mais vendid*", "campea*",
+    "todo mundo", "todos comentam", "sucesso", "febre", "viral*",
     "recomendad*", "pediatra*", "medic*", "anvisa", "previne", "previnem", "cura", "curam", "trata", "tratam",
     "alivia", "aliviam", "saudave*", "seguro para", "hipoalergenic*", "antialergic*", "dermatologic*", "certificad*",
     "inmetro", "gratis", "frete", "mamadeira*", "chupeta*", "bico*", "formula*", "leite", "cupom", "cupons", "pix",
@@ -33,11 +34,13 @@ PROIBIDAS = [
 SIMBOLOS = "%@#\"*_~🍼"  # porcentagem, menção, hashtag, aspas, marcação do WhatsApp e mamadeira (NBCAL)
 INGLES = ("ready", "sale", "off", "deal", "best", "kids", "baby ", "cute", "must", "wow")
 NOMES_ESTILO = {
-    "beneficio": "benefício: destaque a economia real (use só os valores dados)",
-    "prova_social": "prova social: destaque a nota e as vendas (use só os valores dados)",
-    "menor_preco": "menor preço: diga que este é o preço mais baixo que o Chocalho viu nos últimos dias informados",
-    "curiosidade": "curiosidade: desperte interesse pelo produto, sem afirmar nada sobre ele",
-    "humor": "humor leve sobre a rotina de pais e filhos, sem prometer nada sobre o produto",
+    "beneficio": "Benefício: mostre a economia em reais que está nos fatos, ligada ao uso do produto no dia a dia.",
+    "prova_social": "Prova social: use a nota e as vendas que estão nos fatos.",
+    "menor_preco": "Menor preço: diga que é o preço mais baixo que o Chocalho viu nos últimos N dias (N está nos fatos).",
+    "curiosidade": "Curiosidade: uma pergunta ou provocação que dê vontade de ver o produto, a partir do que o título "
+                   "diz que ele é ou faz.",
+    "humor": "Humor: uma brincadeira leve com a rotina de pais e filhos ligada ao uso do produto, sem prometer nada "
+             "sobre o produto.",
 }
 _falhas = [0]
 _pausa_ate = [0.0]
@@ -59,9 +62,8 @@ def _numeros(texto):
 
 def fatos(oferta, estilo, brl):
     """Só o que é verdade e serve ao estilo. A IA não recebe nada além disto."""
-    from .mensagens import _titulo_curto, _vendidos
-    from .ofertas import tipo_produto
-    f = {"tipo de produto": tipo_produto(oferta.titulo) or _titulo_curto(oferta.titulo, 40)}
+    from .mensagens import _vendidos
+    f = {}
     if estilo == "beneficio":
         base = oferta.preco_de or getattr(oferta, "preco_normal", None)
         if base and base > oferta.preco:
@@ -75,6 +77,8 @@ def fatos(oferta, estilo, brl):
     elif estilo == "menor_preco":
         f["dias"] = str(getattr(oferta, "selo_dias", "") or "")
         f["significado"] = f"o preço de agora é o mais baixo que o Chocalho registrou nos últimos {f['dias']} dias"
+    elif estilo in ("curiosidade", "humor"):
+        f["observacao"] = "use só o que o título diz sobre o produto"
     return f
 
 
@@ -93,7 +97,7 @@ def conferir(frase, dados, titulo=""):
         palavras = _sem_acento(titulo).split()
         if any(" ".join(palavras[k:k + 4]) in t for k in range(max(len(palavras) - 3, 0))):
             return None
-    permitidos = set()
+    permitidos = _numeros(titulo)
     for v in dados.values():
         permitidos |= _numeros(str(v))
     if not _numeros(frase) <= permitidos:
@@ -101,21 +105,42 @@ def conferir(frase, dados, titulo=""):
     return frase
 
 
-def _pedir(estilo, dados, modelo):
-    linhas = "\n".join(f"- {k}: {v}" for k, v in dados.items())
-    sistema = (
-        "Você escreve a frase de chamada de posts de ofertas do Chocalho de Ofertas, canal de achados para bebês e "
-        "crianças, em português do Brasil, tom carinhoso, leve e natural, para mães, pais, tias e avós. "
-        f"Regras: UMA frase curta (até {MAX_LETRAS - 20} caracteres) começando com 1 emoji. O nome completo do produto já "
-        "aparece logo abaixo no post: NÃO repita o nome nem a marca; no máximo cite o tipo de produto. Use SOMENTE os fatos "
-        "fornecidos e não mude o sentido deles; não invente números, estoque, prazo, qualidade, benefício de saúde, "
-        "segurança ou certificação. Não cite preço final, cupom, Pix, frete, link nem porcentagem. Sem palavras em inglês, "
-        "sem aspas, sem hashtag, sem o emoji de mamadeira. Responda só com a frase.\n"
-        "Exemplos do tom: '💸 R$ 22,30 a menos na conta do mês', '⭐ Nota 4,9 com mais de 3 mil vendidos', "
-        "'📉 O preço mais baixo dos últimos 18 dias por aqui', '👀 Já tinha visto um desses?', "
-        "'😴 Pra noite render mais (pros pais também)'."
-    )
-    usuario = f"Estilo: {NOMES_ESTILO[estilo]}\nFatos verdadeiros:\n{linhas}"
+SISTEMA = """Você é redator do Chocalho de Ofertas, canal de ofertas de produtos para bebês e crianças. O público são mães, \
+pais, tias e avós brasileiros, que leem no celular, no meio de outras mensagens do grupo de WhatsApp.
+
+Sua tarefa: escrever a frase de chamada (a primeira linha, em negrito) de um post de oferta. Logo abaixo dela o post já \
+mostra o nome completo do produto, o preço, o desconto, o cupom e o link. A chamada existe para a pessoa parar de rolar e ler.
+
+Como escrever:
+- Uma frase só, com no máximo 60 caracteres, começando com 1 emoji que combine com o produto.
+- Português do Brasil coloquial, carinhoso e leve ("pra", "a gente" podem).
+- Fale do uso do produto na vida real da família (a hora do banho, a volta às aulas, o passeio, a bagunça da sala), \
+não de ficha técnica.
+- Siga o estilo pedido e use os fatos fornecidos.
+
+Proibido (a frase é descartada automaticamente):
+- Repetir o nome, a marca ou o modelo do produto. Pode citar só o tipo ("essa babá eletrônica", "o kit de leggings").
+- Inventar qualquer coisa que não esteja no título nem nos fatos: números, prazos, estoque ("últimas unidades"), \
+popularidade ("todo mundo está comprando"), qualidade, durabilidade, benefício de saúde, segurança, certificação, \
+recomendação de médico ou funções que o título não diz.
+- Citar preço final, porcentagem, cupom, Pix, frete ou link.
+- Palavras em inglês, aspas, hashtag, menção, o emoji de mamadeira, e falar de mamadeira, chupeta, bico, fórmula ou leite.
+
+Responda somente com a frase, sem explicação.
+
+Exemplos bons:
+Benefício (lenço umedecido, economia R$ 22,30): 💸 R$ 22,30 a menos na conta do mês
+Prova social (nota 4,9, +3 mil vendidos): ⭐ Nota 4,9 e mais de 3 mil vendidos
+Menor preço (18 dias): 📉 O preço mais baixo dos últimos 18 dias por aqui
+Curiosidade (kit de massinha com moldes): 🎨 Já imaginou a mesa da cozinha virando ateliê?
+Humor (babá eletrônica com visão noturna): 😴 Pra você dormir de olho no bebê (quase literalmente)"""
+
+
+def _pedir(estilo, dados, modelo, titulo=""):
+    linhas = "\n".join(f"- {k}: {v}" for k, v in dados.items()) or "- (nenhum além do título)"
+    usuario = (f"Produto (só para você entender o que é; NÃO repita o nome): {titulo}\n"
+               f"Estilo: {NOMES_ESTILO[estilo]}\nFatos verdadeiros:\n{linhas}")
+    sistema = SISTEMA
     r = requests.post(URL, timeout=12, headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, json={
         "model": modelo, "temperature": 0.9, "max_tokens": 600,
         **({"reasoning_effort": "low", "include_reasoning": False} if "gpt-oss" in modelo else
@@ -151,7 +176,7 @@ def chamada(oferta, estilo, brl, forcar=False):
     frase = None
     for modelo in _modelos():
         try:
-            frase = conferir(_pedir(estilo, dados, modelo), dados, oferta.titulo)
+            frase = conferir(_pedir(estilo, dados, modelo, oferta.titulo), dados, oferta.titulo)
         except (requests.RequestException, KeyError, IndexError, ValueError):
             _falhas[0] += 1
             if _falhas[0] >= FALHAS_PARA_PAUSAR:
@@ -184,4 +209,18 @@ def diagnostico():
             saida.append((modelo, r.status_code, r.text[:300]))
         except requests.RequestException as e:
             saida.append((modelo, None, f"{type(e).__name__}: {str(e)[:200]}"))
+    return saida
+
+
+def comparar(oferta, estilo, brl, modelos=MODELOS):
+    """Para a prévia: [(modelo, frase crua, aprovada?)] de cada modelo, sem cache."""
+    dados = fatos(oferta, estilo, brl)
+    saida = []
+    for modelo in modelos:
+        try:
+            bruta = _pedir(estilo, dados, modelo, oferta.titulo)
+        except (requests.RequestException, KeyError, IndexError, ValueError) as e:
+            saida.append((modelo, f"erro {type(e).__name__}", False))
+            continue
+        saida.append((modelo, bruta, bool(conferir(bruta, dados, oferta.titulo))))
     return saida

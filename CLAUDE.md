@@ -138,7 +138,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   validade), curiosidade e humor (por produto, `HUMOR` com exclusões). Proibido: estoque, "últimas", exclusivo, secreto.
   Padrão = `_abertura_padrao` (a de sempre). Mesma oferta = mesma frase no Telegram e no WhatsApp (`_aberturas_feitas`).
   IA (`bot/ia_copy.py`, 29/11, DESLIGADA: `COPY_IA=1` + segredo `GROQ_API_KEY`, que o Leonardo cria no console.groq.com): Groq
-  grátis escreve SÓ a frase de chamada dos estilos (menos urgência e padrão), recebendo só
+  grátis escreve SÓ a frase de chamada dos estilos (menos urgência e padrão), com o título completo como contexto (`SISTEMA` = prompt) e
   os fatos verdadeiros (`ia_copy.fatos`). `ia_copy.conferir` reprova número que não veio nos fatos, palavra proibida
   (`PROIBIDAS`: estoque/últimas/exclusivo/saúde/certificação/NBCAL/cupom/pix/frete; "x*" = prefixo, sem * = palavra inteira),
   %/@/#/aspas/🍼, inglês, 4+ palavras seguidas do título (o nome já está no post), mais de 1 linha ou 80 letras; reprovou/caiu/sem
@@ -269,8 +269,8 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `testar_fotos [dias]`: calibra a comparação pela foto com os posts reais (pares de foto igual/parecida e o que o título diz).
 - `sondar_shopee`: mostra categorias (productCatIds) e tipos de lista que a API da Shopee devolve (só leitura).
 - `achar_canais_tg "termo; termo"`: procura canais públicos de ofertas de bebê no Telegram e mede links/posts infantis (saida/canais_tg.md).
-- `previa_estilos [N] [ia]`: manda só para o admin as frases de cada estilo de copy e um post completo, com as ofertas de hoje
-  (sem links); com `ia`, põe ao lado a frase da IA de cada estilo (precisa do segredo `GROQ_API_KEY`).
+- `previa_estilos [N] [ia|modelos]`: manda só para o admin as frases de cada estilo de copy e um post completo, com as ofertas de hoje
+  (sem links); com `ia`, põe ao lado a frase da IA de cada estilo; com `modelos`, a dos 3 modelos grátis (precisa de `GROQ_API_KEY`).
 - `previa_cartao_wa`: manda só para o admin o cartão da prévia do WhatsApp das 3 últimas ofertas do dia.
 - `baixar nome=url ...`: baixa arquivos para `saida/` (o container não alcança mlstatic/Shopee/Canva).
 
