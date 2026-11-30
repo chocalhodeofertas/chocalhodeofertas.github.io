@@ -1,4 +1,7 @@
-"""Procura canais públicos de ofertas de bebê/criança no Telegram e mede se valem como fonte.
+"""Procura canais públicos de ofertas do nicho no Telegram e mede se valem como fonte.
+
+NICHO=chocalho (padrão): ofertas de bebê/criança, conta os posts infantis.
+NICHO=moraconche: ofertas de casa, conta os posts que passam no filtro de casa (filtros.fora_da_casa).
 
 Não entra em nenhum canal: só pesquisa e lê as últimas mensagens públicas.
 Uso (workflow inspecao): python -m tools.achar_canais_tg "termo 1; termo 2"
@@ -11,11 +14,24 @@ from pathlib import Path
 
 from bot.cupons_ml import ARQ_SESSAO, ler_seguro
 from bot.espelho import _RE_URL
-from bot.filtros import _INFANTIL, normalizar
+from bot import nicho
+from bot.filtros import _INFANTIL, fora_da_casa, normalizar
 
 TERMOS = ["promoções bebê", "ofertas bebê", "promo baby", "baby promo", "ofertas infantis", "achadinhos bebê",
           "promoções mamãe", "descontinho de mamãe", "fraldas promoção", "enxoval bebê ofertas",
           "brinquedos promoção", "ofertas kids", "compare baby", "promoçãozinha baby", "shopee baby"]
+TERMOS_CASA = ["achadinhos casa", "ofertas casa", "promoções casa", "achadinhos para casa", "casa e decoração ofertas",
+               "utilidades domésticas promoção", "cozinha ofertas", "achados shopee casa", "decoração promoção",
+               "ofertas lar", "casa organizada achadinhos", "eletrodomésticos promoção", "achadinhos do lar",
+               "promo casa", "casa ofertas shopee"]
+
+
+def do_nicho(texto):
+    """O post é do nicho? Chocalho: tem sinal infantil. Casa: passa no filtro de casa."""
+    t = normalizar(texto)
+    if nicho.config("regra", "infantil") == "casa":
+        return fora_da_casa(texto) is None
+    return bool(_INFANTIL.search(t))
 
 
 async def main(termos):
@@ -58,7 +74,7 @@ async def main(termos):
                         ml += 1
                     if any("shopee" in u or "shope.ee" in u for u in urls):
                         shp += 1
-                    if _INFANTIL.search(normalizar(texto)):
+                    if do_nicho(texto):
                         infantil += 1
             except Exception as e:  # noqa: BLE001
                 print(f"{ch.username}: {e}")
@@ -66,7 +82,8 @@ async def main(termos):
             membros = getattr(ch, "participants_count", None) or 0
             linhas.append((infantil, ch, membros, total, ml, shp, ultima))
         linhas.sort(key=lambda x: (x[0], x[3]), reverse=True)
-        saida = ["| canal | membros | posts c/ link (60 últ.) | infantis | ML | Shopee | último |", "|---|---|---|---|---|---|---|"]
+        rotulo = "de casa" if nicho.config("regra", "infantil") == "casa" else "infantis"
+        saida = [f"| canal | membros | posts c/ link (60 últ.) | {rotulo} | ML | Shopee | último |", "|---|---|---|---|---|---|---|"]
         for infantil, ch, membros, total, ml, shp, ultima in linhas:
             saida.append(f"| @{ch.username} — {ch.title} | {membros} | {total} | {infantil} | {ml} | {shp} | "
                          f"{ultima:%d/%m %H:%M} |" if ultima else f"| @{ch.username} — {ch.title} | {membros} | 0 | 0 | 0 | 0 | — |")
@@ -79,4 +96,5 @@ async def main(termos):
 
 if __name__ == "__main__":
     extra = [t.strip() for t in (sys.argv[1] if len(sys.argv) > 1 else "").split(";") if t.strip()]
-    asyncio.run(main(extra or TERMOS))
+    padrao = TERMOS_CASA if nicho.config("regra", "infantil") == "casa" else TERMOS
+    asyncio.run(main(extra or padrao))
