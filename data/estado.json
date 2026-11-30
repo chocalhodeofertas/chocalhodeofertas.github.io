@@ -19063,6 +19063,12 @@
    "status": "encerrado",
    "validade": "2026-11-25T23:59-03:00"
   },
+  "CYBERMODA": {
+   "criado": "2026-11-30T17:02-03:00",
+   "post": 2364,
+   "status": "ativo",
+   "validade": "2026-12-01T23:59-03:00"
+  },
   "DESCONTEI25": {
    "criado": "2026-11-23T11:00-03:00",
    "post": 1603,
@@ -19892,9 +19898,9 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5848,
+ "cupons_extra_ultimo:cupombr": 5849,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
- "cupons_ml_ultimo": 6624,
+ "cupons_ml_ultimo": 6625,
  "cupons_shopee_enviado": "2026-11-30",
  "descoberta_em": "2026-11-30T08:02-03:00",
  "descobertos": {
@@ -61184,7 +61190,7 @@
   },
   "2026-11-30": {
    "copias": 14,
-   "cupons": 9,
+   "cupons": 10,
    "posts": 51,
    "shopee": 44
   }
@@ -68575,6 +68581,17 @@
     }
    ],
    "criado": "2026-11-30T12:12-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "2364": {
+   "blocos": [
+    {
+     "codigo": "CYBERMODA",
+     "html": "<b>🎟️ CYBERMODA</b> 👉 <b>15% OFF</b>\n📂 Moda\nCompra mín.: R$59 · Desconto máx.: R$15\n⏰ Válido até 01/12"
+    }
+   ],
+   "criado": "2026-11-30T17:02-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
