@@ -176,7 +176,7 @@ def texto_lote(urls, numero=1, total=1):
         f"🔗 <b>Lote {numero} de até {total} hoje: {len(urls)} ofertas sem link oficial</b>\n\n"
         f"1. Toque no bloco abaixo para copiar\n"
         f'2. Abra o <a href="{LINKBUILDER}">Linkbuilder</a>, cole e toque em <b>Gerar</b>\n'
-        f"3. Copie todos os links gerados e mande aqui, numa mensagem só\n\n"
+        f"3. Copie todos os links gerados e mande aqui, numa mensagem só{_dica_prefixo()}\n\n"
         f"<pre>{html.escape(chr(10).join(urls))}</pre>"
     )
 
@@ -210,3 +210,10 @@ def aplicar_resposta(estado, texto):
     estado["lote"] = None
     return True, (f"✅ {len(links)} links oficiais salvos ({len(estado['links'])} no total)! "
                   "Começo a postar nas próximas rodadas. Se ainda houver lote hoje, ele chega em até 20 min.")
+
+
+def _dica_prefixo():
+    """Nichos além do Chocalho: a resposta do lote começa com o prefixo do nicho (ou responde a esta mensagem)."""
+    from . import nicho
+    p = nicho.config("prefixo")
+    return f", começando com <b>{p}</b> (ou responda a esta mensagem)" if p and nicho.atual() != nicho.PADRAO else ""

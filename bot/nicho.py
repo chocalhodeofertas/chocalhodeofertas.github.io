@@ -46,11 +46,42 @@ def relativo(arquivo):
 # Configuração de cada nicho. O Chocalho continua com as listas que já estão nos módulos (shopee_ofertas,
 # filtros, sazonal); só os outros nichos trazem as próprias. Nada aqui é segredo: o repositório é público.
 CONFIG = {
-    "chocalho": {"regra": "infantil", "sazonal": True, "etiqueta": ""},
+    "chocalho": {"regra": "infantil", "sazonal": True, "etiqueta": "", "paginas": True},
     "moraconche": {
         "regra": "casa",       # filtros.fora_da_faixa usa fora_da_casa
         "sazonal": False,      # o calendário de sazonal.py é infantil
         "etiqueta": "mc",      # subId da Shopee: mctelegram, mcwhatsapp, mcsite... (vendas separadas por nicho)
+        "prefixo": "mc",       # comandos e links do Linkbuilder do Moraconchê começam com "mc" (ver comandos.processar)
+        "paginas": False,      # site, páginas escondidas, Instagram e carrosséis são do Chocalho (docs/)
+        # Mais vendidos do ML: Casa, Móveis e Decoração e Eletrodomésticos (no lugar de Bebês e Brinquedos)
+        "ml_raizes": [("MLB1574", 15), ("MLB5726", 8)],
+        # Variáveis desta rodada no ciclo (bot/ciclo.py roda o nicho logo depois do Chocalho, nunca ao mesmo tempo)
+        "ambiente": {
+            "TELEGRAM_CANAL": "@moraconche",
+            "WHATSAPP_GRUPO": "https://chat.whatsapp.com/KXqHYikVgeHHU9QGtbNyTa",
+            # Fila própria do WhatsApp: oferta de casa nunca entra na fila do grupo do Chocalho. Vazia enquanto o número
+            # do Moraconchê não está conectado (sem serviço postando, as ofertas só acumulariam): etapa 4 liga "fila_wa_moraconche".
+            "WA_FILA": "",
+            "FONTES_OFERTAS_TG": ",".join([
+                # canais grandes de ofertas gerais (o filtro de casa só aproveita o que é da casa)
+                "shopachadinhos", "achadosshopebrasil", "promocoesssdodia", "promocoesdodiacanal",
+                "economizandonascompras", "so_promocoesdodia", "shopeepromoecupons", "VitrinebyGi", "anunciosdasho",
+                # canais de casa
+                "docelar_ofertas_achadinhos", "ofertashubcasaecozinha", "acheiproape", "OfertasDolarz",
+                "promocoesecupons_casaemoveis", "DopaminaDoLar",
+            ]),
+            "FRALDAS_ATIVO": "0",        # tabela de fraldas é do Chocalho
+            "CUPONS_SHOPEE_ATIVO": "0",  # o link de cupons da Shopee é o do Chocalho
+            "PACOTE_AUTO": "0",
+            "COPY_ESTILOS": "0",
+            "COPY_IA": "0",
+            # Formatos com a marca do Chocalho (gráfico e cartão da prévia) ou ainda não aprovados no Moraconchê
+            "GRAFICO_ATIVO": "0",
+            "PREVIA_MARCA": "0",
+            "TOP5_ATIVO": "0",
+            "SHOPEE_CUPONS_LINK": "",
+            "BUSCA_PUBLICA": "0",
+        },
         "termos_shopee": [
             "organizador de cozinha", "utensílios de cozinha", "pote hermético", "porta tempero", "escorredor de louça",
             "panela antiaderente", "jogo de facas", "tábua de corte", "garrafa térmica", "airfryer acessórios",
@@ -89,3 +120,33 @@ def config(chave, padrao=None):
 def etiqueta(canal):
     """subId da Shopee para um canal. Chocalho: o canal puro (telegram/whatsapp/site...), como sempre foi."""
     return f"{config('etiqueta', '')}{canal}"
+
+
+def extras():
+    """Nichos que rodam no ciclo depois do Chocalho (NICHOS_EXTRAS, separados por vírgula; vazio = nenhum)."""
+    lista = [n.strip().lower() for n in (os.environ.get("NICHOS_EXTRAS") or "").split(",") if n.strip()]
+    return [n for n in lista if n.isalnum() and n != PADRAO and n in CONFIG]
+
+
+def ambiente_de(n):
+    """Variáveis de ambiente para rodar o nicho n (as do ciclo + as do nicho + NICHO)."""
+    amb = dict(os.environ)
+    amb.update(CONFIG.get(n, {}).get("ambiente", {}))
+    amb["NICHO"] = n
+    return amb
+
+
+def prefixo_de(texto):
+    """Nicho cujo prefixo abre o texto ("mc ..."), ou None."""
+    t = (texto or "").strip().lower()
+    for n, c in CONFIG.items():
+        p = c.get("prefixo")
+        if p and (t == p or t.startswith(p + " ") or t.startswith(p + "\n")):
+            return n
+    return None
+
+
+def caixa(n, raiz=RAIZ):
+    """Caixa de entrada do nicho n: mensagens do admin que o Chocalho leu e repassou (não vai para o git)."""
+    pasta_n = Path(raiz) / "data" if n == PADRAO else Path(raiz) / "data" / n
+    return pasta_n / "caixa.json"

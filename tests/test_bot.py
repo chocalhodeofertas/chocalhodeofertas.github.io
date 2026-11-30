@@ -3697,3 +3697,183 @@ def test_ia_copy_falha_volta_para_modelo(monkeypatch):
     assert frase  # saiu com o modelo pronto
     assert mensagens._abertura(o, random.Random(99)) == frase  # Telegram e WhatsApp com a mesma frase
     assert ia_copy.chamada(_oferta_estilo(30, 100, titulo="Outro"), "beneficio", mensagens.brl) is None
+
+
+@pytest.mark.parametrize("titulo, pedaco", [
+    ("Torneira Inox Com Chuveiro Rotação 360 Cozinha", "🚰"),
+    ("Chaleira Jarra Elétrica 1.8 Litros Inox", "☕"),
+    ("Luminárias Solares Impermeáveis 100 Led Sensor", "☀️"),
+    ("Escorredor de Louça Dobrável", "🍽️"),
+    ("Travesseiro Nasa Viscoelástico", "😴"),
+])
+def test_moraconche_frase_do_produto(monkeypatch, titulo, pedaco):
+    from bot import mensagens
+    monkeypatch.setenv("NICHO", "moraconche")
+    assert any(pedaco in f for f in mensagens.frases_casa(titulo))
+
+
+# --- Ciclo A (30/11): Moraconchê roda depois do Chocalho, com a caixa de entrada ---
+
+def test_nichos_extras_e_ambiente(monkeypatch):
+    from bot import nicho
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche, chocalho, ../x, naoexiste")
+    assert nicho.extras() == ["moraconche"]
+    monkeypatch.delenv("NICHOS_EXTRAS")
+    assert nicho.extras() == []  # padrão: nenhum
+    amb = nicho.ambiente_de("moraconche")
+    assert amb["NICHO"] == "moraconche" and amb["TELEGRAM_CANAL"] == "@moraconche"
+    assert amb["WA_FILA"] == "" and amb["FRALDAS_ATIVO"] == "0"  # WhatsApp do nicho só na etapa 4
+    assert "shopachadinhos" in amb["FONTES_OFERTAS_TG"]
+
+
+def test_mensagem_com_mc_ou_resposta_vai_para_o_moraconche(monkeypatch):
+    from bot import comandos
+    monkeypatch.delenv("NICHO", raising=False)
+    monkeypatch.delenv("NICHOS_EXTRAS", raising=False)
+    assert comandos._nicho_da_mensagem({"text": "mc bloqueados"}) is None  # Moraconchê desligado: Chocalho trata como antes
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
+    assert comandos._nicho_da_mensagem({"text": "mc https://meli.la/abc https://meli.la/def"}) == "moraconche"
+    assert comandos._nicho_da_mensagem({"text": "MC bloquear vela"}) == "moraconche"
+    assert comandos._nicho_da_mensagem({"text": "https://meli.la/abc",
+                                        "reply_to_message": {"text": "Moraconchê · 🔗 Lote 1 de até 6"}}) == "moraconche"
+    assert comandos._nicho_da_mensagem({"text": "https://meli.la/abc"}) is None  # sem "mc": é do Chocalho
+    assert comandos._nicho_da_mensagem({"text": "mcafee antivirus"}) is None
+
+
+def test_chocalho_repassa_e_moraconche_trata_a_caixa(monkeypatch, tmp_path):
+    from bot import comandos, nicho
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)
+    monkeypatch.setattr(nicho, "caixa", lambda n, raiz=None: tmp_path / n / "caixa.json")
+    agora = datetime(2026, 11, 30, 10, tzinfo=ZoneInfo("America/Sao_Paulo"))
+
+    class TG:
+        def __init__(self, updates=()):
+            self.updates, self.enviadas = list(updates), []
+
+        def atualizacoes(self, offset=None):
+            return self.updates
+
+        def enviar_texto(self, chat, texto, html=False, **kw):
+            self.enviadas.append(texto)
+
+    class Cfg:
+        admin_chat = "1"
+
+    monkeypatch.delenv("NICHO", raising=False)
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
+    tg = TG([{"update_id": 5, "message": {"chat": {"id": 1}, "text": "mc bloqueados"}}])
+    estado = {}
+    comandos.processar(tg, None, estado, Cfg(), agora, log=lambda *a: None)
+    assert estado["tg_offset"] == 6
+    assert "Moraconchê" in tg.enviadas[0]
+    assert (tmp_path / "moraconche" / "caixa.json").exists()
+
+    vistos = []
+    monkeypatch.setattr(comandos, "tratar_texto", lambda texto, *a, **k: vistos.append(texto) or "ok")
+    monkeypatch.setenv("NICHO", "moraconche")
+    tg2 = TG()
+    comandos.processar(tg2, None, {}, Cfg(), agora, log=lambda *a: None)
+    assert vistos == ["bloqueados"] and tg2.enviadas == ["ok"]
+    assert not (tmp_path / "moraconche" / "caixa.json").exists()
+
+
+def test_avisos_do_moraconche_levam_o_nome(monkeypatch):
+    from bot import lote, telegram
+    monkeypatch.setenv("TELEGRAM_ADMIN_CHAT_ID", "1")
+    monkeypatch.setenv("NICHO", "moraconche")
+    assert telegram._com_nicho("1", "Lote") == "Moraconchê · Lote"
+    assert telegram._com_nicho("@moraconche", "post") == "post"  # o canal não leva prefixo
+    assert "começando com <b>mc</b>" in lote.texto_lote(["https://x"])
+    monkeypatch.delenv("NICHO")
+    assert telegram._com_nicho("1", "Lote") == "Lote"
+    assert "mc" not in lote.texto_lote(["https://x"]).replace("https://x", "")
+
+
+def test_descoberta_do_moraconche_usa_casa(monkeypatch):
+    from bot import descoberta
+
+    class ML:
+        def subcategorias(self, c):
+            return [(c + "1", "sub")] if c in ("MLB1574", "MLB5726") else []
+
+        def mais_vendidos(self, c):
+            return [("catalogo", f"MLB{c}X")]
+
+    monkeypatch.setenv("NICHO", "moraconche")
+    achados = descoberta.descobrir(ML(), log=lambda *a: None)
+    assert set(achados) == {"MLBMLB1574X", "MLBMLB15741X", "MLBMLB5726X", "MLBMLB57261X"}
+    assert descoberta.descobrir_areas(ML(), log=lambda *a: None) == {}
+
+
+
+def test_link_solto_com_lote_do_moraconche_pendente_nao_vai_para_o_chocalho(monkeypatch, tmp_path):
+    from bot import comandos, nicho
+    (tmp_path / "data" / "moraconche").mkdir(parents=True)
+    (tmp_path / "data" / "moraconche" / "estado.json").write_text('{"lote": {"ids": ["MLB1"]}}', encoding="utf-8")
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)
+    monkeypatch.delenv("NICHO", raising=False)
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
+    assert comandos._lote_pendente_de_outro("https://meli.la/AbC1") == "Moraconchê"
+    assert comandos._lote_pendente_de_outro("bloqueados") is None
+    chamados = []
+    monkeypatch.setattr(comandos, "tratar_texto", lambda t, *a, **k: chamados.append(t) or None)
+
+    class TG:
+        enviadas = []
+
+        def atualizacoes(self, offset=None):
+            return [{"update_id": 1, "message": {"chat": {"id": 1}, "text": "https://meli.la/AbC1"}},
+                    {"update_id": 2, "message": {"chat": {"id": 1}, "text": "ch https://meli.la/XyZ9"}}]
+
+        def enviar_texto(self, chat, texto, html=False, **kw):
+            self.enviadas.append(texto)
+
+    class Cfg:
+        admin_chat = "1"
+
+    tg = TG()
+    comandos.processar(tg, None, {}, Cfg(), datetime(2026, 11, 30, 10, tzinfo=ZoneInfo("America/Sao_Paulo")),
+                       log=lambda *a: None)
+    assert "lote do Moraconchê" in tg.enviadas[0]
+    assert chamados == ["https://meli.la/XyZ9"]  # só o que veio com "ch" foi para o Chocalho
+
+
+def test_moraconche_desliga_formatos_com_marca_do_chocalho():
+    from bot import nicho
+    amb = nicho.ambiente_de("moraconche")
+    for chave in ("GRAFICO_ATIVO", "PREVIA_MARCA", "TOP5_ATIVO", "FRALDAS_ATIVO", "CUPONS_SHOPEE_ATIVO", "BUSCA_PUBLICA"):
+        assert amb[chave] == "0", chave
+    assert amb["SHOPEE_CUPONS_LINK"] == "" and amb["WA_FILA"] == ""
+
+
+@pytest.mark.parametrize("titulo, nao", [
+    ("Aspirador de Pó Potente 2000W", "🫙"), ("Tábua de Passar Roupa", "🔪"), ("Toalha de Mesa Redonda", "🛁"),
+    ("Suporte de Parede para TV", "🪵"), ("Painel Solar Carregador Portátil", "☀️"),
+])
+def test_frases_casa_sem_falso_positivo(monkeypatch, titulo, nao):
+    from bot import mensagens
+    monkeypatch.setenv("NICHO", "moraconche")
+    assert not any(nao in f for f in (mensagens.frases_casa(titulo) or []))
+
+
+def test_comando_so_do_chocalho_nao_roda_no_moraconche(monkeypatch, tmp_path):
+    from bot import comandos, nicho
+    arq = tmp_path / "caixa.json"
+    arq.write_text('[{"texto": "mc cupom shopee 10% off"}]', encoding="utf-8")
+    monkeypatch.setattr(nicho, "caixa", lambda n, raiz=None: arq)
+    monkeypatch.setenv("NICHO", "moraconche")
+    monkeypatch.setattr(comandos, "tratar_texto", lambda *a, **k: pytest.fail("não devia tratar"))
+
+    class TG:
+        enviadas = []
+
+        def enviar_texto(self, chat, texto, html=False, **kw):
+            self.enviadas.append(texto)
+
+    class Cfg:
+        admin_chat = "1"
+
+    tg = TG()
+    comandos.processar(tg, None, {}, Cfg(), datetime(2026, 11, 30, 10, tzinfo=ZoneInfo("America/Sao_Paulo")),
+                       log=lambda *a: None)
+    assert "só do Chocalho" in tg.enviadas[0]

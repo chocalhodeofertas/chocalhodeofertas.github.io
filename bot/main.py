@@ -30,7 +30,7 @@ from .ofertas import (avaliar, pontuacao, tipo_produto, tipos_do_dia, priorizar_
 from .telegram import Telegram, TelegramErro
 
 RAIZ = Path(__file__).resolve().parent.parent
-ARQ_PRODUTOS = RAIZ / "produtos.csv"
+ARQ_PRODUTOS = RAIZ / "produtos.csv" if nicho.atual() == "chocalho" else nicho.caminho("produtos.csv", RAIZ)
 ARQ_ESTADO = nicho.caminho("estado.json", RAIZ)
 FUSO = ZoneInfo("America/Sao_Paulo")
 GRUPO_WHATSAPP = "https://chat.whatsapp.com/FOwEWWIjfKoFWmD8Xsv5lq"
@@ -132,7 +132,7 @@ def carregar_produtos(caminho=ARQ_PRODUTOS):
     """Lê o produtos.csv. Linhas começando com # são comentários."""
     caminho = Path(caminho)
     if not caminho.exists():
-        return [], ["produtos.csv não encontrado"]
+        return [], ([] if nicho.atual() != "chocalho" else ["produtos.csv não encontrado"])
     linhas = [
         (n, l) for n, l in enumerate(caminho.read_text(encoding="utf-8-sig").splitlines(), 1)
         if l.strip() and not l.lstrip().startswith("#")
@@ -765,7 +765,8 @@ def main(argv=None):
                 resumos.rodar(tg, cfg, estado, datetime.now(FUSO), ml, log)
             except Exception as e:  # noqa: BLE001 — os resumos nunca derrubam a rodada
                 log(f"Aviso: resumo do dia falhou: {type(e).__name__}: {e}")
-            if cfg.admin_chat:  # links de afiliado dos carrosséis montados fora do bot
+            paginas = nicho.config("paginas", True)  # site, páginas, Instagram e carrosséis: só o Chocalho
+            if cfg.admin_chat and paginas:  # links de afiliado dos carrosséis montados fora do bot
                 from . import links_carrossel
                 try:
                     if links_carrossel.ler_pedidos():
@@ -780,23 +781,25 @@ def main(argv=None):
             comandos.avisar_se_parado(tg, cfg, estado, datetime.now(FUSO), log)
             comandos.lembrar_recarga(tg, cfg, estado, datetime.now(FUSO), log)
             from . import conteudo
-            if os.environ.get("PACOTE_AUTO") == "1":  # pausado: só sai quando você pede "pacote"
+            if os.environ.get("PACOTE_AUTO") == "1" and paginas:  # pausado: só sai quando você pede "pacote"
                 conteudo.talvez_enviar(tg, cfg, estado, agora, hora=int(os.environ.get("PACOTE_HORA") or 10), log=log)
-            if cfg.admin_chat:
+            if cfg.admin_chat and paginas:
                 from . import instagram_pub
                 try:
                     instagram_pub.publicar_pendentes(tg, cfg.admin_chat, estado, datetime.now(FUSO), log=log)
                 except Exception as e:  # o Instagram nunca derruba a rodada
                     log(f"Aviso: publicação no Instagram falhou: {type(e).__name__}: {e}")
-            vitrine.talvez_publicar(estado, cfg.canal, agora, log=log,
-                                    grupo_wa=os.environ.get("WHATSAPP_GRUPO") or GRUPO_WHATSAPP)
+            if paginas:
+                vitrine.talvez_publicar(estado, cfg.canal, agora, log=log,
+                                        grupo_wa=os.environ.get("WHATSAPP_GRUPO") or GRUPO_WHATSAPP)
             from . import fila_pagina, numeros
             try:  # preço das ofertas que esperam no grupo do WhatsApp, conferido de novo pela API
                 whatsapp.conferir_fila(estado, datetime.now(FUSO), ml, resumos._shopee(log), log)
             except Exception as e:  # noqa: BLE001 — nunca derruba a rodada
                 log(f"Aviso: conferência da fila do WhatsApp falhou: {type(e).__name__}: {e}")
-            numeros.talvez_publicar(estado, agora, tg, cfg.canal, log=log)
-            fila_pagina.publicar(estado, datetime.now(FUSO), log=log)
+            if paginas:
+                numeros.talvez_publicar(estado, agora, tg, cfg.canal, log=log)
+                fila_pagina.publicar(estado, datetime.now(FUSO), log=log)
     except AcessoNegado as e:
         log(f"Mercado Livre recusou o acesso: {e}\nRode o modo diagnostico para ver o que fazer.")
         return 1

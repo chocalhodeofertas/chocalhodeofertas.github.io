@@ -37,6 +37,10 @@ def descobrir(ml, por_categoria=15, log=print, brinquedos=10):
     Fraldas), com mais itens por lista. Brinquedos entra com menos itens por categoria,
     para não dominar o canal.
     """
+    from . import nicho
+    raizes = nicho.config("ml_raizes")
+    if raizes:  # outro nicho: as raízes dele (subcategorias de cada uma), sem Bebês nem Brinquedos
+        return _descobrir_raizes(ml, raizes, log)
     alvos = [(BEBES, None, por_categoria)]
     try:
         for c, _ in ml.subcategorias(BEBES):
@@ -125,8 +129,34 @@ def explorar_areas(ml=None, log=print):
     return res
 
 
+def _descobrir_raizes(ml, raizes, log=print):
+    """Mais vendidos de cada raiz e das subcategorias dela. Categoria do bot vem do título (shopee_ofertas)."""
+    alvos = []
+    for raiz, qtd in raizes:
+        alvos.append((raiz, qtd))
+        try:
+            alvos += [(c, qtd) for c, _ in ml.subcategorias(raiz)]
+        except ErroML as e:
+            log(f"Aviso: não consegui listar subcategorias de {raiz}: {e}")
+    achados = {}
+    for cat, qtd in alvos:
+        try:
+            lista = ml.mais_vendidos(cat)
+        except (ErroML, AcessoNegado) as e:
+            log(f"Aviso: mais vendidos de {cat}: {e}")
+            continue
+        for pos, (tipo, pid) in enumerate(lista[:qtd]):
+            if pid not in achados:
+                achados[pid] = {"tipo": tipo, "categoria": "outros", "pos": pos}
+    log(f"Descoberta ({len(alvos)} categorias): {len(achados)} produtos.")
+    return achados
+
+
 def descobrir_areas(ml, log=print):
     """Mais vendidos das áreas novas. Retorna {id: {"tipo", "categoria", "pos", "regra"}}."""
+    from . import nicho
+    if nicho.atual() != nicho.PADRAO:  # as áreas novas são infantis
+        return {}
     achados = {}
     for area, cat, _, qtd, regra in AREAS:
         try:

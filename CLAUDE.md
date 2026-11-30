@@ -57,8 +57,28 @@ Textos para o dono do projeto sempre em português do Brasil.
   "+14 anos/adulto" (travesseiro adulto). `fora_da_casa`: pet sempre fora; coisa de criança fora (é do Chocalho), menos
   organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
   (`_CASA`), fora ("na dúvida, bloqueia").
-  Ainda NÃO seguem o nicho (próximas etapas, ver o briefing `moraconche-briefing` no projeto): ML (descoberta e categorias
-  são infantis), canais do espelho, reposição, sazonal de casa, site/páginas (`docs/`), `capas_usadas`, cartão da prévia do
+  Ciclo A (30/11, escolha do Leonardo): um ciclo só. `ciclo.rodar_extras` roda cada nicho de `NICHOS_EXTRAS` (ciclo.yml,
+  padrão vazio = desligado) logo DEPOIS da rodada do Chocalho, como outro `bot.main`, com `nicho.ambiente_de(n)` (NICHO + o
+  `ambiente` do nicho: canal `@moraconche`, grupo, `WA_FILA` própria `fila_wa_moraconche`, `FONTES_OFERTAS_TG` de casa,
+  fraldas/cupons Shopee/pacote/copy desligados). Nunca em paralelo: o bot do Telegram (getUpdates), a sessão Telethon e o
+  refresh token do ML são um só e não podem ser usados por dois programas ao mesmo tempo. Comandos: só o Chocalho lê o
+  Telegram; mensagem do admin que começa com o `prefixo` do nicho ("mc ...") ou responde a um aviso que começa com o nome
+  dele vai para `nicho.caixa(n)` (`data/<nicho>/caixa.json`, fora do git) e o nicho trata em `comandos.processar_caixa`.
+  Avisos ao admin de outro nicho começam com "Moraconchê · " (`telegram._com_nicho`); o lote pede a resposta com "mc"
+  (`lote._dica_prefixo`). ML do nicho: `descoberta._descobrir_raizes` com `ml_raizes` (Casa, Móveis e Decoração MLB1574 e
+  Eletrodomésticos MLB5726); `descobrir_areas` só no Chocalho. `paginas=False`: sem site, números, fila, Instagram,
+  carrosséis e pacote (`docs/` é do Chocalho). `produtos.csv` só do Chocalho. Frases de abertura por produto de casa:
+  `mensagens.FRASES_CASA` (sem número nem promessa que o anúncio não garante; padrões fechados em `(s|es)?\b`; itens
+  específicos antes dos genéricos: tábua de passar antes de tábua, toalha de mesa antes de toalha, blackout antes de cortina).
+  Proteções da revisão (30/11): o desvio para a caixa só vale para nichos LIGADOS (`nicho.extras()`; desligado, "mc ..." é
+  tratado pelo Chocalho como antes); meli.la solto com lote de nicho ligado pendente (`comandos._lote_pendente_de_outro`,
+  lê `data/<nicho>/estado.json`) não é tratado: o admin manda de novo com "mc" (Moraconchê) ou "ch" (Chocalho);
+  `comandos.SO_DO_CHOCALHO` (insta, carrossel, pacote, cupom, marcar, fila...) responde "só do Chocalho" na caixa;
+  `ambiente` desliga gráfico, cartão da prévia, Top 5, link de cupons e busca pública no Moraconchê e deixa `WA_FILA` vazio
+  até o número dele ser conectado (etapa 4: serviço do WhatsApp próprio, fila no cache e commit da sessão/estado dele).
+  `tratar_texto` abre meli.la avulso também no Moraconchê (`resolver_meli`, mesma pendência de decisão do Leonardo).
+  `caixa.json` fica fora do git: se o ciclo reiniciar entre as duas rodadas, a mensagem se perde (raro).
+  Ainda NÃO seguem o nicho (próximas etapas, ver o briefing `moraconche-briefing` no projeto): reposição, sazonal de casa, site/páginas (`docs/`), `capas_usadas`, cartão da prévia do
   WhatsApp, renderizador de carrossel, Instagram, etiquetas `busca`/`tiktok`, workflows (`ciclo.yml` é só do Chocalho). Cada número de WhatsApp age só no próprio grupo
   (o anti-link já ignora mensagens de outros grupos), então os números podem ser administradores de todos os grupos.
 - `main.py`: rodada do ML (descoberta, avaliação, ritmo, postagem); chama Shopee, cupons, vitrine e números.
@@ -82,7 +102,7 @@ Textos para o dono do projeto sempre em português do Brasil.
 - Selo no post (`ofertas.selo_menor_preco`, ML e Shopee): "📉 Menor preço que o Chocalho viu em N dias" com 14+ dias de histórico,
   preço atual = mínimo da janela (até 30 dias, contando hoje mais cedo), preço já 3% mais alto na janela e esse nível de preço
   visto em no máximo 3 dias (quem alterna entre dois preços não ganha selo). O site (`vitrine.selo`) usa a mesma função e
-  mostra "Menor preço em N dias". Decisão do Leonardo apesar da cláusula 5.4 do ML (no Moraconchê o selo usa o mesmo cálculo com o nome do nicho; estender a decisão a ele está pendente de confirmação).
+  mostra "Menor preço em N dias". Decisão do Leonardo apesar da cláusula 5.4 do ML (estendida ao Moraconchê em 30/11: mesmo cálculo, com o nome do nicho).
 - Repetição (`estado.checar_repeticao`, usada em `ofertas.avaliar`, na fila do ML e na da Shopee): `REPOST_DIAS` (6 no workflow,
   decisão do Leonardo em 21/11; era 4 desde 17/11 e 2/3 dos posts de 18-19/11 eram repetidos): mesmo anúncio, título parecido (`ofertas.parecido` → `comparar_titulos`, 21/11: título inteiro, palavras raras
   valem mais que as comuns, cor não conta, plural vira singular; medida/quantidade/código de modelo diferente = outro produto; as duas

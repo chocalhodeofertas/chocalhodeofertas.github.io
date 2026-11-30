@@ -48,8 +48,23 @@ def sincronizar_antes():
     _REQS["conteudo"] = atual
 
 
+def rodar_extras(modo):
+    """Os outros nichos (NICHOS_EXTRAS) rodam logo depois do Chocalho, um de cada vez e nunca junto com ele:
+    o bot do Telegram, o login que lê os canais e o acesso do ML são os mesmos e não podem ser usados por dois
+    programas ao mesmo tempo. Um erro num nicho nunca derruba o Chocalho."""
+    for n in nicho.extras():
+        try:
+            r = subprocess.run([sys.executable, "-m", "bot.main", "--modo", modo], env=nicho.ambiente_de(n))
+            if r.returncode != 0:
+                log(f"Rodada do nicho {n} terminou com erro (código {r.returncode}); sigo.")
+        except Exception as e:  # noqa: BLE001
+            log(f"Aviso: nicho {n} falhou: {type(e).__name__}: {e}")
+
+
 def salvar_estado():
     git("add", nicho.relativo("estado.json"))
+    for n in nicho.extras():  # estado dos outros nichos (data/<nicho>/estado.json)
+        git("add", "-A", f"data/{n}/estado.json")
     git("add", "-A", "data/instagram")  # números do Instagram (coleta diária + stories)
     git("add", "docs")  # separado: se a pasta não existir, não atrapalha o resto
     for arq in (nicho.relativo("wa_sessao.enc"), nicho.relativo("wa_estado.json")):  # sessão do WhatsApp (criptografada)
@@ -95,6 +110,7 @@ def main(argv=None):
             r = subprocess.run([sys.executable, "-m", "bot.main", "--modo", "normal"])
             if r.returncode != 0:
                 log(f"Rodada terminou com erro (código {r.returncode}); sigo para a próxima.")
+            rodar_extras("normal")
             subprocess.run([sys.executable, "-m", "bot.insights_ig"])  # 1x/dia + stories no ar
             salvar_estado()
 
@@ -116,6 +132,7 @@ def main(argv=None):
             if horario.ativo(agora, inicio, fim) and (prox - agora).total_seconds() > 30:
                 sincronizar_antes()
                 subprocess.run([sys.executable, "-m", "bot.main", "--modo", "rapido"])
+                rodar_extras("rapido")
                 salvar_estado()
 
 

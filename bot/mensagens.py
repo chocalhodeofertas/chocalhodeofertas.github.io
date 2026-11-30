@@ -1,6 +1,7 @@
 """Textos das postagens do Chocalho de Ofertas."""
 import html
 import random
+import re
 from urllib.parse import quote
 
 NOME_CANAL = "Chocalho de Ofertas"
@@ -213,10 +214,9 @@ VOZ_NICHO = {
         ],
         "aberturas": [
             "🏡 Achado que mora com você",
-            "🛋️ Pro seu cantinho",
-            "✨ Achadinho pra casa",
-            "🏡 Olha o que o Moraconchê achou",
+            "🏡 Olha o que o Moraconchê achou pra sua casa",
             "🧺 Pra casa ficar do seu jeito",
+            "✨ Esse vale um lugar na sua casa",
         ],
         "chamadas": {
             "cozinha": ["🍳 Pra cozinha ficar mais prática", "🥘 Pra cozinhar com gosto", "☕ Pro cantinho do café"],
@@ -246,11 +246,78 @@ def emoji_categoria(categoria):
     return tabela.get(categoria, "✨")
 
 
+# Frases do Moraconchê por produto (30/11): falam do que o produto resolve em casa, sem número nem promessa
+# que o anúncio não garante (nada de "dura anos", "economiza X%", "em 5 minutos"). A ordem importa: o primeiro
+# padrão que bater no título vence (acessórios e itens específicos antes dos genéricos).
+FRASES_CASA = [
+    (r"forro|papel (manteiga|para air ?fryer)|tapete de silicone|cesto para air ?fryer", ["🍟 Acessório que facilita a airfryer",
+                                                                                         "🍟 Airfryer mais fácil de limpar"]),
+    (r"escorredor", ["🍽️ Louça secando sem tomar a pia toda", "🍽️ Pia livre depois do almoço"]),
+    (r"torneira|chuveirinho|monocomando", ["🚰 Torneira nova muda a cara da pia", "🚰 Troca simples que renova o ambiente"]),
+    (r"chaleira|jarra eletrica", ["☕ Água quente pro café sem esperar o fogão", "🍵 Chá e café sem complicação"]),
+    (r"cafeteira|moedor|espumador|capsula", ["☕ Café passado do seu jeito", "☕ Pro cantinho do café ficar completo"]),
+    (r"air ?fryer|fritadeira", ["🍟 Pra usar a airfryer todo dia", "🍗 Janta pronta sem sujar o fogão"]),
+    (r"liquidificador|mixer|processador|batedeira", ["🥤 Pra vitamina e suco do dia a dia", "🥣 Cozinha rendendo mais"]),
+    (r"panela|frigideira|cacarola|wok", ["🍳 Pra renovar as panelas", "🥘 Panela nova, almoço caprichado"]),
+    (r"tabua de passar|ferro de passar|vaporizador de roupa", ["👕 Roupa passada sem enrolação", "👔 Pra passar roupa mais rápido"]),
+    (r"faca|tabua|descascador|ralador|fatiador|cortador de legumes", ["🔪 Pra picar tudo mais rápido", "🥕 Preparo sem sofrimento"]),
+    (r"pote|hermetic\w*|marmita|porta mantimento|porta tempero|tempero", ["🫙 Despensa arrumada dá gosto de abrir",
+                                                                         "🫙 Comida guardada do jeito certo"]),
+    (r"garrafa termica|garrafa|squeeze|copo termico", ["🧊 Pra levar a bebida pra todo lado", "💧 Pra ter água sempre por perto"]),
+    (r"lixeira", ["🗑️ Lixo escondido e organizado", "🗑️ Uma lixeira que não dá vergonha"]),
+    (r"aspirador", ["🌀 Poeira e farelo sem vassoura", "🌀 Limpeza rápida no dia a dia"]),
+    (r"mop|rodo|vassoura|esfregao", ["🧽 Pra faxina render mais", "✨ Chão limpo do jeito que você gosta"]),
+    (r"escova|esponja|pano|microfibra|limpa vidro", ["🧽 Pra faxina render mais", "✨ Faxina mais prática"]),
+    (r"varal|prendedor", ["👕 Roupa secando sem ocupar a casa", "🧺 Varal que cabe no seu espaço"]),
+    (r"cesto de roupa|cesto", ["🧺 Roupa suja longe do chão", "🧺 Lavanderia em ordem"]),
+    (r"cabide", ["👗 Guarda-roupa mais arrumado", "👔 Roupa pendurada do jeito certo"]),
+    (r"sapateira", ["👟 Sapato no lugar e corredor livre", "👟 Fim da pilha de sapato na porta"]),
+    (r"organizador|caixa organizadora|divisoria|gaveta", ["📦 Cada coisa no seu lugar", "🗂️ Abrir a gaveta e achar na hora"]),
+    (r"prateleira|nicho|estante", ["🪵 Mais espaço na parede", "🪵 Parede que vira armário"]),
+    (r"tapete|capacho", ["🏡 Um tapete muda o cômodo", "🏡 Chão mais bonito"]),
+    (r"cortina blackout|blackout", ["🌙 Quarto escurinho pra dormir", "🪟 Luz de fora bem longe"]),
+    (r"cortina|persiana", ["🪟 Luz na medida certa", "🌙 Pro quarto ficar mais aconchegante"]),
+    (r"travesseiro", ["😴 Travesseiro novo, sono novo", "🛏️ Pra dormir gostoso"]),
+    (r"jogo de cama|lencol|fronha", ["🛏️ Cama arrumada dá outro ânimo", "🛏️ Roupa de cama nova é outro sono"]),
+    (r"edredom|cobertor|manta|colcha", ["🛋️ Pra se enrolar no sofá", "🌙 Pros dias frios"]),
+    (r"almofada", ["🛋️ Sofá mais aconchegante", "🛋️ Um toque de cor na sala"]),
+    (r"toalha de mesa|jogo americano|toalha de cozinha|pano de prato", ["🍽️ Mesa posta com capricho", "🍽️ Mesa arrumada pro almoço"]),
+    (r"toalha", ["🛁 Toalha nova pro banho", "🛁 Banheiro com cara de hotel"]),
+    (r"chuveiro|ducha", ["🚿 Chuveiro novo pro banho de todo dia", "🚿 Banho que dá vontade de demorar"]),
+    (r"banheiro|saboneteira|porta shampoo|porta escova", ["🧴 Banheiro organizado sem esforço", "🛁 Pro banheiro ficar um charme"]),
+    (r"ventilador|climatizador", ["🌀 Pra encarar o calor", "🌬️ Vento bom nos dias quentes"]),
+    (r"aquecedor", ["🔥 Pros dias frios", "🔥 Pra encarar o inverno"]),
+    (r"umidificador|difusor|aromatizador", ["🌿 Cheirinho de casa arrumada", "🌿 Pra casa ficar mais gostosa"]),
+    (r"luminarias? solar(es)?|luz solar|refletor solar|lampadas? solar(es)?", ["☀️ Luz no quintal sem fio e sem tomada", "🌙 Jardim iluminado à noite"]),
+    (r"fita de led|fita led", ["💡 Luz que muda o clima do cômodo", "💡 Cantinho iluminado"]),
+    (r"luminaria|abajur|lampada|pendente|arandela|refletor", ["💡 Pra iluminar o seu cantinho", "🕯️ Luz que deixa tudo mais aconchegante"]),
+    (r"vaso|planta|arranjo", ["🪴 Verde pra casa", "🪴 Casa com mais vida"]),
+    (r"quadro|espelho|relogio de parede|porta retrato", ["🖼️ Parede com a sua cara", "🖼️ Um detalhe que muda a sala"]),
+    (r"furadeira|parafusadeira|ferramenta|jogo de chave", ["🔧 Pra resolver os consertos de casa", "🔧 Aquele reparo sem chamar ninguém"]),
+    (r"mangueira|regador|jardim", ["🌱 Jardim em dia", "🌱 Regar as plantas sem bagunça"]),
+]
+_FRASES_CASA = [(re.compile(rf"\b({p})(s|es)?\b"), f) for p, f in FRASES_CASA]
+
+
+def frases_casa(titulo):
+    from .filtros import normalizar
+    t = normalizar(titulo)
+    for padrao, frases in _FRASES_CASA:
+        if padrao.search(t):
+            return frases
+    return None
+
+
 def _abertura_nicho(oferta, rng, voz):
+    """Moraconchê: 70% frase do produto; sem produto conhecido, 60% chamada da categoria; senão a frase da marca."""
     tem_de = bool(oferta.preco_de)
     marca = voz["aberturas"] + (voz["aberturas_preco"] if tem_de else [])
+    sorte = rng.random()
+    do_produto = frases_casa(oferta.titulo) if voz is VOZ_NICHO.get("moraconche") else None
+    if do_produto:
+        return rng.choice(do_produto) if sorte < 0.7 else rng.choice(marca)
     proprias = voz["chamadas"].get(oferta.categoria) if _categoria_confere(oferta) else None
-    if proprias and rng.random() < 0.6:
+    if proprias and sorte < 0.6:
         return rng.choice(proprias)
     return rng.choice(marca)
 

@@ -8,6 +8,7 @@
 import html
 import os
 import random
+import json
 import re
 import unicodedata
 from datetime import datetime, timedelta
@@ -964,8 +965,81 @@ def tratar_texto(texto, tg, ml, estado, cfg, agora, session=None, rng=random):
     return AJUDA
 
 
+def _nicho_da_mensagem(msg):
+    """Outro nicho a quem a mensagem do admin se destina: prefixo ("mc ...") ou resposta a um aviso desse nicho."""
+    texto = msg.get("text") or msg.get("caption") or ""
+    n = nicho.prefixo_de(texto)
+    if n and n in nicho.extras():
+        return n
+    original = (msg.get("reply_to_message") or {}).get("text") or ""
+    for outro in nicho.extras():
+        if original.startswith(nicho.NOMES.get(outro, outro)):
+            return outro
+    return None
+
+
+def _lote_pendente_de_outro(texto):
+    """Nome de um nicho ligado com lote do Linkbuilder esperando links, quando a mensagem traz meli.la sem dizer de
+    quem é. Nesse caso o Chocalho não trata (senão gravaria links de casa em produtos de bebê ou postaria no canal)."""
+    if not lote.RE_MELI.search(texto or ""):
+        return None
+    for outro in nicho.extras():
+        try:
+            e = json.loads((nicho.RAIZ / "data" / outro / "estado.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if e.get("lote") or e.get("lote_extra"):
+            return nicho.NOMES.get(outro, outro)
+    return None
+
+
+def _guardar_na_caixa(n, texto, agora):
+    arq = nicho.caixa(n)
+    arq.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        itens = json.loads(arq.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        itens = []
+    itens.append({"texto": texto, "quando": agora.isoformat()})
+    arq.write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
+
+
+# Comandos que mexem em coisa que só o Chocalho tem hoje (Instagram, artes, link de cupons, grupo do WhatsApp)
+SO_DO_CHOCALHO = {"insta", "instagram", "carrossel", "pacote", "categorias", "cupom", "marcar", "reel", "story", "stories",
+                  "geral", "restrito", "fila", "tirar", "limpar", "recarga"}
+
+
+def processar_caixa(tg, ml, estado, cfg, agora, log=print, session=None, rng=random):
+    """Nichos além do Chocalho não leem o Telegram (o bot é um só e quem lê é o Chocalho):
+    tratam o que o Chocalho repassou para a caixa do nicho."""
+    arq = nicho.caixa(nicho.atual())
+    try:
+        itens = json.loads(arq.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    arq.unlink(missing_ok=True)
+    p = nicho.config("prefixo") or ""
+    for item in itens:
+        texto = item.get("texto") or ""
+        if p and texto.strip().lower().startswith(p):
+            texto = texto.strip()[len(p):].strip()
+        primeira = (texto.strip().lower().lstrip("/").split() or [""])[0]
+        if primeira in SO_DO_CHOCALHO:
+            resposta = "Esse comando ainda é só do Chocalho (Instagram, carrossel, cupons da Shopee e grupo do WhatsApp)."
+        else:
+            resposta = tratar_texto(texto, tg, ml, estado, cfg, agora, session, rng)
+        if resposta:
+            log(re.sub(r"<[^>]+>", "", resposta)[:300])
+            try:
+                tg.enviar_texto(cfg.admin_chat, resposta, html=True)
+            except TelegramErro:
+                pass
+
+
 def processar(tg, ml, estado, cfg, agora, log=print, session=None, rng=random):
     """Lê as mensagens novas (suas e de entradas/saídas do canal)."""
+    if nicho.atual() != nicho.PADRAO:
+        return processar_caixa(tg, ml, estado, cfg, agora, log, session, rng)
     try:
         updates = tg.atualizacoes(offset=estado.get("tg_offset"))
     except Exception as e:  # noqa: BLE001
@@ -988,8 +1062,31 @@ def processar(tg, ml, estado, cfg, agora, log=print, session=None, rng=random):
             from . import busca_publica  # busca sob pedido para quem escreve no privado do bot (se ligada)
             busca_publica.atender(msg, tg, ml, estado, agora, log)
             continue
-        resposta = tratar_texto(msg.get("text") or msg.get("caption") or "", tg, ml, estado, cfg, agora,
-                                session, rng)
+        outro = _nicho_da_mensagem(msg)
+        if outro:  # comando ou links do Linkbuilder de outro nicho: vai para a caixa dele
+            _guardar_na_caixa(outro, msg.get("text") or msg.get("caption") or "", agora)
+            try:
+                tg.enviar_texto(cfg.admin_chat, f"📥 Recebi. Vai para o {nicho.NOMES.get(outro, outro)} na próxima rodada "
+                                                f"(até 20 min).")
+            except TelegramErro:
+                pass
+            continue
+        texto_msg = msg.get("text") or msg.get("caption") or ""
+        do_chocalho = texto_msg.strip().lower().startswith("ch ")  # "ch ..." = do Chocalho, mesmo com lote de outro nicho
+        if do_chocalho:
+            texto_msg = texto_msg.strip()[3:]
+        pendente = None if do_chocalho else _lote_pendente_de_outro(texto_msg)
+        if pendente:
+            try:
+                tg.enviar_texto(cfg.admin_chat, f"⚠️ Tem lote do {pendente} esperando links, então não sei de quem são "
+                                                f"estes. Se forem do {pendente}, mande de novo começando com "
+                                                "<b>mc</b> "
+                                                f"(ou responda ao lote). Se forem do Chocalho, mande começando com <b>ch</b>.",
+                                html=True)
+            except TelegramErro:
+                pass
+            continue
+        resposta = tratar_texto(texto_msg, tg, ml, estado, cfg, agora, session, rng)
         if resposta:
             log(re.sub(r"<[^>]+>", "", resposta)[:300])
             try:

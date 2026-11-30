@@ -47,7 +47,7 @@ class Telegram:
     def enviar_texto(self, chat, texto, html=False, botoes=None, responder_a=None, acoes=None):
         """botoes: lista de (rótulo, url), um botão por linha.
         acoes: lista de (rótulo, callback_data), lado a lado numa linha (o bot recebe o toque)."""
-        dados = {"chat_id": chat, "text": texto, "link_preview_options": {"is_disabled": True}}
+        dados = {"chat_id": chat, "text": _com_nicho(chat, texto), "link_preview_options": {"is_disabled": True}}
         if responder_a:
             dados["reply_parameters"] = {"message_id": responder_a}
         if html:
@@ -69,7 +69,7 @@ class Telegram:
         """Envia uma imagem gerada pelo bot (bytes)."""
         dados = {"chat_id": str(chat)}
         if legenda:
-            dados["caption"] = legenda
+            dados["caption"] = _com_nicho(chat, legenda)
         try:
             r = self.s.post(self._url + "sendPhoto", data=dados, files={"photo": (nome, png, "image/png")},
                             timeout=60)
@@ -133,3 +133,15 @@ class Telegram:
             except TelegramErro:
                 pass
         return self.enviar_texto(chat, legenda_html, html=True)
+
+
+def _com_nicho(chat, texto):
+    """Avisos ao admin vindos de um nicho que não é o Chocalho começam com o nome dele ("Moraconchê · ..."),
+    para você saber de qual é; responder a um desses avisos manda a resposta para o nicho certo."""
+    import os
+
+    from . import nicho
+    admin = os.environ.get("TELEGRAM_ADMIN_CHAT_ID") or ""
+    if not texto or nicho.atual() == nicho.PADRAO or not admin or str(chat) != str(admin):
+        return texto
+    return f"{nicho.nome()} · {texto}"
