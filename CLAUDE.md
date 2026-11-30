@@ -159,7 +159,9 @@ Textos para o dono do projeto sempre em português do Brasil.
   verdadeiro: benefício (economia real do "de"/histórico, nunca em "a partir de"; "no Pix"), prova social (só Shopee, 1000+ vendas
   e nota 4,7+), menor preço (selo), urgência (só cupom com `validade` hoje; `cupom_oferta.melhor_cupom` passou a devolver a
   validade), curiosidade e humor (`BANCO`, 29/11: frases escritas pelo Claude por grupo de produto, ~81% dos títulos já postados;
-  `_grupo(titulo)` = primeiro grupo que casa, com exclusões; sem grupo → curiosidade geral `CURIOSIDADE`; `HUMOR` = derivado do
+  `_grupo(titulo)` = primeiro grupo que casa, com exclusões; título que cai em famílias diferentes (`FAMILIAS`, menos as de
+  `COMBINAM`) é ambíguo e fica sem frase de grupo (30/11: "Conjunto de peças para montar" saiu com piada de roupa); sem grupo →
+  curiosidade geral `CURIOSIDADE`; `HUMOR` = derivado do
   BANCO). Preferência do Leonardo (29/11): frases do banco do Claude em vez da IA grátis ao vivo. Proibido: estoque, "últimas", exclusivo, secreto.
   Padrão = `_abertura_padrao` (a de sempre). Mesma oferta = mesma frase no Telegram e no WhatsApp (`_aberturas_feitas`).
   IA (`bot/ia_copy.py`, 29/11, DESLIGADA: `COPY_IA=1` + segredo `GROQ_API_KEY`, que o Leonardo cria no console.groq.com): Groq

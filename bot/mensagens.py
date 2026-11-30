@@ -339,7 +339,7 @@ BANCO = [
      ["😴 Pra você dormir de olho no bebê (quase literalmente)", "👀 Espiar o soninho sem abrir a porta",
       "🕵️ Modo detetive da madrugada: ativado"],
      ["👀 Já pensou em olhar o bebê de outro cômodo?", "📱 E se o soninho coubesse na tela do celular?"]),
-    (r"\bfraldas?\b", r"trocador|lixeira|porta|bolsa|pano|bolo de fralda|organizador",
+    (r"\bfraldas?\b", r"trocador|lixeira|porta|bolsa|pano|bolo de fralda|organizador|toalha|ombro",
      ["🧷 Fralda: some mais rápido que o fim de semana", "🧷 O item mais consumido da casa (depois do café)",
       "🧷 Gaveta de fralda cheia é paz de espírito", "🧷 Contador de fraldas: perdemos a conta faz tempo"],
      ["🧷 Já fez a conta de quantas fraldas vão por mês?", "🧷 Tá na hora de reabastecer a gaveta?"]),
@@ -475,15 +475,42 @@ def estilos_ligados():
     return os.environ.get("COPY_ESTILOS") == "1"
 
 
+# Família de cada grupo do BANCO (pelo começo do padrão). Título que cai em famílias diferentes é ambíguo
+# ("Conjunto de peças para montar": roupa + brinquedo; "Macacão praia": roupa + piscina): aí não vale frase de grupo.
+FAMILIAS = {
+    "baba eletronica": "cuidado", "\\bfraldas": "cuidado", "lencos? umedecid": "cuidado", "assento redutor": "cuidado",
+    "banheira": "cuidado", "escova de dente": "cuidado", "lixa de unha": "cuidado", "trocador": "cuidado",
+    "\\bberco": "sono", "\\bmanta": "sono",
+    "cadeirinha (de|para": "passeio", "carrinho de bebe": "passeio", "bolsa maternidade": "passeio",
+    "cadeira de alimentacao": "refeicao",
+    "mordedor": "bebe", "tapete de atividades": "bebe", "\\bandador": "bebe",
+    "cozinha": "brinquedo", "boneca": "brinquedo", "instrumento": "brinquedo", "lego": "brinquedo",
+    "triciclo": "brinquedo", "carrinho|hot wheels": "brinquedo", "piscina": "brinquedo", "barraca": "brinquedo",
+    "pula pula": "brinquedo", "brinquedo": "brinquedo",
+    "trava": "casa", "mochila": "escola", "\\blivro": "escola", "mesinha": "escola",
+    "fantasia": "roupa", "\\b(tenis": "roupa", "\\bbody": "roupa",
+}
+COMBINAM = [{"brinquedo", "bebe"}, {"cuidado", "sono"}]  # mordedor com chocalho, tapete com piano; travesseiro com fronha
+
+
+def familia(padrao):
+    return next((f for ini, f in FAMILIAS.items() if padrao.startswith(ini)), padrao)
+
+
 def _grupo(titulo):
-    """(humor, curiosidade) do primeiro grupo do BANCO que casa com o título; ([], []) se nenhum."""
+    """(humor, curiosidade) do primeiro grupo do BANCO que casa com o título; ([], []) se nenhum ou se o título
+    cai em famílias de produto diferentes (ambíguo: melhor a frase padrão do que uma piada do produto errado)."""
     import re
     from .filtros import normalizar
     t = normalizar(titulo or "")
-    for padrao, fora, humor, curiosidade in BANCO:
-        if re.search(padrao, t) and not (fora and re.search(fora, t)):
-            return humor, curiosidade
-    return [], []
+    achados = [(padrao, humor, curiosidade) for padrao, fora, humor, curiosidade in BANCO
+               if re.search(padrao, t) and not (fora and re.search(fora, t))]
+    if not achados:
+        return [], []
+    familias = {familia(p) for p, _, _ in achados}
+    if len(familias) > 1 and not any(familias <= c for c in COMBINAM):
+        return [], []
+    return achados[0][1], achados[0][2]
 
 
 def _humor(titulo):

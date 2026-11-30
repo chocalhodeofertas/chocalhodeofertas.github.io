@@ -3903,3 +3903,11 @@ def test_conjunto_de_montar_nao_e_roupa():
     assert mensagens._grupo(t)[0][0].startswith("🧱")
     assert shopee_ofertas.categoria_do_titulo("Conjunto Infantil Menina Regata e Short") == "roupa"
     assert mensagens._grupo("Conjunto Infantil Menina Regata e Short")[0][0].startswith("👕")
+
+
+def test_titulo_ambiguo_nao_usa_frase_de_grupo():
+    assert mensagens._grupo("Kit Macacão + Chapéu Estampado Praia Verão Menino") == ([], [])      # roupa + piscina
+    assert mensagens._grupo("Cadeira Alimentação Infantil Portátil 3 em 1 Vira Booster") == ([], [])  # refeição + carro
+    assert mensagens._grupo("Kit Mordedor para Bebê Sensorial com Chocalho")[0]                  # bebê + brinquedo combinam
+    assert mensagens._grupo("Toalha de Banho Fralda Soft com Capuz")[0][0].startswith("🛁")      # toalha "fralda" é banho
+    assert all(mensagens.familia(p) != p for p, _, _, _ in mensagens.BANCO)                      # todo grupo tem família
