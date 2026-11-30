@@ -63,8 +63,9 @@ def rodar_extras(modo):
 
 def salvar_estado():
     git("add", nicho.relativo("estado.json"))
-    for n in nicho.extras():  # estado dos outros nichos (data/<nicho>/estado.json)
-        git("add", "-A", f"data/{n}/estado.json")
+    for n in nicho.extras():  # estado e WhatsApp dos outros nichos (data/<nicho>/...)
+        for arq in ("estado.json", "wa_sessao.enc", "wa_estado.json"):
+            git("add", "-A", f"data/{n}/{arq}")
     git("add", "-A", "data/instagram")  # números do Instagram (coleta diária + stories)
     git("add", "docs")  # separado: se a pasta não existir, não atrapalha o resto
     for arq in (nicho.relativo("wa_sessao.enc"), nicho.relativo("wa_estado.json")):  # sessão do WhatsApp (criptografada)

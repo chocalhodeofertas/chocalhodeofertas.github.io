@@ -55,12 +55,14 @@ CONFIG = {
         "paginas": False,      # site, páginas escondidas, Instagram e carrosséis são do Chocalho (docs/)
         # Mais vendidos do ML: Casa, Móveis e Decoração e Eletrodomésticos (no lugar de Bebês e Brinquedos)
         "ml_raizes": [("MLB1574", 15), ("MLB5726", 8)],
+        # Fila própria do WhatsApp (oferta de casa nunca entra na fila do grupo do Chocalho). Só vale quando a sessão do
+        # número do Moraconchê existe (data/moraconche/wa_sessao.enc): sem ela não há serviço postando e a fila só acumularia.
+        "wa_fila": "fila_wa_moraconche",
         # Variáveis desta rodada no ciclo (bot/ciclo.py roda o nicho logo depois do Chocalho, nunca ao mesmo tempo)
         "ambiente": {
             "TELEGRAM_CANAL": "@moraconche",
             "WHATSAPP_GRUPO": "https://chat.whatsapp.com/KXqHYikVgeHHU9QGtbNyTa",
-            # Fila própria do WhatsApp: oferta de casa nunca entra na fila do grupo do Chocalho. Vazia enquanto o número
-            # do Moraconchê não está conectado (sem serviço postando, as ofertas só acumulariam): etapa 4 liga "fila_wa_moraconche".
+            # WA_FILA: ver "wa_fila" abaixo (só com o número do Moraconchê conectado)
             "WA_FILA": "",
             "FONTES_OFERTAS_TG": ",".join([
                 # canais grandes de ofertas gerais (o filtro de casa só aproveita o que é da casa)
@@ -131,8 +133,12 @@ def extras():
 def ambiente_de(n):
     """Variáveis de ambiente para rodar o nicho n (as do ciclo + as do nicho + NICHO)."""
     amb = dict(os.environ)
-    amb.update(CONFIG.get(n, {}).get("ambiente", {}))
+    cfg = CONFIG.get(n, {})
+    amb.update(cfg.get("ambiente", {}))
     amb["NICHO"] = n
+    pasta_n = RAIZ / "data" / n
+    if cfg.get("wa_fila") and (pasta_n / "wa_sessao.enc").exists():
+        amb["WA_FILA"] = cfg["wa_fila"]
     return amb
 
 

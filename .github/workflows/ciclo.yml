@@ -48,6 +48,14 @@ jobs:
           key: fila-wa-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: fila-wa-
 
+      - name: Recuperar a fila do WhatsApp do Moraconchê
+        uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: fila_wa_moraconche
+          key: fila-wa-moraconche-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: fila-wa-moraconche-
+
       - name: Rodar em ciclo
         run: |
           git config user.name "chocalho-bot"
@@ -55,9 +63,17 @@ jobs:
           # WhatsApp: roda em paralelo e posta no grupo o que o bot deixar na fila
           node wa/servico.mjs &
           WA_PID=$!
+          # WhatsApp do Moraconchê: número e grupo próprios, só depois de conectado (data/moraconche/wa_sessao.enc)
+          MC_PID=""
+          if [[ ",$NICHOS_EXTRAS," == *",moraconche,"* && -f data/moraconche/wa_sessao.enc ]]; then
+            NICHO=moraconche WA_FILA=fila_wa_moraconche WHATSAPP_GRUPO="$WHATSAPP_GRUPO_MORACONCHE" node wa/servico.mjs &
+            MC_PID=$!
+          fi
           python -m bot.ciclo --horas 5.5 || STATUS=$?
-          kill -TERM "$WA_PID" 2>/dev/null && wait "$WA_PID" 2>/dev/null
-          for arq in data/wa_sessao.enc data/wa_estado.json; do git add -A "$arq" 2>/dev/null; done
+          kill -TERM "$WA_PID" $MC_PID 2>/dev/null || true; wait "$WA_PID" $MC_PID 2>/dev/null || true
+          for arq in data/wa_sessao.enc data/wa_estado.json data/moraconche/wa_sessao.enc data/moraconche/wa_estado.json; do
+            git add -A "$arq" 2>/dev/null
+          done
           if ! git diff --cached --quiet; then
             git commit -q -m "Sessão do WhatsApp [skip ci]"
             for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
@@ -66,8 +82,8 @@ jobs:
         env:
           WA_FILA: fila_wa
           # Outros nichos que rodam logo depois do Chocalho, um de cada vez (bot/ciclo.py: rodar_extras). Vazio = só o
-          # Chocalho. Para ligar o Moraconchê no canal @moraconche: trocar o padrão para 'moraconche' (aprovação do Leonardo).
-          NICHOS_EXTRAS: ${{ vars.NICHOS_EXTRAS || '' }}
+          # Chocalho.
+          NICHOS_EXTRAS: ${{ vars.NICHOS_EXTRAS || 'moraconche' }}  # ligado em 29/11 (aprovação do Leonardo)
           WA_HORAS: "5.6"
           WA_MAX_DIA: ${{ vars.WA_MAX_DIA }}
           WA_INTERVALO_MIN: '3'  # 25/11: 3 a 8 min para caber 150 posts/dia (era 4 a 13)
@@ -137,6 +153,7 @@ jobs:
           CUPONS_CANAIS_EXTRA: ${{ vars.CUPONS_CANAIS_EXTRA || 'cupombr' }}
           FONTES_OFERTAS_TG: ${{ vars.FONTES_OFERTAS_TG || 'babypromokids,canalpromocoesdemamae,descontinhodemamae,boomdescontos,agirafinhababy,promodebebe,OfertasdaAdil,promobytebaby,blackoutmamaeebebe,mamaecomprapromo,ofertas_itens_de_bebes,shopee_baby,alebabykids,economiadasmamaes,clubekotascriancas,promohypebaby,comparebaby,OfertaKids' }}
           WHATSAPP_GRUPO: ${{ vars.WHATSAPP_GRUPO || 'https://chat.whatsapp.com/FOwEWWIjfKoFWmD8Xsv5lq' }}
+          WHATSAPP_GRUPO_MORACONCHE: https://chat.whatsapp.com/KXqHYikVgeHHU9QGtbNyTa
           AFILIADO_MATT_WORD: ${{ vars.AFILIADO_MATT_WORD || 'chocalhodeofertas' }}
           AFILIADO_MATT_TOOL: ${{ vars.AFILIADO_MATT_TOOL || '39326742' }}
 
@@ -147,6 +164,14 @@ jobs:
         with:
           path: fila_wa
           key: fila-wa-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Guardar a fila do WhatsApp do Moraconchê
+        if: always() && hashFiles('fila_wa_moraconche/**') != ''
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: fila_wa_moraconche
+          key: fila-wa-moraconche-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Disparar a próxima execução
         if: always()

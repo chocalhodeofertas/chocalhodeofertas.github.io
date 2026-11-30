@@ -4,12 +4,13 @@
 import makeWASocket, { Browsers, DisconnectReason, useMultiFileAuthState } from "@whiskeysockets/baileys";
 import pino from "pino";
 
-import { NOME, PASTA_AUTH, apagarSessao, avisar, codigoConvite, dormir, guardarSessao } from "./comum.mjs";
+import { NICHO, NOME, PASTA_AUTH, apagarSessao, avisar, codigoConvite, dormir, guardarSessao } from "./comum.mjs";
 
 const numero = (process.env.WA_NUMERO || "").replace(/\D/g, "");
 if (numero.length < 12) {
-  await avisar(`⚠️ Para conectar o WhatsApp, crie o segredo <b>WA_NUMERO</b> no GitHub com o número do ${NOME} (ex.: 5511999998888).`);
-  console.log("Falta o segredo WA_NUMERO.");
+  const SEGREDO = NICHO === "chocalho" ? "WA_NUMERO" : `WA_NUMERO_${NICHO.toUpperCase()}`;
+  await avisar(`⚠️ Para conectar o WhatsApp, crie o segredo <b>${SEGREDO}</b> no GitHub com o número do ${NOME} (ex.: 5511999998888).`);
+  console.log(`Falta o segredo ${SEGREDO}.`);
   process.exit(1);
 }
 

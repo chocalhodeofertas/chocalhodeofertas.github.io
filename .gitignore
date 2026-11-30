@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 wa/node_modules/
 .wa_auth/
+.wa_auth_*/
 fila_wa/
 saida/
 data/*/caixa.json

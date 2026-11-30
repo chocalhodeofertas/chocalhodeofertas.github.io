@@ -58,7 +58,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
   (`_CASA`), fora ("na dúvida, bloqueia").
   Ciclo A (30/11, escolha do Leonardo): um ciclo só. `ciclo.rodar_extras` roda cada nicho de `NICHOS_EXTRAS` (ciclo.yml,
-  padrão vazio = desligado) logo DEPOIS da rodada do Chocalho, como outro `bot.main`, com `nicho.ambiente_de(n)` (NICHO + o
+  padrão `moraconche`, ligado em 29/11 com aprovação do Leonardo) logo DEPOIS da rodada do Chocalho, como outro `bot.main`, com `nicho.ambiente_de(n)` (NICHO + o
   `ambiente` do nicho: canal `@moraconche`, grupo, `WA_FILA` própria `fila_wa_moraconche`, `FONTES_OFERTAS_TG` de casa,
   fraldas/cupons Shopee/pacote/copy desligados). Nunca em paralelo: o bot do Telegram (getUpdates), a sessão Telethon e o
   refresh token do ML são um só e não podem ser usados por dois programas ao mesmo tempo. Comandos: só o Chocalho lê o
@@ -75,7 +75,10 @@ Textos para o dono do projeto sempre em português do Brasil.
   lê `data/<nicho>/estado.json`) não é tratado: o admin manda de novo com "mc" (Moraconchê) ou "ch" (Chocalho);
   `comandos.SO_DO_CHOCALHO` (insta, carrossel, pacote, cupom, marcar, fila...) responde "só do Chocalho" na caixa;
   `ambiente` desliga gráfico, cartão da prévia, Top 5, link de cupons e busca pública no Moraconchê e deixa `WA_FILA` vazio
-  até o número dele ser conectado (etapa 4: serviço do WhatsApp próprio, fila no cache e commit da sessão/estado dele).
+  até o número dele ser conectado. Etapa 4 (29/11): `whatsapp-conectar.yml` tem o input `nicho` (Moraconchê usa o segredo
+  `WA_NUMERO_MORACONCHE` e grava `data/moraconche/wa_sessao.enc`); com essa sessão, `nicho.ambiente_de` usa `wa_fila`
+  (`fila_wa_moraconche`) e o ciclo.yml sobe um 2º `wa/servico.mjs` (NICHO=moraconche, `WHATSAPP_GRUPO_MORACONCHE`), com
+  cache próprio da fila e commit de `data/moraconche/wa_sessao.enc` e `wa_estado.json`. Aquecimento começa do zero (estado próprio).
   `tratar_texto` abre meli.la avulso também no Moraconchê (`resolver_meli`, mesma pendência de decisão do Leonardo).
   `caixa.json` fica fora do git: se o ciclo reiniciar entre as duas rodadas, a mensagem se perde (raro).
   Ainda NÃO seguem o nicho (próximas etapas, ver o briefing `moraconche-briefing` no projeto): reposição, sazonal de casa, site/páginas (`docs/`), `capas_usadas`, cartão da prévia do

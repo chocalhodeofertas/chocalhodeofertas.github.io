@@ -3883,3 +3883,12 @@ def test_comando_so_do_chocalho_nao_roda_no_moraconche(monkeypatch, tmp_path):
     comandos.processar(tg, None, {}, Cfg(), datetime(2026, 11, 30, 10, tzinfo=ZoneInfo("America/Sao_Paulo")),
                        log=lambda *a: None)
     assert "só do Chocalho" in tg.enviadas[0]
+
+
+def test_ambiente_fila_wa_so_com_sessao(tmp_path, monkeypatch):
+    from bot import nicho
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)
+    assert nicho.ambiente_de("moraconche")["WA_FILA"] == ""
+    (tmp_path / "data" / "moraconche").mkdir(parents=True)
+    (tmp_path / "data" / "moraconche" / "wa_sessao.enc").write_text("x")
+    assert nicho.ambiente_de("moraconche")["WA_FILA"] == "fila_wa_moraconche"
