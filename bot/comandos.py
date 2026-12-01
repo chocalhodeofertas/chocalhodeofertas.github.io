@@ -949,11 +949,14 @@ def tratar_texto(texto, tg, ml, estado, cfg, agora, session=None, rng=random):
         erros = [e for e in erros if e]
         return "\n".join(erros) if erros else None
     links = lote.RE_MELI.findall(t)
-    if links:
+    vagas = len(lote._itens_da_resposta(t))  # links + avisos de "produto pausado" do Linkbuilder
+    if links or vagas:
         pendente = estado.get("lote")
         extra = estado.get("lote_extra")
-        if (pendente and len(links) == len(pendente["ids"])) or (extra and len(links) == len(extra["ids"])):
+        if (pendente and vagas == len(pendente["ids"])) or (extra and vagas == len(extra["ids"])):
             return lote.aplicar_resposta(estado, t)[1]
+        if not links:
+            return AJUDA
         if len(links) <= MAX_AVULSOS:
             respostas = [postar_link(l, tg, ml, estado, cfg, agora, session, rng)
                          for l in dict.fromkeys(links)]

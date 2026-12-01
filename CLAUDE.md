@@ -189,6 +189,8 @@ Textos para o dono do projeto sempre em português do Brasil.
   link descartado e o produto volta ao lote; ativo → o post usa o preço DESSE anúncio. Catálogo com mais de 20 anúncios:
   `ml.procurar_anuncio` olha as páginas seguintes antes de descartar. O histórico segue com o menor preço do catálogo. Prioriza candidatos do espelho (valem 48 h)
   e rebaixa o que é parecido com algo postado na semana.
+  Anúncio pausado (01/12): o Linkbuilder não gera o meli.la e põe "⚠️ Este URL corresponde a um produto pausado" no lugar;
+  `lote._itens_da_resposta` conta o aviso como a vaga do produto (sem link; no lote normal o produto pode voltar num próximo lote) e a resposta diz quantos ficaram sem link; só avisos também libera o lote.
   Reputação (17/11, `lote.anuncio_bom`): vendedor 🔴/🟠 (`REPUTACAO_RUIM`, via `ml.reputacao` = users/{id} level_id, cache de 3 dias
   em `estado.reputacao`) não entra no lote: troca pelo anúncio de outro vendedor do catálogo até 5% mais caro
   (`InfoProduto.vendedores`); sem alternativa, fica de fora. Amarelo, verde e "sem cor" entram. Falha na consulta não barra.

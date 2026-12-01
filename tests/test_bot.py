@@ -3933,3 +3933,34 @@ def test_nao_e_roupa_e_sem_frase_repetida(monkeypatch):
                    categoria="roupa")
         frases.append(mensagens._abertura(o, rng))
     assert len(frases) == len(set(frases))  # nenhuma frase repetida em 10 roupas seguidas
+
+
+def test_lote_aviso_de_pausado_ocupa_a_vaga():
+    from bot import lote
+    estado = {"links": {}, "lote": {"ids": ["MLB1", "MLB2", "MLB3"],
+                                    "urls": [f"https://produto.mercadolivre.com.br/MLB-{i}-produto-_JM" for i in (11, 22, 33)]}}
+    texto = ("https://meli.la/aaa\n⚠️ Este URL corresponde a um produto pausado.\nhttps://meli.la/ccc")
+    ok, msg = lote.aplicar_resposta(estado, texto)
+    assert ok and estado["lote"] is None
+    assert estado["links"] == {"MLB1": "https://meli.la/aaa", "MLB3": "https://meli.la/ccc"}
+    assert "MLB2" not in estado["links_item"] and estado["links_item"]["MLB3"] == "MLB33"
+    assert "2 links" in msg and "pausado" in msg
+    # sem o aviso a conta não fecha: não salva nada
+    estado2 = {"links": {}, "lote": {"ids": ["MLB1", "MLB2", "MLB3"]}}
+    ok, _ = lote.aplicar_resposta(estado2, "https://meli.la/aaa\nhttps://meli.la/ccc")
+    assert not ok and estado2["links"] == {}
+
+
+def test_lote_todos_pausados_libera_o_lote():
+    from bot import lote
+    estado = {"links": {}, "lote": {"ids": ["MLB1", "MLB2"]}}
+    aviso = "⚠️ Este URL corresponde a um produto pausado."
+    ok, msg = lote.aplicar_resposta(estado, aviso + "\n" + aviso)
+    assert ok and estado["lote"] is None and estado["links"] == {} and "2 anúncios pausados" in msg
+
+
+def test_lote_extra_com_pausado():
+    from bot import lote
+    estado = {"links": {}, "lote": None, "lote_extra": {"ids": ["MLB1", "MLB2"]}}
+    ok, msg = lote.aplicar_resposta(estado, "⚠️ Este URL corresponde a um produto pausado.\nhttps://meli.la/bbb")
+    assert ok and estado["links"] == {"MLB2": "https://meli.la/bbb"} and estado["lote_extra"] is None

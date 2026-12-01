@@ -181,35 +181,63 @@ def texto_lote(urls, numero=1, total=1):
     )
 
 
+# O Linkbuilder não gera link para anúncio pausado: põe este aviso no lugar dele, na mesma posição da lista.
+RE_PAUSADO = re.compile(r"produto pausado", re.IGNORECASE)
+
+
+def _itens_da_resposta(texto):
+    """Links e avisos de pausado na ordem em que vieram: cada um ocupa a vaga de um produto (None = sem link)."""
+    itens = []
+    for linha in (texto or "").splitlines():
+        achados = RE_MELI.findall(linha)
+        if achados:
+            itens.extend(achados)
+        elif RE_PAUSADO.search(linha):
+            itens.append(None)
+    return itens
+
+
 def aplicar_resposta(estado, texto):
-    """Associa os meli.la do texto ao lote pendente. Retorna (ok, mensagem)."""
-    links = RE_MELI.findall(texto or "")
+    """Associa os meli.la do texto ao lote pendente. Retorna (ok, mensagem).
+    Aviso de "produto pausado" do Linkbuilder ocupa a vaga do link: esse produto fica sem link e volta num próximo lote."""
+    links = _itens_da_resposta(texto)
     lote = estado.get("lote")
     extra = estado.get("lote_extra")
     if not links:
         return False, None
     if extra and len(links) == len(extra["ids"]) and not (lote and len(links) == len(lote["ids"])):
         for pid, link in zip(extra["ids"], links):
-            estado["links"][pid] = link
+            if link:
+                estado["links"][pid] = link
         estado["lote_extra"] = None
-        return True, f"✅ {len(links)} links da sua busca salvos! Entram no canal nas próximas rodadas."
+        return True, f"✅ {sum(1 for x in links if x)} links da sua busca salvos! Entram no canal nas próximas rodadas." + _nota_pausados(links)
     if not lote:
         return False, "Recebi links, mas não há nenhum lote pendente."
     if len(links) != len(lote["ids"]):
         return False, (
-            f"⚠️ Recebi {len(links)} links, mas o lote tem {len(lote['ids'])} produtos. "
+            f"⚠️ Recebi {len(links)} links (contando os avisos de pausado), mas o lote tem {len(lote['ids'])} produtos. "
             "Para não trocar um produto pelo outro, não salvei nada. "
             "Gere de novo com o bloco inteiro e mande todos os links juntos."
         )
     anuncios = estado.setdefault("links_item", {})
     for pid, link, url in zip(lote["ids"], links, lote.get("urls") or [None] * len(links)):
+        if not link:
+            continue  # anúncio pausado: sem link, o produto pode voltar num próximo lote (com o anúncio da vez)
         estado["links"][pid] = link
         m = re.search(r"MLB-(\d+)", url or "")
         if m:
             anuncios[pid] = "MLB" + m.group(1)  # o link oficial abre este anúncio (não o catálogo inteiro)
     estado["lote"] = None
-    return True, (f"✅ {len(links)} links oficiais salvos ({len(estado['links'])} no total)! "
-                  "Começo a postar nas próximas rodadas. Se ainda houver lote hoje, ele chega em até 20 min.")
+    return True, (f"✅ {sum(1 for x in links if x)} links oficiais salvos ({len(estado['links'])} no total)! "
+                  "Começo a postar nas próximas rodadas. Se ainda houver lote hoje, ele chega em até 20 min."
+                  + _nota_pausados(links))
+
+
+def _nota_pausados(links):
+    n = sum(1 for x in links if not x)
+    if not n:
+        return ""
+    return f"\n⏸️ {n} {'anúncio pausado ficou' if n == 1 else 'anúncios pausados ficaram'} sem link."
 
 
 def _dica_prefixo():
