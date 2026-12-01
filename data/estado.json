@@ -19387,7 +19387,7 @@
   "MELI33M": {
    "criado": "2026-11-29T19:01-03:00",
    "post": 2281,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-30T23:59-03:00"
   },
   "MELI4Z8": {
@@ -19501,7 +19501,7 @@
   "MELIS9D": {
    "criado": "2026-11-29T19:01-03:00",
    "post": 2281,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-30T23:59-03:00"
   },
   "MELIT94": {
@@ -19557,6 +19557,12 @@
    "post": 1920,
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
+  },
+  "N0MELI78": {
+   "criado": "2026-12-01T08:00-03:00",
+   "post": 2391,
+   "status": "ativo",
+   "validade": "2026-12-02T23:59-03:00"
   },
   "NDCNHS78": {
    "criado": "2026-11-26T20:08-03:00",
@@ -19855,7 +19861,7 @@
   "TJ4MELI": {
    "criado": "2026-11-29T12:02-03:00",
    "post": 2245,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-11-30T23:59-03:00"
   },
   "TODO2011SITE": {
@@ -19985,7 +19991,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5850,
+ "cupons_extra_ultimo:cupombr": 5853,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6625,
  "cupons_shopee_enviado": "2026-11-30",
@@ -62162,6 +62168,9 @@
    "cupons": 10,
    "posts": 75,
    "shopee": 66
+  },
+  "2026-12-01": {
+   "cupons": 1
   }
  },
  "links": {
@@ -69558,6 +69567,17 @@
     }
    ],
    "criado": "2026-11-30T17:02-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "2391": {
+   "blocos": [
+    {
+     "codigo": "N0MELI78",
+     "html": "<b>🎟️ N0MELI78</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 02/12"
+    }
+   ],
+   "criado": "2026-12-01T08:00-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }

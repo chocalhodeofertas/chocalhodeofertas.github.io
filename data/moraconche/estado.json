@@ -2996,6 +2996,12 @@
    "status": "ativo",
    "validade": "2026-12-01T23:59-03:00"
   },
+  "N0MELI78": {
+   "criado": "2026-12-01T08:00-03:00",
+   "post": 78,
+   "status": "ativo",
+   "validade": "2026-12-02T23:59-03:00"
+  },
   "OFERTABF20": {
    "criado": "2026-11-30T12:05-03:00",
    "post": 30,
@@ -3027,7 +3033,7 @@
    "validade": "2026-12-31T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5850,
+ "cupons_extra_ultimo:cupombr": 5853,
  "cupons_ml_ultimo": 6625,
  "descoberta_em": "2026-11-30T08:27-03:00",
  "descobertos": {
@@ -19723,6 +19729,9 @@
    "cupons": 10,
    "posts": 66,
    "shopee": 66
+  },
+  "2026-12-01": {
+   "cupons": 1
   }
  },
  "links": {
@@ -19918,6 +19927,17 @@
     }
    ],
    "criado": "2026-11-30T17:02-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "78": {
+   "blocos": [
+    {
+     "codigo": "N0MELI78",
+     "html": "<b>🎟️ N0MELI78</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 02/12"
+    }
+   ],
+   "criado": "2026-12-01T08:00-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
