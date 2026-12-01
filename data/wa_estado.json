@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-01",
-  "enviados": 35,
-  "ultimo": "2026-12-01T17:25:48.298Z",
+  "enviados": 36,
+  "ultimo": "2026-12-01T17:34:18.681Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-01": 27
   },
   "membros_em": "2026-12-01T17:24:27.685Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -370,6 +370,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/4fyDtAH6WE",
         "p": 0.2405
+      },
+      {
+        "h": "2026-12-01T17:34:18.681Z",
+        "n": "⏰ Válido até 26/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://bit.ly/4tv3RHB",
+        "p": 9
       }
     ]
   },
@@ -628,7 +636,7 @@
       ]
     }
   },
-  "proximo_em": "2026-12-01T17:33:45.644Z",
+  "proximo_em": "2026-12-01T17:42:08.500Z",
   "ultima_categoria": "brinquedo",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6

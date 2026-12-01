@@ -103,7 +103,7 @@
    "tipo": "catalogo"
   }
  },
- "aguardando_link": 164,
+ "aguardando_link": 165,
  "alertas": {
   "dia": "2026-12-01",
   "ids": []
@@ -513,6 +513,10 @@
   "MLB21411050": [
    "Fechadura Elétrica De Sobrepor Fx 500 Intelbras",
    "https://http2.mlstatic.com/D_NQ_NP_977865-MLA99563575322_122025-F.jpg"
+  ],
+  "MLB21517940": [
+   "Tanque Aço Inox Monobloco 50x45cm Atikum Prata Escovado - Pingoo.casa",
+   "https://http2.mlstatic.com/D_NQ_NP_668910-MLA95694712546_102025-F.jpg"
   ],
   "MLB21672188": [
    "Aspirador Pó E Água Soprador Wap Gtw 10 Maré 1400w Cor Cinza",
@@ -1722,6 +1726,10 @@
    "Tinta Acrílica Parede Coral Coralar Branco Fosco 3.6L",
    "https://http2.mlstatic.com/D_NQ_NP_844099-MLA99463711716_112025-F.jpg"
   ],
+  "MLB45502223": [
+   "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul marinho",
+   "https://http2.mlstatic.com/D_NQ_NP_839006-MLA100007826225_122025-F.jpg"
+  ],
   "MLB45550163": [
    "Straps Gancho Aço Garras Treino Musculação Preto",
    "https://http2.mlstatic.com/D_NQ_NP_697111-MLA99478964122_112025-F.jpg"
@@ -2153,6 +2161,10 @@
   "MLB53507162": [
    "Kit 10 Fio Fada Cordão Luz Decoração Artezenato Luzes De Fada Led Pisca 2m 20 Leds Iluminação Pilhas Para Garrafas Árvore De Natal Casamento",
    "https://http2.mlstatic.com/D_NQ_NP_964358-MLA99843231633_112025-F.jpg"
+  ],
+  "MLB53599111": [
+   "Cortina Voil Linho Forro Blecaute Blackout 100% 3,00x2,80 Cor Gaze Linho Bege Com Blackout",
+   "https://http2.mlstatic.com/D_NQ_NP_905903-MLA95224598408_102025-F.jpg"
   ],
   "MLB53602800": [
    "Panela De Pressão Elétrica 5l Nutripro Preta Midea Cor Preto",
@@ -3602,6 +3614,10 @@
    "Jogo 2 Cadeiras de Jantar Leda com Assento Estofado e Design Moderno Branco - Laráz",
    "https://http2.mlstatic.com/D_NQ_NP_918763-MLA115593155133_082026-F.jpg"
   ],
+  "MLB76438514": [
+   "Impressora colorida de função simples Epson EcoTank L1350 com Wi-Fi",
+   "https://http2.mlstatic.com/D_NQ_NP_852704-MLA115677563251_082026-F.jpg"
+  ],
   "MLB76438573": [
    "Mesa de Centro Redonda Dravoxi com 2 Prateleiras, de Madeira e Aço",
    "https://http2.mlstatic.com/D_NQ_NP_972992-MLA122551313757_112026-F.jpg"
@@ -4091,11 +4107,23 @@
   "2026-12-01": 1
  },
  "cupons": {
+  "BOMDEMAIS30": {
+   "criado": "2026-12-01T14:39-03:00",
+   "post": 113,
+   "status": "ativo",
+   "validade": "2026-12-26T23:59-03:00"
+  },
   "CHEGUEIML30": {
    "criado": "2026-11-30T10:00-03:00",
    "post": 19,
    "status": "ativo",
    "validade": "2026-12-31T23:59-03:00"
+  },
+  "COMMELI30": {
+   "criado": "2026-12-01T14:39-03:00",
+   "post": 113,
+   "status": "ativo",
+   "validade": "2026-12-26T23:59-03:00"
   },
   "CYBERMODA": {
    "criado": "2026-11-30T17:02-03:00",
@@ -4108,6 +4136,12 @@
    "post": 83,
    "status": "ativo",
    "validade": "2026-12-06T23:59-03:00"
+  },
+  "LEVEAGORA35": {
+   "criado": "2026-12-01T14:39-03:00",
+   "post": 113,
+   "status": "ativo",
+   "validade": "2027-01-10T23:59-03:00"
   },
   "MAISPORMENOS25": {
    "criado": "2026-11-30T10:00-03:00",
@@ -4201,7 +4235,7 @@
   }
  },
  "cupons_extra_ultimo:cupombr": 5855,
- "cupons_ml_ultimo": 6630,
+ "cupons_ml_ultimo": 6631,
  "descoberta_em": "2026-12-01T08:19-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -5324,7 +5358,7 @@
    ]
   },
   "fontes": {
-   "DopaminaDoLar": 27687,
+   "DopaminaDoLar": 27688,
    "OfertasDolarz": 75416,
    "VitrinebyGi": 10174,
    "achadosshopebrasil": 12864,
@@ -5332,13 +5366,13 @@
    "anunciosdasho": 75268,
    "docelar_ofertas_achadinhos": 259303,
    "economizandonascompras": 10984,
-   "ofertashubcasaecozinha": 9046,
-   "promocoesdodiacanal": 256581,
+   "ofertashubcasaecozinha": 9047,
+   "promocoesdodiacanal": 256582,
    "promocoesecupons_casaemoveis": 299,
-   "promocoesssdodia": 84171,
+   "promocoesssdodia": 84182,
    "shopachadinhos": 16057,
-   "shopeepromoecupons": 31931,
-   "so_promocoesdodia": 229743
+   "shopeepromoecupons": 31932,
+   "so_promocoesdodia": 229761
   },
   "links": {
    "http://Belmicro.Shop/": "2026-12-01",
@@ -5635,10 +5669,13 @@
    "https://link.amazon/B0dmo3Lxp": "2026-11-30",
    "https://link.amazon/B0dql0PHy": "2026-11-30",
    "https://link.amazon/B0dsZ1yoU": "2026-11-30",
+   "https://link.amazon/B0dspeDSM": "2026-12-01",
    "https://link.amazon/B0dv70gxW": "2026-12-01",
    "https://link.amazon/B0dySvqBu": "2026-11-30",
+   "https://link.amazon/B0e5qMCRS": "2026-12-01",
    "https://link.amazon/B0eEmYQ3z": "2026-12-01",
    "https://link.amazon/B0eI7KBjn": "2026-12-01",
+   "https://link.amazon/B0eLetBHv": "2026-12-01",
    "https://link.amazon/B0eM3JyLZ": "2026-12-01",
    "https://link.amazon/B0eOkaY0k": "2026-11-30",
    "https://link.amazon/B0eQq8jnt": "2026-12-01",
@@ -5673,6 +5710,7 @@
    "https://link.amazon/B0gvFhnCm": "2026-12-01",
    "https://link.amazon/B0gzb20QW": "2026-12-01",
    "https://link.amazon/B0h3iUW6F": "2026-12-01",
+   "https://link.amazon/B0h84hGys": "2026-12-01",
    "https://link.amazon/B0hSJMfGQ": "2026-12-01",
    "https://link.amazon/B0hSuvXsR": "2026-12-01",
    "https://link.amazon/B0hTYm5It": "2026-12-01",
@@ -5736,6 +5774,8 @@
    "https://meli.la/13thFHv": "2026-12-01",
    "https://meli.la/142E4D4": "2026-11-30",
    "https://meli.la/148BKj8": "2026-12-01",
+   "https://meli.la/14HwT2S": "2026-12-01",
+   "https://meli.la/14MbuyV": "2026-12-01",
    "https://meli.la/14N77FS": "2026-11-30",
    "https://meli.la/14PZUcH": "2026-12-01",
    "https://meli.la/14Snhor": "2026-11-30",
@@ -5851,6 +5891,7 @@
    "https://meli.la/1EhFsYj": "2026-11-30",
    "https://meli.la/1EhXUyF": "2026-11-30",
    "https://meli.la/1EjDztn": "2026-11-30",
+   "https://meli.la/1F12hVR": "2026-12-01",
    "https://meli.la/1F6qyr8": "2026-11-30",
    "https://meli.la/1FH9mX2": "2026-11-30",
    "https://meli.la/1FHUfpJ": "2026-11-30",
@@ -5923,6 +5964,7 @@
    "https://meli.la/1NYiLjS": "2026-11-30",
    "https://meli.la/1Ngzq8r": "2026-11-30",
    "https://meli.la/1NjA473": "2026-11-30",
+   "https://meli.la/1NjQoXZ": "2026-12-01",
    "https://meli.la/1Njjttw": "2026-11-30",
    "https://meli.la/1NssRUY": "2026-11-30",
    "https://meli.la/1NxxKcD": "2026-11-30",
@@ -5930,6 +5972,7 @@
    "https://meli.la/1P3x13v": "2026-11-30",
    "https://meli.la/1PA6Nkv": "2026-12-01",
    "https://meli.la/1PD5Fti": "2026-11-30",
+   "https://meli.la/1PDC24W": "2026-12-01",
    "https://meli.la/1PFXXyD": "2026-11-30",
    "https://meli.la/1PGVYDy": "2026-11-30",
    "https://meli.la/1PH9KQg": "2026-11-30",
@@ -5948,6 +5991,7 @@
    "https://meli.la/1PnLVU6": "2026-11-30",
    "https://meli.la/1PrWDkZ": "2026-12-01",
    "https://meli.la/1QGA9B6": "2026-11-30",
+   "https://meli.la/1QVCyXc": "2026-12-01",
    "https://meli.la/1QYBFcJ": "2026-11-30",
    "https://meli.la/1QZH1ho": "2026-11-30",
    "https://meli.la/1QmyeoT": "2026-11-30",
@@ -6024,6 +6068,7 @@
    "https://meli.la/1XTAqkT": "2026-11-30",
    "https://meli.la/1XcXQKg": "2026-12-01",
    "https://meli.la/1XfTVfo": "2026-11-30",
+   "https://meli.la/1XhHG3R": "2026-12-01",
    "https://meli.la/1XmTHnh": "2026-11-30",
    "https://meli.la/1XptKrU": "2026-12-01",
    "https://meli.la/1Y4iYLR": "2026-11-30",
@@ -6110,6 +6155,7 @@
    "https://meli.la/1e9f4ic": "2026-12-01",
    "https://meli.la/1eDAYGR": "2026-11-30",
    "https://meli.la/1eFWAgF": "2026-11-30",
+   "https://meli.la/1eLpEW6": "2026-12-01",
    "https://meli.la/1eMbaNf": "2026-11-30",
    "https://meli.la/1eQXeuh": "2026-11-30",
    "https://meli.la/1eSVn8V": "2026-11-30",
@@ -6155,6 +6201,7 @@
    "https://meli.la/1iNPM6F": "2026-12-01",
    "https://meli.la/1iQiyFt": "2026-11-30",
    "https://meli.la/1iYvr34": "2026-12-01",
+   "https://meli.la/1ig8tBC": "2026-12-01",
    "https://meli.la/1in3tx4": "2026-12-01",
    "https://meli.la/1inK6p3": "2026-11-30",
    "https://meli.la/1ippadx": "2026-12-01",
@@ -6300,6 +6347,7 @@
    "https://meli.la/1v88HJS": "2026-11-30",
    "https://meli.la/1vFwS4A": "2026-12-01",
    "https://meli.la/1vJDpq1": "2026-11-30",
+   "https://meli.la/1vVkwDk": "2026-12-01",
    "https://meli.la/1vfURjA": "2026-12-01",
    "https://meli.la/1vojN5A": "2026-11-30",
    "https://meli.la/1vt15c8": "2026-12-01",
@@ -6354,6 +6402,8 @@
    "https://meli.la/21ST5GU": "2026-12-01",
    "https://meli.la/21bAYkj": "2026-12-01",
    "https://meli.la/21iLokr": "2026-11-30",
+   "https://meli.la/21iVEKE": "2026-12-01",
+   "https://meli.la/21tKT9E": "2026-12-01",
    "https://meli.la/21u1U2E": "2026-11-30",
    "https://meli.la/223pcHL": "2026-11-30",
    "https://meli.la/22AjrE9": "2026-11-30",
@@ -6478,6 +6528,7 @@
    "https://meli.la/2E8eqmb": "2026-11-30",
    "https://meli.la/2EGq68k": "2026-11-30",
    "https://meli.la/2EVx8h2": "2026-11-30",
+   "https://meli.la/2EmMcyQ": "2026-12-01",
    "https://meli.la/2Eu8uLX": "2026-12-01",
    "https://meli.la/2F5NTtx": "2026-11-30",
    "https://meli.la/2FB2dZQ": "2026-11-30",
@@ -6551,6 +6602,7 @@
    "https://meli.la/2LrM1GN": "2026-11-30",
    "https://meli.la/2Lsx1Zr": "2026-11-30",
    "https://meli.la/2LwKyr2": "2026-12-01",
+   "https://meli.la/2Ly8sVi": "2026-12-01",
    "https://meli.la/2LykEhb": "2026-12-01",
    "https://meli.la/2M1ppA7": "2026-11-30",
    "https://meli.la/2M3uEwA": "2026-11-30",
@@ -6565,6 +6617,7 @@
    "https://meli.la/2MdyMvG": "2026-11-30",
    "https://meli.la/2MeM28W": "2026-11-30",
    "https://meli.la/2Mg69s6": "2026-11-30",
+   "https://meli.la/2MhmrFo": "2026-12-01",
    "https://meli.la/2MjayQF": "2026-11-30",
    "https://meli.la/2MoTBpw": "2026-11-30",
    "https://meli.la/2MrV8Rx": "2026-11-30",
@@ -6604,6 +6657,7 @@
    "https://meli.la/2RU8nAX": "2026-12-01",
    "https://meli.la/2RWvkJQ": "2026-11-30",
    "https://meli.la/2RX12su": "2026-11-30",
+   "https://meli.la/2SDkLL6": "2026-12-01",
    "https://meli.la/2SLBM3x": "2026-11-30",
    "https://meli.la/2SWK4D5": "2026-11-30",
    "https://meli.la/2SWSkSL": "2026-12-01",
@@ -6632,6 +6686,7 @@
    "https://meli.la/2VHwENA": "2026-11-30",
    "https://meli.la/2VKzujk": "2026-12-01",
    "https://meli.la/2VMbTcG": "2026-11-30",
+   "https://meli.la/2VQ8iUd": "2026-12-01",
    "https://meli.la/2VSA4bB": "2026-12-01",
    "https://meli.la/2VWUDsB": "2026-12-01",
    "https://meli.la/2VfWphj": "2026-12-01",
@@ -6660,6 +6715,7 @@
    "https://meli.la/2XcgAZd": "2026-12-01",
    "https://meli.la/2XgopEp": "2026-11-30",
    "https://meli.la/2XnT8ir": "2026-12-01",
+   "https://meli.la/2XyYiVg": "2026-12-01",
    "https://meli.la/2YNaSwB": "2026-11-30",
    "https://meli.la/2YRTzC5": "2026-11-30",
    "https://meli.la/2YUw3wU": "2026-11-30",
@@ -6711,6 +6767,7 @@
    "https://meli.la/2bK3EJD": "2026-11-30",
    "https://meli.la/2beS2wM": "2026-11-30",
    "https://meli.la/2bmNuAb": "2026-12-01",
+   "https://meli.la/2bpiyRZ": "2026-12-01",
    "https://meli.la/2bzLavG": "2026-11-30",
    "https://meli.la/2c4j5Jm": "2026-11-30",
    "https://meli.la/2cEt1k1": "2026-12-01",
@@ -6870,6 +6927,7 @@
    "https://meli.la/2r6rtae": "2026-12-01",
    "https://meli.la/2rE1D9i": "2026-11-30",
    "https://meli.la/2rHyQFS": "2026-11-30",
+   "https://meli.la/2rPUPWj": "2026-12-01",
    "https://meli.la/2rPpHKb": "2026-11-30",
    "https://meli.la/2rUXZib": "2026-11-30",
    "https://meli.la/2rZVM9b": "2026-12-01",
@@ -6946,11 +7004,13 @@
    "https://meli.la/2xRLsEQ": "2026-12-01",
    "https://meli.la/2xW2kom": "2026-11-30",
    "https://meli.la/2xY5zKb": "2026-11-30",
+   "https://meli.la/2xnz27g": "2026-12-01",
    "https://meli.la/2y2YAZj": "2026-12-01",
    "https://meli.la/2y47Lwb": "2026-12-01",
    "https://meli.la/2y8m16c": "2026-11-30",
    "https://meli.la/2y9ZxQG": "2026-12-01",
    "https://meli.la/2yDWt6p": "2026-11-30",
+   "https://meli.la/2yShaij": "2026-12-01",
    "https://meli.la/2yWGnrZ": "2026-11-30",
    "https://meli.la/2yc9vSa": "2026-11-30",
    "https://meli.la/2yjpgkd": "2026-11-30",
@@ -6964,6 +7024,7 @@
    "https://meli.la/2zhykvP": "2026-11-30",
    "https://meli.la/2ziJ41u": "2026-11-30",
    "https://meli.la/2zuJACn": "2026-11-30",
+   "https://meli.la/319MSEf": "2026-12-01",
    "https://meli.la/319w5NV": "2026-11-30",
    "https://meli.la/31DjWcE": "2026-11-30",
    "https://meli.la/31KEPFH": "2026-11-30",
@@ -7153,6 +7214,7 @@
    "https://s.shopee.com.br/1gKcGt1HsO": "2026-12-01",
    "https://s.shopee.com.br/1gKcGxCs1j": "2026-12-01",
    "https://s.shopee.com.br/1gKcJHKhL7": "2026-12-01",
+   "https://s.shopee.com.br/1gKcKMolEK": "2026-12-01",
    "https://s.shopee.com.br/1qdVjiTPl8": "2026-11-30",
    "https://s.shopee.com.br/1qdxzSdn5O": "2026-11-30",
    "https://s.shopee.com.br/1qdzhoC0L7": "2026-11-30",
@@ -7350,6 +7412,7 @@
    "https://s.shopee.com.br/3LSpzAjo4m": "2026-12-01",
    "https://s.shopee.com.br/3LSq51zxlg": "2026-12-01",
    "https://s.shopee.com.br/3LSq6aR6zV": "2026-12-01",
+   "https://s.shopee.com.br/3LSqJ4e2EQ": "2026-12-01",
    "https://s.shopee.com.br/3VmDGnyPel": "2026-11-30",
    "https://s.shopee.com.br/3VmDgs5ex1": "2026-12-01",
    "https://s.shopee.com.br/3VmEY6NLXR": "2026-11-30",
@@ -7434,6 +7497,7 @@
    "https://s.shopee.com.br/4B1hWRSEXM": "2026-11-30",
    "https://s.shopee.com.br/4B1qiCDWzh": "2026-11-30",
    "https://s.shopee.com.br/4B1s0hhmLD?share_channel_code=2": "2026-11-30",
+   "https://s.shopee.com.br/4B1tiTU3Mu": "2026-12-01",
    "https://s.shopee.com.br/4B1u9PSCoV": "2026-12-01",
    "https://s.shopee.com.br/4B1vHqtCDd": "2026-11-30",
    "https://s.shopee.com.br/4B1vKz2tPi": "2026-11-30",
@@ -7544,6 +7608,7 @@
    "https://s.shopee.com.br/50b3q6eFg0": "2026-12-01",
    "https://s.shopee.com.br/50b456U6M9": "2026-12-01",
    "https://s.shopee.com.br/50b4Ab2Pst": "2026-12-01",
+   "https://s.shopee.com.br/50b4HvqD29": "2026-12-01",
    "https://s.shopee.com.br/5AuPwblgZK": "2026-11-30",
    "https://s.shopee.com.br/5AuR01xEo7": "2026-11-30",
    "https://s.shopee.com.br/5AuRfvzJZR": "2026-11-30",
@@ -8077,6 +8142,7 @@
    "https://s.shopee.com.br/9V3TGNsvxA": "2026-12-01",
    "https://s.shopee.com.br/9V3TKVVCNk": "2026-12-01",
    "https://s.shopee.com.br/9V3TWVcA32": "2026-12-01",
+   "https://s.shopee.com.br/9V3TeV10MI": "2026-12-01",
    "https://s.shopee.com.br/9fMfcQCsRa": "2026-12-01",
    "https://s.shopee.com.br/9fMh9plQfJ": "2026-11-30",
    "https://s.shopee.com.br/9fMjjPS7Lk": "2026-11-30",
@@ -9764,6 +9830,25 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
+   "MLB21517940": {
+    "ate": "2026-12-03T14:37-03:00",
+    "categoria": "outros",
+    "fonte": "DopaminaDoLar",
+    "pagina": {
+     "cupom": null,
+     "de": 259.9,
+     "item": "MLB6848778770",
+     "lido": "2026-12-01T14:37-03:00",
+     "pix": null,
+     "preco": 129.9,
+     "rotulo": "50% OFF",
+     "titulo": "Tanque Aço Inox Monobloco 50x45cm Atikum Prata Escovado - Pingoo.casa",
+     "url": "https://meli.la/1ig8tBC"
+    },
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
    "MLB21743864": {
     "ate": "2026-12-02T16:54-03:00",
     "categoria": "outros",
@@ -9862,9 +9947,9 @@
     "tipo": "catalogo"
    },
    "MLB22099492": {
-    "ate": "2026-12-03T14:00-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -10663,19 +10748,19 @@
     "tipo": "catalogo"
    },
    "MLB25687931": {
-    "ate": "2026-12-03T14:00-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": null,
      "de": 5635,
      "item": "MLB3602158405",
-     "lido": "2026-12-01T14:00-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": 3546.0,
      "preco": 3733.0,
      "rotulo": "37% OFF no Pix",
      "titulo": "Geladeira com freezer inverter Philco PRF535ID con capacidad de 434L -cinza",
-     "url": "https://meli.la/13KxTwB"
+     "url": "https://meli.la/21tKT9E"
     },
     "pos": 30,
     "regra": "infantil",
@@ -11454,21 +11539,21 @@
     "tipo": "catalogo"
    },
    "MLB29220995": {
-    "ate": "2026-12-03T14:24-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": {
       "preco": 10.0
      },
      "de": 99.9,
      "item": "MLB4315455106",
-     "lido": "2026-12-01T14:24-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": 38.16,
      "preco": 44.9,
      "rotulo": "61% OFF no Pix",
      "titulo": "Pré-treino Evolution 300G Termogênico Blueberry - Soldiers Nutrition",
-     "url": "https://meli.la/2YW3EuQ"
+     "url": "https://meli.la/1vVkwDk"
     },
     "pos": 30,
     "regra": "infantil",
@@ -12004,21 +12089,19 @@
     "tipo": "catalogo"
    },
    "MLB35276826": {
-    "ate": "2026-12-02T20:34-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesssdodia",
+    "fonte": "shopeepromoecupons",
     "pagina": {
-     "cupom": {
-      "desconto": "10% OFF"
-     },
+     "cupom": null,
      "de": 68.45,
      "item": "MLB5772472272",
-     "lido": "2026-11-30T20:34-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": null,
      "preco": 54.9,
      "rotulo": "19% OFF",
      "titulo": "Sanduicheira Grill 2 Em 1 Kian Preta Elétrica 750w Cor Preto,Seu Mixto Quente Ultra Rápido, e Outros Petiscos",
-     "url": "https://meli.la/162GMgc"
+     "url": "https://meli.la/21iVEKE"
     },
     "pos": 30,
     "regra": "infantil",
@@ -12447,19 +12530,19 @@
     "tipo": "catalogo"
    },
    "MLB37463202": {
-    "ate": "2026-12-03T09:48-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "so_promocoesdodia",
+    "fonte": "promocoesssdodia",
     "pagina": {
      "cupom": null,
      "de": 2357,
      "item": "MLB3924877537",
-     "lido": "2026-12-01T09:48-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": 1590.0,
      "preco": 1674.0,
      "rotulo": "32% OFF no Pix",
      "titulo": "Freezer Horizontal 2 Em 1 Pfh205b 199 Litros Philco",
-     "url": "https://meli.la/2L1oshp"
+     "url": "https://meli.la/319MSEf"
     },
     "pos": 30,
     "regra": "infantil",
@@ -13680,19 +13763,19 @@
     "tipo": "catalogo"
    },
    "MLB45423603": {
-    "ate": "2026-12-03T14:24-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": null,
      "de": 505.9,
      "item": "MLB4161770923",
-     "lido": "2026-12-01T14:24-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": 306.72,
      "preco": 352.55,
      "rotulo": "39% OFF no Pix",
      "titulo": "Aspirador de pó robô philco 3 em 1 pas23 Com Mop Preto",
-     "url": "https://meli.la/293FaMt"
+     "url": "https://meli.la/2VQ8iUd"
     },
     "pos": 30,
     "regra": "infantil",
@@ -13712,6 +13795,25 @@
      "rotulo": "",
      "titulo": "Tinta Acrílica Parede Coral Coralar Branco Fosco 3.6L",
      "url": "https://meli.la/1T65E7M"
+    },
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
+   "MLB45502223": {
+    "ate": "2026-12-03T14:37-03:00",
+    "categoria": "outros",
+    "fonte": "promocoesssdodia",
+    "pagina": {
+     "cupom": null,
+     "de": 5999,
+     "item": "MLB5264351136",
+     "lido": "2026-12-01T14:37-03:00",
+     "pix": 3499.0,
+     "preco": 3888.0,
+     "rotulo": "41% OFF no Pix",
+     "titulo": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul marinho",
+     "url": "https://meli.la/1PDC24W"
     },
     "pos": 30,
     "regra": "infantil",
@@ -13910,19 +14012,19 @@
     "tipo": "catalogo"
    },
    "MLB47007013": {
-    "ate": "2026-12-03T14:00-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": null,
      "de": 3939,
      "item": "MLB6688968864",
-     "lido": "2026-12-01T14:00-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": 3742.0,
      "preco": 3939.0,
      "rotulo": "5% OFF no Pix",
      "titulo": "Lava-Louças Brastemp 15 Serviços - BLF61AE Preto",
-     "url": "https://meli.la/2ayAV53"
+     "url": "https://meli.la/2Ly8sVi"
     },
     "pos": 30,
     "regra": "infantil",
@@ -15054,6 +15156,14 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
+   "MLB53599111": {
+    "ate": "2026-12-03T14:37-03:00",
+    "categoria": "outros",
+    "fonte": "promocoesssdodia",
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
    "MLB53602800": {
     "ate": "2026-12-03T12:11-03:00",
     "categoria": "outros",
@@ -15319,19 +15429,19 @@
     "tipo": "catalogo"
    },
    "MLB54800097": {
-    "ate": "2026-12-03T14:00-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": null,
      "de": 257.9,
      "item": "MLB5673735796",
-     "lido": "2026-12-01T14:00-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": null,
      "preco": 103.16,
      "rotulo": "60% OFF",
      "titulo": "Mochila Escolar Xeryus Bella Y 18L 14712",
-     "url": "https://meli.la/2cYrFeF"
+     "url": "https://meli.la/2bpiyRZ"
     },
     "pos": 30,
     "regra": "infantil",
@@ -17957,19 +18067,19 @@
     "tipo": "catalogo"
    },
    "MLB66171488": {
-    "ate": "2026-12-03T13:29-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": null,
      "de": 144,
      "item": "MLB7282564022",
-     "lido": "2026-12-01T13:29-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": null,
      "preco": 107.79,
      "rotulo": "25% OFF",
      "titulo": "Eudora Magnific Pink Peônia Desodorante Colônia 75ml",
-     "url": "https://meli.la/2XcgAZd"
+     "url": "https://meli.la/1XhHG3R"
     },
     "pos": 30,
     "regra": "infantil",
@@ -18636,9 +18746,9 @@
     "tipo": "catalogo"
    },
    "MLB67954522": {
-    "ate": "2026-12-03T14:24-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -19785,9 +19895,9 @@
     "tipo": "catalogo"
    },
    "MLB75485450": {
-    "ate": "2026-12-03T14:00-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -19977,19 +20087,19 @@
     "tipo": "catalogo"
    },
    "MLB76092077": {
-    "ate": "2026-12-03T14:24-03:00",
+    "ate": "2026-12-03T14:37-03:00",
     "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
+    "fonte": "so_promocoesdodia",
     "pagina": {
      "cupom": null,
      "de": 589,
      "item": "MLB7541059068",
-     "lido": "2026-12-01T14:24-03:00",
+     "lido": "2026-12-01T14:37-03:00",
      "pix": null,
      "preco": 419.0,
      "rotulo": "28% OFF",
      "titulo": "Cooktop 5 Bocas a Gás Britânia Bivolt BCT05A",
-     "url": "https://meli.la/1PWziYZ"
+     "url": "https://meli.la/2xnz27g"
     },
     "pos": 30,
     "regra": "infantil",
@@ -20029,6 +20139,14 @@
      "titulo": "Jogo 2 Cadeiras de Jantar Leda com Assento Estofado e Design Moderno Branco - Laráz",
      "url": "https://meli.la/1RVQZ3f"
     },
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
+   "MLB76438514": {
+    "ate": "2026-12-03T14:37-03:00",
+    "categoria": "outros",
+    "fonte": "promocoesssdodia",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -21737,6 +21855,10 @@
     "fonte": "VitrinebyGi",
     "fora": "não parece de casa"
    },
+   "SHP18297810801": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "SHP18475048407": {
     "ate": "2026-12-02T14:48-03:00",
     "fonte": "promocoesssdodia"
@@ -21745,6 +21867,18 @@
     "ate": "2026-12-02T09:56-03:00",
     "fonte": "ofertashubcasaecozinha",
     "fora": "poucas vendas"
+   },
+   "SHP18597835974": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP18598891188": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP18746188586": {
+    "ate": "2026-12-03T12:53-03:00",
+    "fonte": "promocoesssdodia"
    },
    "SHP18775042563": {
     "ate": "2026-12-02T20:13-03:00",
@@ -21792,6 +21926,10 @@
    },
    "SHP19499889141": {
     "ate": "2026-12-02T20:13-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP19599371681": {
+    "ate": "2026-12-03T14:00-03:00",
     "fonte": "promocoesssdodia"
    },
    "SHP19951850548": {
@@ -22048,6 +22186,10 @@
     "ate": "2026-12-03T11:49-03:00",
     "fonte": "promocoesssdodia"
    },
+   "SHP22393550230": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "ofertashubcasaecozinha"
+   },
    "SHP22393933376": {
     "ate": "2026-12-02T17:53-03:00",
     "fonte": "promocoesssdodia"
@@ -22115,6 +22257,10 @@
    },
    "SHP22593915363": {
     "ate": "2026-12-03T11:49-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP22593915398": {
+    "ate": "2026-12-03T14:24-03:00",
     "fonte": "promocoesssdodia"
    },
    "SHP22594447777": {
@@ -22191,6 +22337,10 @@
    },
    "SHP22698926244": {
     "ate": "2026-12-02T21:18-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP22793224456": {
+    "ate": "2026-12-03T14:00-03:00",
     "fonte": "promocoesssdodia"
    },
    "SHP22794193064": {
@@ -22342,6 +22492,10 @@
     "ate": "2026-12-03T14:00-03:00",
     "fonte": "promocoesssdodia"
    },
+   "SHP23193704676": {
+    "ate": "2026-12-03T14:00-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "SHP23195627873": {
     "ate": "2026-12-02T10:22-03:00",
     "fonte": "shopeepromoecupons"
@@ -22361,6 +22515,10 @@
    "SHP23198393630": {
     "ate": "2026-12-02T18:14-03:00",
     "fonte": "shopeepromoecupons"
+   },
+   "SHP23198815398": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "ofertashubcasaecozinha"
    },
    "SHP23198934152": {
     "ate": "2026-12-03T08:19-03:00",
@@ -22487,6 +22645,10 @@
    },
    "SHP23693974708": {
     "ate": "2026-12-02T12:41-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP23694394818": {
+    "ate": "2026-12-03T14:24-03:00",
     "fonte": "promocoesssdodia"
    },
    "SHP23697336449": {
@@ -22758,6 +22920,10 @@
    "SHP46169068821": {
     "ate": "2026-12-02T12:01-03:00",
     "fonte": "ofertashubcasaecozinha"
+   },
+   "SHP46202674125": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "shopeepromoecupons"
    },
    "SHP46416304631": {
     "ate": "2026-12-03T09:04-03:00",
@@ -23278,6 +23444,14 @@
     "ate": "2026-12-03T09:48-03:00",
     "fonte": "promocoesssdodia"
    },
+   "SHP58269294195": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "promocoesssdodia"
+   },
+   "SHP58269503349": {
+    "ate": "2026-12-03T14:24-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "SHP58269531963": {
     "ate": "2026-12-02T14:48-03:00",
     "fonte": "promocoesssdodia"
@@ -23463,7 +23637,8 @@
    },
    "Air Fryer Airfryer Micro-ondas Microondas Forno C/ Alça Cesta Fritadeira Bandeja Reutilizável": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "resolvido"
    },
    "Air Fryer Britânia 4,2 Litros Cesto Antiaderente com Desligamento Automático 1500W": {
     "ate": "2026-12-02T13:02-03:00",
@@ -23665,6 +23840,10 @@
     "fonte": "DopaminaDoLar",
     "fora": "resolvido"
    },
+   "Arara De Roupas Com Rodinha Prateleira Cabideiro De Chão Para Loja Casa Quarto": {
+    "ate": "2026-12-03T14:37-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "Armário Multiuso 2 Portas Aramóveis New": {
     "ate": "2026-12-02T19:11-03:00",
     "fonte": "promocoesssdodia",
@@ -23782,7 +23961,8 @@
    },
    "Base Cama Box Casal V-Joy com Baú 38x138x188cm Bravus": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Batedeira Planetária Britânia 500W 12 Velocidades BBPE01": {
     "ate": "2026-12-03T11:24-03:00",
@@ -23796,7 +23976,8 @@
    },
    "Batedeira Planetária Mondial Preto e Inox 700W.": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Bau Bauleto Traseiro Moto Bike 37l Plástico Abs C/encosto": {
     "ate": "2026-12-02T16:21-03:00",
@@ -23990,7 +24171,8 @@
    },
    "Chaleira Elétrica Jarra Café Chá Inox 110v": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Chaleira Elétrica Térmica Moderno 1.5 L preta e branca 110V/220v OliverHome": {
     "ate": "2026-12-02T16:21-03:00",
@@ -24407,6 +24589,10 @@
     "fonte": "ofertashubcasaecozinha",
     "fora": "resolvido"
    },
+   "Forma para Bolo para Air Fryer, Duas Formas de 6 Polegadas para Air Fryers, Compatível com a Maioria das Marcas de Air F": {
+    "ate": "2026-12-03T14:37-03:00",
+    "fonte": "ofertashubcasaecozinha"
+   },
    "Forma para air fryer descartável/ Forma Redonda Air Fryer Descartável": {
     "ate": "2026-12-02T13:55-03:00",
     "fonte": "ofertashubcasaecozinha",
@@ -24684,7 +24870,8 @@
    },
    "Jarra Vidro p/ Porta Geladeira Tampa Inox 1,8 Litros Solaris": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "resolvido"
    },
    "Jarra de Cristal Lines Canelada Suco Agua 900ml Wolff Jarra para Servir Bebidas Mesa Posta Decoração Elegante Jantar Uso": {
     "ate": "2026-12-03T14:00-03:00",
@@ -24708,12 +24895,17 @@
    },
    "Jogo 6 Copos de Vidro Canelado 450ml Elegante Resistente para Água Suco e Drinks": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Jogo De 9 Panelas Antiaderente Teflon Com Panela Pressão 2l": {
     "ate": "2026-12-02T12:18-03:00",
     "fonte": "ofertashubcasaecozinha",
     "fora": "resolvido"
+   },
+   "Jogo De Assadeiras Retangular Antiaderente 3 Peças Cereja Nacional": {
+    "ate": "2026-12-03T14:37-03:00",
+    "fonte": "promocoesssdodia"
    },
    "Jogo De Cama Casal Queen 800 Fios Algodão 2.50x2.30 Colcha De Cama Casal Premium Com Fronhas": {
     "ate": "2026-12-02T08:27-03:00",
@@ -24802,7 +24994,8 @@
    },
    "Jogo Jarra 1,3L com 6 Taças 240ml Lyor Cristal Lavanda Pintado à Mão para Suco Água Drinks Vinho Mesa Posta Presente Kit": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "não achei na API"
    },
    "Jogo Kit de Panelas Antiaderente 11 Peças com Panela de Pressão Fechamento Externo de 2.5L": {
     "ate": "2026-12-02T13:55-03:00",
@@ -24841,7 +25034,8 @@
    },
    "Jogo de Caldeirão Caçarola 26 cm 28 cm 30 cm Feijoada Kit 3 Jogos Hotel Restaurante Jogo de Panelas": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "resolvido"
    },
    "Jogo de Cama 400 Fios Casal Roupa de Cama Queen e Lençol Solteiro Tecido Aveludado Macio Premium": {
     "ate": "2026-12-02T20:34-03:00",
@@ -25715,7 +25909,8 @@
    },
    "Moedor de Pimenta e Sal Eletrico em Aço Inox Temperos": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Monitor Gamer AOC AGON G50 24 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F Preto": {
     "ate": "2026-12-02T21:18-03:00",
@@ -25859,6 +26054,11 @@
    },
    "Panela De Pressão Fechamento Externo Polida 4,5L Nacional": {
     "ate": "2026-12-03T12:53-03:00",
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
+   },
+   "Panela de Pressão Brinox 4,2L Bege Vanilla": {
+    "ate": "2026-12-03T14:37-03:00",
     "fonte": "promocoesssdodia"
    },
    "Panela de Pressão Brinox 4,2L Indução Preta 4952/512": {
@@ -25943,23 +26143,28 @@
    },
    "Piscina Estrutural 4678L Circular Deluxe + Filtro 110V ou 220V + Capa + Forro Bestway": {
     "ate": "2026-12-03T14:00-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Piscina Estrutural 4678L Circular Pro Max + Filtro 110v ou 220v + Capa + Lona Bestway": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Piscina Estrutural 6.473 Litros Deluxe Circular + Bomba Filtrante + Capa + Forro Bestway": {
     "ate": "2026-12-03T14:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Piscina Estrutural 9150L Circular Deluxe + Escada + Bomba Filtrante + Capa + Forro Bestway": {
     "ate": "2026-12-03T14:00-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Piscina Inflável 4600 Litros Bestway": {
     "ate": "2026-12-03T14:00-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Piscina com Armação Circular 3.600, 5.200, 7.200 ou 10.200 Litros MOR": {
     "ate": "2026-12-02T10:54-03:00",
@@ -26586,6 +26791,10 @@
     "ate": "2026-12-02T08:27-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
+   "Varal Sanfonado 80 cm dobrável retrátil e Não enferruja": {
+    "ate": "2026-12-03T14:37-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "Vaso Sanitário Monobloco Caixa Acoplada Privada Paris Branco": {
     "ate": "2026-12-02T19:11-03:00",
     "fonte": "promocoesssdodia"
@@ -26702,7 +26911,7 @@
   }
  },
  "fila_link": {
-  "em": "2026-12-01T14:24-03:00",
+  "em": "2026-12-01T14:37-03:00",
   "itens": [
    {
     "desconto": 0.668,
@@ -26905,7 +27114,7 @@
     "titulo": "Guarda-roupa 4 Portas Renzo Solteiro 135cm 5 Nichos Quarto Cor Carvalho"
    }
   ],
-  "total": 164
+  "total": 165
  },
  "fotos_hash": {
   "MLB16141679": [
@@ -27324,6 +27533,10 @@
    "a461c8b8c0c4e4c0",
    "2026-11-30T21:21-03:00"
   ],
+  "SHP58258649130": [
+   "1ff2b6f5c9693107",
+   "2026-12-01T14:40-03:00"
+  ],
   "SHP58260399841": [
    "edbdb73733a3e7cb",
    "2026-11-30T21:45-03:00"
@@ -27362,7 +27575,7 @@
   ]
  },
  "fraldas_ml": {
-  "em": "2026-12-01T14:24-03:00",
+  "em": "2026-12-01T14:37-03:00",
   "itens": []
  },
  "hist_dia": {
@@ -27374,9 +27587,9 @@
   },
   "2026-12-01": {
    "copias": 8,
-   "cupons": 8,
-   "posts": 30,
-   "shopee": 29
+   "cupons": 11,
+   "posts": 32,
+   "shopee": 31
   }
  },
  "links": {
@@ -27527,6 +27740,25 @@
     }
    ],
    "criado": "2026-12-01T14:06-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "113": {
+   "blocos": [
+    {
+     "codigo": "BOMDEMAIS30",
+     "html": "<b>🎟️ BOMDEMAIS30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 26/12\n👉 <a href=\"https://bit.ly/4tv3RHB\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "COMMELI30",
+     "html": "<b>🎟️ COMMELI30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 26/12\n👉 <a href=\"https://bit.ly/4AmZam8\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "LEVEAGORA35",
+     "html": "<b>🎟️ LEVEAGORA35</b> 👉 <b>35% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 10/01\n👉 <a href=\"https://bit.ly/3V672sO\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-01T14:39-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
@@ -28277,6 +28509,48 @@
     "tipo": null,
     "titulo": "Cesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multiuso",
     "vendas": 2496
+   },
+   {
+    "a_partir": true,
+    "categoria": "quarto",
+    "cupom": false,
+    "de": null,
+    "fonte": null,
+    "hora": "14:40",
+    "id": "SHP58258649130",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mq8wa2jym9kx46",
+    "link": "https://s.shopee.com.br/40iX7AxKyr",
+    "link_wa": "https://s.shopee.com.br/4qHe6huVaW",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.9,
+    "preco": 169.14,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "【Abranuv PRO2.0】Travesseiro Cervical Ergonômico Espuma Memory Sono Profundo Sem Insônia S-5431 TOP",
+    "vendas": 9058
+   },
+   {
+    "a_partir": false,
+    "categoria": "banheiro",
+    "cupom": false,
+    "de": null,
+    "fonte": null,
+    "hora": "14:40",
+    "id": "SHP16610445000",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
+    "link": "https://s.shopee.com.br/1BOLkVqP1O",
+    "link_wa": "https://s.shopee.com.br/8KrWHgP3C5",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.9,
+    "preco": 34.65,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido",
+    "vendas": 10548
    }
   ]
  },
@@ -28856,6 +29130,18 @@
    "2026-12-01T14:26-03:00",
    64.9,
    "Cesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multius"
+  ],
+  [
+   "SHP58258649130",
+   "2026-12-01T14:40-03:00",
+   169.14,
+   "【Abranuv PRO2.0】Travesseiro Cervical Ergonômico Espuma Memory Sono Profundo Sem "
+  ],
+  [
+   "SHP16610445000",
+   "2026-12-01T14:40-03:00",
+   34.65,
+   "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecid"
   ]
  ],
  "precos": {
@@ -29078,6 +29364,15 @@
     ]
    ],
    "min": 147.06
+  },
+  "MLB21517940": {
+   "historico": [
+    [
+     "2026-12-01",
+     129.9
+    ]
+   ],
+   "min": 129.9
   },
   "MLB21766858": {
    "historico": [
@@ -31827,6 +32122,10 @@
     [
      "2026-12-01",
      28.0
+    ],
+    [
+     "2026-12-01",
+     15.9
     ]
    ],
    "min": 15.9
@@ -33049,6 +33348,10 @@
     [
      "2026-12-01",
      21.9
+    ],
+    [
+     "2026-12-01",
+     17.9
     ]
    ],
    "min": 17.9
@@ -37930,6 +38233,10 @@
     [
      "2026-11-30",
      22.22
+    ],
+    [
+     "2026-12-01",
+     24.5
     ]
    ],
    "min": 22.22
@@ -44451,6 +44758,10 @@
     [
      "2026-12-01",
      32.9
+    ],
+    [
+     "2026-12-01",
+     30.9
     ]
    ],
    "min": 30.9
@@ -46349,6 +46660,10 @@
     [
      "2026-11-30",
      20.74
+    ],
+    [
+     "2026-12-01",
+     23.42
     ]
    ],
    "min": 20.74
@@ -48923,6 +49238,10 @@
     [
      "2026-11-30",
      23.99
+    ],
+    [
+     "2026-12-01",
+     24.9
     ]
    ],
    "min": 23.99
@@ -49016,6 +49335,10 @@
     [
      "2026-12-01",
      56.99
+    ],
+    [
+     "2026-12-01",
+     34.9
     ]
    ],
    "min": 32.9
@@ -50501,6 +50824,15 @@
    ],
    "min": 19.89
   },
+  "SHP58258649130": {
+   "historico": [
+    [
+     "2026-12-01",
+     169.14
+    ]
+   ],
+   "min": 169.14
+  },
   "SHP58258677338": {
    "historico": [
     [
@@ -51832,6 +52164,10 @@
     [
      "2026-12-01",
      41.9
+    ],
+    [
+     "2026-12-01",
+     26.9
     ]
    ],
    "min": 23.9
@@ -52428,6 +52764,10 @@
     [
      "2026-11-30",
      99.9
+    ],
+    [
+     "2026-12-01",
+     77.9
     ]
    ],
    "min": 73.9
@@ -52658,12 +52998,12 @@
   }
  },
  "resumo_enviado": "2026-11-30",
- "rodada_n": 54,
+ "rodada_n": 55,
  "shopee": {
   "acompanhados": {
    "SHP10220123465": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP10283688321": {
     "ate": "2026-12-31",
@@ -52671,7 +53011,7 @@
    },
    "SHP10386271122": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T14:26-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP10398027894": {
     "ate": "2026-12-30",
@@ -52771,7 +53111,7 @@
    },
    "SHP15609062103": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T14:26-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP15680678136": {
     "ate": "2026-12-31",
@@ -52791,7 +53131,7 @@
    },
    "SHP16610445000": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP16861686073": {
     "ate": "2026-12-31",
@@ -52799,7 +53139,7 @@
    },
    "SHP17039397590": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP17168094031": {
     "ate": "2026-12-31",
@@ -52807,7 +53147,7 @@
    },
    "SHP17240531291": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP17280758308": {
     "ate": "2026-12-31",
@@ -52839,7 +53179,7 @@
    },
    "SHP18099658757": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP18175041644": {
     "ate": "2026-12-31",
@@ -52899,7 +53239,7 @@
    },
    "SHP18407103571": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP18475048407": {
     "ate": "2026-12-30",
@@ -52991,11 +53331,11 @@
    },
    "SHP18897734400": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP18897980849": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP18898016616": {
     "ate": "2026-12-31",
@@ -53007,7 +53347,7 @@
    },
    "SHP18899549441": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP18899913605": {
     "ate": "2026-12-30",
@@ -53103,7 +53443,7 @@
    },
    "SHP19399663917": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP19399677851": {
     "ate": "2026-12-31",
@@ -53115,7 +53455,7 @@
    },
    "SHP19472058506": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP19499319154": {
     "ate": "2026-12-31",
@@ -53127,7 +53467,7 @@
    },
    "SHP19506798179": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP19597455368": {
     "ate": "2026-12-31",
@@ -53139,7 +53479,7 @@
    },
    "SHP19599321423": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP19599673318": {
     "ate": "2026-12-31",
@@ -53363,7 +53703,7 @@
    },
    "SHP20498131325": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP20498295169": {
     "ate": "2026-12-31",
@@ -53379,7 +53719,7 @@
    },
    "SHP20598032089": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP20598461061": {
     "ate": "2026-12-31",
@@ -53567,7 +53907,7 @@
    },
    "SHP21497454288": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP21497683409": {
     "ate": "2026-12-31",
@@ -53591,7 +53931,7 @@
    },
    "SHP21499068114": {
     "ate": "2026-12-30",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP21597521564": {
     "ate": "2026-12-31",
@@ -53627,7 +53967,7 @@
    },
    "SHP21699756639": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP21797728567": {
     "ate": "2026-12-30",
@@ -53663,11 +54003,11 @@
    },
    "SHP21898489199": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP21899208895": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP21944291783": {
     "ate": "2026-12-31",
@@ -53683,7 +54023,7 @@
    },
    "SHP21999026939": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP21999190719": {
     "ate": "2026-12-31",
@@ -53715,7 +54055,7 @@
    },
    "SHP22093240035": {
     "ate": "2026-12-30",
-    "visto": "2026-12-01T08:22-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22093527112": {
     "ate": "2026-12-31",
@@ -53757,6 +54097,10 @@
     "ate": "2026-12-31",
     "visto": "2026-12-01T13:32-03:00"
    },
+   "SHP22098763169": {
+    "ate": "2026-12-31",
+    "visto": "2026-12-01T14:40-03:00"
+   },
    "SHP22098833145": {
     "ate": "2026-12-31",
     "visto": "2026-12-01T14:26-03:00"
@@ -53787,7 +54131,7 @@
    },
    "SHP22099506983": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22099587397": {
     "ate": "2026-12-31",
@@ -53811,7 +54155,7 @@
    },
    "SHP22193625100": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22193700289": {
     "ate": "2026-12-31",
@@ -53855,11 +54199,11 @@
    },
    "SHP22197373105": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22197398647": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22197499150": {
     "ate": "2026-12-31",
@@ -53891,7 +54235,7 @@
    },
    "SHP22198784310": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22198797147": {
     "ate": "2026-12-31",
@@ -53967,7 +54311,7 @@
    },
    "SHP22294726823": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:22-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22294868526": {
     "ate": "2026-12-31",
@@ -53995,7 +54339,7 @@
    },
    "SHP22298032643": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22298233297": {
     "ate": "2026-12-31",
@@ -54083,7 +54427,7 @@
    },
    "SHP22395131762": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22396087815": {
     "ate": "2026-12-31",
@@ -54099,7 +54443,7 @@
    },
    "SHP22398125067": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22398154478": {
     "ate": "2026-12-31",
@@ -54131,7 +54475,7 @@
    },
    "SHP22399365280": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:22-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22399366526": {
     "ate": "2026-12-31",
@@ -54215,7 +54559,7 @@
    },
    "SHP22494963134": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22495005255": {
     "ate": "2026-12-31",
@@ -54243,7 +54587,7 @@
    },
    "SHP22498569123": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22498718852": {
     "ate": "2026-12-31",
@@ -54319,7 +54663,7 @@
    },
    "SHP22597678780": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22598045812": {
     "ate": "2026-12-30",
@@ -54391,7 +54735,7 @@
    },
    "SHP22697353080": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22697654212": {
     "ate": "2026-12-31",
@@ -54423,7 +54767,7 @@
    },
    "SHP22794526953": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22794554573": {
     "ate": "2026-12-31",
@@ -54463,7 +54807,7 @@
    },
    "SHP22798460184": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22798832645": {
     "ate": "2026-12-31",
@@ -54519,7 +54863,7 @@
    },
    "SHP22893738408": {
     "ate": "2026-12-30",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22893819532": {
     "ate": "2026-12-31",
@@ -54527,7 +54871,7 @@
    },
    "SHP22893873080": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22894028822": {
     "ate": "2026-12-31",
@@ -54539,7 +54883,7 @@
    },
    "SHP22894216657": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:22-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22894424524": {
     "ate": "2026-12-31",
@@ -54623,7 +54967,7 @@
    },
    "SHP22993631621": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22994161307": {
     "ate": "2026-12-31",
@@ -54675,7 +55019,7 @@
    },
    "SHP22998007959": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP22998047102": {
     "ate": "2026-12-31",
@@ -54715,7 +55059,7 @@
    },
    "SHP22998933749": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23025155762": {
     "ate": "2026-12-30",
@@ -54724,6 +55068,10 @@
    "SHP23091081617": {
     "ate": "2026-12-31",
     "visto": "2026-12-01T11:50-03:00"
+   },
+   "SHP23092250306": {
+    "ate": "2026-12-31",
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23092802554": {
     "ate": "2026-12-31",
@@ -54755,7 +55103,7 @@
    },
    "SHP23094191598": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23094877853": {
     "ate": "2026-12-31",
@@ -55033,13 +55381,17 @@
     "ate": "2026-12-31",
     "visto": "2026-12-01T09:23-03:00"
    },
+   "SHP23392188564": {
+    "ate": "2026-12-31",
+    "visto": "2026-12-01T14:40-03:00"
+   },
    "SHP23392273117": {
     "ate": "2026-12-31",
     "visto": "2026-12-01T10:19-03:00"
    },
    "SHP23393729993": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23393855379": {
     "ate": "2026-12-31",
@@ -55055,7 +55407,7 @@
    },
    "SHP23394255738": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23394276680": {
     "ate": "2026-12-31",
@@ -55139,7 +55491,7 @@
    },
    "SHP23398769458": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23398776792": {
     "ate": "2026-12-30",
@@ -55191,7 +55543,7 @@
    },
    "SHP23493849040": {
     "ate": "2026-12-30",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23493930815": {
     "ate": "2026-12-31",
@@ -55263,7 +55615,7 @@
    },
    "SHP23499414421": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23499558500": {
     "ate": "2026-12-31",
@@ -55271,7 +55623,7 @@
    },
    "SHP23524680892": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23592557724": {
     "ate": "2026-12-31",
@@ -55387,7 +55739,7 @@
    },
    "SHP23599005465": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23615780781": {
     "ate": "2026-12-31",
@@ -55407,11 +55759,11 @@
    },
    "SHP23693732086": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23694145234": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:22-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23694250179": {
     "ate": "2026-12-31",
@@ -55419,7 +55771,7 @@
    },
    "SHP23694382993": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23694425028": {
     "ate": "2026-12-31",
@@ -55447,7 +55799,7 @@
    },
    "SHP23697610532": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T09:06-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23697710573": {
     "ate": "2026-12-31",
@@ -55455,7 +55807,7 @@
    },
    "SHP23698029372": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23698179357": {
     "ate": "2026-12-31",
@@ -55527,7 +55879,7 @@
    },
    "SHP23793814742": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23794330101": {
     "ate": "2026-12-31",
@@ -55575,7 +55927,7 @@
    },
    "SHP23798171733": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23798178107": {
     "ate": "2026-12-30",
@@ -55583,7 +55935,7 @@
    },
    "SHP23798193527": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23798534321": {
     "ate": "2026-12-31",
@@ -55755,7 +56107,7 @@
    },
    "SHP23993058946": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23993213382": {
     "ate": "2026-12-31",
@@ -55775,7 +56127,7 @@
    },
    "SHP23993408966": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23993813466": {
     "ate": "2026-12-31",
@@ -55859,7 +56211,7 @@
    },
    "SHP23998736793": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23999011126": {
     "ate": "2026-12-31",
@@ -55875,7 +56227,7 @@
    },
    "SHP23999293617": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP23999479115": {
     "ate": "2026-12-30",
@@ -55907,7 +56259,7 @@
    },
    "SHP26880336953": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T09:06-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP26894959240": {
     "ate": "2026-12-31",
@@ -55935,7 +56287,7 @@
    },
    "SHP27794250681": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP27968827694": {
     "ate": "2026-12-31",
@@ -55947,7 +56299,7 @@
    },
    "SHP28090542009": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP28763885203": {
     "ate": "2026-12-31",
@@ -55959,7 +56311,7 @@
    },
    "SHP28778527681": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP28814000001": {
     "ate": "2026-12-31",
@@ -56039,7 +56391,7 @@
    },
    "SHP40971673156": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP41083665445": {
     "ate": "2026-12-31",
@@ -56103,7 +56455,7 @@
    },
    "SHP43079698414": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP43103331780": {
     "ate": "2026-12-31",
@@ -56247,7 +56599,7 @@
    },
    "SHP46955616790": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP47056108442": {
     "ate": "2026-12-31",
@@ -56505,6 +56857,10 @@
     "ate": "2026-12-31",
     "visto": "2026-12-01T10:19-03:00"
    },
+   "SHP53417063989": {
+    "ate": "2026-12-31",
+    "visto": "2026-12-01T14:40-03:00"
+   },
    "SHP53561952499": {
     "ate": "2026-12-31",
     "visto": "2026-12-01T14:26-03:00"
@@ -56515,7 +56871,7 @@
    },
    "SHP53616416772": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP53750943172": {
     "ate": "2026-12-30",
@@ -56619,7 +56975,7 @@
    },
    "SHP55706280428": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP55811225130": {
     "ate": "2026-12-31",
@@ -56727,7 +57083,7 @@
    },
    "SHP58201458069": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58201516213": {
     "ate": "2026-12-31",
@@ -56787,7 +57143,7 @@
    },
    "SHP58202630911": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58203053079": {
     "ate": "2026-12-31",
@@ -56819,7 +57175,7 @@
    },
    "SHP58203800944": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58203806027": {
     "ate": "2026-12-31",
@@ -57015,7 +57371,7 @@
    },
    "SHP58208888653": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58209055591": {
     "ate": "2026-12-31",
@@ -57283,7 +57639,7 @@
    },
    "SHP58216445528": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58216601427": {
     "ate": "2026-12-31",
@@ -57347,7 +57703,7 @@
    },
    "SHP58217775396": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58217861096": {
     "ate": "2026-12-31",
@@ -57375,7 +57731,7 @@
    },
    "SHP58218151293": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58218234302": {
     "ate": "2026-12-31",
@@ -57383,7 +57739,7 @@
    },
    "SHP58218273007": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58218308123": {
     "ate": "2026-12-31",
@@ -57503,7 +57859,7 @@
    },
    "SHP58250711316": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58250985764": {
     "ate": "2026-12-31",
@@ -57527,7 +57883,7 @@
    },
    "SHP58251453803": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58251519281": {
     "ate": "2026-12-31",
@@ -57651,7 +58007,7 @@
    },
    "SHP58255383894": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58255453372": {
     "ate": "2026-12-31",
@@ -57785,6 +58141,10 @@
     "ate": "2026-12-31",
     "visto": "2026-12-01T09:06-03:00"
    },
+   "SHP58258649130": {
+    "ate": "2026-12-31",
+    "visto": "2026-12-01T14:40-03:00"
+   },
    "SHP58258677338": {
     "ate": "2026-12-31",
     "visto": "2026-12-01T09:51-03:00"
@@ -57867,7 +58227,7 @@
    },
    "SHP58260399841": {
     "ate": "2026-12-30",
-    "visto": "2026-11-30T21:45-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58260405840": {
     "ate": "2026-12-31",
@@ -57939,7 +58299,7 @@
    },
    "SHP58262309675": {
     "ate": "2026-12-30",
-    "visto": "2026-11-30T21:45-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58262355870": {
     "ate": "2026-12-31",
@@ -57995,7 +58355,7 @@
    },
    "SHP58263608374": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58263625920": {
     "ate": "2026-12-31",
@@ -58031,7 +58391,7 @@
    },
    "SHP58264179277": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58264839992": {
     "ate": "2026-12-31",
@@ -58063,7 +58423,7 @@
    },
    "SHP58265177630": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58265333281": {
     "ate": "2026-12-31",
@@ -58123,7 +58483,7 @@
    },
    "SHP58266863053": {
     "ate": "2026-12-30",
-    "visto": "2026-11-30T21:45-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58266952229": {
     "ate": "2026-12-31",
@@ -58171,7 +58531,7 @@
    },
    "SHP58267776581": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58267811082": {
     "ate": "2026-12-30",
@@ -58187,7 +58547,7 @@
    },
    "SHP58268303881": {
     "ate": "2026-12-30",
-    "visto": "2026-12-01T08:22-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58268349245": {
     "ate": "2026-12-30",
@@ -58331,7 +58691,7 @@
    },
    "SHP58270192417": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58270408904": {
     "ate": "2026-12-30",
@@ -58343,7 +58703,7 @@
    },
    "SHP58270942773": {
     "ate": "2026-12-30",
-    "visto": "2026-11-30T21:45-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP58271143252": {
     "ate": "2026-12-31",
@@ -58379,7 +58739,7 @@
    },
    "SHP8880947046": {
     "ate": "2026-12-31",
-    "visto": "2026-12-01T08:38-03:00"
+    "visto": "2026-12-01T14:40-03:00"
    },
    "SHP8915715051": {
     "ate": "2026-12-31",
@@ -58403,13 +58763,12 @@
    }
   },
   "hora": [
-   "2026-12-01T13:32-03:00",
-   "2026-12-01T13:32-03:00",
    "2026-12-01T14:01-03:00",
-   "2026-12-01T14:01-03:00"
+   "2026-12-01T14:01-03:00",
+   "2026-12-01T14:40-03:00",
+   "2026-12-01T14:40-03:00"
   ],
   "hora_copias": [
-   "2026-12-01T13:32-03:00",
    "2026-12-01T14:26-03:00"
   ],
   "postados": {
@@ -58419,6 +58778,7 @@
    "SHP14743161697": "2026-12-01T12:56-03:00",
    "SHP14828351521": "2026-12-01T09:06-03:00",
    "SHP15609062103": "2026-11-30T18:38-03:00",
+   "SHP16610445000": "2026-12-01T14:40-03:00",
    "SHP18071105004": "2026-12-01T13:32-03:00",
    "SHP18399253901": "2026-11-30T15:15-03:00",
    "SHP18475048407": "2026-11-30T15:44-03:00",
@@ -58498,6 +58858,7 @@
    "SHP58250219337": "2026-11-30T18:38-03:00",
    "SHP58253145740": "2026-11-30T18:38-03:00",
    "SHP58256596821": "2026-11-30T21:21-03:00",
+   "SHP58258649130": "2026-12-01T14:40-03:00",
    "SHP58260399841": "2026-11-30T21:45-03:00",
    "SHP58262462511": "2026-11-30T12:41-03:00",
    "SHP58263203459": "2026-11-30T20:36-03:00",
@@ -58509,10 +58870,11 @@
    "SHP8020679826": "2026-11-30T08:30-03:00",
    "SHP9355255471": "2026-11-30T12:02-03:00"
   },
-  "termo": 24,
+  "termo": 27,
   "tipos": {
    "2026-12-01": [
     "abajur",
+    "abranuv",
     "air",
     "almofada",
     "aspirador",
@@ -58524,6 +58886,7 @@
     "fronha",
     "gancho",
     "lampada",
+    "lenco umedecido",
     "liquidificador",
     "maquina",
     "maria",
@@ -58574,6 +58937,11 @@
     "preco": 212.33,
     "quando": "2026-11-30T18:38-03:00",
     "titulo": "Escapamento Escape Eletrônico Difusor Universal Ronco Esportivo Botão Turbão"
+   },
+   "SHP16610445000": {
+    "preco": 34.65,
+    "quando": "2026-12-01T14:40-03:00",
+    "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecid"
    },
    "SHP18071105004": {
     "preco": 52.9,
@@ -58970,6 +59338,11 @@
     "quando": "2026-11-30T21:21-03:00",
     "titulo": "Kit 50 Cabides Veludo De Roupa Antideslizante Slim Adulto  Gancho 360°"
    },
+   "SHP58258649130": {
+    "preco": 169.14,
+    "quando": "2026-12-01T14:40-03:00",
+    "titulo": "【Abranuv PRO2.0】Travesseiro Cervical Ergonômico Espuma Memory Sono Profundo Sem "
+   },
    "SHP58260399841": {
     "preco": 24.5,
     "quando": "2026-11-30T21:45-03:00",
@@ -59024,7 +59397,7 @@
  },
  "vigias_avisados": {},
  "vitrine": {
-  "em": "2026-12-01T14:24-03:00",
+  "em": "2026-12-01T14:37-03:00",
   "itens": [
    {
     "categoria": "outros",
@@ -59238,6 +59611,30 @@
   ]
  },
  "vitrine_shopee": [
+  {
+   "a_partir": false,
+   "categoria": "banheiro",
+   "de": null,
+   "em": "2026-12-01T14:40-03:00",
+   "id": "SHP16610445000",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
+   "link": "https://s.shopee.com.br/4fyDuwhPPX",
+   "loja": "shopee",
+   "preco": 34.65,
+   "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido"
+  },
+  {
+   "a_partir": true,
+   "categoria": "quarto",
+   "de": null,
+   "em": "2026-12-01T14:40-03:00",
+   "id": "SHP58258649130",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mq8wa2jym9kx46",
+   "link": "https://s.shopee.com.br/1BOLjy87lA",
+   "loja": "shopee",
+   "preco": 169.14,
+   "titulo": "【Abranuv PRO2.0】Travesseiro Cervical Ergonômico Espuma Memory Sono Profundo Sem Insônia S-5431 TOP"
+  },
   {
    "a_partir": false,
    "categoria": "lavanderia",
@@ -59573,30 +59970,6 @@
    "loja": "shopee",
    "preco": 16.88,
    "titulo": "Suporte De Shampoo Organizador Metal Prateleiras De Banheiro Cozinha NA PAREDE"
-  },
-  {
-   "a_partir": true,
-   "categoria": "cozinha",
-   "de": null,
-   "em": "2026-12-01T08:22-03:00",
-   "id": "SHP22294726823",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi3umum6ax35df",
-   "link": "https://s.shopee.com.br/3g5gIYYh6T",
-   "loja": "shopee",
-   "preco": 1.89,
-   "titulo": "Gancho Adesivo para Parede Transparente Cozinha Sem Costura Gancho Adesivos Banheiro Organizado Pegajoso Ganch"
-  },
-  {
-   "a_partir": true,
-   "categoria": "cozinha",
-   "de": null,
-   "em": "2026-11-30T21:45-03:00",
-   "id": "SHP58260399841",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mvks39pbuku8e7",
-   "link": "https://s.shopee.com.br/9pgIwVFMxl",
-   "loja": "shopee",
-   "preco": 24.5,
-   "titulo": "Estante Prateleira, Sapateira Organizadora Multiuso 2 a 7 Preta, Moderna, Banheiro, Cozinha, Quarto, Lavanderi"
   }
  ],
  "wa_conferidos": {
