@@ -56,7 +56,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   e nunca com sinal de bebê (`_SINAL_BEBE`). Suplemento sem "vitamina" solta (liquidificador "de vitamina"); sem a regra
   "+14 anos/adulto" (travesseiro adulto). `fora_da_casa`: pet sempre fora; coisa de criança fora (é do Chocalho), menos
   organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
-  (`_CASA`), fora ("na dúvida, bloqueia").
+  (`_CASA`), fora ("na dúvida, bloqueia"). 01/12: bicicleta/patinete/capacete sempre fora (`_VEICULO`; "tamanho do quadro" casava com quadro decorativo) e "processador" só como processador de alimentos (Smart TV "Processador α7" passava).
   Ciclo A (30/11, escolha do Leonardo): um ciclo só. `ciclo.rodar_extras` roda cada nicho de `NICHOS_EXTRAS` (ciclo.yml,
   padrão `moraconche`, ligado em 29/11 com aprovação do Leonardo) logo DEPOIS da rodada do Chocalho, como outro `bot.main`, com `nicho.ambiente_de(n)` (NICHO + o
   `ambiente` do nicho: canal `@moraconche`, grupo, `WA_FILA` própria `fila_wa_moraconche`, `FONTES_OFERTAS_TG` de casa,

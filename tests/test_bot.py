@@ -3964,3 +3964,12 @@ def test_lote_extra_com_pausado():
     estado = {"links": {}, "lote": None, "lote_extra": {"ids": ["MLB1", "MLB2"]}}
     ok, msg = lote.aplicar_resposta(estado, "⚠️ Este URL corresponde a um produto pausado.\nhttps://meli.la/bbb")
     assert ok and estado["links"] == {"MLB2": "https://meli.la/bbb"} and estado["lote_extra"] is None
+
+
+def test_moraconche_bicicleta_e_tv_fora(monkeypatch):
+    from bot import filtros
+    monkeypatch.setenv("NICHO", "moraconche")
+    assert filtros.fora_da_faixa("Bicicleta Aro 29 Gts Dexter 24 Marchas Freio A Disco Tamanho Do Quadro 17", "outros")
+    assert filtros.fora_da_faixa("Smart TV LG UHD AI UA75 50 polegadas HDR10 Pro Processador α7 AI Ger8 webOS", "outros")
+    assert filtros.fora_da_faixa("Processador de Alimentos Philco 2 em 1 900W", "outros") is None
+    assert filtros.fora_da_faixa("Rack Bancada Para Tv Até 75 Polegadas Sala", "outros") is None

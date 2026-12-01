@@ -215,7 +215,7 @@ _CASA = re.compile(
     r"\b(casa|lar|cozinha|banheiro|lavanderia|quarto|sala|varanda|jardim|quintal|escritorio em casa|"
     r"panelas?|frigideiras?|facas?|tabuas?|potes?|tempero|escorredor|talher(es)?|pratos?|copos?|xicaras?|canecas?|"
     r"garrafas?|airfryer|air fryer|formas?|assadeiras?|liquidificador|mixer|batedeira|cafeteira|chaleira|sanduicheira|"
-    r"torradeira|processador|espremedor|ralador|utensilios?|marmiteira|lancheira termica|espumador|moedor|leiteira|cafe|confeitar|confeitaria|"
+    r"torradeira|(multi)?processador(es)? de (alimentos?|comida|legumes)|processador eletrico|espremedor|ralador|utensilios?|marmiteira|lancheira termica|espumador|moedor|leiteira|cafe|confeitar|confeitaria|"
     r"mop|rodo|vassouras?|escovas? de limpeza|esponjas?|panos?|limpeza|aspirador|baldes?|lixeiras?|saco de lixo|"
     r"varal|cestos?|prendedor|cabides?|tabua de passar|ferro de passar|"
     r"toalhas?|tapetes?|capacho|chuveiro|ducha|saboneteira|porta (shampoo|papel|tempero|talher|escova|controle|retrato)|"
@@ -240,7 +240,9 @@ _NAO_CASA = re.compile(
 )
 # Carro e moto ficam fora mesmo com palavra de casa ("caixa de ferramentas para reparo de carros")
 _VEICULO = re.compile(r"\b(carros?|automotiv[oa]s?|automoveis|veicular|veiculos?|motos?|motocicletas?|pneus?|"
-                      r"estepe|para.?brisa|retrovisor)\b")
+                      r"estepe|para.?brisa|retrovisor|"
+                      # 01/12: bicicleta sempre fora ("tamanho do quadro" casava com quadro decorativo)
+                      r"bicicletas?|bikes?|patinetes?|scooters?|capacetes?)\b")
 _PET = re.compile(r"\b(cachorr[oa]s?|caes|cao|gatos?|pets?|racao|coleira|caixa de areia|arranhador)\b")
 # Guardar/organizar coisas de criança é de casa (organizador de brinquedos pode sair nos dois)
 _GUARDA_COISAS = re.compile(r"\b(organizador(es|a|as)?|caixas?|bau|prateleiras?|cestos?|nichos?|estante)\b")
@@ -255,7 +257,7 @@ def fora_da_casa(titulo):
     if _PET.search(t):
         return "produto para pet"
     if _VEICULO.search(t):
-        return "produto de carro ou moto"
+        return "veículo (carro, moto, bicicleta)"
     if _NAO_CASA.search(t) and not casa:
         return "não é de casa (moda, beleza, eletrônico ou carro)"
     if _DE_CRIANCA.search(t) and not _GUARDA_COISAS.search(t):
