@@ -190,3 +190,11 @@ export async function versaoWhatsApp() {
   }
   return versaoBoa;
 }
+
+// Rampa de aquecimento vinda de WA_RAMPA ("dia:posts,dia:posts,..."); inválida ou sem o dia 0 → null (usa a padrão).
+export function lerRampa(texto) {
+  const degraus = String(texto || "").split(",").map((p) => p.split(":").map((n) => Number(n.trim())))
+    .filter(([d, n]) => Number.isInteger(d) && d >= 0 && Number.isInteger(n) && n > 0)
+    .sort((a, b) => a[0] - b[0]);
+  return degraus.length && degraus[0][0] === 0 ? degraus : null;
+}

@@ -11,7 +11,7 @@ import makeWASocket, { Browsers, DisconnectReason, prepareWAMessageMedia, useMul
 import pino from "pino";
 
 import { NOME, PASTA_AUTH, RAIZ, abrirSessao, anotarHistorico, anotarRadar, avisar, codigoConvite, cotaAteAgora, dormir, gravarEstado,
-  guardarSessao, lerEstado, naMeiaNoite, ordenarFila, sortearIntervalo, versaoWhatsApp } from "./comum.mjs";
+  guardarSessao, lerEstado, lerRampa, naMeiaNoite, ordenarFila, sortearIntervalo, versaoWhatsApp } from "./comum.mjs";
 
 const FILA = path.resolve(RAIZ, process.env.WA_FILA || "fila_wa");
 // Aquecimento automático: o ritmo sobe sozinho conforme o número ganha
@@ -21,9 +21,12 @@ const FILA = path.resolve(RAIZ, process.env.WA_FILA || "fila_wa");
 // 25/11 (dia 15 da conta, ainda em 80): ele pediu 150/dia no grupo (50 Shopee do bot + 50 ML do bot + 50 copiadas;
 // sem o ML, 100 copiadas). Sobe em 3 degraus para não assustar o WhatsApp: 110 em 26/11, 130 em 27/11, 150 a partir
 // de 28/11. Para caber 150 das 7h às 23h, o intervalo sorteado passou a 3 a 8 min (ciclo.yml).
-const RAMPA = [ // [a partir do dia (contado pela data de Brasília), posts por dia]
+// 01/12: cada nicho pode ter a própria rampa em WA_RAMPA ("dia:posts,dia:posts,..."), passada pelo ciclo.yml.
+// O Moraconchê (número conectado em 30/11) sobe um degrau por dia, a pedido do Leonardo.
+const RAMPA_PADRAO = [ // [a partir do dia (contado pela data de Brasília), posts por dia]
   [0, 4], [4, 10], [8, 14], [11, 60], [13, 80], [15, 110], [16, 130], [17, 150],
 ];
+const RAMPA = lerRampa(process.env.WA_RAMPA) || RAMPA_PADRAO;
 const VALIDADE_ITEM = 3 * 60 * 60 * 1000; // oferta parada há mais de 3h na fila não sai
 const FIM = Date.now() + Number(process.env.WA_HORAS || 5.6) * 3600 * 1000;
 const HORA_INICIO = Number(process.env.WA_HORA_INICIO || 7);

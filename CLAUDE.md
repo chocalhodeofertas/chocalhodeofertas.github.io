@@ -223,7 +223,7 @@ Textos para o dono do projeto sempre em português do Brasil.
 - `whatsapp.py` + `wa/servico.mjs`: fila em `fila_wa/` (fora do git; passa de um ciclo para o outro pelo cache do Actions,
   passos "Recuperar/Guardar a fila do WhatsApp" no ciclo.yml, 21/11: antes sumia na troca de ciclo); o serviço (Baileys) posta com aquecimento automático
   (4 → 10 → 14 → 60 → 80 → 110 → 130 → 150 posts/dia nos índices 0, 4, 8, 11, 13, 15, 16 e 17 de `RAMPA`, contados pela data
-  de Brasília; 25/11 ainda era 80. Decisão dele em 25/11: 150/dia no grupo (50 Shopee + 50 ML + 50 copiadas): 110 em 26/11, 130 em 27/11, 150 a partir de 28/11), só das 7h às 23h, alterna ML/Shopee,
+  de Brasília; rampa própria por nicho em `WA_RAMPA` (`comum.lerRampa`, "dia:posts,..."; 01/12: Moraconchê sobe 1 degrau por dia desde 30/11, `WA_RAMPA_MORACONCHE` no ciclo.yml: 4, 10, 18, 26, 35, 45, 55, 65, 80, 95, 110, 130, 150 a partir de 12/12); 25/11 ainda era 80. Decisão dele em 25/11: 150/dia no grupo (50 Shopee + 50 ML + 50 copiadas): 110 em 26/11, 130 em 27/11, 150 a partir de 28/11), só das 7h às 23h, alterna ML/Shopee,
   intervalo sorteado de 3 a 8 min (`WA_INTERVALO_MIN/MAX`, fixos no ciclo.yml desde 25/11; era 4 a 13) e o limite do dia espalhado pelas horas (`comum.mjs: cotaAteAgora`;
   às 12h só pode ter saído 4/16 do limite); avisa quando cai por mais de 10 min, quando volta e quando a pausa de segurança acaba;
   Radar (`comum.mjs: anotarRadar`): `wa_estado.json: radar[dia][hora] = [entradas, saídas, mensagens]`, 45 dias, só contagens;

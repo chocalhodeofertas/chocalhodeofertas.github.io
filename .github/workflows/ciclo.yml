@@ -66,7 +66,7 @@ jobs:
           # WhatsApp do Moraconchê: número e grupo próprios, só depois de conectado (data/moraconche/wa_sessao.enc)
           MC_PID=""
           if [[ ",$NICHOS_EXTRAS," == *",moraconche,"* && -f data/moraconche/wa_sessao.enc ]]; then
-            NICHO=moraconche WA_FILA=fila_wa_moraconche WHATSAPP_GRUPO="$WHATSAPP_GRUPO_MORACONCHE" node wa/servico.mjs &
+            NICHO=moraconche WA_FILA=fila_wa_moraconche WA_RAMPA="$WA_RAMPA_MORACONCHE" WHATSAPP_GRUPO="$WHATSAPP_GRUPO_MORACONCHE" node wa/servico.mjs &
             MC_PID=$!
           fi
           python -m bot.ciclo --horas 5.5 || STATUS=$?
@@ -88,6 +88,9 @@ jobs:
           WA_MAX_DIA: ${{ vars.WA_MAX_DIA }}
           WA_INTERVALO_MIN: '3'  # 25/11: 3 a 8 min para caber 150 posts/dia (era 4 a 13)
           WA_INTERVALO_MAX: '8'
+          # 01/12 (pedido do Leonardo): rampa do Moraconchê, um degrau por dia desde a conexão (30/11 = dia 0):
+          # 4 em 30/11, 10 em 01/12, 18, 26, 35, 45, 55, 65, 80, 95, 110, 130 e 150 a partir de 12/12.
+          WA_RAMPA_MORACONCHE: '0:4,1:10,2:18,3:26,4:35,5:45,6:55,7:65,8:80,9:95,10:110,11:130,12:150'
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
           TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID || '787296152' }}
