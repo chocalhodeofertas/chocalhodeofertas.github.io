@@ -145,7 +145,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   Passam pelos mesmos filtros (regra "infantil", NBCAL, repetição); desconto mínimo 10% e +20% na pontuação.
   Origem visível para o admin: `espelho.fonte` → aviso "🔁 ML/Shopee: postei uma oferta copiada do canal @x" a cada cópia
   (25/11: o texto para copiar e colar no WhatsApp e a arte deixaram de ser mandados ao admin; `comandos.enviar_copias` ficou só no modo teste)
-  e lista no resumo diário (`posts_dia[].fonte`). Shopee: `shopee_ofertas.do_espelho` confere por itemId.
+  e lista no resumo diário (`posts_dia[].fonte`). Shopee: `shopee_ofertas.do_espelho` confere por itemId (01/12: só os que ainda podem sair, sem `fora` e não postados; até 15 nunca conferidos por rodada, mais recentes primeiro, + até `ESPELHO_APROVADOS_RODADA` (10) já aprovados; antes os 15 mais antigos travavam a fila e ~500 cópias nunca eram conferidas, só 10 a 16 cópias/dia).
 - Preço pela página do link de OUTRO canal (25/11, aprovado pelo Leonardo): com a API sem preço, `espelho.coletar` abre o
   meli.la do canal de origem (já abria para achar o produto) com `ler_pagina` e lê o 1º cartão (`ler_cartao`: produto, anúncio,
   preço, "de", selo, Pix, cupom). Serve (`_pagina_util`) se é de catálogo e tem preço normal. "N% OFF no Pix": o preço grande do

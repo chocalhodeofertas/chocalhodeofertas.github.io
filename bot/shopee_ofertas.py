@@ -206,6 +206,7 @@ def acompanhar(shp, estado, agora, log=print, limite=ACOMPANHAR_POR_RODADA):
 
 
 ESPELHO_POR_RODADA = 15
+ESPELHO_APROVADOS_RODADA = 10  # cópias já aprovadas reconferidas por rodada (seguem na disputa pela vaga)
 
 
 def do_espelho(shp, estado, agora, ja=(), log=print, limite=ESPELHO_POR_RODADA):
@@ -227,10 +228,18 @@ def do_espelho(shp, estado, agora, ja=(), log=print, limite=ESPELHO_POR_RODADA):
             continue
         reg["fora"] = "resolvido"
         e["shopee"].setdefault(par.id, {"ate": reg["ate"], "fonte": reg.get("fonte")})
-    for pid in espelho.ids_shopee(estado, agora, ja)[:limite]:
+    # 01/12: antes pegava os 15 PRIMEIROS da lista (os mais antigos), inclusive os já recusados ou já postados, e
+    # parava aí: os mesmos 15 ocupavam as vagas por 48 h e ~500 produtos copiados nunca eram conferidos (só 10 a 16
+    # cópias por dia). Agora: só os que ainda podem sair; os nunca conferidos primeiro (até `limite`), depois os já
+    # aprovados que esperam vaga (até ESPELHO_APROVADOS_RODADA), para seguirem na disputa.
+    s = _estado(estado)
+    postados, aprovados = s.get("postados", {}), s.get("acompanhados", {})
+    vivos = [pid for pid in espelho.ids_shopee(estado, agora, ja)
+             if not (e["shopee"].get(pid) or {}).get("fora") and pid not in postados]
+    novos = [pid for pid in vivos if pid not in aprovados][::-1][:limite]  # os mais recentes primeiro
+    velhos = [pid for pid in vivos if pid in aprovados][:ESPELHO_APROVADOS_RODADA]
+    for pid in novos + velhos:
         reg = e["shopee"].get(pid) or {}
-        if reg.get("fora"):
-            continue
         try:
             p = shp.item(pid[3:])
         except ShopeeErro as erro:

@@ -1909,6 +1909,27 @@ def test_espelho_shopee_confere_pela_api():
     assert e["espelho"]["shopee"]["SHP8"]["fora"]
 
 
+def test_espelho_shopee_nao_trava_nos_mais_antigos():
+    """01/12: os 15 primeiros (recusados/postados) ocupavam as vagas e o resto nunca era conferido."""
+    from bot import espelho, shopee_ofertas as so
+    e = est.novo()
+    ate = (AGORA + timedelta(hours=5)).isoformat()
+    reg = {f"SHP{i}": {"ate": ate, "fora": "poucas vendas"} for i in range(1, 16)}
+    reg.update({f"SHP{i}": {"ate": ate} for i in range(16, 21)})
+    espelho._estado(e)["shopee"] = reg
+    so._estado(e)["postados"]["SHP16"] = AGORA.isoformat()
+    vistos = []
+
+    class Shp:
+        def item(self, iid):
+            vistos.append(iid)
+            return _produto_shopee(id="SHP" + iid, titulo="Body Bebê Algodão")
+
+    achados = so.do_espelho(Shp(), e, AGORA, log=lambda m: None)
+    assert sorted(p.id for p in achados) == ["SHP17", "SHP18", "SHP19", "SHP20"]
+    assert sorted(vistos) == ["17", "18", "19", "20"]  # recusados e já postados não gastam consulta
+
+
 def test_espelho_link_sem_produto_usa_o_nome(monkeypatch):
     from bot import espelho
     e = est.novo()
