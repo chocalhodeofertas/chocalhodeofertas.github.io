@@ -89,8 +89,15 @@ def _categorias_titulo():
 
 
 def categoria_do_titulo(titulo):
-    from .filtros import NAO_E_ROUPA
+    """Categoria pelo que o produto é (núcleo do título) e, se ele não disser, pelo título inteiro."""
+    from .filtros import NAO_E_ROUPA, nucleo, primeiro_no_nucleo
     t = normalizar(titulo)
+    n = nucleo(titulo)
+    # no núcleo vale a palavra que aparece primeiro ("Sapatilha Infantil ... Boneca" é calçado, não brinquedo)
+    achados = [(m, cat) for cat, padrao in _categorias_titulo() for m in [padrao.search(n)]
+               if m and not (cat == "roupa" and re.search(NAO_E_ROUPA, t))]
+    if achados:
+        return primeiro_no_nucleo(achados)
     for cat, padrao in _categorias_titulo():
         if padrao.search(t) and not (cat == "roupa" and re.search(NAO_E_ROUPA, t)):
             return cat

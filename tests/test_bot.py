@@ -3906,8 +3906,13 @@ def test_conjunto_de_montar_nao_e_roupa():
 
 
 def test_titulo_ambiguo_nao_usa_frase_de_grupo():
-    assert mensagens._grupo("Kit Macacão + Chapéu Estampado Praia Verão Menino") == ([], [])      # roupa + piscina
-    assert mensagens._grupo("Cadeira Alimentação Infantil Portátil 3 em 1 Vira Booster") == ([], [])  # refeição + carro
+    # 01/12: o núcleo (o que o produto é) decide antes do título inteiro
+    assert mensagens._grupo("Kit Macacão + Chapéu Estampado Praia Verão Menino") == mensagens._grupo("Kit Macacão")
+    assert mensagens._grupo("Kit Macacão")[0]
+    assert mensagens._grupo("Cadeira Alimentação Infantil Portátil 3 em 1 Vira Booster")[0]       # é cadeira de refeição
+    # sem núcleo que decida, o título inteiro com famílias diferentes continua ambíguo
+    assert mensagens._grupo("Kit Verão: Macacão, Chapéu e Boia de Praia") == ([], [])
+    assert mensagens._grupo("Sapatilha Infantil Bebê Menina Boneca")[0][0].startswith("👟")  # o que vem primeiro
     assert mensagens._grupo("Kit Mordedor para Bebê Sensorial com Chocalho")[0]                  # bebê + brinquedo combinam
     assert mensagens._grupo("Toalha de Banho Fralda Soft com Capuz")[0][0].startswith("🛁")      # toalha "fralda" é banho
     assert all(mensagens.familia(p) != p for p, _, _, _ in mensagens.BANCO)                      # todo grupo tem família
@@ -3966,10 +3971,40 @@ def test_lote_extra_com_pausado():
     assert ok and estado["links"] == {"MLB2": "https://meli.la/bbb"} and estado["lote_extra"] is None
 
 
-def test_moraconche_bicicleta_e_tv_fora(monkeypatch):
+def test_moraconche_le_o_que_o_produto_e(monkeypatch):
     from bot import filtros
     monkeypatch.setenv("NICHO", "moraconche")
+    assert filtros.nucleo("Bicicleta Aro 29 Gts Dexter 24 Marchas Freio A Disco") == "bicicleta aro 29 gts dexter 24"
+    assert filtros.nucleo("Rack Bancada Para Tv Até 75 Polegadas") == "rack bancada"
+    assert filtros.nucleo("Garrafa Térmica 1L - Inox, Preta") == "garrafa termica 1l"
     assert filtros.fora_da_faixa("Bicicleta Aro 29 Gts Dexter 24 Marchas Freio A Disco Tamanho Do Quadro 17", "outros")
-    assert filtros.fora_da_faixa("Smart TV LG UHD AI UA75 50 polegadas HDR10 Pro Processador α7 AI Ger8 webOS", "outros")
+    # Smart TV é de casa (Leonardo, 01/12)
+    assert filtros.fora_da_faixa("Smart TV LG UHD AI UA75 50 polegadas HDR10 Pro Processador α7 AI Ger8 webOS", "outros") is None
+    # o núcleo decide: camiseta é moda mesmo que o título cite "casa"; tapete é de casa mesmo citando "sapato"
+    assert filtros.fora_da_faixa("Camiseta Básica Algodão Para Usar Em Casa", "outros")
+    assert filtros.fora_da_faixa("Tapete Capacho Limpa Sapato Entrada", "outros") is None
+    assert filtros.fora_da_faixa("Suporte Celular Bluetooth Smart Tv", "outros")
+    assert filtros.fora_da_faixa("Fone de Ouvido Bluetooth Tv Sem Fio", "outros")
     assert filtros.fora_da_faixa("Processador de Alimentos Philco 2 em 1 900W", "outros") is None
     assert filtros.fora_da_faixa("Rack Bancada Para Tv Até 75 Polegadas Sala", "outros") is None
+
+
+def test_links_do_lote_vao_para_o_dono_pela_quantidade(monkeypatch, tmp_path):
+    import json as _json
+    from bot import comandos, nicho
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
+    (tmp_path / "data" / "moraconche").mkdir(parents=True)
+    (tmp_path / "data" / "moraconche" / "estado.json").write_text(_json.dumps({"lote": {"ids": ["a", "b", "c"]}}))
+    estado_chocalho = {"lote": {"ids": ["x", "y"]}}
+    dois = "mc https://meli.la/aa\nhttps://meli.la/bb"
+    tres = "https://meli.la/aa\n⚠️ Este URL corresponde a um produto pausado.\nhttps://meli.la/cc"
+    assert comandos._dono_do_lote(dois, estado_chocalho, "moraconche") == "chocalho"  # "mc" no lote do Chocalho
+    assert comandos._dono_do_lote(tres, estado_chocalho) == "moraconche"               # sem prefixo, lote de casa
+    assert comandos._dono_do_lote(tres, estado_chocalho, "moraconche") is None         # já vai para o certo
+    assert comandos._dono_do_lote("https://meli.la/aa", estado_chocalho) is None       # link avulso
+    assert comandos._dono_do_lote(dois, {"lote": {"ids": ["x", "y", "z"]}}, "moraconche") is None  # ninguém com 2
+    # o pedido explícito com lote desse tamanho nunca é trocado, mesmo que o outro também tenha
+    assert comandos._dono_do_lote(tres, {"lote_extra": {"ids": ["1", "2", "3"]}}, "moraconche") is None
+    # comando com links não é resposta de lote
+    assert comandos._dono_do_lote("mc insta https://meli.la/aa https://meli.la/bb", estado_chocalho, "moraconche") is None

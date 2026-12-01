@@ -225,7 +225,8 @@ _CASA = re.compile(
     r"luminarias?|lampadas?|abajur|refletor|arandela|pendente|fita de led|"
     r"ventilador|aquecedor|umidificador|purificador|geladeira|fogao|micro.?ondas|lava.?loucas|maquina de lavar|"
     r"mesa|cadeiras?|sofa|poltrona|puff|comoda|guarda.?roupa|cama|banqueta|"
-    r"furadeira|parafusadeira|ferramentas?|mangueira|regador|torneira|fechadura|campainha)\b"
+    r"furadeira|parafusadeira|ferramentas?|mangueira|regador|torneira|fechadura|campainha|"
+    r"smart ?tvs?|televisao|televisor(es)?)\b"
 )
 # O que não é de casa mesmo quando aparece num canal de achadinhos: moda, beleza, eletrônico pessoal, carro, pet.
 _NAO_CASA = re.compile(
@@ -250,14 +251,53 @@ _GUARDA_COISAS = re.compile(r"\b(organizador(es|a|as)?|caixas?|bau|prateleiras?|
 _DE_CRIANCA = re.compile(r"\b(brinquedos?|bonecas?|infantil|infantis|bebes?|baby|fraldas?|kids)\b")
 
 
+# O que o produto É (01/12, pedido do Leonardo: "ler o título inteiro, não partes"): o começo do título, antes dos
+# atributos ("com", "para", vírgula, " - "...). "Bicicleta Aro 29 ... Tamanho do Quadro 17" é bicicleta, não quadro;
+# "Rack Bancada Para Tv" é rack. Quem classifica olha primeiro o núcleo e só usa o resto do título se ele não decidir.
+_FIM_DO_NUCLEO = {"com", "para", "pra", "c/", "p/", "sem", "ate", "que"}
+
+
+# Palavras de embalagem: só decidem o que o produto é quando nada mais no núcleo decide ("Jogo de Lençol" é cama,
+# "Conjunto de Talheres" é cozinha; "Jogo de Bingo" segue sendo jogo).
+EMBALAGEM = re.compile(r"^(kits?|combos?|conjuntos?|jogos?|pares?|pacotes?|caixas?|cx)$")
+
+
+def primeiro_no_nucleo(achados):
+    """achados = [(match, valor)] no núcleo. O que vem primeiro, sem contar palavras de embalagem se houver outra."""
+    fortes = [a for a in achados if not EMBALAGEM.match(a[0].group().strip())]
+    return min(fortes or achados, key=lambda a: a[0].start())[1] if achados else None
+
+
+def nucleo(titulo, palavras=6):
+    """Começo do título (normalizado) que diz o que o produto é."""
+    t = re.split(r"\s[-–|]\s|,\s|[|(+:]", titulo or "")[0]  # "3,00x2,50" não corta
+    out = []
+    for i, w in enumerate(normalizar(t).split()):
+        if i >= 1 and w in _FIM_DO_NUCLEO:
+            break
+        out.append(w)
+        if len(out) >= palavras:
+            break
+    return " ".join(out)
+
+
 def fora_da_casa(titulo):
-    """Motivo para pular produtos que não são de casa (ou None). Na dúvida, fica de fora."""
+    """Motivo para pular produtos que não são de casa (ou None). Na dúvida, fica de fora.
+    Decide pelo núcleo (o que o produto é); o resto do título só entra quando o núcleo não diz."""
     t = normalizar(titulo)
-    casa = _CASA.search(t)
+    n = nucleo(titulo)
     if _PET.search(t):
         return "produto para pet"
     if _VEICULO.search(t):
         return "veículo (carro, moto, bicicleta)"
+    nao, sim = _NAO_CASA.search(n), _CASA.search(n)
+    if nao and (not sim or nao.start() < sim.start()):  # vale o que vem primeiro: "Suporte Celular ... Smart Tv" é celular
+        return "não é de casa (moda, beleza, eletrônico ou carro)"
+    if _DE_CRIANCA.search(n) and not _GUARDA_COISAS.search(t):
+        return "produto infantil (é do Chocalho)"
+    if sim:
+        return None
+    casa = _CASA.search(t)
     if _NAO_CASA.search(t) and not casa:
         return "não é de casa (moda, beleza, eletrônico ou carro)"
     if _DE_CRIANCA.search(t) and not _GUARDA_COISAS.search(t):
@@ -274,4 +314,4 @@ NAO_E_ROUPA = (r"lava roupa|sabao|amaciante|porta roupa|guarda roupa|cesto|organ
                r"bolsa maternidade|mala|body splash|colonia|alimentacao|ferramenta|caneta|cabelo|xuxinha|pulseira|"
                r"faixinha|joelheira|papel de parede|bebe conforto|cadeirinha|ping pong|raquete|frescobol|peteca|"
                r"fingerboard|skate de dedo|hot wheels|mesa tenis|tenis de mesa|trava|cadeado|para montar|de montar|"
-               r"brinquedo|blocos?|lego|roupao|toalha")
+               r"brinquedo|blocos?|lego|roupao|toalha|calca.{0,25}fralda|fralda.{0,10}calca")

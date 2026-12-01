@@ -103,10 +103,10 @@ CONFIG = {
             ("limpeza", r"\b(mop|rodo|vassoura|escova|esponja|pano|limpeza|detergente|desinfetante|aspirador|balde|"
                         r"lixeira|saco de lixo|tira manchas|limpa)"),
             ("lavanderia", r"\b(varal|cesto de roupa|prendedor|cabide|lavanderia|sabao|amaciante|tabua de passar|ferro de passar)"),
-            ("banheiro", r"\b(banheiro|toalha|tapete de banheiro|chuveiro|ducha|porta shampoo|saboneteira|box)"),
+            ("banheiro", r"\b(banheiro|toalha|tapete de banheiro|chuveiro|ducha|porta shampoo|saboneteira|box|vaso sanitario|privada)"),
             ("organizacao", r"\b(organizador|organizadora|caixa|gaveta|sapateira|prateleira|nicho|cabideiro|rack|estante)"),
             ("quarto", r"\b(jogo de cama|lencol|edredom|cobertor|manta|travesseiro|colchao|cortina|fronha|almofada)"),
-            ("decoracao", r"\b(vaso|quadro|espelho|decorativ|planta|arranjo|vela|difusor|porta retrato|relogio de parede)"),
+            ("decoracao", r"\b(vaso(?! sanitario)|quadro|espelho|decorativ|planta|arranjo|vela|difusor|porta retrato|relogio de parede)"),
             ("iluminacao", r"\b(luminaria|lampada|led|abajur|luz|refletor|arandela|pendente)"),
             ("eletro", r"\b(ventilador|aquecedor|umidificador|purificador|robo aspirador|aspirador|eletroportatil)"),
         ],

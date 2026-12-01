@@ -981,6 +981,37 @@ def _nicho_da_mensagem(msg):
     return None
 
 
+def _tamanhos_de_lote(e):
+    return {len((e.get(k) or {}).get("ids") or []) for k in ("lote", "lote_extra")} - {0}
+
+
+_SO_LOTE = re.compile(r"^\s*((mc|ch)\s+)?(\s*(https?://meli\.la/[A-Za-z0-9]+|⚠️?[^\n]*produto pausado[^\n]*))+\s*$",
+                      re.IGNORECASE)
+
+
+def _dono_do_lote(texto, estado, destino=None):
+    """01/12: resposta do Linkbuilder (só links e avisos de pausado) cujo destino pedido ("mc", "ch" ou resposta ao aviso;
+    None = Chocalho) NÃO tem lote pendente desse tamanho vai para o único nicho que tem. Devolve o nicho que deve tratar
+    ou None (fica a regra de sempre). Nunca tira do destino pedido quando ele tem lote desse tamanho."""
+    if not _SO_LOTE.match(texto or ""):
+        return None
+    vagas = len(lote._itens_da_resposta(texto))
+    if vagas < 2:
+        return None
+    tamanhos = {nicho.PADRAO: _tamanhos_de_lote(estado)}
+    for outro in nicho.extras():
+        try:
+            e = json.loads((nicho.RAIZ / "data" / outro / "estado.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        tamanhos[outro] = _tamanhos_de_lote(e)
+    pedido = destino or nicho.PADRAO
+    if vagas in tamanhos.get(pedido, set()):
+        return None
+    donos = [n for n, t in tamanhos.items() if vagas in t]
+    return donos[0] if len(donos) == 1 else None
+
+
 def _lote_pendente_de_outro(texto):
     """Nome de um nicho ligado com lote do Linkbuilder esperando links, quando a mensagem traz meli.la sem dizer de
     quem é. Nesse caso o Chocalho não trata (senão gravaria links de casa em produtos de bebê ou postaria no canal)."""
@@ -1065,7 +1096,14 @@ def processar(tg, ml, estado, cfg, agora, log=print, session=None, rng=random):
             from . import busca_publica  # busca sob pedido para quem escreve no privado do bot (se ligada)
             busca_publica.atender(msg, tg, ml, estado, agora, log)
             continue
-        outro = _nicho_da_mensagem(msg)
+        texto_bruto = msg.get("text") or msg.get("caption") or ""
+        pedido = None if texto_bruto.strip().lower().startswith("ch ") else _nicho_da_mensagem(msg)
+        dono = _dono_do_lote(texto_bruto, estado, pedido)
+        outro = (None if dono == nicho.PADRAO else dono) if dono else pedido
+        if dono:
+            log(f"Links do Linkbuilder: a quantidade bate com o lote do {nicho.NOMES.get(dono, dono)}; vão para ele.")
+        if dono == nicho.PADRAO:  # lote do Chocalho, mesmo que tenha vindo com "mc" ou respondendo ao aviso do outro
+            msg = dict(msg, text=re.sub(r"^\s*(mc|ch)\s+", "", texto_bruto, flags=re.I))
         if outro:  # comando ou links do Linkbuilder de outro nicho: vai para a caixa dele
             _guardar_na_caixa(outro, msg.get("text") or msg.get("caption") or "", agora)
             try:
@@ -1078,7 +1116,7 @@ def processar(tg, ml, estado, cfg, agora, log=print, session=None, rng=random):
         do_chocalho = texto_msg.strip().lower().startswith("ch ")  # "ch ..." = do Chocalho, mesmo com lote de outro nicho
         if do_chocalho:
             texto_msg = texto_msg.strip()[3:]
-        pendente = None if do_chocalho else _lote_pendente_de_outro(texto_msg)
+        pendente = None if (do_chocalho or dono == nicho.PADRAO) else _lote_pendente_de_outro(texto_msg)
         if pendente:
             try:
                 tg.enviar_texto(cfg.admin_chat, f"⚠️ Tem lote do {pendente} esperando links, então não sei de quem são "

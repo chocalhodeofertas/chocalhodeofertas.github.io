@@ -293,7 +293,7 @@ FRASES_CASA = [
     (r"luminarias? solar(es)?|luz solar|refletor solar|lampadas? solar(es)?", ["☀️ Luz no quintal sem fio e sem tomada", "🌙 Jardim iluminado à noite"]),
     (r"fita de led|fita led", ["💡 Luz que muda o clima do cômodo", "💡 Cantinho iluminado"]),
     (r"luminaria|abajur|lampada|pendente|arandela|refletor", ["💡 Pra iluminar o seu cantinho", "🕯️ Luz que deixa tudo mais aconchegante"]),
-    (r"vaso|planta|arranjo", ["🪴 Verde pra casa", "🪴 Casa com mais vida"]),
+    (r"vaso(?! sanitario)|planta|arranjo", ["🪴 Verde pra casa", "🪴 Casa com mais vida"]),
     (r"quadro|espelho|relogio de parede|porta retrato", ["🖼️ Parede com a sua cara", "🖼️ Um detalhe que muda a sala"]),
     (r"furadeira|parafusadeira|ferramenta|jogo de chave", ["🔧 Pra resolver os consertos de casa", "🔧 Aquele reparo sem chamar ninguém"]),
     (r"mangueira|regador|jardim", ["🌱 Jardim em dia", "🌱 Regar as plantas sem bagunça"]),
@@ -302,11 +302,12 @@ _FRASES_CASA = [(re.compile(rf"\b({p})(s|es)?\b"), f) for p, f in FRASES_CASA]
 
 
 def frases_casa(titulo):
-    from .filtros import normalizar
-    t = normalizar(titulo)
-    for padrao, frases in _FRASES_CASA:
-        if padrao.search(t):
-            return frases
+    """Frases do produto: primeiro pelo que ele é (núcleo do título), depois pelo título inteiro."""
+    from .filtros import normalizar, nucleo
+    for t in (nucleo(titulo), normalizar(titulo)):
+        for padrao, frases in _FRASES_CASA:
+            if padrao.search(t):
+                return frases
     return None
 
 
@@ -507,10 +508,24 @@ def _grupo(titulo):
     """(humor, curiosidade) do primeiro grupo do BANCO que casa com o título; ([], []) se nenhum ou se o título
     cai em famílias de produto diferentes (ambíguo: melhor a frase padrão do que uma piada do produto errado)."""
     import re
-    from .filtros import normalizar
+    from .filtros import normalizar, nucleo, primeiro_no_nucleo
     t = normalizar(titulo or "")
-    achados = [(padrao, humor, curiosidade) for padrao, fora, humor, curiosidade in BANCO
-               if re.search(padrao, t) and not (fora and re.search(fora, t))]
+    # Primeiro pelo que o produto é (núcleo do título); o título inteiro só quando o núcleo não casa com nenhum grupo.
+    # As exclusões ("fora") olham sempre o título inteiro.
+    n = nucleo(titulo or "")
+    no_titulo = [(padrao, humor, curiosidade) for padrao, fora, humor, curiosidade in BANCO
+                 if re.search(padrao, t) and not (fora and re.search(fora, t))]
+    no_nucleo = [a for a in no_titulo if re.search(a[0], n)]
+    if no_nucleo:
+        # o núcleo diz a família (a palavra que aparece primeiro: "Sapatilha ... Boneca" é sapato); dentro dela (ou de
+        # uma que combina), vale o grupo mais específico do título inteiro
+        primeiro = primeiro_no_nucleo([(re.search(a[0], n), a) for a in no_nucleo])
+        fam = {familia(primeiro[0])}
+        no_nucleo = [primeiro]
+        compativeis = [a for a in no_titulo
+                       if familia(a[0]) in fam or any(fam | {familia(a[0])} <= c for c in COMBINAM)]
+        return (compativeis or no_nucleo)[0][1], (compativeis or no_nucleo)[0][2]
+    achados = no_titulo
     if not achados:
         return [], []
     familias = {familia(p) for p, _, _ in achados}

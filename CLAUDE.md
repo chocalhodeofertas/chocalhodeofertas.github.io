@@ -56,7 +56,14 @@ Textos para o dono do projeto sempre em português do Brasil.
   e nunca com sinal de bebê (`_SINAL_BEBE`). Suplemento sem "vitamina" solta (liquidificador "de vitamina"); sem a regra
   "+14 anos/adulto" (travesseiro adulto). `fora_da_casa`: pet sempre fora; coisa de criança fora (é do Chocalho), menos
   organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
-  (`_CASA`), fora ("na dúvida, bloqueia"). 01/12: bicicleta/patinete/capacete sempre fora (`_VEICULO`; "tamanho do quadro" casava com quadro decorativo) e "processador" só como processador de alimentos (Smart TV "Processador α7" passava).
+  (`_CASA`), fora ("na dúvida, bloqueia"). 01/12: bicicleta/patinete/capacete sempre fora (`_VEICULO`); Smart TV/televisão é de casa (Leonardo; "tv" solta não: controle, cabo, suporte de celular); no núcleo vale
+  o que vem primeiro entre casa e não-casa; "processador" só como processador de alimentos.
+  O QUE O PRODUTO É (01/12, pedido do Leonardo: ler o título inteiro, não pedaços): `filtros.nucleo` = começo do título até
+  "com/para/sem/até", ", ", " - ", "+", "(" ou ":" (6 palavras). Decide primeiro: `fora_da_casa` (o núcleo bloqueia ou libera;
+  pet/veículo em qualquer parte), `shopee_ofertas.categoria_do_titulo` (emoji/categoria), `mensagens.frases_casa` e
+  `mensagens._grupo` (BANCO); dentro do núcleo vale a palavra que vem primeiro (`filtros.primeiro_no_nucleo`; kit/jogo/
+  conjunto/combo/par só decidem se nada mais decide: "Jogo de Lençol" é cama). O resto do título só entra quando o
+  núcleo não diz nada; no `_grupo`, o grupo mais específico do título inteiro vale se for da mesma família do núcleo.
   Ciclo A (30/11, escolha do Leonardo): um ciclo só. `ciclo.rodar_extras` roda cada nicho de `NICHOS_EXTRAS` (ciclo.yml,
   padrão `moraconche`, ligado em 29/11 com aprovação do Leonardo) logo DEPOIS da rodada do Chocalho, como outro `bot.main`, com `nicho.ambiente_de(n)` (NICHO + o
   `ambiente` do nicho: canal `@moraconche`, grupo, `WA_FILA` própria `fila_wa_moraconche`, `FONTES_OFERTAS_TG` de casa,
@@ -73,6 +80,9 @@ Textos para o dono do projeto sempre em português do Brasil.
   Proteções da revisão (30/11): o desvio para a caixa só vale para nichos LIGADOS (`nicho.extras()`; desligado, "mc ..." é
   tratado pelo Chocalho como antes); meli.la solto com lote de nicho ligado pendente (`comandos._lote_pendente_de_outro`,
   lê `data/<nicho>/estado.json`) não é tratado: o admin manda de novo com "mc" (Moraconchê) ou "ch" (Chocalho);
+  Lote pelo tamanho (01/12, `comandos._dono_do_lote`): resposta que é só links/avisos de pausado (2+ vagas) e cujo destino
+  pedido ("mc"/"ch"/resposta ao aviso; sem nada = Chocalho) NÃO tem lote pendente desse tamanho vai para o único nicho que
+  tem; o destino pedido com lote do tamanho certo nunca é trocado; comando com links ("mc insta ...") não entra.
   `comandos.SO_DO_CHOCALHO` (insta, carrossel, pacote, cupom, marcar, fila...) responde "só do Chocalho" na caixa;
   `ambiente` desliga gráfico, cartão da prévia, Top 5, link de cupons e busca pública no Moraconchê e deixa `WA_FILA` vazio
   até o número dele ser conectado. Etapa 4 (29/11): `whatsapp-conectar.yml` tem o input `nicho` (Moraconchê usa o segredo
