@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-11-30",
-  "enviados": 77,
-  "ultimo": "2026-11-30T23:49:08.343Z",
+  "enviados": 78,
+  "ultimo": "2026-12-01T00:11:44.258Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -22,8 +22,8 @@
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
-  "caiu_em": null,
-  "avisou_queda": false,
+  "caiu_em": "2026-12-01T00:14:13.113Z",
+  "avisou_queda": true,
   "historico": {
     "dia": "2026-11-30",
     "itens": [
@@ -642,6 +642,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/4qHcuyWjIl",
         "p": 0
+      },
+      {
+        "h": "2026-12-01T00:11:44.258Z",
+        "n": "🧸 Kit 3 Brinquedo Sensorial para Bebê - Ventosa Adesiva Gira Spinner Atividade ",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/3g5fYNyOrE",
+        "p": 0
       }
     ]
   },
@@ -900,7 +908,7 @@
       ]
     }
   },
-  "proximo_em": "2026-11-30T23:54:27.982Z",
+  "proximo_em": "2026-12-01T00:19:01.183Z",
   "ultima_categoria": "brinquedo",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
