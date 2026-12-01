@@ -4,7 +4,7 @@
 import makeWASocket, { Browsers, DisconnectReason, useMultiFileAuthState } from "@whiskeysockets/baileys";
 import pino from "pino";
 
-import { NICHO, NOME, PASTA_AUTH, apagarSessao, avisar, codigoConvite, dormir, guardarSessao } from "./comum.mjs";
+import { NICHO, NOME, PASTA_AUTH, apagarSessao, avisar, codigoConvite, dormir, guardarSessao, versaoWhatsApp } from "./comum.mjs";
 
 const numero = (process.env.WA_NUMERO || "").replace(/\D/g, "");
 if (numero.length < 12) {
@@ -21,9 +21,10 @@ const LIMITE = Date.now() + 8 * 60 * 1000;
 let pediuCodigo = false;
 let pronto = false;
 
-function conectar() {
+async function conectar() {
+  const version = await versaoWhatsApp();
   const sock = makeWASocket({ auth: state, logger, browser: Browsers.macOS("Chrome"), markOnlineOnConnect: false,
-    syncFullHistory: false });
+    syncFullHistory: false, ...(version ? { version } : {}) });
   sock.ev.on("creds.update", saveCreds);
   sock.ev.on("connection.update", async (u) => {
     if (u.qr && !pediuCodigo && !state.creds.registered) {

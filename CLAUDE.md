@@ -222,6 +222,9 @@ Textos para o dono do projeto sempre em português do Brasil.
   posta primeiro o que tem mais `pontos` (`whatsapp.forca`: força do desconto; avisos = 9; `wa/comum.mjs: ordenarFila`), alterna a loja e
   evita repetir a categoria da anterior (`categoria` no item, `wa_estado.ultima_categoria`; espelhado em `fila_pagina.ordem_de_saida`),
   pausa 48 h se o WhatsApp sinalizar restrição, apaga links de não-admins.
+  Versão do WhatsApp Web (01/12): desde 01/12 00h12 UTC o WhatsApp recusa com 405 a versão embutida no Baileys rc14 (os dois
+  grupos pararam às 21h14 de 30/11); `comum.versaoWhatsApp` lê a atual (`fetchLatestWaWebVersion`) a cada conexão, no serviço
+  e no `conectar.mjs`; falhou → última que deu certo ou a do Baileys.
   Prévia do link (é a prévia do próprio link, `linkPreview`, não imagem anexa): com `PREVIA_MARCA=1` (aprovado e ligado em 17/11)
   a imagem da prévia é o cartão com a marca (`arte.cartao_previa`: foto do produto num cartão branco, fundo lavanda, logo embaixo,
   sem preço), gerado em `whatsapp.cartao_da_oferta` e salvo na fila; foto que não baixa → foto do anúncio.

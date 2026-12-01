@@ -11,7 +11,7 @@ import makeWASocket, { Browsers, DisconnectReason, prepareWAMessageMedia, useMul
 import pino from "pino";
 
 import { NOME, PASTA_AUTH, RAIZ, abrirSessao, anotarHistorico, anotarRadar, avisar, codigoConvite, cotaAteAgora, dormir, gravarEstado,
-  guardarSessao, lerEstado, naMeiaNoite, ordenarFila, sortearIntervalo } from "./comum.mjs";
+  guardarSessao, lerEstado, naMeiaNoite, ordenarFila, sortearIntervalo, versaoWhatsApp } from "./comum.mjs";
 
 const FILA = path.resolve(RAIZ, process.env.WA_FILA || "fila_wa");
 // Aquecimento automático: o ritmo sobe sozinho conforme o número ganha
@@ -111,9 +111,10 @@ async function ehAdmin(jid) {
   return admins.lista.has(jid);
 }
 
-function conectar() {
+async function conectar() {
+  const version = await versaoWhatsApp();
   sock = makeWASocket({ auth: state, logger, browser: Browsers.macOS("Chrome"), markOnlineOnConnect: false,
-    syncFullHistory: false });
+    syncFullHistory: false, ...(version ? { version } : {}) });
   sock.ev.on("creds.update", saveCreds);
   sock.ev.on("connection.update", async (u) => {
     if (u.connection === "open") {

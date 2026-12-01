@@ -2,6 +2,7 @@
 // e avisos para você pelo bot do Telegram (nada sensível vai para os logs,
 // que são públicos).
 import crypto from "node:crypto";
+import { fetchLatestWaWebVersion } from "@whiskeysockets/baileys";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -174,4 +175,18 @@ export function anotarRadar(estado, tipo, quantos, dia, hora) {
   d[h][i] += quantos;
   for (const velho of Object.keys(estado.radar).sort().slice(0, -45)) delete estado.radar[velho];
   return estado.radar;
+}
+
+// Versão do WhatsApp Web informada na conexão (01/12/2026): o WhatsApp passou a recusar com 405 a versão que vem embutida
+// no Baileys rc14. Lê a versão atual em web.whatsapp.com a cada conexão; se não conseguir, usa a última que deu certo
+// (ou a do Baileys). As funções do Baileys não lançam erro: em falha devolvem isLatest=false.
+let versaoBoa;
+export async function versaoWhatsApp() {
+  try {
+    const r = await fetchLatestWaWebVersion();
+    if (r?.isLatest && Array.isArray(r.version)) versaoBoa = r.version;
+  } catch (e) {
+    console.log("Aviso: não consegui ler a versão do WhatsApp Web:", e?.message);
+  }
+  return versaoBoa;
 }
