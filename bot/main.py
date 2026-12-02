@@ -561,7 +561,13 @@ def _talvez_mandar_lote(cfg, tg, estado, sem_link, agora, ml=None, infos=None):
     if pendente.get("dia") == hoje and len(pendente.get("ids", [])) <= cfg.lote_tamanho:
         return  # ainda esperando sua resposta
     feitos = (estado.get("lotes_dia") or {}).get(hoje, 0)
-    if feitos >= cfg.lotes_por_dia:
+    estado["lote_quer"] = False
+    if feitos >= cfg.lotes_por_dia or not sem_link:
+        return
+    vez = lote.vez_de_mandar(estado, hoje)  # 01/12: um lote pendente por vez entre os nichos, revezando
+    if vez:
+        estado["lote_quer"] = True
+        log(f"Lote: esperando a vez (o {vez} está com lote pendente ou é a vez dele).")
         return
     urls = lote.montar_lote(estado, sem_link, cfg.lote_tamanho, agora, ml, infos, log)
     if not urls:
@@ -569,6 +575,7 @@ def _talvez_mandar_lote(cfg, tg, estado, sem_link, agora, ml=None, infos=None):
     try:
         tg.enviar_texto(cfg.admin_chat, lote.texto_lote(urls, feitos + 1, cfg.lotes_por_dia), html=True)
         estado["lotes_dia"] = {hoje: feitos + 1}
+        estado["lote_ultimo"] = agora.isoformat(timespec="minutes")
         log(f"Lote {feitos + 1} de {len(urls)} URLs enviado para o Linkbuilder.")
     except TelegramErro as e:
         estado["lote"] = None

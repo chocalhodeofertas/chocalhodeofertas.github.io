@@ -50,7 +50,8 @@ AJUDA = (
     "🎠 <b>carrossel brinquedos</b> / 🎬 <b>reel brinquedos</b> → temático do tema que você escolher\n"
     "🖼️ <b>insta</b> + link meli.la → post, legenda e story do produto escolhido\n"
     "📲 Carrossel e post chegam com ✅ Aprovar / ❌ Recusar: aprovado, o bot publica no Instagram sozinho\n\n"
-    "📦 Para os lotes do Linkbuilder, cole todos os links gerados numa mensagem só.\n\n"
+    "📦 Para os lotes do Linkbuilder, cole todos os links gerados numa mensagem só (um lote por vez entre os nichos; "
+    "<b>pular</b> passa a vez).\n\n"
     "<i>Eu leio as mensagens a cada 20 min, das 8h às 22h.</i>"
 )
 
@@ -885,6 +886,8 @@ def tratar_texto(texto, tg, ml, estado, cfg, agora, session=None, rng=random):
         return marcar_geral(t, estado, True)
     if n.startswith(("restrito", "/restrito")):
         return marcar_geral(t, estado, False)
+    if n in ("pular", "/pular", "pular lote"):
+        return lote.pular(estado) or "Não tem lote esperando links agora."
     if n in ("resumo", "/resumo", "status", "/status"):
         return montar_resumo(estado, cfg, tg, agora)
     if n.startswith(("bloquear ", "/bloquear ")):
@@ -1098,6 +1101,10 @@ def processar(tg, ml, estado, cfg, agora, log=print, session=None, rng=random):
             continue
         texto_bruto = msg.get("text") or msg.get("caption") or ""
         pedido = None if texto_bruto.strip().lower().startswith("ch ") else _nicho_da_mensagem(msg)
+        if pedido is None and _norm(texto_bruto) in ("pular", "/pular", "pular lote") \
+                and not lote.pendente_hoje(estado, agora.date().isoformat()):
+            pedido = next((o for o in nicho.extras() if lote.pendente_hoje(lote._ler_estado_de(o), agora.date().isoformat())),
+                          None)  # 01/12: "pular" vai para o nicho que está com o lote pendente
         dono = _dono_do_lote(texto_bruto, estado, pedido)
         outro = (None if dono == nicho.PADRAO else dono) if dono else pedido
         if dono:

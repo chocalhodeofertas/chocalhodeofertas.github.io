@@ -201,6 +201,11 @@ Textos para o dono do projeto sempre em português do Brasil.
   e rebaixa o que é parecido com algo postado na semana.
   Anúncio pausado (01/12): o Linkbuilder não gera o meli.la e põe "⚠️ Este URL corresponde a um produto pausado" no lugar;
   `lote._itens_da_resposta` conta o aviso como a vaga do produto (sem link; no lote normal o produto pode voltar num próximo lote) e a resposta diz quantos ficaram sem link; só avisos também libera o lote.
+  Um lote por vez (01/12, pedido do Leonardo): `lote.vez_de_mandar` (chamado em `main._talvez_mandar_lote`) só deixa mandar
+  lote se nenhum outro nicho ligado tem lote pendente HOJE (`pendente_hoje`, lê o `estado.json` do outro); quem está esperando
+  marca `lote_quer` e, se os dois querem, manda quem mandou há mais tempo (`lote_ultimo`): revezamento. A resposta não precisa
+  mais de "mc" (`_dica_prefixo` vazio; `_dono_do_lote` acha o único lote pendente). O lote do Chocalho começa com "🍼 Chocalho · ".
+  `pular` (comando) descarta o lote pendente e passa a vez; sem lote no Chocalho, vai para a caixa do nicho que tem.
   Reputação (17/11, `lote.anuncio_bom`): vendedor 🔴/🟠 (`REPUTACAO_RUIM`, via `ml.reputacao` = users/{id} level_id, cache de 3 dias
   em `estado.reputacao`) não entra no lote: troca pelo anúncio de outro vendedor do catálogo até 5% mais caro
   (`InfoProduto.vendedores`); sem alternativa, fica de fora. Amarelo, verde e "sem cor" entram. Falha na consulta não barra.

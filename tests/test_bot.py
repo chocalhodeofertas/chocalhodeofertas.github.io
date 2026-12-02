@@ -3811,7 +3811,7 @@ def test_avisos_do_moraconche_levam_o_nome(monkeypatch):
     monkeypatch.setenv("NICHO", "moraconche")
     assert telegram._com_nicho("1", "Lote") == "Moraconchê · Lote"
     assert telegram._com_nicho("@moraconche", "post") == "post"  # o canal não leva prefixo
-    assert "começando com <b>mc</b>" in lote.texto_lote(["https://x"])
+    assert "começando com" not in lote.texto_lote(["https://x"])  # 01/12: um lote por vez, sem prefixo
     monkeypatch.delenv("NICHO")
     assert telegram._com_nicho("1", "Lote") == "Lote"
     assert "mc" not in lote.texto_lote(["https://x"]).replace("https://x", "")
@@ -4029,3 +4029,34 @@ def test_links_do_lote_vao_para_o_dono_pela_quantidade(monkeypatch, tmp_path):
     assert comandos._dono_do_lote(tres, {"lote_extra": {"ids": ["1", "2", "3"]}}, "moraconche") is None
     # comando com links não é resposta de lote
     assert comandos._dono_do_lote("mc insta https://meli.la/aa https://meli.la/bb", estado_chocalho, "moraconche") is None
+
+
+def test_lote_um_por_vez_entre_nichos(monkeypatch):
+    """01/12: só um lote pendente por vez entre os nichos, revezando quando os dois querem mandar."""
+    from bot import lote
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
+    hoje = AGORA.date().isoformat()
+    outros = {}
+    ler = lambda n: outros.get(n)  # noqa: E731
+    # Chocalho: Moraconchê com lote pendente hoje → espera
+    monkeypatch.setenv("NICHO", "chocalho")
+    outros["moraconche"] = {"lote": {"dia": hoje, "ids": ["MLB1"]}}
+    assert lote.vez_de_mandar({}, hoje, ler) == "Moraconchê"
+    # lote de ontem não segura
+    outros["moraconche"] = {"lote": {"dia": "2000-01-01", "ids": ["MLB1"]}}
+    assert lote.vez_de_mandar({}, hoje, ler) is None
+    # os dois querem: cede quem mandou por último
+    outros["moraconche"] = {"lote_quer": True, "lote_ultimo": "2026-11-01T10:00"}
+    assert lote.vez_de_mandar({"lote_ultimo": "2026-11-01T12:00"}, hoje, ler) == "Moraconchê"
+    assert lote.vez_de_mandar({"lote_ultimo": "2026-11-01T09:00"}, hoje, ler) is None
+    # Moraconchê olha o Chocalho
+    monkeypatch.setenv("NICHO", "moraconche")
+    outros["chocalho"] = {"lote": {"dia": hoje, "ids": ["MLB2", "MLB3"]}}
+    assert lote.vez_de_mandar({}, hoje, ler) == "Chocalho"
+    # pular descarta o pendente
+    e = {"lote": {"dia": hoje, "ids": ["MLB2", "MLB3"]}}
+    assert "2 produtos" in lote.pular(e) and e["lote"] is None and lote.pular(e) is None
+    # o texto do lote do Chocalho diz de quem é e ensina o "pular"
+    monkeypatch.setenv("NICHO", "chocalho")
+    t = lote.texto_lote(["https://x/1"], 1, 6)
+    assert "Chocalho · Lote 1" in t and "pular" in t and "começando com" not in t

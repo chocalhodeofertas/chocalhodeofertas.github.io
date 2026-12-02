@@ -6,6 +6,7 @@
 3. O bot associa os links na mesma ordem e guarda para sempre.
 """
 import html
+import json
 import re
 
 LINKBUILDER = "https://www.mercadolivre.com.br/afiliados/linkbuilder"
@@ -172,11 +173,14 @@ def conferir_anuncio(estado, pid, info, log=print, procurar=None):
 
 
 def texto_lote(urls, numero=1, total=1):
+    from . import nicho
+    dono = "🍼 Chocalho · " if nicho.atual() == nicho.PADRAO and nicho.extras() else ""  # o Moraconchê já sai com o nome
     return (
-        f"🔗 <b>Lote {numero} de até {total} hoje: {len(urls)} ofertas sem link oficial</b>\n\n"
+        f"🔗 <b>{dono}Lote {numero} de até {total} hoje: {len(urls)} ofertas sem link oficial</b>\n\n"
         f"1. Toque no bloco abaixo para copiar\n"
         f'2. Abra o <a href="{LINKBUILDER}">Linkbuilder</a>, cole e toque em <b>Gerar</b>\n'
-        f"3. Copie todos os links gerados e mande aqui, numa mensagem só{_dica_prefixo()}\n\n"
+        f"3. Copie todos os links gerados e mande aqui, numa mensagem só{_dica_prefixo()}\n"
+        f"(sem tempo para este? mande <b>pular</b> e a vez passa para o outro nicho)\n\n"
         f"<pre>{html.escape(chr(10).join(urls))}</pre>"
     )
 
@@ -241,7 +245,53 @@ def _nota_pausados(links):
 
 
 def _dica_prefixo():
-    """Nichos além do Chocalho: a resposta do lote começa com o prefixo do nicho (ou responde a esta mensagem)."""
+    """01/12: com um lote pendente por vez (`vez_de_mandar`), a resposta não precisa mais do prefixo do nicho."""
+    return ""
+
+
+def _nichos_ligados():
     from . import nicho
-    p = nicho.config("prefixo")
-    return f", começando com <b>{p}</b> (ou responda a esta mensagem)" if p and nicho.atual() != nicho.PADRAO else ""
+    return [nicho.PADRAO] + nicho.extras()
+
+
+def _ler_estado_de(n):
+    from . import nicho
+    arq = nicho.RAIZ / "data" / ("estado.json" if n == nicho.PADRAO else f"{n}/estado.json")
+    try:
+        return json.loads(arq.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def pendente_hoje(e, hoje):
+    """Lote do Linkbuilder esperando resposta hoje (lote de outro dia não segura mais nada)."""
+    lote = (e or {}).get("lote") or {}
+    return bool(lote.get("ids")) and lote.get("dia") == hoje
+
+
+def vez_de_mandar(estado, hoje, ler=_ler_estado_de):
+    """01/12 (pedido do Leonardo): um lote pendente por vez entre TODOS os nichos, para a resposta com os links nunca
+    cair no nicho errado. Devolve None se este nicho pode mandar agora, ou o nome do nicho que segura a vez.
+    Revezamento: se outro nicho também está esperando a vez (`lote_quer`) e este mandou por último, cede a vez."""
+    from . import nicho
+    meu = estado.get("lote_ultimo") or ""
+    for n in _nichos_ligados():
+        if n == nicho.atual():
+            continue
+        e = ler(n)
+        if not e:
+            continue
+        if pendente_hoje(e, hoje):
+            return nicho.NOMES.get(n, n)
+        if e.get("lote_quer") and (e.get("lote_ultimo") or "") < meu:
+            return nicho.NOMES.get(n, n)
+    return None
+
+
+def pular(estado):
+    """Comando "pular": descarta o lote pendente deste nicho (os produtos podem voltar num próximo lote) e passa a vez."""
+    if not (estado.get("lote") or {}).get("ids"):
+        return None
+    n = len(estado["lote"]["ids"])
+    estado["lote"] = None
+    return f"⏭️ Pulei o lote ({n} produtos). A vez passa para o outro nicho; estes produtos podem voltar num próximo lote."
