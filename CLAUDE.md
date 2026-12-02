@@ -58,6 +58,11 @@ Textos para o dono do projeto sempre em português do Brasil.
   organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
   (`_CASA`), fora ("na dúvida, bloqueia"). 01/12: bicicleta/patinete/capacete sempre fora (`_VEICULO`); Smart TV/televisão é de casa (Leonardo; "tv" solta não: controle, cabo, suporte de celular); no núcleo vale
   o que vem primeiro entre casa e não-casa; "processador" só como processador de alimentos.
+  CÔMODOS NOVOS (02/12, aprovados pelo Leonardo): `categorias_titulo` ganhou eletro ampliado (Smart TV, geladeira, fogão,
+  ar-condicionado...), `escritorio` (home office, antes de móveis), `moveis`, `externa` (churrasqueira, jardim, piscina) e
+  `utilidades` (ferramentas, elétrica, vedação, casa inteligente, segurança); emojis 💻🛋️🌳🧰; palavras novas em
+  `termos_shopee` e em `filtros._CASA`. `filtros._BELEZA` (cílios, unha, maquiagem, perfume...) fica sempre fora, menos
+  organizador/caixa no núcleo; `_VEICULO` pegou escapamento/ronco esportivo.
   FRASE DO PRODUTO (02/12): `mensagens.frases_casa` só casa no COMEÇO de `filtros.cabeca(titulo)` (pula kit/jogo/números/
   adjetivos do começo; "descanso de panela" não é panela; nada de procurar no título inteiro); sem certeza → frase da marca
   (`_abertura_nicho` não usa mais a chamada do cômodo). Banco `FRASES_CASA` ampliado com os produtos já postados (compostos primeiro).

@@ -4096,3 +4096,21 @@ def test_frase_do_moraconche_pelo_que_o_produto_e(monkeypatch):
     assert "Roupa suja" not in f("Kit 3 Cestos Organizadores de Bambu Multiuso com Forro")
     assert "Roupa guardada" in f("KIT3/5/10 Saco a Vacuo COM ou SEM Bomba Organização de Roupas")
     assert mensagens.frases_casa("Watersy Garrafa Térmica 17oz") is None  # sem certeza: fica a frase da marca
+
+
+def test_moraconche_categorias_novas_e_filtro_de_beleza(monkeypatch):
+    """02/12 (aprovado pelo Leonardo): eletro ampliado, área externa, móveis, utilidades, home office e casa inteligente;
+    beleza e peça de veículo sempre fora."""
+    from bot import filtros, shopee_ofertas as so
+    monkeypatch.setenv("NICHO", "moraconche")
+    casos = {"Smart TV 50 Polegadas 4K LG": "eletro", "Cadeira de Escritório Ergonômica Giratória": "escritorio",
+             "Sofá Retrátil 3 Lugares": "moveis", "Rack para TV até 65 Polegadas": "moveis",
+             "Churrasqueira a Bafo 60cm": "externa", "Extensão Elétrica 5m 3 Tomadas": "utilidades",
+             "Echo Dot 5ª Geração Alexa": "utilidades"}
+    for titulo, cat in casos.items():
+        assert filtros.fora_da_casa(titulo) is None, titulo
+        assert so.categoria_do_titulo(titulo) == cat, titulo
+    assert filtros.fora_da_casa("Coletor Sugador Aspirador De Pó para Unha GEL")
+    assert filtros.fora_da_casa("Maria 5D Wm Curl Cílios Fácil Ventilador Extensões")
+    assert filtros.fora_da_casa("Escapamento Escape Eletrônico Difusor Universal Ronco Esportivo")
+    assert filtros.fora_da_casa("Piscina Infantil Inflável 1000L")  # piscina infantil é do Chocalho

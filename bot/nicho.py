@@ -94,6 +94,13 @@ CONFIG = {
             "luminária led", "fita de led", "vaso decorativo", "quadro decorativo", "espelho decorativo",
             "aspirador de pó", "liquidificador", "cafeteira", "ventilador", "mixer",
             "lixeira cozinha", "porta papel toalha", "prateleira", "ferramentas casa", "plantas artificiais",
+            # 02/12 (aprovado pelo Leonardo): eletro ampliado, área externa, móveis, utilidades, home office, casa inteligente
+            "smart tv", "geladeira", "micro-ondas", "ar condicionado", "robô aspirador", "lava louças",
+            "churrasqueira", "acessórios churrasco", "mangueira jardim", "luminária solar", "rede de descanso",
+            "sofá", "mesa de jantar", "rack para tv", "guarda-roupa", "cômoda", "poltrona",
+            "furadeira", "jogo de ferramentas", "extensão elétrica", "fita veda tudo", "escada doméstica",
+            "escrivaninha", "cadeira de escritório", "suporte para notebook",
+            "câmera de segurança wifi", "fechadura digital", "lâmpada inteligente", "alexa echo dot",
         ],
         "categorias_shopee": [],  # ids das categorias de casa da Shopee: a descobrir com tools/sondar_shopee
         "categorias_titulo": [
@@ -104,11 +111,24 @@ CONFIG = {
                         r"lixeira|saco de lixo|tira manchas|limpa)"),
             ("lavanderia", r"\b(varal|cesto de roupa|prendedor|cabide|lavanderia|sabao|amaciante|tabua de passar|ferro de passar)"),
             ("banheiro", r"\b(banheiro|toalha|tapete de banheiro|chuveiro|ducha|porta shampoo|saboneteira|box|vaso sanitario|privada)"),
-            ("organizacao", r"\b(organizador|organizadora|caixa|gaveta|sapateira|prateleira|nicho|cabideiro|rack|estante)"),
+            ("organizacao", r"\b(organizador|organizadora|caixa|gaveta|sapateira|prateleira|nicho|cabideiro|estante)"),
             ("quarto", r"\b(jogo de cama|lencol|edredom|cobertor|manta|travesseiro|colchao|cortina|fronha|almofada)"),
             ("decoracao", r"\b(vaso(?! sanitario)|quadro|espelho|decorativ|planta|arranjo|vela|difusor|porta retrato|relogio de parede)"),
             ("iluminacao", r"\b(luminaria|lampada|led|abajur|luz|refletor|arandela|pendente)"),
-            ("eletro", r"\b(ventilador|aquecedor|umidificador|purificador|robo aspirador|aspirador|eletroportatil)"),
+            ("eletro", r"\b(smart ?tv|televis|ventilador|aquecedor|umidificador|purificador|robo aspirador|eletroportatil|"
+                       r"geladeira|freezer|fogao|cooktop|forno eletrico|micro.?ondas|lava.?loucas|maquina de lavar|"
+                       r"lava e seca|secadora|ar.?condicionado|climatizador|bebedouro|adega)"),
+            # 02/12 (aprovados pelo Leonardo): home office antes de móveis ("cadeira de escritório" é home office)
+            ("escritorio", r"\b(escrivaninha|home office|cadeira (de )?escritorio|cadeira gamer|mesa (de )?escritorio|"
+                           r"mesa (para )?computador|suporte (para |de )?(notebook|monitor)|apoio de pes?)"),
+            ("moveis", r"\b(sofa|poltrona|puff|mesa|cadeira|banqueta|cama box|box casal|guarda.?roupa|comoda|criado.?mudo|"
+                       r"rack|painel (de |para )?tv|aparador|armario|penteadeira)"),
+            ("externa", r"\b(churrasqueira|grelha|espetos?|jardim|quintal|mangueira|regador|cortador de grama|"
+                        r"aparador de grama|rede de descanso|ombrelone|guarda.?sol|jardineira|piscina|solar)"),
+            ("utilidades", r"\b(furadeira|parafusadeira|ferramentas?|jogo de chaves?|chave catraca|escada|extensao|"
+                           r"filtro de linha|regua de tomada|tomada|adaptador|fita veda|veda tudo|manta asfaltica|"
+                           r"silicone|carrinho de feira|pilhas?|fita isolante|alexa|echo dot|assistente virtual|"
+                           r"inteligente|camera|fechadura|campainha|olho magico|interfone|video porteiro)"),
         ],
     },
 }

@@ -226,8 +226,23 @@ _CASA = re.compile(
     r"ventilador|aquecedor|umidificador|purificador|geladeira|fogao|micro.?ondas|lava.?loucas|maquina de lavar|"
     r"mesa|cadeiras?|sofa|poltrona|puff|comoda|guarda.?roupa|cama|banqueta|"
     r"furadeira|parafusadeira|ferramentas?|mangueira|regador|torneira|fechadura|campainha|"
-    r"smart ?tvs?|televisao|televisor(es)?)\b"
+    r"smart ?tvs?|televisao|televisor(es)?|"
+    # 02/12 (aprovado pelo Leonardo): eletro ampliado, área externa, móveis, utilidades, home office e casa inteligente
+    r"freezer|cooktop|forno eletrico|secadora|lava e seca|ar.?condicionado|climatizador|bebedouro|adega|robo aspirador|"
+    r"churrasqueira|grelha|espetos?|cortador de grama|aparador de grama|rede de descanso|redes de dormir|ombrelone|"
+    r"guarda.?sol|jardineira|piscina|"
+    r"painel (de |para )?tv|rack (de |para )?tv|criado.?mudo|mesa de cabeceira|armarios?|aparador|cama box|box casal|"
+    r"escadas?|extensao eletrica|extensao|filtro de linha|regua de tomadas?|adaptador de tomada|tomadas?|fita veda|"
+    r"veda tudo|manta asfaltica|silicone (de )?vedacao|carrinho de feira|pilhas?|fita isolante|buchas?|parafusos?|"
+    r"escrivaninha|home office|cadeira (de )?escritorio|cadeira gamer|mesa (de )?escritorio|mesa (para )?computador|"
+    r"suporte (para |de )?(notebook|monitor)|apoio de pes?|"
+    r"alexa|echo dot|echo pop|assistente virtual|inteligentes?|smart home|cameras? (de )?seguranca|camera ip|"
+    r"camera wi.?fi|olho magico|interfone|video porteiro|saco a vacuo|espanador|desentupidor|flanelas?)\b"
 )
+# 02/12: beleza e cuidado pessoal ficam SEMPRE fora, mesmo com palavra de casa no meio do título
+# ("Coletor Sugador Aspirador de Pó para Unha", "Cílios ... Ventilador", "Esponja ... Maquiagem")
+_BELEZA = re.compile(r"\b(cilios|unhas?|manicure|esmaltes?|maquiagem|batom|perfumes?|sobrancelhas?|delineador|rimel|"
+                     r"depilador|depilacao|barbeador|chapinha|secador de cabelo|babyliss|alongamento|extensoes de)\b")
 # O que não é de casa mesmo quando aparece num canal de achadinhos: moda, beleza, eletrônico pessoal, carro, pet.
 _NAO_CASA = re.compile(
     r"\b(camisetas?|camisas?|calcas?|vestidos?|blusas?|saias?|shorts?|bermudas?|jaquetas?|moletom|tenis|sandalias?|"
@@ -243,7 +258,9 @@ _NAO_CASA = re.compile(
 _VEICULO = re.compile(r"\b(carros?|automotiv[oa]s?|automoveis|veicular|veiculos?|motos?|motocicletas?|pneus?|"
                       r"estepe|para.?brisa|retrovisor|"
                       # 01/12: bicicleta sempre fora ("tamanho do quadro" casava com quadro decorativo)
-                      r"bicicletas?|bikes?|patinetes?|scooters?|capacetes?)\b")
+                      r"bicicletas?|bikes?|patinetes?|scooters?|capacetes?|"
+                      # 02/12: peça de moto/carro ("Escapamento Escape Eletrônico ... Ronco Esportivo")
+                      r"escapamentos?|ronco esportivo|farol de milha|som automotivo)\b")
 _PET = re.compile(r"\b(cachorr[oa]s?|caes|cao|gatos?|pets?|racao|coleira|caixa de areia|arranhador)\b")
 # Guardar/organizar coisas de criança é de casa (organizador de brinquedos pode sair nos dois)
 _GUARDA_COISAS = re.compile(r"\b(organizador(es|a|as)?|caixas?|bau|prateleiras?|cestos?|nichos?|estante)\b")
@@ -309,6 +326,8 @@ def fora_da_casa(titulo):
         return "produto para pet"
     if _VEICULO.search(t):
         return "veículo (carro, moto, bicicleta)"
+    if _BELEZA.search(t) and not _GUARDA_COISAS.search(nucleo(titulo)):  # organizador de perfumes é de casa
+        return "não é de casa (beleza ou cuidado pessoal)"
     nao, sim = _NAO_CASA.search(n), _CASA.search(n)
     if nao and (not sim or nao.start() < sim.start()):  # vale o que vem primeiro: "Suporte Celular ... Smart Tv" é celular
         return "não é de casa (moda, beleza, eletrônico ou carro)"
