@@ -3837,7 +3837,7 @@ def test_descoberta_do_moraconche_usa_casa(monkeypatch):
 def test_link_solto_com_lote_do_moraconche_pendente_nao_vai_para_o_chocalho(monkeypatch, tmp_path):
     from bot import comandos, nicho
     (tmp_path / "data" / "moraconche").mkdir(parents=True)
-    (tmp_path / "data" / "moraconche" / "estado.json").write_text('{"lote": {"ids": ["MLB1"]}}', encoding="utf-8")
+    (tmp_path / "data" / "moraconche" / "estado.json").write_text('{"lote": {"dia": "2026-11-30", "ids": ["MLB1"]}}', encoding="utf-8")
     monkeypatch.setattr(nicho, "RAIZ", tmp_path)
     monkeypatch.delenv("NICHO", raising=False)
     monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
@@ -4022,13 +4022,31 @@ def test_links_do_lote_vao_para_o_dono_pela_quantidade(monkeypatch, tmp_path):
     tres = "https://meli.la/aa\n⚠️ Este URL corresponde a um produto pausado.\nhttps://meli.la/cc"
     assert comandos._dono_do_lote(dois, estado_chocalho, "moraconche") == "chocalho"  # "mc" no lote do Chocalho
     assert comandos._dono_do_lote(tres, estado_chocalho) == "moraconche"               # sem prefixo, lote de casa
-    assert comandos._dono_do_lote(tres, estado_chocalho, "moraconche") is None         # já vai para o certo
+    assert comandos._dono_do_lote(tres, estado_chocalho, "moraconche") == "moraconche"  # já vai para o certo
     assert comandos._dono_do_lote("https://meli.la/aa", estado_chocalho) is None       # link avulso
     assert comandos._dono_do_lote(dois, {"lote": {"ids": ["x", "y", "z"]}}, "moraconche") is None  # ninguém com 2
     # o pedido explícito com lote desse tamanho nunca é trocado, mesmo que o outro também tenha
-    assert comandos._dono_do_lote(tres, {"lote_extra": {"ids": ["1", "2", "3"]}}, "moraconche") is None
+    assert comandos._dono_do_lote(tres, {"lote_extra": {"ids": ["1", "2", "3"]}}, "moraconche") == "moraconche"
     # comando com links não é resposta de lote
     assert comandos._dono_do_lote("mc insta https://meli.la/aa https://meli.la/bb", estado_chocalho, "moraconche") is None
+
+
+def test_lote_de_ontem_do_outro_nicho_nao_barra_a_resposta(monkeypatch, tmp_path):
+    """02/12: resposta ao lote de 24 do Chocalho foi barrada porque o Moraconchê ainda tinha o lote de 30 de ontem."""
+    import json as _json
+    from bot import comandos, nicho
+    monkeypatch.setattr(nicho, "RAIZ", tmp_path)
+    monkeypatch.setenv("NICHOS_EXTRAS", "moraconche")
+    (tmp_path / "data" / "moraconche").mkdir(parents=True)
+    (tmp_path / "data" / "moraconche" / "estado.json").write_text(
+        _json.dumps({"lote": {"dia": "2026-12-01", "ids": [str(i) for i in range(30)]}}))
+    estado = {"lote": {"dia": "2026-12-02", "ids": ["x", "y"]}}
+    dois = "https://meli.la/aa\nhttps://meli.la/bb"
+    assert comandos._dono_do_lote(dois, estado, None, "2026-12-02") == "chocalho"
+    assert comandos._lote_pendente_de_outro(dois, "2026-12-02") is None
+    trinta = "\n".join(f"https://meli.la/a{i}" for i in range(30))
+    assert comandos._dono_do_lote(trinta, estado, None, "2026-12-02") is None  # lote de ontem não puxa a resposta
+    assert comandos._lote_pendente_de_outro(dois, "2026-12-01") == "Moraconchê"  # no próprio dia ainda segura
 
 
 def test_lote_um_por_vez_entre_nichos(monkeypatch):

@@ -206,6 +206,8 @@ Textos para o dono do projeto sempre em português do Brasil.
   marca `lote_quer` e, se os dois querem, manda quem mandou há mais tempo (`lote_ultimo`): revezamento. A resposta não precisa
   mais de "mc" (`_dica_prefixo` vazio; `_dono_do_lote` acha o único lote pendente). O lote do Chocalho começa com "🍼 Chocalho · ".
   `pular` (comando) descarta o lote pendente e passa a vez; sem lote no Chocalho, vai para a caixa do nicho que tem.
+  02/12: no roteamento da resposta (`_dono_do_lote`, `_tamanhos_de_lote`, `_lote_pendente_de_outro`) só conta lote de HOJE
+  (lote de ontem do Moraconchê barrou a resposta ao lote do Chocalho); destino pedido com lote do tamanho certo devolve o próprio destino.
   Reputação (17/11, `lote.anuncio_bom`): vendedor 🔴/🟠 (`REPUTACAO_RUIM`, via `ml.reputacao` = users/{id} level_id, cache de 3 dias
   em `estado.reputacao`) não entra no lote: troca pelo anúncio de outro vendedor do catálogo até 5% mais caro
   (`InfoProduto.vendedores`); sem alternativa, fica de fora. Amarelo, verde e "sem cor" entram. Falha na consulta não barra.
