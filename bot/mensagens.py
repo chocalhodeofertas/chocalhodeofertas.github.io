@@ -221,7 +221,7 @@ VOZ_NICHO = {
             "✨ Esse vale um lugar na sua casa",
         ],
         "chamadas": {
-            "cozinha": ["🍳 Pra cozinha ficar mais prática", "🥘 Pra cozinhar com gosto", "☕ Pro cantinho do café"],
+            "cozinha": ["🍳 Pra cozinha ficar mais prática", "🥘 Pra cozinhar com gosto"],
             "limpeza": ["🧽 Pra faxina render mais", "✨ Casa limpa com menos esforço"],
             "lavanderia": ["🧺 Pro dia de lavar roupa", "👕 Pra lavanderia ficar em ordem"],
             "banheiro": ["🛁 Pro banheiro ficar um charme", "🧴 Pra organizar o banheiro"],
@@ -252,6 +252,55 @@ def emoji_categoria(categoria):
 # que o anúncio não garante (nada de "dura anos", "economiza X%", "em 5 minutos"). A ordem importa: o primeiro
 # padrão que bater no título vence (acessórios e itens específicos antes dos genéricos).
 FRASES_CASA = [
+    # 02/12: produtos compostos e frequentes (o complemento muda o que é: "descanso DE PANELA" não é panela)
+    (r"descanso de panela|suporte (de |para )?tampas?|porta tampas?", ["🍳 Tampa e colher sem sujar a bancada",
+                                                                     "🍳 Fogão em ordem enquanto cozinha"]),
+    (r"protetor (de |para )?fogao|protetor de boca", ["🔥 Fogão limpinho sem esfregar", "🔥 Gordura longe do fogão"]),
+    (r"(tabua|bandeja) (de |para )?(cortar |corte )?pao|migalheira", ["🍞 Pão cortado sem farelo pela casa",
+                                                                       "🍞 Pro café da manhã caprichado"]),
+    (r"chuveiro (\w+ )*(piscina|jardim|externo)|ducha (de |para )?(piscina|jardim)",
+     ["☀️ Pro banho de piscina no calor", "☀️ Quintal pronto pro verão"]),
+    (r"toalhas? umedecidas?|lencos? umedecidos?", ["🧻 Pra ter sempre à mão", "🧻 Praticidade pro dia a dia"]),
+    (r"tubetes?|lembrancinhas?", ["🎉 Lembrancinha de festa sem dor de cabeça", "🎉 Pra festa ficar caprichada"]),
+    (r"(forma|papel) (de |para )?air ?fryer|forro|papel manteiga|tapete de silicone|cesto (de |para )?air ?fryer",
+     ["🍟 Acessório que facilita a airfryer", "🍟 Airfryer mais fácil de limpar"]),
+    (r"caneca misturadora|copo misturador", ["🥤 Mistura a bebida sem colher", "🥤 Shake e café batido na hora"]),
+    (r"misturador manual|batedor( de| para)? (clara|ovos?)|fue", ["🥚 Massa e ovo batidos rapidinho", "🍰 Pra receita sair do papel"]),
+    (r"chuveiro para os pes|escova (de |para )?banho|escova massageadora", ["🧼 Banho mais gostoso", "🧼 Autocuidado no banho"]),
+    (r"picador|moedor de (carne|alimentos)", ["🔪 Pra picar tudo mais rápido", "🥕 Preparo sem sofrimento"]),
+    (r"chave catraca|caixa de ferramentas?|jogo de chaves?", ["🔧 Pra resolver os consertos de casa",
+                                                              "🔧 Aquele reparo sem chamar ninguém"]),
+    (r"fita mangueira( de)? led|mangueira (de )?led", ["💡 Luz que muda o clima do cômodo", "💡 Cantinho iluminado"]),
+    (r"utensilios?|espatulas?|conchas?", ["🥄 Cozinha equipada pro dia a dia", "🥄 Tudo à mão na hora de cozinhar"]),
+    (r"talheres|faqueiro", ["🍴 Mesa posta pra receber", "🍴 Talher novo pra mesa toda"]),
+    (r"assadeiras?|formas?( de bolo)?|refratarios?", ["🥧 Pro forno render mais", "🍰 Bolo e assado no capricho"]),
+    (r"batedeira", ["🍰 Bolo caseiro com menos braço", "🍰 Pra receita sair do papel"]),
+    (r"micro ?ondas", ["🍲 Esquentar a comida em minutos", "🍲 Praticidade na cozinha"]),
+    (r"cozedor de ovos|maquina de waffles?|sanduicheira|grill|iogurteira|fabricante de iogurte",
+     ["🥪 Lanche pronto rapidinho", "🍳 Café da manhã sem complicação"]),
+    (r"fogao eletrico|cooktop", ["🔥 Uma boca extra quando precisa", "🔥 Cozinhar em qualquer cantinho"]),
+    (r"churrasqueira", ["🔥 Churrasco em casa", "🍖 Pro fim de semana com churrasco"]),
+    (r"purificador|filtro de agua", ["💧 Água geladinha e filtrada", "💧 Água boa sempre à mão"]),
+    (r"adega", ["🍷 Vinho na temperatura certa", "🍷 Cantinho do vinho em casa"]),
+    (r"copos? termicos?|canecas?( termicas?)?", ["🧊 Bebida gelada por mais tempo", "☕ Bebida na temperatura que você gosta"]),
+    (r"capsulas?( de)? cafe|capsula reutilizavel", ["☕ Café de cápsula do seu jeito", "☕ Pro cantinho do café ficar completo"]),
+    (r"maquina de lavar|lavadora|tanquinho", ["🧺 Dia de lavar roupa mais leve", "🧺 Lavanderia rendendo mais"]),
+    (r"guarda ?roupas?|roupeiro|armarios?", ["🚪 Espaço pra guardar tudo", "🚪 Quarto mais organizado"]),
+    (r"araras?|cabideiro", ["👗 Roupa pendurada e à vista", "👗 Closet improvisado do seu jeito"]),
+    (r"mesa de cabeceira|criado ?mudo", ["🛏️ Tudo à mão do lado da cama", "🛏️ Quarto mais completo"]),
+    (r"mesa de jantar|sala de jantar", ["🍽️ Mesa pra reunir a família", "🍽️ Almoço de domingo em casa"]),
+    (r"mesa de centro|mesa aparador|aparador|mesinha", ["🛋️ Sala com mais charme", "🛋️ Um móvel que muda a sala"]),
+    (r"capas? (de |para )?almofadas?", ["🛋️ Sofá de cara nova sem trocar nada", "🛋️ Muda a sala trocando só a capa"]),
+    (r"peseira", ["🛏️ Cama arrumada de hotel", "🛏️ Um toque a mais na cama"]),
+    (r"(protetor de )?colchao|colchoes", ["😴 Pra dormir melhor", "🛏️ Cama mais confortável"]),
+    (r"sacos? a vacuo", ["📦 Roupa guardada ocupando pouco espaço", "📦 Armário com espaço sobrando"]),
+    (r"ganchos?|suportes? (adesivo|de parede|organizador)|suporte de shampoo", ["📌 Pendura sem furar a parede",
+                                                                               "📌 Cada coisa no seu gancho"]),
+    (r"colmeias?|caixas? organizadoras?|cestos? organizador\w*", ["📦 Cada coisa no seu lugar",
+                                                                    "🗂️ Abrir a gaveta e achar na hora"]),
+    (r"blocos? sanitarios?|pastilhas? (sanitaria|de cloro)", ["🚽 Banheiro cheirosinho", "🚽 Vaso limpo por mais tempo"]),
+    (r"espanador", ["🧹 Poeira longe dos cantos altos", "🧹 Tira o pó sem subir em cadeira"]),
+    (r"refil (de |para )?mop", ["🧽 Mop de refil novo, faxina nova", "🧽 Pra faxina render mais"]),
     (r"forro|papel (manteiga|para air ?fryer)|tapete de silicone|cesto para air ?fryer", ["🍟 Acessório que facilita a airfryer",
                                                                                          "🍟 Airfryer mais fácil de limpar"]),
     (r"escorredor", ["🍽️ Louça secando sem tomar a pia toda", "🍽️ Pia livre depois do almoço"]),
@@ -259,7 +308,7 @@ FRASES_CASA = [
     (r"chaleira|jarra eletrica", ["☕ Água quente pro café sem esperar o fogão", "🍵 Chá e café sem complicação"]),
     (r"cafeteira|moedor|espumador|capsula", ["☕ Café passado do seu jeito", "☕ Pro cantinho do café ficar completo"]),
     (r"air ?fryer|fritadeira", ["🍟 Pra usar a airfryer todo dia", "🍗 Janta pronta sem sujar o fogão"]),
-    (r"liquidificador|mixer|processador|batedeira", ["🥤 Pra vitamina e suco do dia a dia", "🥣 Cozinha rendendo mais"]),
+    (r"liquidificador|mixer|misturador|processador", ["🥤 Pra vitamina e suco do dia a dia", "🥣 Cozinha rendendo mais"]),
     (r"panela|frigideira|cacarola|wok", ["🍳 Pra renovar as panelas", "🥘 Panela nova, almoço caprichado"]),
     (r"tabua de passar|ferro de passar|vaporizador de roupa", ["👕 Roupa passada sem enrolação", "👔 Pra passar roupa mais rápido"]),
     (r"faca|tabua|descascador|ralador|fatiador|cortador de legumes", ["🔪 Pra picar tudo mais rápido", "🥕 Preparo sem sofrimento"]),
@@ -271,7 +320,7 @@ FRASES_CASA = [
     (r"mop|rodo|vassoura|esfregao", ["🧽 Pra faxina render mais", "✨ Chão limpo do jeito que você gosta"]),
     (r"escova|esponja|pano|microfibra|limpa vidro", ["🧽 Pra faxina render mais", "✨ Faxina mais prática"]),
     (r"varal|prendedor", ["👕 Roupa secando sem ocupar a casa", "🧺 Varal que cabe no seu espaço"]),
-    (r"cesto de roupa|cesto", ["🧺 Roupa suja longe do chão", "🧺 Lavanderia em ordem"]),
+    (r"cestos? (de |para )?roupas?|cesto (de |para )?roupa suja", ["🧺 Roupa suja longe do chão", "🧺 Lavanderia em ordem"]),
     (r"cabide", ["👗 Guarda-roupa mais arrumado", "👔 Roupa pendurada do jeito certo"]),
     (r"sapateira", ["👟 Sapato no lugar e corredor livre", "👟 Fim da pilha de sapato na porta"]),
     (r"organizador|caixa organizadora|divisoria|gaveta", ["📦 Cada coisa no seu lugar", "🗂️ Abrir a gaveta e achar na hora"]),
@@ -284,7 +333,7 @@ FRASES_CASA = [
     (r"edredom|cobertor|manta|colcha", ["🛋️ Pra se enrolar no sofá", "🌙 Pros dias frios"]),
     (r"almofada", ["🛋️ Sofá mais aconchegante", "🛋️ Um toque de cor na sala"]),
     (r"toalha de mesa|jogo americano|toalha de cozinha|pano de prato", ["🍽️ Mesa posta com capricho", "🍽️ Mesa arrumada pro almoço"]),
-    (r"toalha", ["🛁 Toalha nova pro banho", "🛁 Banheiro com cara de hotel"]),
+    (r"toalhas?(?! umedecid)", ["🛁 Toalha nova pro banho", "🛁 Banheiro com cara de hotel"]),
     (r"chuveiro|ducha", ["🚿 Chuveiro novo pro banho de todo dia", "🚿 Banho que dá vontade de demorar"]),
     (r"banheiro|saboneteira|porta shampoo|porta escova", ["🧴 Banheiro organizado sem esforço", "🛁 Pro banheiro ficar um charme"]),
     (r"ventilador|climatizador", ["🌀 Pra encarar o calor", "🌬️ Vento bom nos dias quentes"]),
@@ -298,16 +347,19 @@ FRASES_CASA = [
     (r"furadeira|parafusadeira|ferramenta|jogo de chave", ["🔧 Pra resolver os consertos de casa", "🔧 Aquele reparo sem chamar ninguém"]),
     (r"mangueira|regador|jardim", ["🌱 Jardim em dia", "🌱 Regar as plantas sem bagunça"]),
 ]
-_FRASES_CASA = [(re.compile(rf"\b({p})(s|es)?\b"), f) for p, f in FRASES_CASA]
+# 02/12: o padrão tem de casar no COMEÇO da cabeça do título (`filtros.cabeca`: o que o produto é). Antes valia
+# qualquer palavra do começo e, sem nada, do título inteiro: "Descanso de Panela" saía com frase de panela nova e
+# "Tubete ... Porta Temperos" com frase de pote. Sem cabeça conhecida, não há frase de produto (fica a da marca).
+_FRASES_CASA = [(re.compile(rf"^({p})(s|es)?\b"), f) for p, f in FRASES_CASA]
 
 
 def frases_casa(titulo):
-    """Frases do produto: primeiro pelo que ele é (núcleo do título), depois pelo título inteiro."""
-    from .filtros import normalizar, nucleo
-    for t in (nucleo(titulo), normalizar(titulo)):
-        for padrao, frases in _FRASES_CASA:
-            if padrao.search(t):
-                return frases
+    """Frases do produto pelo que ele é (cabeça do título); None se o bot não sabe com certeza."""
+    from .filtros import cabeca
+    t = cabeca(titulo)
+    for padrao, frases in _FRASES_CASA:
+        if padrao.search(t):
+            return frases
     return None
 
 
@@ -319,9 +371,8 @@ def _abertura_nicho(oferta, rng, voz):
     do_produto = frases_casa(oferta.titulo) if voz is VOZ_NICHO.get("moraconche") else None
     if do_produto:
         return rng.choice(do_produto) if sorte < 0.7 else rng.choice(marca)
-    proprias = voz["chamadas"].get(oferta.categoria) if _categoria_confere(oferta) else None
-    if proprias and sorte < 0.6:
-        return rng.choice(proprias)
+    # 02/12: sem saber com certeza o que o produto é, não arrisca frase de cômodo ("Pro cantinho do café" saiu em
+    # utensílio de silicone): fica a frase da marca, que vale para qualquer produto da casa
     return rng.choice(marca)
 
 

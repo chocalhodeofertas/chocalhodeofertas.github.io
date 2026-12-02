@@ -58,6 +58,9 @@ Textos para o dono do projeto sempre em português do Brasil.
   organizar/guardar (organizador de brinquedos); moda/beleza/eletrônico/carro fora sem palavra de casa; sem sinal de casa
   (`_CASA`), fora ("na dúvida, bloqueia"). 01/12: bicicleta/patinete/capacete sempre fora (`_VEICULO`); Smart TV/televisão é de casa (Leonardo; "tv" solta não: controle, cabo, suporte de celular); no núcleo vale
   o que vem primeiro entre casa e não-casa; "processador" só como processador de alimentos.
+  FRASE DO PRODUTO (02/12): `mensagens.frases_casa` só casa no COMEÇO de `filtros.cabeca(titulo)` (pula kit/jogo/números/
+  adjetivos do começo; "descanso de panela" não é panela; nada de procurar no título inteiro); sem certeza → frase da marca
+  (`_abertura_nicho` não usa mais a chamada do cômodo). Banco `FRASES_CASA` ampliado com os produtos já postados (compostos primeiro).
   O QUE O PRODUTO É (01/12, pedido do Leonardo: ler o título inteiro, não pedaços): `filtros.nucleo` = começo do título até
   "com/para/sem/até", ", ", " - ", "+", "(" ou ":" (6 palavras). Decide primeiro: `fora_da_casa` (o núcleo bloqueia ou libera;
   pet/veículo em qualquer parte), `shopee_ofertas.categoria_do_titulo` (emoji/categoria), `mensagens.frases_casa` e

@@ -4078,3 +4078,21 @@ def test_lote_um_por_vez_entre_nichos(monkeypatch):
     monkeypatch.setenv("NICHO", "chocalho")
     t = lote.texto_lote(["https://x/1"], 1, 6)
     assert "Chocalho · Lote 1" in t and "pular" in t and "começando com" not in t
+
+
+def test_frase_do_moraconche_pelo_que_o_produto_e(monkeypatch):
+    """02/12: a frase sai do que o produto É (começo do título), não de uma palavra solta no meio."""
+    from bot import mensagens
+    monkeypatch.setenv("NICHO", "moraconche")
+    f = lambda t: (mensagens.frases_casa(t) or ["-"])[0]  # noqa: E731
+    assert "panela" not in f("Descanso De Panela Suporte Tampas De Panelas Talheres E Acessórios Organizador Porta Tempero")
+    assert "Despensa" not in f("Tubete Lembrancinha 13cm Acrílico - Para Decoração, Festa, Porta Temperos kit 10")
+    assert "picar" not in f("Tabua Cortar Pão Migalheira Bambu Corte Pães Bandeja Madeira")
+    assert "airfryer" not in f("Protetor de Fogão a Gás Kit 4 Capa Forro Lavável Anti Gordura")
+    assert "café" not in f("Jogo Completo de Utensílios de Cozinha de Silicone Itens Essenciais KITC/12")
+    assert "piscina" in f("Chuveiro Fria Para Piscina Jardim Quintal Com Ducha Cromada")
+    assert "panelas" in f("Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira")
+    assert "Toalha nova" not in f("Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas")
+    assert "Roupa suja" not in f("Kit 3 Cestos Organizadores de Bambu Multiuso com Forro")
+    assert "Roupa guardada" in f("KIT3/5/10 Saco a Vacuo COM ou SEM Bomba Organização de Roupas")
+    assert mensagens.frases_casa("Watersy Garrafa Térmica 17oz") is None  # sem certeza: fica a frase da marca

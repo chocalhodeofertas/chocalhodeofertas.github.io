@@ -281,6 +281,25 @@ def nucleo(titulo, palavras=6):
     return " ".join(out)
 
 
+_CABECA_PULA = re.compile(r"^(\d+\w*|x|un|und|unid\w*|pcs?|pecas?|novo|nova|completo|completa|super|mini|premium|"
+                          r"luxo|original|lindo|linda|top|de|do|da|dos|das|em|e|c/)$")
+
+
+def cabeca(titulo, palavras=5):
+    """02/12 (pedido do Leonardo: ler o nome inteiro, não pedaços): o que o produto É, pelo começo do título.
+    Pula embalagem, números e adjetivos do começo ("Kit 4", "Jogo Completo de") e devolve as primeiras palavras, com o
+    complemento ("descanso de panela", "tabua de pao", "cesto para air fryer"). A palavra que decide é a PRIMEIRA:
+    "de panela" depois de "descanso" diz para que serve, não o que é."""
+    t = re.split(r"\s[-–|]\s|,\s|[|(+:]", titulo or "")[0]
+    ws = normalizar(t).split()
+    i = 0
+    # pula embalagem, adjetivos e quantidades ("1/2/5", "KIT3/5/10", "40 Peças / 46 Peças", "1 a 10 Metros", "2L/3L")
+    while i < len(ws) and (EMBALAGEM.match(ws[i]) or _CABECA_PULA.match(ws[i]) or re.search(r"\d", ws[i])
+                           or ws[i] in ("/", "a", "ou", "unid", "unidades", "pecas", "pcs", "metros", "kits")):
+        i += 1
+    return " ".join(ws[i:i + palavras]) if i < len(ws) else " ".join(ws[:palavras])
+
+
 def fora_da_casa(titulo):
     """Motivo para pular produtos que não são de casa (ou None). Na dúvida, fica de fora.
     Decide pelo núcleo (o que o produto é); o resto do título só entra quando o núcleo não diz."""
