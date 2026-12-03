@@ -219,6 +219,9 @@ Textos para o dono do projeto sempre em português do Brasil.
   `pular` (comando) descarta o lote pendente e passa a vez; sem lote no Chocalho, vai para a caixa do nicho que tem.
   02/12: no roteamento da resposta (`_dono_do_lote`, `_tamanhos_de_lote`, `_lote_pendente_de_outro`) só conta lote de HOJE
   (lote de ontem do Moraconchê barrou a resposta ao lote do Chocalho); destino pedido com lote do tamanho certo devolve o próprio destino.
+  03/12: o lote se perdeu (ciclo encerrado pelo limite do GitHub 20 min depois do envio, antes de gravar): `main._guardar_ja`
+  grava e manda o estado ao repositório assim que o lote sai; `ciclo.FOLGA_FINAL` (35 min) não começa rodada perto do limite
+  (no horário de postagem passa a vez na hora, sem esperar parado).
   Reputação (17/11, `lote.anuncio_bom`): vendedor 🔴/🟠 (`REPUTACAO_RUIM`, via `ml.reputacao` = users/{id} level_id, cache de 3 dias
   em `estado.reputacao`) não entra no lote: troca pelo anúncio de outro vendedor do catálogo até 5% mais caro
   (`InfoProduto.vendedores`); sem alternativa, fica de fora. Amarelo, verde e "sem cor" entram. Falha na consulta não barra.

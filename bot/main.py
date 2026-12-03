@@ -549,6 +549,20 @@ def _link_direto(link):
     return "matt_word=" in (link or "")
 
 
+def _guardar_ja(estado):
+    """03/12: grava o estado e manda para o repositório na hora em que o lote sai. Antes só ia no fim da rodada; o ciclo
+    foi encerrado pelo limite do GitHub 20 min depois do lote do Moraconchê, o próximo ciclo começou sem saber do lote e
+    a resposta do Leonardo caiu no lote antigo do Chocalho."""
+    est.salvar(ARQ_ESTADO, estado)
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    try:
+        from . import ciclo
+        ciclo.salvar_estado()
+    except Exception as e:  # noqa: BLE001
+        log(f"Aviso: não consegui guardar o lote na hora: {e}")
+
+
 def _talvez_mandar_lote(cfg, tg, estado, sem_link, agora, ml=None, infos=None):
     """Manda um lote para o Linkbuilder quando não há outro pendente.
 
@@ -577,6 +591,7 @@ def _talvez_mandar_lote(cfg, tg, estado, sem_link, agora, ml=None, infos=None):
         estado["lotes_dia"] = {hoje: feitos + 1}
         estado["lote_ultimo"] = agora.isoformat(timespec="minutes")
         log(f"Lote {feitos + 1} de {len(urls)} URLs enviado para o Linkbuilder.")
+        _guardar_ja(estado)
     except TelegramErro as e:
         estado["lote"] = None
         log(f"Aviso: não consegui mandar o lote: {e}")

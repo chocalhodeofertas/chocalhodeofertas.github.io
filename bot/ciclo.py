@@ -18,6 +18,9 @@ from . import horario, nicho
 
 FUSO = ZoneInfo("America/Sao_Paulo")
 INTERVALO = timedelta(minutes=20)
+# 03/12: uma rodada (Chocalho + Moraconchê) chega a levar 50 min; o GitHub encerra a execução 25 min depois do limite
+# (timeout-minutes 355). Rodada que começaria perto do limite fica para a próxima execução, para nada se perder.
+FOLGA_FINAL = timedelta(minutes=35)
 RAPIDO_SEG = 120
 # 03/12: o GitHub mata a execução aos 355 min (timeout-minutes do ciclo.yml) sem salvar nada. Uma rodada completa
 # chegou a levar 50 min (posts espaçados + Moraconchê), começou perto do fim e foi cortada: o lote do Moraconchê
@@ -134,9 +137,12 @@ def main(argv=None):
 
         # Conta 20 min a partir do INÍCIO da rodada (os posts espaçados tomam parte desse tempo)
         prox = max(proximo_horario(inicio_rodada, inicio, fim), datetime.now(FUSO))
-        if prox >= limite:
-            # Espera até o limite (inclusive de madrugada) para não emendar execuções vazias
+        if prox + FOLGA_FINAL >= limite:
+            # Espera até o limite (de madrugada) para não emendar execuções vazias; no horário de postagem, passa a vez
+            # na hora (esperar parado deixaria suas mensagens sem resposta)
             espera = (limite - datetime.now(FUSO)).total_seconds()
+            if horario.ativo(datetime.now(FUSO), inicio, fim) or prox - datetime.now(FUSO) < FOLGA_FINAL:
+                espera = 0
             if espera > 0:
                 log(f"Aguardando até {limite:%H:%M} para passar a vez.")
                 time.sleep(espera)
