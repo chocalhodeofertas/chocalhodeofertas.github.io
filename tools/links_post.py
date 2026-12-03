@@ -28,7 +28,7 @@ def ler_args(texto):
 
 def main():
     texto = " ".join(sys.argv[1:])
-    so_fotos = "fotos" in texto.lower().split()  # "fotos": só mostra a foto de cada um no log, sem link e sem Telegram
+    so_fotos = "fotos" in texto.lower().replace(";", " ").split()  # "fotos": só mostra a foto de cada um no log, sem link e sem Telegram
     titulo, ids = ler_args(texto.replace("fotos", ""))
     shp = Shopee(os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET"))
     linhas = [f"🔗 <b>Links do post · {nicho.nome()}</b>" + (f" · {html.escape(titulo)}" if titulo else ""),
