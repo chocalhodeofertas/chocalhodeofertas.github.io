@@ -20564,12 +20564,6 @@
    "status": "encerrado",
    "validade": "2026-11-28T23:59-03:00"
   },
-  "FULL2211": {
-   "criado": "2026-11-22T08:01-03:00",
-   "post": 1470,
-   "status": "encerrado",
-   "validade": "2026-11-22T23:59-03:00"
-  },
   "FULL2411": {
    "criado": "2026-11-24T08:01-03:00",
    "post": 1666,
@@ -20921,7 +20915,7 @@
   "N0MELI78": {
    "criado": "2026-12-01T08:00-03:00",
    "post": 2391,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-02T23:59-03:00"
   },
   "NDCNHS78": {
@@ -68094,17 +68088,6 @@
   }
  },
  "posts_cupom": {
-  "1470": {
-   "blocos": [
-    {
-     "codigo": "FULL2211",
-     "html": "<b>🎟️ FULL2211</b> 👉 <b>20% OFF</b>\nDesconto máx.: R$40\n⏰ Válido até 22/11"
-    }
-   ],
-   "criado": "2026-11-22T08:01-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
   "1477": {
    "blocos": [
     {
