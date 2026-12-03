@@ -321,7 +321,7 @@ Textos para o dono do projeto sempre em português do Brasil.
   ordem de `shopee_ofertas.pontos`, 1 por tipo e até 4 por cômodo, para montar post/carrossel. O 3º pedaço baixa o mínimo de vendas só na lista; "variacao" no 4º aceita "a partir de".
   `saida/lista.json` (com a página comum do produto, `pagina`), `saida/lista.md` e `saida/fotos/NN.jpg` (sem links de afiliado: repo público;
   com termos pedidos, produto sem cômodo reconhecido entra como "outros", até 6 por tipo e sem teto por cômodo); links com etiqueta `tiktok` do nicho só
-  no Telegram do admin. Não posta nem grava estado.
+  no Telegram do admin e só com a palavra "links" nos argumentos (03/12, Leonardo: links só quando ele fechar o post). Não posta nem grava estado.
 - `testar_instagram` / `coletar_instagram`: confere o token / roda a coleta uma vez em `saida/instagram`.
 - `publicar_carrossel <pasta>`: publica `docs/ig-tmp/<pasta>/` no Instagram (só com aprovação do Leonardo).
 - `previa_resumos "fraldas top5 grafico"`: manda só para o admin a prévia da tabela de fraldas, das 5 melhores do dia e do gráfico.

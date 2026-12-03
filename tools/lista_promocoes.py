@@ -8,7 +8,9 @@ tipo e no máximo POR_CATEGORIA por cômodo, para a lista não virar só cozinha
 
 Uso: python -m tools.lista_promocoes "N; termo, termo; vendas"   (padrão: 20 produtos, todas as palavras-chave do nicho,
 vendas mínimas do bot; o 3º pedaço baixa o mínimo de vendas só nesta lista, para itens que vendem pouco, como cabeceira;
-um 4º pedaço "variacao" aceita preço "a partir de", para itens vendidos em vários tamanhos)
+um 4º pedaço "variacao" aceita preço "a partir de", para itens vendidos em vários tamanhos;
+a palavra "links" em qualquer pedaço manda os links de afiliado ao Telegram do admin: sem ela, nada vai ao Telegram
+(pedido do Leonardo em 03/12: links só quando ele fechar os produtos do post))
 Saída: saida/lista.json e saida/lista.md (sem links de afiliado; o repositório é público; vai a página comum do produto) e saida/fotos/NN.jpg.
 Os links de afiliado (etiqueta "tiktok" do nicho, a mesma dos carrosséis) vão só para o Telegram do admin.
 """
@@ -26,6 +28,7 @@ from bot.shopee import MAIS_VENDIDOS, Shopee, ShopeeErro
 from bot.telegram import Telegram
 
 DESC_MIN = 0.20
+MANDAR_LINKS = False
 DESC_MAX = 0.60
 POR_CATEGORIA = 4
 
@@ -36,6 +39,10 @@ def brl(v):
 
 def ler_args(texto):
     texto = texto.strip()
+    partes_brutas = [x.strip() for x in texto.split(";")]
+    global MANDAR_LINKS
+    MANDAR_LINKS = "links" in [x.lower() for x in partes_brutas]
+    texto = ";".join(x for x in partes_brutas if x.lower() != "links")
     partes = texto.split(";")
     vendas = int(partes[2]) if len(partes) > 2 and partes[2].strip().isdigit() else None
     variacao = len(partes) > 3 and partes[3].strip().lower() == "variacao"
@@ -110,10 +117,12 @@ def main():
                     (saida / foto).write_bytes(r.content)
             except requests.RequestException as e:
                 print("foto falhou", p.id, e)
-        try:
-            link = shp.link_curto(p.link_produto or p.link, [nicho.etiqueta("tiktok")]) or p.link
-        except ShopeeErro:
-            link = p.link
+        link = p.link
+        if MANDAR_LINKS:
+            try:
+                link = shp.link_curto(p.link_produto or p.link, [nicho.etiqueta("tiktok")]) or p.link
+            except ShopeeErro:
+                pass
         links.append(link)
         cat = shopee_ofertas.categoria_do_titulo(p.titulo)
         registros.append({"n": i, "id": p.id, "titulo": p.titulo, "categoria": cat, "preco": p.preco,
@@ -128,7 +137,7 @@ def main():
     (saida / "lista.md").write_text("\n".join(md) + "\n")
     print("\n".join(md))
 
-    if os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_ADMIN_CHAT_ID"):
+    if MANDAR_LINKS and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_ADMIN_CHAT_ID"):
         linhas = [f"🛍️ <b>Lista de promoções · {nicho.nome()}</b> (nada foi postado)",
                   "Desconto informado pela Shopee; confira antes de publicar.", ""]
         for r, link in zip(registros, links):
