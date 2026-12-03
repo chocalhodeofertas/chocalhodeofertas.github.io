@@ -3,6 +3,7 @@
 Uso: "título do post; itemId itemId itemId" (itemIds da Shopee, na ordem dos slides). Segue `NICHO`:
 etiqueta "tiktok" do nicho (Moraconchê = mctiktok). Pega o preço de agora pela API (avisa quando é "a partir de")
 e manda nome, preço e link curto oficial ao admin. Não posta nada e não grava estado. Nada em saida/ (repo público).
+Com a palavra "fotos": só imprime a foto de cada produto (para gerar as cenas), sem link e sem Telegram.
 """
 import html
 import os
@@ -26,7 +27,9 @@ def ler_args(texto):
 
 
 def main():
-    titulo, ids = ler_args(" ".join(sys.argv[1:]))
+    texto = " ".join(sys.argv[1:])
+    so_fotos = "fotos" in texto.lower().split()  # "fotos": só mostra a foto de cada um no log, sem link e sem Telegram
+    titulo, ids = ler_args(texto.replace("fotos", ""))
     shp = Shopee(os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET"))
     linhas = [f"🔗 <b>Links do post · {nicho.nome()}</b>" + (f" · {html.escape(titulo)}" if titulo else ""),
               "Na ordem dos slides. Nada foi postado.", ""]
@@ -40,6 +43,9 @@ def main():
             linhas.append(f"{n}. {item}: não achei na API")
             print(n, item, "sem produto")
             continue
+        if so_fotos:
+            print("FOTO", n, item, p.imagem)
+            continue
         try:
             link = shp.link_curto(p.link_produto or p.link, [nicho.etiqueta("tiktok")]) or p.link
         except ShopeeErro:
@@ -48,7 +54,7 @@ def main():
         preco = ("a partir de " if a_partir else "") + brl(p.preco)
         linhas.append(f"{n}. {html.escape(p.titulo[:60])}\n{preco} · {link}")
         print(n, item, p.titulo[:60], preco)  # sem o link: o log do Actions é público
-    if os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_ADMIN_CHAT_ID"):
+    if not so_fotos and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_ADMIN_CHAT_ID"):
         texto = "\n".join(linhas)
         tg = Telegram(os.environ["TELEGRAM_BOT_TOKEN"])
         for k in range(0, len(texto), 3900):
