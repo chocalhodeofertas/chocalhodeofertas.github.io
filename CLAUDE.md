@@ -322,6 +322,8 @@ Textos para o dono do projeto sempre em português do Brasil.
   `saida/lista.json` (com a página comum do produto, `pagina`), `saida/lista.md` e `saida/fotos/NN.jpg` (sem links de afiliado: repo público;
   com termos pedidos, produto sem cômodo reconhecido entra como "outros", até 6 por tipo e sem teto por cômodo); links com etiqueta `tiktok` do nicho só
   no Telegram do admin e só com a palavra "links" nos argumentos (03/12, Leonardo: links só quando ele fechar o post). Não posta nem grava estado.
+- `links_post "título; itemId itemId ..."` (03/12, segue `NICHO`): quando o Leonardo fecha um post, manda só ao Telegram do admin
+  nome, preço de agora (avisa "a partir de") e link curto com a etiqueta `tiktok` do nicho, na ordem dos slides. Não posta nem grava nada.
 - `testar_instagram` / `coletar_instagram`: confere o token / roda a coleta uma vez em `saida/instagram`.
 - `publicar_carrossel <pasta>`: publica `docs/ig-tmp/<pasta>/` no Instagram (só com aprovação do Leonardo).
 - `previa_resumos "fraldas top5 grafico"`: manda só para o admin a prévia da tabela de fraldas, das 5 melhores do dia e do gráfico.
