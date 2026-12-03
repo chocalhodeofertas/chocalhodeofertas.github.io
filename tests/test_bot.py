@@ -4114,3 +4114,15 @@ def test_moraconche_categorias_novas_e_filtro_de_beleza(monkeypatch):
     assert filtros.fora_da_casa("Maria 5D Wm Curl Cílios Fácil Ventilador Extensões")
     assert filtros.fora_da_casa("Escapamento Escape Eletrônico Difusor Universal Ronco Esportivo")
     assert filtros.fora_da_casa("Piscina Infantil Inflável 1000L")  # piscina infantil é do Chocalho
+
+
+def test_ciclo_so_comeca_rodada_com_folga():
+    # 03/12: execução cortada pelo GitHub no meio da rodada perdeu o lote do Moraconchê
+    from datetime import datetime, timedelta
+    from bot import ciclo
+    t0 = datetime(2026, 12, 3, 3, 0, tzinfo=ciclo.FUSO)
+    fim = t0 + ciclo.TEMPO_MAXIMO
+    assert ciclo.cabe(t0 + timedelta(hours=4), fim, ciclo.FOLGA_NORMAL)
+    assert not ciclo.cabe(fim - timedelta(minutes=50), fim, ciclo.FOLGA_NORMAL)
+    assert ciclo.cabe(fim - timedelta(minutes=50), fim, ciclo.FOLGA_RAPIDA)
+    assert not ciclo.cabe(fim - timedelta(minutes=5), fim, ciclo.FOLGA_RAPIDA)

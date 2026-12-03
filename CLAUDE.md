@@ -7,6 +7,9 @@ Textos para o dono do projeto sempre em português do Brasil.
 ## Como roda
 - `.github/workflows/ciclo.yml`: ciclo de ~5,5 h que se redispara sozinho (`python -m bot.ciclo`).
   Sobe junto `node wa/servico.mjs` (WhatsApp) e commita `data/` no fim.
+  03/12: o GitHub mata a execução aos 355 min sem salvar. `ciclo.cabe` só deixa começar rodada normal com 60 min de folga
+  (rápida: 12 min) antes de `CICLO_TEMPO_MAXIMO_MIN` (350), e o estado é salvo depois do Chocalho e de cada nicho
+  (antes só no fim de tudo: uma rodada de 50 min cortada perdeu o lote do Moraconchê já enviado ao Leonardo).
 - `.github/workflows/inspecao.yml`: ferramenta de teste, roda `python -m tools.<script> "<args>"`.
   O que for gravado em `saida/` vai para o branch `tmp-saida`, para baixar com git clone.
 - O `inspecao.yml` tem o input `nicho` (padrão `chocalho`; `-f inputs[nicho]=moraconche`) que vira `NICHO` para a ferramenta.

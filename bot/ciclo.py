@@ -19,6 +19,17 @@ from . import horario, nicho
 FUSO = ZoneInfo("America/Sao_Paulo")
 INTERVALO = timedelta(minutes=20)
 RAPIDO_SEG = 120
+# 03/12: o GitHub mata a execução aos 355 min (timeout-minutes do ciclo.yml) sem salvar nada. Uma rodada completa
+# chegou a levar 50 min (posts espaçados + Moraconchê), começou perto do fim e foi cortada: o lote do Moraconchê
+# enviado ao Leonardo se perdeu e a resposta dele caiu no lote velho do Chocalho. Agora só começa rodada com folga.
+TEMPO_MAXIMO = timedelta(minutes=int(os.environ.get("CICLO_TEMPO_MAXIMO_MIN") or 350))
+FOLGA_NORMAL = timedelta(minutes=60)
+FOLGA_RAPIDA = timedelta(minutes=12)
+
+
+def cabe(agora, fim_duro, folga):
+    """Só começa uma rodada se ela termina antes do GitHub encerrar a execução."""
+    return agora + folga <= fim_duro
 
 
 def log(msg):
@@ -59,6 +70,8 @@ def rodar_extras(modo):
                 log(f"Rodada do nicho {n} terminou com erro (código {r.returncode}); sigo.")
         except Exception as e:  # noqa: BLE001
             log(f"Aviso: nicho {n} falhou: {type(e).__name__}: {e}")
+        if modo == "normal":
+            salvar_estado()  # 03/12: salva cada nicho na hora (lote enviado não se perde se a execução for cortada)
 
 
 def salvar_estado():
@@ -101,16 +114,20 @@ def main(argv=None):
     inicio = int(os.environ.get("HORA_INICIO") or 8)
     fim = int(os.environ.get("HORA_FIM") or 22)
     limite = datetime.now(FUSO) + timedelta(hours=args.horas)
+    fim_duro = datetime.now(FUSO) + TEMPO_MAXIMO
     log(f"Ciclo iniciado; vai até {limite:%H:%M}.")
 
     while True:
         agora = datetime.now(FUSO)
         inicio_rodada = agora
-        if horario.ativo(agora, inicio, fim):
+        if horario.ativo(agora, inicio, fim) and not cabe(agora, fim_duro, FOLGA_NORMAL):
+            log("Pouco tempo até o fim desta execução: a próxima rodada fica para a execução seguinte.")
+        elif horario.ativo(agora, inicio, fim):
             sincronizar_antes()
             r = subprocess.run([sys.executable, "-m", "bot.main", "--modo", "normal"])
             if r.returncode != 0:
                 log(f"Rodada terminou com erro (código {r.returncode}); sigo para a próxima.")
+            salvar_estado()  # 03/12: Chocalho salvo antes de rodar os outros nichos
             rodar_extras("normal")
             subprocess.run([sys.executable, "-m", "bot.insights_ig"])  # 1x/dia + stories no ar
             salvar_estado()
@@ -130,7 +147,8 @@ def main(argv=None):
         while (espera := (prox - datetime.now(FUSO)).total_seconds()) > 0:
             time.sleep(min(RAPIDO_SEG, espera))
             agora = datetime.now(FUSO)
-            if horario.ativo(agora, inicio, fim) and (prox - agora).total_seconds() > 30:
+            if horario.ativo(agora, inicio, fim) and (prox - agora).total_seconds() > 30 \
+                    and cabe(agora, fim_duro, FOLGA_RAPIDA):
                 sincronizar_antes()
                 subprocess.run([sys.executable, "-m", "bot.main", "--modo", "rapido"])
                 rodar_extras("rapido")
