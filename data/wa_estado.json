@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-04",
-  "enviados": 5,
-  "ultimo": "2026-12-04T11:31:42.122Z",
+  "enviados": 10,
+  "ultimo": "2026-12-04T12:27:28.694Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -15,9 +15,9 @@
     "2026-12-01": 27,
     "2026-12-02": 27,
     "2026-12-03": 27,
-    "2026-12-04": 27
+    "2026-12-04": 25
   },
-  "membros_em": "2026-12-04T11:27:01.096Z",
+  "membros_em": "2026-12-04T12:27:11.507Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -65,6 +65,46 @@
         "l": "shopee",
         "r": "enviado",
         "k": "https://s.shopee.com.br/9Kk7qAMcuT",
+        "p": 0
+      },
+      {
+        "h": "2026-12-04T12:05:10.553Z",
+        "n": "⏰ Válido até 05/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
+      },
+      {
+        "h": "2026-12-04T12:10:14.126Z",
+        "n": "🥣 Copo Bebe com Pegador Copo de Transição Infantil 350 ml Duplo tampa de proteç",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/80EkIGcfsK",
+        "p": 0
+      },
+      {
+        "h": "2026-12-04T12:16:19.353Z",
+        "n": "🛏️ Berço Portátil Com Mosquiteiro Cama De Duas Camas 0-3 Anos Fecho De Seguranç",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/2VtnkdudWA",
+        "p": 0
+      },
+      {
+        "h": "2026-12-04T12:20:25.553Z",
+        "n": "👕 Sandália Infantil Menina Colorida Feminina Festa com Brilho e Fivela",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/9AQhhD5iVl",
+        "p": 0
+      },
+      {
+        "h": "2026-12-04T12:27:28.694Z",
+        "n": "✨ Bicicleta Infantil De Equilíbrio Sem Pedal Balanço Andador Infantil 4 Rodas Pa",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/8Krai1Hw6V",
         "p": 0
       }
     ]
@@ -322,10 +362,17 @@
         0,
         1
       ]
+    },
+    "2026-12-04": {
+      "09": [
+        0,
+        2,
+        0
+      ]
     }
   },
-  "proximo_em": "2026-12-04T11:34:52.705Z",
-  "ultima_categoria": "alimentacao",
+  "proximo_em": "2026-12-04T12:34:25.470Z",
+  "ultima_categoria": "outros",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
 }
