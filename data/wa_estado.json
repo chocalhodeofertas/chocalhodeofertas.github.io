@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-04",
-  "enviados": 28,
-  "ultimo": "2026-12-04T15:20:21.625Z",
+  "enviados": 29,
+  "ultimo": "2026-12-04T15:28:18.498Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,7 +17,7 @@
     "2026-12-03": 27,
     "2026-12-04": 25
   },
-  "membros_em": "2026-12-04T14:27:43.958Z",
+  "membros_em": "2026-12-04T15:27:57.576Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -249,6 +249,14 @@
         "l": "shopee",
         "r": "enviado",
         "k": "https://s.shopee.com.br/9Kk85s7Yb8",
+        "p": 0
+      },
+      {
+        "h": "2026-12-04T15:28:18.498Z",
+        "n": "📚 Estante Livro Infantil Montessori",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/BVtBKhvEp",
         "p": 0
       }
     ]
@@ -515,8 +523,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-04T15:28:10.913Z",
-  "ultima_categoria": "fralda",
+  "proximo_em": "2026-12-04T15:34:56.280Z",
+  "ultima_categoria": "livro",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
 }
