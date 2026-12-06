@@ -6059,6 +6059,12 @@
    "status": "ativo",
    "validade": "2026-12-26T23:59-03:00"
   },
+  "CBMELI": {
+   "criado": "2026-12-06T08:01-03:00",
+   "post": 443,
+   "status": "ativo",
+   "validade": "2026-12-07T23:59-03:00"
+  },
   "CHEGUEIML30": {
    "criado": "2026-11-30T10:00-03:00",
    "post": 19,
@@ -6176,7 +6182,7 @@
   "MELIQJ": {
    "criado": "2026-12-04T09:02-03:00",
    "post": 300,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-05T23:59-03:00"
   },
   "MELIVIP18": {
@@ -6308,7 +6314,7 @@
   "SUPER15NATAL": {
    "criado": "2026-12-04T13:37-03:00",
    "post": 323,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-05T23:59-03:00"
   },
   "SUPERPROMO35": {
@@ -6338,11 +6344,11 @@
   "WJMELI": {
    "criado": "2026-12-04T09:02-03:00",
    "post": 300,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-05T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5885,
+ "cupons_extra_ultimo:cupombr": 5887,
  "cupons_ml_ultimo": 6647,
  "descoberta_em": "2026-12-05T08:31-03:00",
  "descobertos": {
@@ -37215,6 +37221,9 @@
    "cupons": 5,
    "posts": 70,
    "shopee": 67
+  },
+  "2026-12-06": {
+   "cupons": 1
   }
  },
  "links": {
@@ -37829,6 +37838,17 @@
     }
    ],
    "criado": "2026-12-05T15:02-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "443": {
+   "blocos": [
+    {
+     "codigo": "CBMELI",
+     "html": "<b>🎟️ CBMELI</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 07/12"
+    }
+   ],
+   "criado": "2026-12-06T08:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   },

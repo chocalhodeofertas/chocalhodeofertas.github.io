@@ -22254,6 +22254,12 @@
    "status": "encerrado",
    "validade": "2026-11-27T23:59-03:00"
   },
+  "CBMELI": {
+   "criado": "2026-12-06T08:01-03:00",
+   "post": 2826,
+   "status": "ativo",
+   "validade": "2026-12-07T23:59-03:00"
+  },
   "CHEGOUOFF": {
    "criado": "2026-11-26T21:59-03:00",
    "post": 1965,
@@ -22647,7 +22653,7 @@
   "MELIQJ": {
    "criado": "2026-12-04T09:05-03:00",
    "post": 2646,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-05T23:59-03:00"
   },
   "MELIS9D": {
@@ -23091,7 +23097,7 @@
   "WJMELI": {
    "criado": "2026-12-04T09:05-03:00",
    "post": 2646,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-05T23:59-03:00"
   },
   "ZB9MELI": {
@@ -23101,7 +23107,7 @@
    "validade": "2026-11-28T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5885,
+ "cupons_extra_ultimo:cupombr": 5887,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6647,
  "cupons_shopee_enviado": "2026-12-05",
@@ -59985,6 +59991,9 @@
    "cupons": 5,
    "posts": 87,
    "shopee": 77
+  },
+  "2026-12-06": {
+   "cupons": 1
   }
  },
  "links": {
@@ -67423,6 +67432,17 @@
     }
    ],
    "criado": "2026-12-05T15:17-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "2826": {
+   "blocos": [
+    {
+     "codigo": "CBMELI",
+     "html": "<b>🎟️ CBMELI</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 07/12"
+    }
+   ],
+   "criado": "2026-12-06T08:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
