@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": null,
+  "caiu_em": "2026-12-06T11:27:18.805Z",
   "avisou_queda": false,
   "membros": {
     "2026-11-30": 5,
@@ -18,7 +18,7 @@
   "membros_em": "2026-12-06T10:37:18.547Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-06",
-  "enviados": 0,
+  "enviados": 1,
   "historico": {
     "dia": "2026-12-06",
     "itens": [
@@ -109,12 +109,20 @@
         "r": "venceu",
         "k": "https://s.shopee.com.br/70MFSRXOL6",
         "p": 0
+      },
+      {
+        "h": "2026-12-06T11:01:30.370Z",
+        "n": "⏰ Válido até 07/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
       }
     ]
   },
-  "ultimo": "2026-12-06T01:39:11.100Z",
-  "proximo_em": "2026-12-06T01:43:40.857Z",
-  "ultima_loja": "shopee",
+  "ultimo": "2026-12-06T11:01:30.370Z",
+  "proximo_em": "2026-12-06T11:06:15.370Z",
+  "ultima_loja": "ml",
   "ultima_categoria": "cozinha",
   "radar": {
     "2026-11-30": {
