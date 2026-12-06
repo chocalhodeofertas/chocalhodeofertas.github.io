@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": "2026-12-06T11:27:18.805Z",
+  "caiu_em": null,
   "avisou_queda": false,
   "membros": {
     "2026-11-30": 5,
@@ -15,10 +15,10 @@
     "2026-12-05": 5,
     "2026-12-06": 5
   },
-  "membros_em": "2026-12-06T10:37:18.547Z",
+  "membros_em": "2026-12-06T11:28:19.756Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-06",
-  "enviados": 1,
+  "enviados": 5,
   "historico": {
     "dia": "2026-12-06",
     "itens": [
@@ -117,13 +117,45 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-12-06T11:35:32.438Z",
+        "n": "🔌 Kit2/3/6 Recipientes para separar e conservar frutas e verduras, próprios par",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/80EnRlMC8f",
+        "p": 0
+      },
+      {
+        "h": "2026-12-06T11:43:15.014Z",
+        "n": "💡 Suporte Universal Fixo Para Smart TV LED LCD TV 4K Parede Painel 10 24 32 43 ",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/gSCioWJU6",
+        "p": 0
+      },
+      {
+        "h": "2026-12-06T11:50:36.548Z",
+        "n": "🧺 Cabide Acrílico Kit Cabides Para Roupas Transparente Adulto Reforçado Organiz",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/11537vrJ7y",
+        "p": 0
+      },
+      {
+        "h": "2026-12-06T11:56:42.650Z",
+        "n": "🪴 Espelho Lopazzi Grande Corpo Inteiro Decorativo Polido Moderno 90x40cm Quarto",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/40iehreBRT",
+        "p": 0
       }
     ]
   },
-  "ultimo": "2026-12-06T11:01:30.370Z",
-  "proximo_em": "2026-12-06T11:06:15.370Z",
-  "ultima_loja": "ml",
-  "ultima_categoria": "cozinha",
+  "ultimo": "2026-12-06T11:56:42.650Z",
+  "proximo_em": "2026-12-06T12:02:55.037Z",
+  "ultima_loja": "shopee",
+  "ultima_categoria": "decoracao",
   "radar": {
     "2026-11-30": {
       "10": [
