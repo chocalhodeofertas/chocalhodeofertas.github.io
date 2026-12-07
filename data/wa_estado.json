@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-07",
-  "enviados": 25,
-  "ultimo": "2026-12-07T14:40:49.702Z",
+  "enviados": 28,
+  "ultimo": "2026-12-07T15:17:09.366Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,7 +17,7 @@
     "2026-12-06": 25,
     "2026-12-07": 24
   },
-  "membros_em": "2026-12-07T14:08:02.027Z",
+  "membros_em": "2026-12-07T15:08:16.397Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -226,6 +226,30 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/8pnwEjmMsw",
         "p": 0
+      },
+      {
+        "h": "2026-12-07T15:06:46.030Z",
+        "n": "⏰ Válido até 01/01",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://bit.ly/49b7rxp",
+        "p": 9
+      },
+      {
+        "h": "2026-12-07T15:13:32.652Z",
+        "n": "⏰ Válido até 08/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
+      },
+      {
+        "h": "2026-12-07T15:17:09.366Z",
+        "n": "🧷 Fralda Pampers Confort Sec Jumbo Plus M com 148un",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/8Krffvwsll",
+        "p": 0.1933
       }
     ]
   },
@@ -498,8 +522,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-07T14:44:17.285Z",
-  "ultima_categoria": "outros",
+  "proximo_em": "2026-12-07T15:23:15.656Z",
+  "ultima_categoria": "fralda",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
 }
