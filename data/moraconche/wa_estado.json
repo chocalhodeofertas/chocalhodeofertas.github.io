@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": null,
+  "caiu_em": "2026-12-07T18:03:32.154Z",
   "avisou_queda": false,
   "membros": {
     "2026-11-30": 5,
@@ -19,7 +19,7 @@
   "membros_em": "2026-12-07T17:08:37.023Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-07",
-  "enviados": 32,
+  "enviados": 33,
   "historico": {
     "dia": "2026-12-07",
     "itens": [
@@ -278,13 +278,21 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/7AfiQDJFTB",
         "p": 0.1802
+      },
+      {
+        "h": "2026-12-07T17:53:05.818Z",
+        "n": "🍳 Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/3LSzoPs6hr",
+        "p": 0
       }
     ]
   },
-  "ultimo": "2026-12-07T17:38:09.543Z",
-  "proximo_em": "2026-12-07T17:43:00.613Z",
+  "ultimo": "2026-12-07T17:53:05.818Z",
+  "proximo_em": "2026-12-07T17:58:51.036Z",
   "ultima_loja": "shopee",
-  "ultima_categoria": "limpeza",
+  "ultima_categoria": "cozinha",
   "radar": {
     "2026-11-30": {
       "10": [
