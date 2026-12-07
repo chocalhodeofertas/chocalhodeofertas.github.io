@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": "2026-12-07T18:03:32.154Z",
+  "caiu_em": null,
   "avisou_queda": false,
   "membros": {
     "2026-11-30": 5,
@@ -16,10 +16,10 @@
     "2026-12-06": 5,
     "2026-12-07": 5
   },
-  "membros_em": "2026-12-07T17:08:37.023Z",
+  "membros_em": "2026-12-07T18:04:33.614Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-07",
-  "enviados": 33,
+  "enviados": 35,
   "historico": {
     "dia": "2026-12-07",
     "itens": [
@@ -286,11 +286,27 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/3LSzoPs6hr",
         "p": 0
+      },
+      {
+        "h": "2026-12-07T18:08:06.739Z",
+        "n": "✨ Air Fryer Britânia 4,2 Litros Cesto Antiaderente com Desligamento Automático 1",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/8pnwMrTZCd",
+        "p": 0
+      },
+      {
+        "h": "2026-12-07T18:23:07.004Z",
+        "n": "🍳 Caneca Magnética Com Mistura Automática 380ml",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/AAJJxq1sbq",
+        "p": 0
       }
     ]
   },
-  "ultimo": "2026-12-07T17:53:05.818Z",
-  "proximo_em": "2026-12-07T17:58:51.036Z",
+  "ultimo": "2026-12-07T18:23:07.004Z",
+  "proximo_em": "2026-12-07T18:27:48.990Z",
   "ultima_loja": "shopee",
   "ultima_categoria": "cozinha",
   "radar": {
