@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-07",
-  "enviados": 36,
-  "ultimo": "2026-12-07T16:23:09.673Z",
+  "enviados": 39,
+  "ultimo": "2026-12-07T17:07:02.080Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-07": 24
   },
   "membros_em": "2026-12-07T16:08:34.340Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -314,6 +314,30 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/3g5qCInQgG",
         "p": 0
+      },
+      {
+        "h": "2026-12-07T16:53:26.796Z",
+        "n": "🧷 Lenços Umedecidos Pampers Carícia de Bebê 576 unidades",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/BVy45tTSl",
+        "p": 0.1292
+      },
+      {
+        "h": "2026-12-07T16:59:53.421Z",
+        "n": "🧷 Fralda Huggies Máxima Proteção Roupinha Xg Max 80 Unidades",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/9V3dBgUYPI",
+        "p": 0.2206
+      },
+      {
+        "h": "2026-12-07T17:07:02.080Z",
+        "n": "⏰ Válido até 23/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://bit.ly/4BjChQx",
+        "p": 9
       }
     ]
   },
@@ -586,8 +610,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-07T16:28:17.652Z",
-  "ultima_categoria": "brinquedo",
+  "proximo_em": "2026-12-07T17:12:49.135Z",
+  "ultima_categoria": "fralda",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
 }
