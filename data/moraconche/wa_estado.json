@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": "2026-12-07T22:47:50.398Z",
+  "caiu_em": null,
   "avisou_queda": false,
   "membros": {
     "2026-11-30": 5,
@@ -16,10 +16,10 @@
     "2026-12-06": 5,
     "2026-12-07": 5
   },
-  "membros_em": "2026-12-07T21:57:50.113Z",
+  "membros_em": "2026-12-07T22:48:52.429Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-07",
-  "enviados": 52,
+  "enviados": 54,
   "historico": {
     "dia": "2026-12-07",
     "itens": [
@@ -438,12 +438,28 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/5qAL3SFL3P",
         "p": 0
+      },
+      {
+        "h": "2026-12-07T22:49:08.244Z",
+        "n": "🛋️ Sofá Retrátil e Reclinável 2,10m com Molas e Espuma D33 Thunder. Velusoft Ca",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/4B276Q1aGe",
+        "p": 0
+      },
+      {
+        "h": "2026-12-07T23:03:10.939Z",
+        "n": "✨ Panela Frigideira Antiaderente Cerâmica Dinda Home Indução Gás Elétrico Linha ",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://meli.la/2iM6tBS",
+        "p": 0.3359
       }
     ]
   },
-  "ultimo": "2026-12-07T22:34:07.748Z",
-  "proximo_em": "2026-12-07T22:41:32.038Z",
-  "ultima_loja": "shopee",
+  "ultimo": "2026-12-07T23:03:10.939Z",
+  "proximo_em": "2026-12-07T23:07:53.418Z",
+  "ultima_loja": "ml",
   "ultima_categoria": "cozinha",
   "radar": {
     "2026-11-30": {
