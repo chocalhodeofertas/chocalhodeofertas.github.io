@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": "2026-12-08T16:48:18.272Z",
+  "caiu_em": null,
   "avisou_queda": false,
   "membros": {
     "2026-11-30": 5,
@@ -17,10 +17,10 @@
     "2026-12-07": 5,
     "2026-12-08": 5
   },
-  "membros_em": "2026-12-08T15:58:17.625Z",
+  "membros_em": "2026-12-08T16:49:19.734Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-08",
-  "enviados": 31,
+  "enviados": 33,
   "historico": {
     "dia": "2026-12-08",
     "itens": [
@@ -351,13 +351,29 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/1qeDcWh3tK",
         "p": 0
+      },
+      {
+        "h": "2026-12-08T16:56:44.124Z",
+        "n": "🧺 Varal de Chão com Abas Slim 6105 MOR",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/LpPrVwQJT",
+        "p": 0.0655
+      },
+      {
+        "h": "2026-12-08T17:03:47.046Z",
+        "n": "🧺 Papel Adesivo Linho Marrom Claro para Decoração, Sala, Quarto, Lavanderia",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/1BOWrW7SA9",
+        "p": 0
       }
     ]
   },
-  "ultimo": "2026-12-08T16:33:13.495Z",
-  "proximo_em": "2026-12-08T16:40:28.189Z",
+  "ultimo": "2026-12-08T17:03:47.046Z",
+  "proximo_em": "2026-12-08T17:11:22.666Z",
   "ultima_loja": "shopee",
-  "ultima_categoria": "limpeza",
+  "ultima_categoria": "lavanderia",
   "radar": {
     "2026-11-30": {
       "10": [
