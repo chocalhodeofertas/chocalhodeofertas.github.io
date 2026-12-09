@@ -1,0 +1,981 @@
+{
+ "canais": {
+  "babypromokids": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Carrinho Rolimã Infantil Super Car Com Volante 360 - Castela Cor Verde"
+   }
+  ],
+  "canalpromocoesdemamae": [],
+  "descontinhodemamae": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 8,
+    "com_preco_catalogo": 7,
+    "com_preco": 8,
+    "com_de": 7,
+    "primeiro": "Ninho Casulinho Bebê Sensorial M + Capa Algodão 250 Fios"
+   }
+  ],
+  "boomdescontos": [],
+  "agirafinhababy": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Triciclo Maral Avespa Motoca Infantil Com Haste E Pedal Gg Cor Vermelho"
+   }
+  ],
+  "promodebebe": [],
+  "OfertasdaAdil": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Condicionador Wella Invigo Color Brilliance 200ml"
+   },
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Kit 4 Cadeiras de Jantar Charles Eames Eiffel Slim Wood Estofada com Base de Madeira e Met"
+   },
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Cadeira de Escritório Secretária Base Fixa com Estofado de Mesh | Império Brazil Business "
+   }
+  ],
+  "promobytebaby": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 0,
+    "com_preco": 1,
+    "com_de": 0,
+    "primeiro": "Kit Sandália Grendene Kids Meninos Homem Aranha 23335 Azul/vermelho Liso 28 Br"
+   },
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 0,
+    "com_preco": 1,
+    "com_de": 0,
+    "primeiro": "Assento Sanitário Tampa Vaso Vision Redondo Oval Deca Celite"
+   },
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 6,
+    "com_preco_catalogo": 6,
+    "com_preco": 6,
+    "com_de": 6,
+    "primeiro": "Berço Balanço Portátil Moises Com Mosquiteiro E Colchão Bebê Função Balanço Infantil Compa"
+   }
+  ],
+  "mamaecomprapromo": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Brinquedo Infantil Posto Gasolina 3 Andares Pais & Filhos Pista Carro"
+   }
+  ],
+  "economiadasmamaes": [],
+  "promohypebaby": [
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amo"
+   },
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Carrinho Elétrico Infantil Mini Mercedes Preto Replay Kids"
+   },
+   {
+    "status": 200,
+    "caminho": "/social/***",
+    "verificacao": false,
+    "cartoes": 1,
+    "com_preco_catalogo": 1,
+    "com_preco": 1,
+    "com_de": 1,
+    "primeiro": "Jogojunto Escavadeira de Controle Remoto 11 Canais Rotação 680° Pá de Metal 2 Baterias Rec"
+   }
+  ],
+  "OfertaKids": []
+ },
+ "vitrines": {
+  "babypromokids:bab***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 9,
+    "com_preco_catalogo": 6,
+    "com_preco": 9,
+    "com_de": 5,
+    "exemplos": [
+     {
+      "titulo": "Relógio Condor Feminino Dia A Dia Co2035nqt/4k Dourado Prata",
+      "preco": 187.64,
+      "de": 259,
+      "rotulo": "27% OFF"
+     },
+     {
+      "titulo": "Triciclo Maral Avespa Motoca Infantil Com Haste E Pedal Gg Cor Vermelho",
+      "preco": 190.7,
+      "de": 745.9,
+      "rotulo": "74% OFF no Pix"
+     },
+     {
+      "titulo": "Carrinho Rolimã Infantil Super Car Com Volante 360 - Castela Cor Verde",
+      "preco": 109.9,
+      "de": 209.97,
+      "rotulo": "47% OFF"
+     },
+     {
+      "titulo": "Bermuda Boardshort Tactel Com Elastano 18  Polegadas Origina Ref010 42",
+      "preco": 79.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Hidratante Desodorante Corporal Inspiradora Embalagem Econômica 400ml Paixão",
+      "preco": 14.05,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Kit Conjunto Fitness Feminino + Camiseta Roupa Academia Roxo Liso G",
+      "preco": 74.95,
+      "de": 78.9,
+      "rotulo": "5% OFF"
+     },
+     {
+      "titulo": "Macaquinho Feminino Fitness Curto Academia Canelado Liso",
+      "preco": 60.04,
+      "de": 78.9,
+      "rotulo": "23% OFF"
+     },
+     {
+      "titulo": "Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A",
+      "preco": 351.95,
+      "de": 493.9,
+      "rotulo": "28% OFF no Pix"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 9,
+    "com_preco_catalogo": 6,
+    "com_preco": 9,
+    "com_de": 5,
+    "exemplos": [
+     {
+      "titulo": "Relógio Condor Feminino Dia A Dia Co2035nqt/4k Dourado Prata",
+      "preco": 187.64,
+      "de": 259,
+      "rotulo": "27% OFF"
+     },
+     {
+      "titulo": "Triciclo Maral Avespa Motoca Infantil Com Haste E Pedal Gg Cor Vermelho",
+      "preco": 190.7,
+      "de": 745.9,
+      "rotulo": "74% OFF no Pix"
+     },
+     {
+      "titulo": "Carrinho Rolimã Infantil Super Car Com Volante 360 - Castela Cor Verde",
+      "preco": 109.9,
+      "de": 209.97,
+      "rotulo": "47% OFF"
+     },
+     {
+      "titulo": "Bermuda Boardshort Tactel Com Elastano 18  Polegadas Origina Ref010 42",
+      "preco": 79.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Hidratante Desodorante Corporal Inspiradora Embalagem Econômica 400ml Paixão",
+      "preco": 14.05,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Kit Conjunto Fitness Feminino + Camiseta Roupa Academia Roxo Liso G",
+      "preco": 74.95,
+      "de": 78.9,
+      "rotulo": "5% OFF"
+     },
+     {
+      "titulo": "Macaquinho Feminino Fitness Curto Academia Canelado Liso",
+      "preco": 60.04,
+      "de": 78.9,
+      "rotulo": "23% OFF"
+     },
+     {
+      "titulo": "Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A",
+      "preco": 351.95,
+      "de": 493.9,
+      "rotulo": "28% OFF no Pix"
+     }
+    ]
+   }
+  },
+  "descontinhodemamae:des***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 4,
+    "com_preco": 10,
+    "com_de": 3,
+    "exemplos": [
+     {
+      "titulo": "Ração Nutribiótica 300g Calopsita e Agapornis Natural Linha Super Premium",
+      "preco": 32.9,
+      "de": 58,
+      "rotulo": "43% OFF"
+     },
+     {
+      "titulo": "Kit 4 Tela Mosquiteira Janela Velcro Ajustável Anti Insetos Wow World Of Wonders",
+      "preco": 38.99,
+      "de": 60.83,
+      "rotulo": "35% OFF"
+     },
+     {
+      "titulo": "Brinquedo Para Pets Túnel Labirinto Para Gatos Colorido Modelo T",
+      "preco": 35,
+      "de": 42.99,
+      "rotulo": "18% OFF"
+     },
+     {
+      "titulo": "Kit 2 Probmaster Probiótico Pet Prebiótico Para Cães E Gatos",
+      "preco": 41.9,
+      "de": 52.84,
+      "rotulo": "20% OFF"
+     },
+     {
+      "titulo": "Tapete Arranhador De Gato Protetor De Sofa Adesivo 2 Metros",
+      "preco": 47.84,
+      "de": 57.65,
+      "rotulo": "17% OFF"
+     },
+     {
+      "titulo": "Bandeja Para Areia De Gato Com Peneira - Banheiro Higiênico Preto",
+      "preco": 41.9,
+      "de": 49.9,
+      "rotulo": "16% OFF"
+     },
+     {
+      "titulo": "10 Osso Para Cachorro Fêmur Suíno Defumado Mordedor Natural Natural",
+      "preco": 69.69,
+      "de": 78.81,
+      "rotulo": "11% OFF"
+     },
+     {
+      "titulo": "Kit 3 Brinquedo Gato Varinha Com Ventosa Fixa Chao Catnip Vara Com Bichinho",
+      "preco": 34.9,
+      "de": 39.9,
+      "rotulo": "12% OFF"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 4,
+    "com_preco": 10,
+    "com_de": 3,
+    "exemplos": [
+     {
+      "titulo": "Ração Nutribiótica 300g Calopsita e Agapornis Natural Linha Super Premium",
+      "preco": 32.9,
+      "de": 58,
+      "rotulo": "43% OFF"
+     },
+     {
+      "titulo": "Kit 4 Tela Mosquiteira Janela Velcro Ajustável Anti Insetos Wow World Of Wonders",
+      "preco": 38.99,
+      "de": 60.83,
+      "rotulo": "35% OFF"
+     },
+     {
+      "titulo": "Brinquedo Para Pets Túnel Labirinto Para Gatos Colorido Modelo T",
+      "preco": 35,
+      "de": 42.99,
+      "rotulo": "18% OFF"
+     },
+     {
+      "titulo": "Kit 2 Probmaster Probiótico Pet Prebiótico Para Cães E Gatos",
+      "preco": 41.9,
+      "de": 52.84,
+      "rotulo": "20% OFF"
+     },
+     {
+      "titulo": "Tapete Arranhador De Gato Protetor De Sofa Adesivo 2 Metros",
+      "preco": 47.84,
+      "de": 57.65,
+      "rotulo": "17% OFF"
+     },
+     {
+      "titulo": "Bandeja Para Areia De Gato Com Peneira - Banheiro Higiênico Preto",
+      "preco": 41.9,
+      "de": 49.9,
+      "rotulo": "16% OFF"
+     },
+     {
+      "titulo": "10 Osso Para Cachorro Fêmur Suíno Defumado Mordedor Natural Natural",
+      "preco": 69.69,
+      "de": 78.81,
+      "rotulo": "11% OFF"
+     },
+     {
+      "titulo": "Kit 3 Brinquedo Gato Varinha Com Ventosa Fixa Chao Catnip Vara Com Bichinho",
+      "preco": 34.9,
+      "de": 39.9,
+      "rotulo": "12% OFF"
+     }
+    ]
+   }
+  },
+  "agirafinhababy:agi***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 9,
+    "com_preco": 10,
+    "com_de": 8,
+    "exemplos": [
+     {
+      "titulo": "Triciclo Maral Avespa Motoca Infantil Com Haste E Pedal Gg Cor Vermelho",
+      "preco": 190.7,
+      "de": 745.9,
+      "rotulo": "74% OFF no Pix"
+     },
+     {
+      "titulo": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amo",
+      "preco": 75.9,
+      "de": 149,
+      "rotulo": "49% OFF"
+     },
+     {
+      "titulo": "Mochila Escolar Xeryus Bella Y 18L 14712",
+      "preco": 96.03,
+      "de": 269.99,
+      "rotulo": "64% OFF"
+     },
+     {
+      "titulo": "Quadriciclo Elétrico Infantil Bateria 6v Com Sons E Luz Led Azul - Bang Toys",
+      "preco": 538.19,
+      "de": 584.99,
+      "rotulo": "8% OFF no Pix"
+     },
+     {
+      "titulo": "Quadriciclo Elétrico Infantil Bateria 6v Com Sons E Luz Led Cor Rosa - Bang Toys",
+      "preco": 290,
+      "de": 735.77,
+      "rotulo": "60% OFF"
+     },
+     {
+      "titulo": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
+      "preco": 74.99,
+      "de": 309,
+      "rotulo": "75% OFF"
+     },
+     {
+      "titulo": "Panificadora Automática Master Bread, Mondial, 700w - Npf-54 Branca 220v",
+      "preco": 495.97,
+      "de": 899,
+      "rotulo": "44% OFF no Pix"
+     },
+     {
+      "titulo": "Smart TV Semp 65 Polegadas LED 4K S62R Roku TV Wi-Fi HDR10 Dolby Audio Brilho até 280 Nits",
+      "preco": 3399,
+      "de": 6599,
+      "rotulo": "48% OFF"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 9,
+    "com_preco": 10,
+    "com_de": 8,
+    "exemplos": [
+     {
+      "titulo": "Triciclo Maral Avespa Motoca Infantil Com Haste E Pedal Gg Cor Vermelho",
+      "preco": 190.7,
+      "de": 745.9,
+      "rotulo": "74% OFF no Pix"
+     },
+     {
+      "titulo": "Carrinho Controle Remoto Rally Jipe Max Carro Grande Bateria Recarregavel Off Road Com Amo",
+      "preco": 75.9,
+      "de": 149,
+      "rotulo": "49% OFF"
+     },
+     {
+      "titulo": "Mochila Escolar Xeryus Bella Y 18L 14712",
+      "preco": 96.03,
+      "de": 269.99,
+      "rotulo": "64% OFF"
+     },
+     {
+      "titulo": "Quadriciclo Elétrico Infantil Bateria 6v Com Sons E Luz Led Azul - Bang Toys",
+      "preco": 538.19,
+      "de": 584.99,
+      "rotulo": "8% OFF no Pix"
+     },
+     {
+      "titulo": "Quadriciclo Elétrico Infantil Bateria 6v Com Sons E Luz Led Cor Rosa - Bang Toys",
+      "preco": 290,
+      "de": 735.77,
+      "rotulo": "60% OFF"
+     },
+     {
+      "titulo": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
+      "preco": 74.99,
+      "de": 309,
+      "rotulo": "75% OFF"
+     },
+     {
+      "titulo": "Panificadora Automática Master Bread, Mondial, 700w - Npf-54 Branca 220v",
+      "preco": 495.97,
+      "de": 899,
+      "rotulo": "44% OFF no Pix"
+     },
+     {
+      "titulo": "Smart TV Semp 65 Polegadas LED 4K S62R Roku TV Wi-Fi HDR10 Dolby Audio Brilho até 280 Nits",
+      "preco": 3399,
+      "de": 6599,
+      "rotulo": "48% OFF"
+     }
+    ]
+   }
+  },
+  "OfertasdaAdil:ei2***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 6,
+    "com_preco": 10,
+    "com_de": 4,
+    "exemplos": [
+     {
+      "titulo": "Kit 4 Cadeiras de Jantar Charles Eames Eiffel Slim Wood Estofada com Base de Madeira e Met",
+      "preco": 493.49,
+      "de": 1049,
+      "rotulo": "53% OFF"
+     },
+     {
+      "titulo": "Cadeira de Escritório Secretária Base Fixa com Estofado de Mesh | Império Brazil Business ",
+      "preco": 144,
+      "de": 349.99,
+      "rotulo": "58% OFF"
+     },
+     {
+      "titulo": "20 Protetor Quina Bebê Idoso Mesa Canto Móveis Cantoneira Transparente",
+      "preco": 23.99,
+      "de": 101,
+      "rotulo": "76% OFF"
+     },
+     {
+      "titulo": "Kit Siàge Cauterização Dos Fios Shampoo + Condicionador",
+      "preco": 51.31,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Fruteira De Mesa 3 Andares Cesto De Frutas Legumes Multiuso",
+      "preco": 52.81,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Volei Inflável Praia Piscina Com Bola Rede Intex",
+      "preco": 74.41,
+      "de": 95.04,
+      "rotulo": "21% OFF no Pix"
+     },
+     {
+      "titulo": "Chinelo Havaianas Dual Masculina",
+      "preco": 59.99,
+      "de": 79.99,
+      "rotulo": "25% OFF"
+     },
+     {
+      "titulo": "Refil Deo Corporal Natura Humor Envolve 100 Ml",
+      "preco": 22.89,
+      "de": 44.9,
+      "rotulo": "49% OFF"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 6,
+    "com_preco": 10,
+    "com_de": 4,
+    "exemplos": [
+     {
+      "titulo": "Kit 4 Cadeiras de Jantar Charles Eames Eiffel Slim Wood Estofada com Base de Madeira e Met",
+      "preco": 493.49,
+      "de": 1049,
+      "rotulo": "53% OFF"
+     },
+     {
+      "titulo": "Cadeira de Escritório Secretária Base Fixa com Estofado de Mesh | Império Brazil Business ",
+      "preco": 144,
+      "de": 349.99,
+      "rotulo": "58% OFF"
+     },
+     {
+      "titulo": "20 Protetor Quina Bebê Idoso Mesa Canto Móveis Cantoneira Transparente",
+      "preco": 23.99,
+      "de": 101,
+      "rotulo": "76% OFF"
+     },
+     {
+      "titulo": "Kit Siàge Cauterização Dos Fios Shampoo + Condicionador",
+      "preco": 51.31,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Fruteira De Mesa 3 Andares Cesto De Frutas Legumes Multiuso",
+      "preco": 52.81,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Volei Inflável Praia Piscina Com Bola Rede Intex",
+      "preco": 74.41,
+      "de": 95.04,
+      "rotulo": "21% OFF no Pix"
+     },
+     {
+      "titulo": "Chinelo Havaianas Dual Masculina",
+      "preco": 59.99,
+      "de": 79.99,
+      "rotulo": "25% OFF"
+     },
+     {
+      "titulo": "Refil Deo Corporal Natura Humor Envolve 100 Ml",
+      "preco": 22.89,
+      "de": 44.9,
+      "rotulo": "49% OFF"
+     }
+    ]
+   }
+  },
+  "promobytebaby:pro***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 9,
+    "com_preco": 10,
+    "com_de": 6,
+    "exemplos": [
+     {
+      "titulo": "Sofá De Canto 5 Lugares Lisboa Flash Estofados Cor Cinza",
+      "preco": 938,
+      "de": 1294,
+      "rotulo": "27% OFF"
+     },
+     {
+      "titulo": "Super Bomberman R Standard Edition Nintendo Switch (Físico)",
+      "preco": 179.96,
+      "de": 227.81,
+      "rotulo": "21% OFF"
+     },
+     {
+      "titulo": "Jogo Sonic X Shadow Generations Switch Midia Fisica",
+      "preco": 189.99,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2 Litros 1400w Preto Elgin",
+      "preco": 263,
+      "de": 299,
+      "rotulo": "12% OFF"
+     },
+     {
+      "titulo": "Tales of Xillia Remastered RPG Nintendo Switch Físico 2025",
+      "preco": 299.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Notebook Gamer ASUS TUF Gaming A16, AMD Ryzen 7, RTX 4050, 16GB RAM, 512GB SSD, Linux Keep",
+      "preco": 6123,
+      "de": 7099,
+      "rotulo": "13% OFF"
+     },
+     {
+      "titulo": "No Man's Sky PS5 Edição Standard Disco Jogo Aventura Sci-fi Multiplayer",
+      "preco": 169.99,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Luna Rubi Natura Deo Parfum Feminino - 50ml",
+      "preco": 106.65,
+      "de": 219.9,
+      "rotulo": "51% OFF"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 9,
+    "com_preco": 10,
+    "com_de": 6,
+    "exemplos": [
+     {
+      "titulo": "Sofá De Canto 5 Lugares Lisboa Flash Estofados Cor Cinza",
+      "preco": 938,
+      "de": 1294,
+      "rotulo": "27% OFF"
+     },
+     {
+      "titulo": "Super Bomberman R Standard Edition Nintendo Switch (Físico)",
+      "preco": 179.96,
+      "de": 227.81,
+      "rotulo": "21% OFF"
+     },
+     {
+      "titulo": "Jogo Sonic X Shadow Generations Switch Midia Fisica",
+      "preco": 189.99,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Fritadeira Elétrica Air Fryer Quad Fry 4,2 Litros 1400w Preto Elgin",
+      "preco": 263,
+      "de": 299,
+      "rotulo": "12% OFF"
+     },
+     {
+      "titulo": "Tales of Xillia Remastered RPG Nintendo Switch Físico 2025",
+      "preco": 299.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Notebook Gamer ASUS TUF Gaming A16, AMD Ryzen 7, RTX 4050, 16GB RAM, 512GB SSD, Linux Keep",
+      "preco": 6123,
+      "de": 7099,
+      "rotulo": "13% OFF"
+     },
+     {
+      "titulo": "No Man's Sky PS5 Edição Standard Disco Jogo Aventura Sci-fi Multiplayer",
+      "preco": 169.99,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Luna Rubi Natura Deo Parfum Feminino - 50ml",
+      "preco": 106.65,
+      "de": 219.9,
+      "rotulo": "51% OFF"
+     }
+    ]
+   }
+  },
+  "mamaecomprapromo:ela***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 9,
+    "com_preco_catalogo": 3,
+    "com_preco": 9,
+    "com_de": 2,
+    "exemplos": [
+     {
+      "titulo": "Relógio Anel Euro Dourado Unique Eu2035yyi/4d em Aço com aro de pedras Feminino",
+      "preco": 99.99,
+      "de": 299,
+      "rotulo": "66% OFF"
+     },
+     {
+      "titulo": "Blusa Feminina Crepinho Renda Frente Única Assimétrica",
+      "preco": 49.57,
+      "de": 145.8,
+      "rotulo": "66% OFF"
+     },
+     {
+      "titulo": "Conjunto Fitness Feminino Legging Cós Alto Top Academia Nara Cupcake P",
+      "preco": 199.9,
+      "de": 282.32,
+      "rotulo": "29% OFF"
+     },
+     {
+      "titulo": "Macacão Macaquinho De Corrida Com Bolsos Marinho Max Marinho+max M Feminino",
+      "preco": 317.99,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Eudora Imensi Colônia 100ml + Hidratante 200ml Kit Perfume",
+      "preco": 161.99,
+      "de": 239.9,
+      "rotulo": "32% OFF"
+     },
+     {
+      "titulo": "Mala De Viagem 10kg Promoção Rodas 360° Miami Com Frasqueira Creme Listras",
+      "preco": 204.44,
+      "de": 339.99,
+      "rotulo": "39% OFF no Pix"
+     },
+     {
+      "titulo": "Brinquedo Infantil Posto Gasolina 3 Andares Pais & Filhos Pista Carro",
+      "preco": 39.79,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Caminha Redonda Pet Sherpa Cama Para Cães Gatos Macia Quente",
+      "preco": 32.9,
+      "de": 49.9,
+      "rotulo": "34% OFF"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 9,
+    "com_preco_catalogo": 3,
+    "com_preco": 9,
+    "com_de": 2,
+    "exemplos": [
+     {
+      "titulo": "Relógio Anel Euro Dourado Unique Eu2035yyi/4d em Aço com aro de pedras Feminino",
+      "preco": 99.99,
+      "de": 299,
+      "rotulo": "66% OFF"
+     },
+     {
+      "titulo": "Blusa Feminina Crepinho Renda Frente Única Assimétrica",
+      "preco": 49.57,
+      "de": 145.8,
+      "rotulo": "66% OFF"
+     },
+     {
+      "titulo": "Conjunto Fitness Feminino Legging Cós Alto Top Academia Nara Cupcake P",
+      "preco": 199.9,
+      "de": 282.32,
+      "rotulo": "29% OFF"
+     },
+     {
+      "titulo": "Macacão Macaquinho De Corrida Com Bolsos Marinho Max Marinho+max M Feminino",
+      "preco": 317.99,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Eudora Imensi Colônia 100ml + Hidratante 200ml Kit Perfume",
+      "preco": 161.99,
+      "de": 239.9,
+      "rotulo": "32% OFF"
+     },
+     {
+      "titulo": "Mala De Viagem 10kg Promoção Rodas 360° Miami Com Frasqueira Creme Listras",
+      "preco": 204.44,
+      "de": 339.99,
+      "rotulo": "39% OFF no Pix"
+     },
+     {
+      "titulo": "Brinquedo Infantil Posto Gasolina 3 Andares Pais & Filhos Pista Carro",
+      "preco": 39.79,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Caminha Redonda Pet Sherpa Cama Para Cães Gatos Macia Quente",
+      "preco": 32.9,
+      "de": 49.9,
+      "rotulo": "34% OFF"
+     }
+    ]
+   }
+  },
+  "promohypebaby:pro***": {
+   "pagina1": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 7,
+    "com_preco": 10,
+    "com_de": 6,
+    "exemplos": [
+     {
+      "titulo": "Torneira Bica Banheiro Lavabo Aço Inox 304 Gourmert Cor Preto Qualidade Premium - Camperlu",
+      "preco": 69.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Jogojunto Escavadeira de Controle Remoto 11 Canais Rotação 680° Pá de Metal 2 Baterias Rec",
+      "preco": 143.65,
+      "de": 399,
+      "rotulo": "63% OFF no Pix"
+     },
+     {
+      "titulo": "Body Splash Natura Humor Próprio Colônia Corporal Feminino 200ml",
+      "preco": 64.9,
+      "de": 81.13,
+      "rotulo": "20% OFF"
+     },
+     {
+      "titulo": "Prohibido Pré Treino 360g - Sabor: Fruit Punch - A Combinação Perfeita De 8 Ingredientes Q",
+      "preco": 78.99,
+      "de": 125.99,
+      "rotulo": "37% OFF"
+     },
+     {
+      "titulo": "Pré Treino Prohibido 360g Sabor Cotton Candy - Fórmula Avançada Contendo Creatina, Beta Al",
+      "preco": 78.99,
+      "de": 125.99,
+      "rotulo": "37% OFF"
+     },
+     {
+      "titulo": "Kit 3 Cropped Oversized Feminino Camiseta Malha Premium 100",
+      "preco": 89.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Fone de Ouvido Clip‑on Open‑Ear TWS FON‑13025E Dourado, Bluetooth 6.0, IPX7 À Prova D'água",
+      "preco": 66.64,
+      "de": 119,
+      "rotulo": "44% OFF"
+     },
+     {
+      "titulo": "Pó Compacto Translúcido Boca Rosa Jujuba",
+      "preco": 37.28,
+      "de": 69.9,
+      "rotulo": "46% OFF no Pix ou Saldo no Mercado Pago"
+     }
+    ]
+   },
+   "pagina2": {
+    "status": 200,
+    "verificacao": false,
+    "cartoes": 10,
+    "com_preco_catalogo": 7,
+    "com_preco": 10,
+    "com_de": 6,
+    "exemplos": [
+     {
+      "titulo": "Torneira Bica Banheiro Lavabo Aço Inox 304 Gourmert Cor Preto Qualidade Premium - Camperlu",
+      "preco": 69.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Jogojunto Escavadeira de Controle Remoto 11 Canais Rotação 680° Pá de Metal 2 Baterias Rec",
+      "preco": 143.65,
+      "de": 399,
+      "rotulo": "63% OFF no Pix"
+     },
+     {
+      "titulo": "Body Splash Natura Humor Próprio Colônia Corporal Feminino 200ml",
+      "preco": 64.9,
+      "de": 81.13,
+      "rotulo": "20% OFF"
+     },
+     {
+      "titulo": "Prohibido Pré Treino 360g - Sabor: Fruit Punch - A Combinação Perfeita De 8 Ingredientes Q",
+      "preco": 78.99,
+      "de": 125.99,
+      "rotulo": "37% OFF"
+     },
+     {
+      "titulo": "Pré Treino Prohibido 360g Sabor Cotton Candy - Fórmula Avançada Contendo Creatina, Beta Al",
+      "preco": 78.99,
+      "de": 125.99,
+      "rotulo": "37% OFF"
+     },
+     {
+      "titulo": "Kit 3 Cropped Oversized Feminino Camiseta Malha Premium 100",
+      "preco": 89.9,
+      "de": null,
+      "rotulo": null
+     },
+     {
+      "titulo": "Fone de Ouvido Clip‑on Open‑Ear TWS FON‑13025E Dourado, Bluetooth 6.0, IPX7 À Prova D'água",
+      "preco": 66.64,
+      "de": 119,
+      "rotulo": "44% OFF"
+     },
+     {
+      "titulo": "Pó Compacto Translúcido Boca Rosa Jujuba",
+      "preco": 37.28,
+      "de": 69.9,
+      "rotulo": "46% OFF no Pix ou Saldo no Mercado Pago"
+     }
+    ]
+   }
+  }
+ }
+}
