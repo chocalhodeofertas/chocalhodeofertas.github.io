@@ -51,8 +51,10 @@ for c in caminhos:
             print(f"{r.status_code} {nome:9} {c}  {corpo if r.status_code != 200 else ''}")
             if r.status_code == 200 and c.startswith("/applications/"):
                 d = r.json()
-                print("   APP", {k: d.get(k) for k in ("id", "name", "origin", "site_id", "scopes", "status", "active",
-                                                       "certification_status", "date_created") if k in d})
+                print("   APP", {k: d.get(k) for k in ("origin", "active", "certification_status", "blocked", "blocked_date",
+                                                       "blocked_reason", "blocked_user", "partial_blocked", "disabled",
+                                                       "disabled_date", "usage_profile", "roles", "max_requests_per_hour",
+                                                       "allow_flow", "dynamic", "sandbox_mode", "token_type") if k in d})
                 print("   CHAVES", sorted(d.keys()))
             if r.status_code == 200 and c.startswith(("/items?ids=", "/items/bulk")):
                 print("   CORPO", r.text[:900].replace("\n", " "))
