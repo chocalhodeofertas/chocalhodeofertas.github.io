@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-09",
-  "enviados": 30,
-  "ultimo": "2026-12-09T15:10:49.860Z",
+  "enviados": 32,
+  "ultimo": "2026-12-09T15:23:53.568Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,8 +17,8 @@
     "2026-12-08": 24,
     "2026-12-09": 24
   },
-  "membros_em": "2026-12-09T14:33:46.801Z",
-  "ultima_loja": "ml",
+  "membros_em": "2026-12-09T15:34:14.806Z",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -266,6 +266,22 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-12-09T15:17:40.777Z",
+        "n": "✨ Barraca Infantil Menino azul foguete 1.3M cabana Menina princesa grande menor ",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/2LaViikGEG",
+        "p": 0.1147
+      },
+      {
+        "h": "2026-12-09T15:23:53.568Z",
+        "n": "🛁 Banheira com suporte dobrável, tanque 34L, até 30Kg banheira para bebê segura",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/2BH5WwBQda",
+        "p": 0
       }
     ]
   },
@@ -538,7 +554,7 @@
       ]
     }
   },
-  "proximo_em": "2026-12-09T15:17:33.174Z",
+  "proximo_em": "2026-12-09T15:28:27.859Z",
   "ultima_categoria": "higiene",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
