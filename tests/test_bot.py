@@ -3416,6 +3416,77 @@ def test_espelho_rele_a_pagina_antes_de_postar():
     assert espelho.reler_pagina(e, "MLB2106", depois, ler=lambda u, s=None: (u, None)) is None
 
 
+def test_releitura_abre_a_url_guardada_na_pagina():
+    """09/12: reler_pagina abria reg["url"] (não existe) → toda cópia lida há mais de 60 min era pulada."""
+    from bot import espelho
+    e = est.novo()
+    espelho._estado(e)["ml"]["MLB2106"] = {"ate": "2026-12-31T00:00", "fonte": "canal", "pagina": {
+        "item": "MLB7361", "preco": 33.57, "de": 56.9, "url": "https://meli.la/outro1",
+        "lido": (AGORA - timedelta(hours=3)).isoformat(timespec="minutes")}}
+    abertos = []
+
+    def ler(u, s=None, todos=False):
+        abertos.append(u)
+        return u, espelho.ler_cartao(_pagina_canal("MLB2106", "MLB7361", 30.0, 56.9))
+    assert espelho.reler_pagina(e, "MLB2106", AGORA, ler=ler).preco == 30.0
+    assert abertos == ["https://meli.la/outro1"]
+
+
+def _vitrine(*cards):
+    import json as _j
+    lista = []
+    for produto, item, preco, de, titulo in cards:
+        comps = [{"type": "title", "title": {"text": titulo}},
+                 {"type": "price", "price": {"current_price": {"value": preco}, "previous_price": {"value": de},
+                                             "discount_label": {"text": "30% OFF"}}}]
+        lista.append({"metadata": {"id": item, "product_id": produto}, "components": comps})
+    return '<html><script>{"polycards":' + _j.dumps(lista) + '}</script></html>'
+
+
+def test_vitrine_de_outro_afiliado_vira_candidato(monkeypatch):
+    """09/12: a vitrine social do afiliado (achada pelo link dele) traz ~10 produtos com preço."""
+    from bot import espelho
+    e = est.novo()
+    monkeypatch.setenv("FONTES_OFERTAS_TG", "@canal")
+    pag = _pagina_canal("MLB2106", "MLB7361", 33.57, 56.9)
+    espelho.coletar(None, e, AGORA, log=lambda m: None, ler=lambda l: [[(1, "Trem\nhttps://meli.la/outro1")]],
+                    ler_pagina_url=lambda u, s=None: ("https://www.mercadolivre.com.br/social/fulano?matt=1",
+                                                      espelho.ler_cartao(pag)))
+    assert e["espelho"]["vitrines"]["fulano"]["fonte"] == "@canal"
+    espelho.anotar_vitrine(espelho._estado(e), "https://www.mercadolivre.com.br/social/chocalhodeofertas", "x", AGORA)
+    assert "chocalhodeofertas" not in e["espelho"]["vitrines"]  # a do próprio projeto nunca
+    monkeypatch.setenv("AFILIADO_MATT_WORD", "leotag")
+    espelho.anotar_vitrine(espelho._estado(e), "https://www.mercadolivre.com.br/social/leotag", "x", AGORA)
+    assert "leotag" not in e["espelho"]["vitrines"]  # nem a da etiqueta de afiliado do Leonardo
+    html = _vitrine(("MLB2106", "MLB9", 20.0, 56.9, "Trem"), ("MLB55", "MLB56", 70.0, 140.0, "Triciclo Infantil"),
+                    (None, "MLB57", 10.0, 20.0, "Sem catálogo"))
+    lidos = []
+
+    def ler(u, s=None, todos=False):
+        lidos.append(u)
+        return u, espelho.ler_cartoes(html)
+    n = espelho.ler_vitrines(e, AGORA, log=lambda m: None, ler=ler, dormir=lambda s: None)
+    assert n == 1 and lidos == ["https://www.mercadolivre.com.br/social/fulano"]
+    ml = e["espelho"]["ml"]
+    assert ml["MLB55"]["vitrine"] and ml["MLB55"]["pagina"]["preco"] == 70.0 and ml["MLB55"]["fonte"] == "@canal"
+    assert "MLB57" not in [p for p in ml]  # sem catálogo não entra
+    assert ml["MLB2106"]["pagina"]["item"] == "MLB7361"  # veio pelo link do canal: não troca pelo cartão da vitrine
+    assert espelho.da_vitrine(e, "MLB55") and not espelho.da_vitrine(e, "MLB2106")
+    # lida há menos de 3 h: não abre de novo
+    assert espelho.ler_vitrines(e, AGORA + timedelta(hours=1), ler=lambda *a, **k: 1 / 0) == 0
+    assert e["espelho"]["vitrines_dia"][AGORA.date().isoformat()] == {"lidas": 1, "produtos": 1}
+    # antes de postar, relê a vitrine e acha o anúncio mesmo que não seja o 1º cartão
+    depois = AGORA + timedelta(hours=2)
+    info = espelho.reler_pagina(e, "MLB55", depois, ler=lambda u, s=None, todos=False: (u, espelho.ler_cartoes(
+        _vitrine(("MLB1", "MLB2", 5.0, 9.0, "Outro"), ("MLB55", "MLB56", 65.0, 140.0, "Triciclo Infantil")))))
+    assert info.preco == 65.0
+    # sumiu da vitrine: não confirma
+    assert espelho.reler_pagina(e, "MLB55", depois + timedelta(hours=2),
+                                ler=lambda u, s=None, todos=False: (u, [])) is None
+    monkeypatch.setenv("VITRINES", "0")
+    assert espelho.ler_vitrines(e, AGORA + timedelta(days=1), ler=lambda *a, **k: 1 / 0) == 0
+
+
 def test_pagina_do_canal_traz_pix_e_cupom():
     """Formatos reais (25/11): "46% OFF no Pix" com o normal em "outros meios"; cupom com preço ou só percentual."""
     import json as _j
@@ -4126,3 +4197,56 @@ def test_ciclo_so_comeca_rodada_com_folga():
     assert not ciclo.cabe(fim - timedelta(minutes=50), fim, ciclo.FOLGA_NORMAL)
     assert ciclo.cabe(fim - timedelta(minutes=50), fim, ciclo.FOLGA_RAPIDA)
     assert not ciclo.cabe(fim - timedelta(minutes=5), fim, ciclo.FOLGA_RAPIDA)
+
+
+def test_selo_mais_vendido_do_ml():
+    """09/12: ranking de mais vendidos (liberado na API) vira linha no post e prova social do ML."""
+    from types import SimpleNamespace as N
+    from bot import destaques, mensagens
+
+    class ML:
+        n = 0
+
+        def destaque(self, pid):
+            ML.n += 1
+            return {"MLB1": {"posicao": 2, "categoria": "Descartáveis"}, "MLB2": {"posicao": 14, "categoria": "Jogos"},
+                    "MLB3": {"posicao": 1, "categoria": "Outros"}}.get(pid)
+    e = est.novo()
+    ml = ML()
+    assert destaques.do_produto(ml, e, "MLB1", AGORA) == {"posicao": 2, "categoria": "Descartáveis"}
+    assert destaques.do_produto(ml, e, "MLB1", AGORA + timedelta(hours=3))["posicao"] == 2 and ML.n == 1  # 1x por dia
+    assert destaques.do_produto(ml, e, "MLB2", AGORA) is None  # 14º: sem selo
+    assert destaques.do_produto(ml, e, "MLB3", AGORA) is None  # "Outros" não diz nada
+    assert destaques.do_produto(ml, e, "MLB9", AGORA) is None  # fora do ranking
+    assert destaques.do_produto(ml, e, "MLB1", AGORA + timedelta(days=1)) and ML.n == 5
+    o = N(id="MLB1", titulo="Fralda Pampers Confort Sec G 60 unidades", preco=80.0, preco_de=100.0, desconto=0.2,
+          link="https://meli.la/x", loja="ml", mais_vendido={"posicao": 2, "categoria": "Descartáveis"})
+    assert "🏆 2º mais vendido em Descartáveis no Mercado Livre" in mensagens._linhas_preco(o, str, str)
+    assert mensagens.frases_estilo(o, "prova_social") == ["🏆 Tá entre os mais vendidos de Descartáveis no Mercado Livre"]
+    o.mais_vendido = {"posicao": 8, "categoria": "Descartáveis"}
+    assert mensagens.frases_estilo(o, "prova_social") == []  # na prova social, só top 5
+    o.mais_vendido = None
+    assert not any("🏆" in x for x in mensagens._linhas_preco(o, str, str))
+
+
+def test_tendencias_do_ml():
+    """09/12: buscas em alta do ML (rota liberada) → busca da Shopee, prioridade no lote e resumo."""
+    from bot import tendencias
+
+    class ML:
+        n = 0
+
+        def tendencias(self, cat):
+            ML.n += 1
+            return {"MLB1384": ["3d", "babador bebe", "bico silicone", "mucilon bebe", "meus pedidos", "saco dormir bebe"],
+                    "MLB1132": ["sex shop", "lego minecraft", "atacado brinquedo", "chaveiro"]}[cat]
+    e = est.novo()
+    tendencias.atualizar(ML(), e, AGORA, log=lambda m: None)
+    assert tendencias.termos(e) == ["babador bebe", "lego minecraft", "saco dormir bebe"]  # sem NBCAL, adulto, lixo
+    tendencias.atualizar(ML(), e, AGORA + timedelta(hours=5), log=lambda m: None)
+    assert ML.n == 2  # 1x por dia
+    assert [tendencias.termo_da_rodada(e) for _ in range(4)] == ["babador bebe", "lego minecraft", "saco dormir bebe",
+                                                                 "babador bebe"]
+    assert tendencias.em_alta(e, "Kit 3 Babadores Bebê Impermeável") == "babador bebe"
+    assert tendencias.em_alta(e, "Saco de Dormir Bebê Algodão") == "saco dormir bebe"
+    assert tendencias.em_alta(e, "Babador de silicone") is None

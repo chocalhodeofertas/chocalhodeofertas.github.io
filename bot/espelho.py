@@ -29,7 +29,7 @@ def fontes_configuradas():
 
 def _estado(estado):
     e = estado.setdefault("espelho", {})
-    for k in ("fontes", "ml", "shopee", "links", "shopee_titulos"):
+    for k in ("fontes", "ml", "shopee", "links", "shopee_titulos", "vitrines"):
         e.setdefault(k, {})
     return e
 
@@ -117,18 +117,8 @@ def expandir(url, session=None, timeout=10):
 PAGINA_RELER_MIN = 60  # antes de postar, preço lido há mais que isso é relido na página
 
 
-def ler_cartao(texto):
-    """1º cartão da página (produto do link) → {produto, item, preco, de, rotulo, titulo, pix} ou None."""
-    i = (texto or "").find('"polycards":')
-    if i < 0:
-        return None
-    try:
-        cartoes, _ = json.JSONDecoder().raw_decode(texto[i + len('"polycards":'):])
-    except ValueError:
-        return None
-    if not isinstance(cartoes, list) or not cartoes:
-        return None
-    c = cartoes[0]
+def _um_cartao(c):
+    """Cartão ("polycard") → {produto, item, preco, de, rotulo, titulo, pix, cupom} ou None."""
     md = c.get("metadata") or {}
     comps = {x.get("type"): x.get(x.get("type")) for x in c.get("components") or []}
     preco = comps.get("price") or {}
@@ -160,14 +150,43 @@ def ler_cartao(texto):
             "titulo": ((comps.get("title") or {}).get("text") or "")[:150], "pix": pix, "cupom": cupom}
 
 
-def ler_pagina(url, session=None, timeout=20):
-    """Abre o link (de outro canal) como navegador e lê o cartão do produto. (url final, cartão ou None)."""
+def ler_cartoes(texto):
+    """Todos os cartões legíveis da página (a vitrine de um afiliado tem ~10)."""
+    i = (texto or "").find('"polycards":')
+    if i < 0:
+        return []
+    try:
+        cartoes, _ = json.JSONDecoder().raw_decode(texto[i + len('"polycards":'):])
+    except ValueError:
+        return []
+    if not isinstance(cartoes, list):
+        return []
+    return [x for x in (_um_cartao(c) for c in cartoes if isinstance(c, dict)) if x]
+
+
+def ler_cartao(texto):
+    """1º cartão da página (o produto do link) ou None."""
+    i = (texto or "").find('"polycards":')
+    if i < 0:
+        return None
+    try:
+        cartoes, _ = json.JSONDecoder().raw_decode(texto[i + len('"polycards":'):])
+    except ValueError:
+        return None
+    if not isinstance(cartoes, list) or not cartoes or not isinstance(cartoes[0], dict):
+        return None
+    return _um_cartao(cartoes[0])
+
+
+def ler_pagina(url, session=None, timeout=20, todos=False):
+    """Abre o link (de outro canal) como navegador e lê o cartão do produto. (url final, cartão ou None).
+    todos=True: (url final, [cartões]) — a vitrine inteira."""
     s = session or requests
     try:
         r = s.get(url, allow_redirects=True, timeout=timeout, headers={**_UA, "Accept-Language": "pt-BR,pt;q=0.9"})
-        return r.url, ler_cartao(r.text)
+        return r.url, (ler_cartoes(r.text) if todos else ler_cartao(r.text))
     except requests.RequestException:
-        return url, None
+        return url, ([] if todos else None)
 
 
 def _pagina_util(cartao):
@@ -212,8 +231,17 @@ def reler_pagina(estado, pid, agora, session=None, ler=None):
     lido = datetime.fromisoformat(pg["lido"]) if pg.get("lido") else None
     if lido and (agora - lido).total_seconds() < PAGINA_RELER_MIN * 60:
         return info_pagina(estado, pid)
-    _, cartao = (ler or ler_pagina)(reg.get("url"), session)
-    if not _pagina_util(cartao) or cartao["item"] != pg["item"]:
+    # 09/12: antes lia reg["url"], que não existe (a url fica em "pagina"): toda cópia do ML lida há mais de
+    # 60 min caía em "não consegui confirmar o preço" e não saía. Procura o anúncio em todos os cartões
+    # (na vitrine de um afiliado o produto não é o 1º).
+    url = pg.get("url") or reg.get("url")
+    if pg.get("vitrine"):
+        _, cartoes = (ler or ler_pagina)(url, session, todos=True)
+    else:
+        _, um = (ler or ler_pagina)(url, session)
+        cartoes = [um] if um else []
+    cartao = next((c for c in cartoes if _pagina_util(c) and c["item"] == pg["item"]), None)
+    if not cartao:
         return None
     pg.update(preco=cartao["preco"], de=cartao["de"], rotulo=cartao["rotulo"], pix=cartao.get("pix"),
               cupom=cartao.get("cupom"), lido=agora.isoformat(timespec="minutes"))
@@ -318,6 +346,7 @@ def coletar(ml, estado, agora, log=print, ler=None, expandir_url=expandir, ler_p
                     final = url
                 elif _loja(url) == "ml":
                     final, cartao = ler_pagina_url(url, sess)  # abre uma vez (como antes) e lê o preço do cartão
+                    anotar_vitrine(e, final, fonte, agora)
                     if _pagina_util(cartao):
                         pagina = {**{k: cartao.get(k) for k in ("item", "preco", "de", "rotulo", "titulo", "pix", "cupom")},
                                   "url": url, "lido": agora.isoformat(timespec="minutes")}
@@ -361,8 +390,106 @@ def coletar(ml, estado, agora, log=print, ler=None, expandir_url=expandir, ler_p
     return novos
 
 
+# ---------- vitrines de outros afiliados (09/12) ----------
+# O meli.la de outro canal abre a vitrine "social" do afiliado (mercadolivre.com.br/social/<apelido>), com os ~10
+# produtos que ele divulgou por último, cada um com preço, "de", Pix e cupom. Lida deslogada, do GitHub, como
+# qualquer visitante (teste de 08/12: as 7 vitrines abriram, ~6 cartões úteis em cada). Só vitrines descobertas
+# pelos links das fontes do espelho; nunca a do Leonardo. Os produtos viram candidatos do espelho, com os mesmos
+# filtros, e só saem com o link oficial do Leonardo gerado no Linkbuilder.
+_RE_VITRINE = re.compile(r"mercadoli[bv]re\.com(?:\.br)?/social/([A-Za-z0-9_.\-]+)")
+VITRINE_HORAS = 3        # cada vitrine é relida no máximo a cada 3 h
+VITRINES_RODADA = 6      # quantas vitrines por rodada
+VITRINE_DIAS = 14        # vitrine que não aparece mais nos links das fontes sai da lista
+
+
+def _vitrine_propria(apelido):
+    """A vitrine do Leonardo (ou do projeto) nunca é aberta: nomes do projeto, a etiqueta de afiliado dele
+    (AFILIADO_MATT_WORD) e o que estiver em VITRINES_BLOQUEADAS."""
+    a = apelido.lower()
+    proprios = {x.strip().lower() for x in (os.environ.get("VITRINES_BLOQUEADAS") or "").split(",") if x.strip()}
+    tag = (os.environ.get("AFILIADO_MATT_WORD") or "").strip().lower()
+    if tag:
+        proprios.add(tag)
+    return bool(re.search(r"chocalho|moraconche|promopratudo|promo_pra_tudo", a)) or any(p in a for p in proprios)
+
+
+def anotar_vitrine(e, final, fonte, agora):
+    m = _RE_VITRINE.search(final or "")
+    if not m or _vitrine_propria(m.group(1)):
+        return
+    v = e["vitrines"].setdefault(m.group(1), {})
+    v.update(fonte=fonte, visto=agora.date().isoformat())
+
+
+def vitrines_ligadas():
+    return os.environ.get("VITRINES", "1") != "0"
+
+
+def ler_vitrines(estado, agora, log=print, ler=None, pausa=1.5, dormir=None):
+    """Lê até VITRINES_RODADA vitrines (as que estão há mais tempo sem leitura). Retorna quantos produtos novos."""
+    import time
+    if not vitrines_ligadas():
+        return 0
+    e = _estado(estado)
+    corte = (agora - timedelta(hours=VITRINE_HORAS)).isoformat(timespec="minutes")
+    fila = sorted((v.get("lido") or "", nick) for nick, v in e["vitrines"].items() if (v.get("lido") or "") < corte)
+    if not fila:
+        return 0
+    ler = ler or ler_pagina
+    dormir = dormir or time.sleep
+    sess = requests.Session()
+    ate = (agora + timedelta(hours=HORAS_CANDIDATO)).isoformat(timespec="minutes")
+    lido = agora.isoformat(timespec="minutes")
+    novos = lidas = 0
+    for i, (_, nick) in enumerate(fila[:VITRINES_RODADA]):
+        if i:
+            dormir(pausa)
+        v = e["vitrines"][nick]
+        if _vitrine_propria(nick):
+            del e["vitrines"][nick]
+            continue
+        url = f"https://www.mercadolivre.com.br/social/{nick}"
+        _, cartoes = ler(url, sess, todos=True)
+        v["lido"] = lido
+        if not cartoes:
+            continue
+        lidas += 1
+        for c in cartoes:
+            pid = c.get("produto")
+            if not _pagina_util(c):
+                continue
+            reg = e["ml"].get(pid)
+            if reg and (reg.get("pagina") or {}).get("url") and not (reg.get("pagina") or {}).get("vitrine"):
+                continue  # já veio pelo link do próprio canal: aquele cartão é mais garantido
+            if not reg:
+                novos += 1
+                from . import nicho
+                reg = e["ml"][pid] = {"tipo": "catalogo", "categoria": "outros",
+                                      "regra": nicho.config("regra") or "infantil", "pos": 30,
+                                      "fonte": v.get("fonte"), "vitrine": True}
+            reg["ate"] = ate
+            reg["pagina"] = {**{k: c.get(k) for k in ("item", "preco", "de", "rotulo", "titulo", "pix", "cupom")},
+                             "url": url, "lido": lido, "vitrine": True}
+    dia = e.setdefault("vitrines_dia", {})
+    hoje = dia.setdefault(agora.date().isoformat(), {"lidas": 0, "produtos": 0})
+    hoje["lidas"] += lidas
+    hoje["produtos"] += novos
+    for k in sorted(dia)[:-7]:
+        del dia[k]
+    if novos:
+        log(f"Vitrines: {novos} produto(s) novo(s) de {lidas} vitrine(s) de outros afiliados.")
+    return novos
+
+
+def da_vitrine(estado, pid):
+    return bool(((estado.get("espelho") or {}).get("ml") or {}).get(pid, {}).get("vitrine"))
+
+
 def limpar(estado, agora):
     e = _estado(estado)
+    corte_v = (agora - timedelta(days=VITRINE_DIAS)).date().isoformat()
+    for k in [k for k, v in e["vitrines"].items() if (v.get("visto") or "") < corte_v]:
+        del e["vitrines"][k]
     agora_iso = agora.isoformat(timespec="minutes")
     for loja in ("ml", "shopee", "shopee_titulos"):
         for k in [k for k, v in e[loja].items() if v.get("ate", "") < agora_iso]:

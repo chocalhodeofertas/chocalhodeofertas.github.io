@@ -533,7 +533,18 @@ def montar_resumo(estado, cfg, tg, agora):
     linhas.append(f"🔁 Copiadas de outros canais hoje: <b>{len(copiadas)}</b>")
     for i in copiadas[:15]:
         loja = "Shopee" if i.get("loja") == "shopee" else "ML"
-        linhas.append(f"   • @{html.escape(i['fonte'])} → {html.escape(i['titulo'][:45])} ({loja})")
+        vit = " · vitrine" if i.get("vitrine") else ""
+        linhas.append(f"   • @{html.escape(i['fonte'])} → {html.escape(i['titulo'][:45])} ({loja}{vit})")
+    vd = ((estado.get("espelho") or {}).get("vitrines_dia") or {}).get(hoje)
+    if vd:
+        saiu = sum(1 for i in copiadas if i.get("vitrine"))
+        linhas.append(f"🪟 Vitrines de outros afiliados hoje: {vd['lidas']} lidas · {vd['produtos']} produtos novos"
+                      f" · {saiu} postados")
+
+    from . import tendencias
+    alta = tendencias.termos(estado)
+    if alta:
+        linhas.append("🔎 Em alta nas buscas do ML (ideias de carrossel): " + html.escape(", ".join(alta[:10])))
 
     from . import busca_publica
     procurados = busca_publica.mais_procurados(estado)

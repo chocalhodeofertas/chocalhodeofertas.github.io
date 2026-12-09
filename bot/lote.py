@@ -26,7 +26,7 @@ def prioridade(oferta, posicao=None, agora=None):
 
 def _chave_do_lote(estado, agora):
     """Ordem em que os produtos sem link entram no lote (a mesma que a página da fila mostra)."""
-    from . import espelho
+    from . import espelho, tendencias
     from . import estado as est
 
     pos = {pid: d.get("pos") for pid, d in estado.get("descobertos", {}).items()}
@@ -36,6 +36,8 @@ def _chave_do_lote(estado, agora):
         peso = prioridade(o, pos.get(o.id), agora)
         if espelho.eh_do_espelho(estado, o.id):
             peso *= 1.5   # candidato de canal vale só 48 h: precisa do link logo
+        if tendencias.em_alta(estado, o.titulo):
+            peso *= tendencias.PESO_LOTE   # 09/12: o que as pessoas estão buscando no ML sobe no lote
         if est.repetido(estado, o.titulo, agora, 7, o.preco):
             peso *= 0.4   # parecido com algo postado na semana: não sairia agora de qualquer jeito
         return peso

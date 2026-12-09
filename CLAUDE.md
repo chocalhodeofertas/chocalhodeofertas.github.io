@@ -168,6 +168,26 @@ Textos para o dono do projeto sempre em português do Brasil.
   link do MESMO anúncio (`info.item_id`). Antes de postar, `main._reconferir` → `espelho.reler_pagina` (relê se lido há mais de
   `PAGINA_RELER_MIN` 60 min; sumiu/mudou de anúncio/não abriu → não posta). Reputação não é checada nessas (o cartão não traz o vendedor).
   Nunca vale para links do Leonardo. Sonda: `tools/sondar_pagina_alheia` (links da página pública t.me/s, sem a sessão do bot).
+- Vitrines de outros afiliados (09/12, aprovado pelo Leonardo): o meli.la de outro canal abre a vitrine social do afiliado
+  (`mercadolivre.com.br/social/<apelido>`, ~10 produtos com preço). `espelho.anotar_vitrine` guarda o apelido ao ler os links
+  das fontes (nunca chocalho/moraconche/promopratudo); `espelho.ler_vitrines` (no `main`, depois do `coletar`) lê até
+  `VITRINES_RODADA` (6) vitrines por rodada, cada uma no máximo a cada `VITRINE_HORAS` (3), deslogado, com pausa; cartão com
+  catálogo e preço vira candidato do espelho (`vitrine: True`, `pagina.url` = a vitrine; não troca o cartão de quem veio pelo
+  link do próprio canal). Mesmos filtros e só sai com o link do Leonardo. Aviso "postei uma oferta da vitrine do afiliado do
+  canal @x", marca "· vitrine" nas copiadas e linha 🪟 no resumo (`espelho.vitrines_dia`). `VITRINES=0` desliga.
+  Sondas: `tools/sondar_vitrines`, `tools/sondar_rotas_ml` (o que a API ainda responde), `tools/sondar_destaques`.
+  CONSERTO (09/12): `espelho.reler_pagina` abria `reg["url"]`, que não existe (a url fica em `pagina`): toda cópia do ML lida
+  havia mais de 60 min era pulada ("não consegui confirmar o preço", 59 na execução de 08/12). Agora usa `pagina.url` e procura
+  o anúncio em todos os cartões (`ler_cartoes`; `ler_pagina(..., todos=True)`).
+- API do ML que ainda responde (09/12): ficha, busca de catálogo, mais vendidos da categoria e do produto, tendências,
+  categorias, preditor de categoria, usuários. Preço, anúncio, avaliações e perguntas: bloqueados.
+  Selo de mais vendido (`destaques.py`): `ml.destaque(pid)` = /highlights/MLB/product/{id}; até o 10º (nem "Outros") vira
+  "🏆 Nº mais vendido em <categoria> no Mercado Livre" em `mensagens._linhas_preco` e, até o 5º, prova social do ML nos estilos.
+  1 consulta por produto por dia (`estado.destaques`). `SELO_MAIS_VENDIDO=0` desliga.
+  Tendências (`tendencias.py`): `ml.tendencias(cat)` = /trends/MLB/{cat} (Bebês e Brinquedos; outros nichos: `ml_raizes`),
+  1x/dia, limpas (NBCAL/adulto por `motivo_bloqueio`, lixo como atacado/loja/meus pedidos, 2+ palavras), até 30 em
+  `estado.tendencias`. Usos: +1 termo por rodada na busca da Shopee (`termo_da_rodada`), ×1,3 no lote do Linkbuilder
+  (`em_alta`: todas as palavras do termo no título, plural simples) e "🔎 Em alta nas buscas do ML" no resumo. `TENDENCIAS=0` desliga.
 - `filtros.py`: bloqueios (NBCAL, remédio, +14 anos, réplica, fralda geriátrica/incontinência) e `fora_da_faixa` (casa/adulto, exige sinal infantil;
   17/11: escritório/igreja sem sinal infantil; 21/11: idoso, marmitex/marmita, academia e protetor/adesivo de seios de silicone, "fita up").
 - Frete no post (ML): `mercadolivre.entrega` lê `shipping.free_shipping` e `logistic_type == "fulfillment"` de cada anúncio

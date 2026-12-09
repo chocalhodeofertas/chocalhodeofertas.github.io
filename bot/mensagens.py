@@ -663,6 +663,12 @@ def frases_estilo(oferta, estilo, agora=None):
             saida.append("💠 E no Pix fica ainda mais barato")
         return saida
     if estilo == "prova_social":
+        mv = getattr(oferta, "mais_vendido", None)
+        if mv and mv["posicao"] <= 5:  # ML (09/12): ranking de mais vendidos do próprio ML
+            saida = [f"🏆 Tá entre os mais vendidos de {mv['categoria']} no Mercado Livre"]
+            if mv["posicao"] == 1:
+                saida.append(f"🏆 O mais vendido de {mv['categoria']} no Mercado Livre hoje")
+            return saida
         nota, vendas = getattr(oferta, "nota", 0) or 0, getattr(oferta, "vendas", 0) or 0
         if getattr(oferta, "loja", "") != "shopee" or vendas < 1000 or nota < 4.7:
             return []
@@ -820,6 +826,9 @@ def _linhas_preco(oferta, negrito, riscado, codigo=lambda t: t):
         linhas.append(f"📉 Baixou: vinha custando {brl(oferta.preco_normal)} no histórico do {_nome_nicho()}")
     if getattr(oferta, "selo_dias", None):
         linhas.append(f"📉 Menor preço que o {_nome_nicho()} viu em {oferta.selo_dias} dias")
+    if getattr(oferta, "mais_vendido", None):
+        from .destaques import linha
+        linhas.append(linha(oferta.mais_vendido))
     por_un = None if getattr(oferta, "a_partir", False) else preco_por_unidade(oferta.titulo, oferta.preco)
     if por_un:
         linhas.append(f"🧮 Sai a {negrito(brl(por_un[0]))} {por_un[1]}")

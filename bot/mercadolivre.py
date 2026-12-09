@@ -209,6 +209,22 @@ class MercadoLivre:
             if c.get("type") in tipos
         ]
 
+    def destaque(self, pid):
+        """Posição do produto nos mais vendidos da categoria dele (09/12; liberado mesmo com o bloqueio de 23/11).
+        {"posicao": 2, "categoria": "Descartáveis", "cat_id": "MLB40629"} ou None (fora do ranking: 404)."""
+        try:
+            d = self._get(f"/highlights/MLB/product/{pid}")
+        except ErroML:
+            return None
+        if not d.get("position") or not d.get("label"):
+            return None
+        return {"posicao": int(d["position"]), "categoria": str(d["label"]).strip(), "cat_id": d.get("id")}
+
+    def tendencias(self, categoria=None):
+        """Buscas em alta no ML (geral ou da categoria), na ordem do ML: ["babador bebe", ...]. Liberado (09/12)."""
+        d = self._get(f"/trends/MLB/{categoria}" if categoria else "/trends/MLB")
+        return [str(x.get("keyword") or "").strip() for x in d if isinstance(x, dict) and x.get("keyword")]
+
     def reputacao(self, seller_id):
         """Cor da reputação do vendedor ("1_red", "2_orange", "3_yellow", "4_light_green", "5_green") ou None (sem cor)."""
         dados = self._get(f"/users/{seller_id}")

@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Optional
 from zoneinfo import ZoneInfo
 
-from . import afiliado, cofre, comandos, cupom_oferta, cupons_ml, espelho, foto, grafico, horario, lote, nicho, resumos, vitrine, whatsapp
+from . import afiliado, cofre, comandos, cupom_oferta, cupons_ml, destaques, espelho, foto, grafico, horario, lote, nicho, resumos, tendencias, vitrine, whatsapp
 from . import estado as est
 from . import mensagens
 from .descoberta import descobrir, descobrir_areas
@@ -514,6 +514,9 @@ def rodar(modo, cfg: Config, ml, tg, estado, produtos, agora=None, rng=random, t
         # 25/11: copiada com preço da página do canal de origem → Pix e cupom do anúncio que a página mostra
         pix, cupom_pag = espelho.extras_pagina(estado, o.id, o.preco)
         o.preco_pix = pix
+        # 09/12: posição nos mais vendidos do ML (ranking liberado na API) → "🏆 2º mais vendido em ..."
+        if getattr(por_id.get(o.id), "tipo", "catalogo") == "catalogo":
+            o.mais_vendido = destaques.do_produto(ml, estado, o.id, agora)
         if cupom_pag and (not o.cupom or (cupom_pag["preco"] and cupom_pag["economia"] >= o.cupom.get("economia", 0))):
             o.cupom = cupom_pag
         try:
@@ -538,7 +541,8 @@ def rodar(modo, cfg: Config, ml, tg, estado, produtos, agora=None, rng=random, t
         canal = espelho.fonte(estado, o.id)
         if canal and cfg.admin_chat:
             try:
-                tg.enviar_texto(cfg.admin_chat, f"🔁 ML: postei uma oferta copiada do canal @{canal}\n"
+                onde = "da vitrine do afiliado do canal" if espelho.da_vitrine(estado, o.id) else "copiada do canal"
+                tg.enviar_texto(cfg.admin_chat, f"🔁 ML: postei uma oferta {onde} @{canal}\n"
                                 f"{o.titulo[:80]}\n{o.link}")
             except TelegramErro as e:
                 log(f"Aviso: não consegui avisar a origem da cópia: {e}")
@@ -765,6 +769,14 @@ def main(argv=None):
                 espelho.coletar(ml, estado, agora, log)
             except Exception as e:  # noqa: BLE001 — as fontes nunca derrubam a rodada
                 log(f"Aviso: espelho falhou: {type(e).__name__}: {e}")
+            try:
+                tendencias.atualizar(ml, estado, agora, log)
+            except Exception as e:  # noqa: BLE001
+                log(f"Aviso: tendências falharam: {type(e).__name__}: {e}")
+            try:
+                espelho.ler_vitrines(estado, agora, log)
+            except Exception as e:  # noqa: BLE001
+                log(f"Aviso: vitrines falharam: {type(e).__name__}: {e}")
         estado["rodada_n"] = estado.get("rodada_n", 0) + 1
         lista = montar_lista(cfg, produtos, estado)
         if not lista:

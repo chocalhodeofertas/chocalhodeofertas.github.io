@@ -198,6 +198,7 @@ def registrar(estado, oferta, agora, loja="ml", tipo=None):
         "imagem": oferta.imagem, "categoria": oferta.categoria or "",
         "vendas": getattr(oferta, "vendas", 0) or 0, "nota": getattr(oferta, "nota", 0) or 0,
         "fonte": espelho.fonte(estado, oferta.id),
+        "vitrine": espelho.da_vitrine(estado, oferta.id),
     })
 
 

@@ -17,7 +17,7 @@ from datetime import datetime, timedelta
 
 from . import estado as est
 from . import foto
-from . import grafico, horario, mensagens, nicho, resumos, sazonal, vitrine, whatsapp
+from . import grafico, horario, mensagens, nicho, resumos, sazonal, tendencias, vitrine, whatsapp
 from .filtros import fora_da_faixa, motivo_bloqueio, normalizar
 from .ofertas import (Oferta, tipo_produto, tipos_do_dia, priorizar_tipos_novos, equilibrar_categorias, vagas_da_rodada,
                       contar_tipos_do_dia, cabe_no_dia, tipo_chave)
@@ -281,6 +281,10 @@ def buscar_candidatos(shp, estado, agora, repost_dias=3, log=print, termos=None)
             if da_epoca[k] not in termos:
                 termos = termos + [da_epoca[k]]
             s["termo_epoca"] = (k + 1) % len(da_epoca)
+        # 09/12: uma busca em alta no ML por rodada (tendencias.py)
+        em_alta = tendencias.termo_da_rodada(estado)
+        if em_alta and em_alta not in termos:
+            termos = termos + [em_alta]
     achados = {}
     for termo in termos:
         try:
