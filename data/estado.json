@@ -22853,7 +22853,7 @@
   "BASEFORTE": {
    "criado": "2026-12-07T09:02-03:00",
    "post": 2916,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-08T23:59-03:00"
   },
   "BOMDEMAIS30": {
@@ -22961,7 +22961,7 @@
   "HORADABRINCADEIRA": {
    "criado": "2026-12-07T09:02-03:00",
    "post": 2916,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-08T23:59-03:00"
   },
   "LEVEAGORA15": {
@@ -22991,7 +22991,7 @@
   "LOOKDODIA": {
    "criado": "2026-12-07T09:02-03:00",
    "post": 2916,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-08T23:59-03:00"
   },
   "MAISBLACK": {
@@ -23042,6 +23042,12 @@
    "status": "encerrado",
    "validade": "2026-12-06T23:59-03:00"
   },
+  "MELI81": {
+   "criado": "2026-12-09T08:01-03:00",
+   "post": 3099,
+   "status": "ativo",
+   "validade": "2026-12-10T23:59-03:00"
+  },
   "MELIB5": {
    "criado": "2026-12-06T19:27-03:00",
    "post": 2894,
@@ -23057,7 +23063,7 @@
   "MELIEA": {
    "criado": "2026-12-07T08:02-03:00",
    "post": 2910,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-08T23:59-03:00"
   },
   "MELIG11": {
@@ -23069,7 +23075,7 @@
   "MELIGARNIER": {
    "criado": "2026-12-07T12:06-03:00",
    "post": 2938,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-08T23:59-03:00"
   },
   "MELILX": {
@@ -23237,7 +23243,7 @@
   "PELEILUMINADA": {
    "criado": "2026-12-07T09:02-03:00",
    "post": 2916,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-08T23:59-03:00"
   },
   "PRECOESPECIAL": {
@@ -23367,7 +23373,7 @@
    "validade": "2026-12-05T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5913,
+ "cupons_extra_ultimo:cupombr": 5915,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6659,
  "cupons_shopee_enviado": "2026-12-08",
@@ -59496,6 +59502,9 @@
    "cupons": 6,
    "posts": 84,
    "shopee": 73
+  },
+  "2026-12-09": {
+   "cupons": 1
   }
  },
  "links": {
@@ -66384,6 +66393,17 @@
     }
    ],
    "criado": "2026-12-08T14:11-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "3099": {
+   "blocos": [
+    {
+     "codigo": "MELI81",
+     "html": "<b>🎟️ MELI81</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 10/12"
+    }
+   ],
+   "criado": "2026-12-09T08:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
