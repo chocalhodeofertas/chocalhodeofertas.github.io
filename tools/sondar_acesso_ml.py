@@ -29,7 +29,9 @@ if itens:
     extras = [f"/items?ids={','.join(itens)}&attributes=id,price,original_price,status",
               f"/items/bulk?ids={','.join(itens)}",
               f"/items/{itens[0]}"]
+app_id = os.environ.get("ML_CLIENT_ID", "")
 caminhos = extras + [
+    f"/applications/{app_id}",  # 08/12: origem do app (ML x Mercado Pago), campo "origin"
     f"/products/{pid}",
     f"/products/{pid}/items?limit=5",
     "/products/search?status=active&site_id=MLB&q=fralda&limit=2",
@@ -47,6 +49,11 @@ for c in caminhos:
             r = requests.get(API + c, headers=h, timeout=20)
             corpo = r.text[:160].replace("\n", " ")
             print(f"{r.status_code} {nome:9} {c}  {corpo if r.status_code != 200 else ''}")
+            if r.status_code == 200 and c.startswith("/applications/"):
+                d = r.json()
+                print("   APP", {k: d.get(k) for k in ("id", "name", "origin", "site_id", "scopes", "status", "active",
+                                                       "certification_status", "date_created") if k in d})
+                print("   CHAVES", sorted(d.keys()))
             if r.status_code == 200 and c.startswith(("/items?ids=", "/items/bulk")):
                 print("   CORPO", r.text[:900].replace("\n", " "))
         except Exception as e:  # noqa: BLE001
