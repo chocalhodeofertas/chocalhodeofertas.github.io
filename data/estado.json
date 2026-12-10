@@ -24288,7 +24288,7 @@
   "MELIXY": {
    "criado": "2026-12-08T08:04-03:00",
    "post": 3005,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-09T23:59-03:00"
   },
   "MELIYR": {
@@ -24506,9 +24506,15 @@
    "post": 2646,
    "status": "encerrado",
    "validade": "2026-12-05T23:59-03:00"
+  },
+  "ZFMELI": {
+   "criado": "2026-12-10T08:01-03:00",
+   "post": 3210,
+   "status": "ativo",
+   "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5922,
+ "cupons_extra_ultimo:cupombr": 5925,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6666,
  "cupons_shopee_enviado": "2026-12-09",
@@ -65336,12 +65342,6 @@
   }
  },
  "hist_dia": {
-  "2026-11-10": {
-   "com_cupom": 7,
-   "cupons": 7,
-   "posts": 52,
-   "shopee": 24
-  },
   "2026-11-11": {
    "com_cupom": 4,
    "cupons": 30,
@@ -65526,6 +65526,9 @@
    "cupons": 10,
    "posts": 98,
    "shopee": 72
+  },
+  "2026-12-10": {
+   "cupons": 1
   }
  },
  "links": {
@@ -72515,6 +72518,17 @@
    "criado": "2026-12-09T15:00-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "3210": {
+   "blocos": [
+    {
+     "codigo": "ZFMELI",
+     "html": "<b>🎟️ ZFMELI</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 11/12"
+    }
+   ],
+   "criado": "2026-12-10T08:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
