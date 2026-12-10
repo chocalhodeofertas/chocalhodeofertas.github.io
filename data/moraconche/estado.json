@@ -5460,7 +5460,7 @@
    "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5929,
+ "cupons_extra_ultimo:cupombr": 5930,
  "cupons_ml_ultimo": 6673,
  "descoberta_em": "2026-12-10T08:58-03:00",
  "descobertos": {
@@ -27952,6 +27952,10 @@
     "ate": "2026-12-10T16:00-03:00",
     "fonte": "promocoesssdodia"
    },
+   "SHP19698315702": {
+    "ate": "2026-12-10T19:41-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "SHP19951850548": {
     "ate": "2026-12-11T18:55-03:00",
     "fonte": "docelar_ofertas_achadinhos",
@@ -28116,6 +28120,10 @@
     "fonte": "promocoesssdodia",
     "fora": "não é de casa (moda, beleza, eletrônico ou carro)"
    },
+   "SHP22293526793": {
+    "ate": "2026-12-11T14:32-03:00",
+    "fonte": "shopeepromoecupons"
+   },
    "SHP22294759745": {
     "ate": "2026-12-11T08:42-03:00",
     "fonte": "achadosshopebrasil",
@@ -28182,6 +28190,11 @@
     "ate": "2026-12-12T10:09-03:00",
     "fonte": "DopaminaDoLar"
    },
+   "SHP22692577362": {
+    "ate": "2026-12-11T18:55-03:00",
+    "fonte": "DopaminaDoLar",
+    "fora": "poucas vendas"
+   },
    "SHP22692648519": {
     "ate": "2026-12-12T11:14-03:00",
     "fonte": "shopeepromoecupons",
@@ -28235,6 +28248,10 @@
     "ate": "2026-12-12T08:58-03:00",
     "fonte": "DopaminaDoLar",
     "fora": "poucas vendas"
+   },
+   "SHP22993093235": {
+    "ate": "2026-12-11T19:28-03:00",
+    "fonte": "shopeepromoecupons"
    },
    "SHP22997976339": {
     "ate": "2026-12-11T15:37-03:00",
@@ -28394,6 +28411,10 @@
     "fonte": "promocoesssdodia",
     "fora": "poucas vendas"
    },
+   "SHP23793467421": {
+    "ate": "2026-12-10T18:13-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "SHP23797350991": {
     "ate": "2026-12-12T08:58-03:00",
     "fonte": "DopaminaDoLar"
@@ -28483,6 +28504,11 @@
     "ate": "2026-12-12T08:58-03:00",
     "fonte": "DopaminaDoLar"
    },
+   "SHP42479175956": {
+    "ate": "2026-12-11T13:46-03:00",
+    "fonte": "achadosshopebrasil",
+    "fora": "não parece de casa"
+   },
    "SHP43783445593": {
     "ate": "2026-12-12T12:14-03:00",
     "fonte": "ofertashubcasaecozinha",
@@ -28523,6 +28549,11 @@
     "fonte": "ofertashubcasaecozinha",
     "fora": "nota baixa"
    },
+   "SHP48408144730": {
+    "ate": "2026-12-10T16:24-03:00",
+    "fonte": "promocoesssdodia",
+    "fora": "não parece de casa"
+   },
    "SHP48662847587": {
     "ate": "2026-12-10T15:16-03:00",
     "fonte": "promocoesssdodia"
@@ -28542,6 +28573,11 @@
     "fonte": "shopeepromoecupons",
     "fora": "produto infantil (é do Chocalho)"
    },
+   "SHP49410882791": {
+    "ate": "2026-12-10T18:46-03:00",
+    "fonte": "promocoesssdodia",
+    "fora": "não parece de casa"
+   },
    "SHP49815783833": {
     "ate": "2026-12-11T20:18-03:00",
     "fonte": "ofertashubcasaecozinha",
@@ -28551,6 +28587,11 @@
     "ate": "2026-12-12T08:58-03:00",
     "fonte": "DopaminaDoLar",
     "fora": "poucas vendas"
+   },
+   "SHP51459312560": {
+    "ate": "2026-12-11T15:00-03:00",
+    "fonte": "shopeepromoecupons",
+    "fora": "não parece de casa"
    },
    "SHP51608731933": {
     "ate": "2026-12-10T20:34-03:00",
@@ -28738,6 +28779,11 @@
     "ate": "2026-12-10T19:41-03:00",
     "fonte": "promocoesssdodia",
     "fora": "não é de casa (beleza ou cuidado pessoal)"
+   },
+   "SHP58253824364": {
+    "ate": "2026-12-10T19:41-03:00",
+    "fonte": "promocoesssdodia",
+    "fora": "não parece de casa"
    },
    "SHP58253865327": {
     "ate": "2026-12-11T08:42-03:00",
@@ -28981,7 +29027,8 @@
    },
    "Aproveite AGORA mesmo": {
     "ate": "2026-12-12T14:53-03:00",
-    "fonte": "docelar_ofertas_achadinhos"
+    "fonte": "docelar_ofertas_achadinhos",
+    "fora": "resolvido"
    },
    "Ar Condicionado Split HQ Hi Wall Inverter 9.000 BTU/h Frio Monofásico Branco VIHT09CO3S2S713 220V": {
     "ate": "2026-12-10T15:16-03:00",
@@ -29637,7 +29684,8 @@
    },
    "Geladeira Panasonic BB64PV 475L Frost Free Inverter - Bivolt": {
     "ate": "2026-12-12T14:13-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "não achei na API"
    },
    "Geladeira/Refrigerador Electrolux Frost Free French Door Inox Look 484L Efficiente IM7S": {
     "ate": "2026-12-12T11:14-03:00",
@@ -30446,7 +30494,8 @@
    },
    "Preço e estoque podem mudar a qualquer momento. Aproveite AGORA antes que acabe": {
     "ate": "2026-12-12T14:53-03:00",
-    "fonte": "docelar_ofertas_achadinhos"
+    "fonte": "docelar_ofertas_achadinhos",
+    "fora": "não achei na API"
    },
    "Preço e estoque podem mudar.": {
     "ate": "2026-12-11T20:18-03:00",
@@ -30470,51 +30519,63 @@
    },
    "Protetor de Colchão Pillow Top Macio 400 Fios Soft Pele de Carneiro": {
     "ate": "2026-12-11T19:28-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "resolvido"
    },
    "Protetor de Sofá para Cachorro Impermeável Antipelo Lavável Capa Pet": {
     "ate": "2026-12-11T18:55-03:00",
-    "fonte": "DopaminaDoLar"
+    "fonte": "DopaminaDoLar",
+    "fora": "resolvido"
    },
    "Puff Baú Organizador Estofado e Decorativo 85 L 75 43 47 cm, Tecido Montijo": {
     "ate": "2026-12-10T18:46-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "não achei na API"
    },
    "Quintal claro igual dia": {
     "ate": "2026-12-10T16:00-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "não achei na API"
    },
    "Rasteira Feminina Rivello com Strass e Brilho Casual Confortável": {
     "ate": "2026-12-10T18:46-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Rede Cadeira Balanço Descanso Teto Suspensa Trançada Reforçada Varias Cores": {
     "ate": "2026-12-10T19:41-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Refil Sabonete Líquido Desodorante 500ml Via Aroma": {
     "ate": "2026-12-11T15:00-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "resolvido"
    },
    "Rejunte Acrílico 1KG Ou 5KG Impermeável Banheiro Porcelanato + Aplicador": {
     "ate": "2026-12-10T18:13-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Relógio Vintage Prata Edição Especial": {
     "ate": "2026-12-11T13:46-03:00",
-    "fonte": "achadosshopebrasil"
+    "fonte": "achadosshopebrasil",
+    "fora": "resolvido"
    },
    "Revestimento Efeito Marmore 5kg pronto para uso, Brilho intenso e fácil aplicação.": {
     "ate": "2026-12-10T19:41-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Rodinho De Pia Oikos Luxo cabo De Bambu - Rodo de pia multiuso": {
     "ate": "2026-12-11T14:32-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "resolvido"
    },
    "Rolo Ripado Adesivo 2,70m x 60cm Autocolante 3d em Rolo Lavável Impermeável Revestimento Parede": {
     "ate": "2026-12-10T16:24-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Saboneteira Dispenser Automático Sensor Infravermelho Para Sabonete Líquido Detergente Espuma-P18": {
     "ate": "2026-12-10T16:24-03:00",
@@ -30853,7 +30914,7 @@
   }
  },
  "fila_link": {
-  "em": "2026-12-10T14:13-03:00",
+  "em": "2026-12-10T14:53-03:00",
   "itens": [
    {
     "desconto": 0.731,
@@ -30875,7 +30936,7 @@
     "desconto": 0.672,
     "espelho": true,
     "id": "MLB77505837",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 183.33,
     "titulo": "Massageador De Pés Elétrico Buaerfa Portátil com Aquecimento E Rolos, Shiatsu, M"
    },
@@ -30883,7 +30944,7 @@
     "desconto": 0.529,
     "espelho": true,
     "id": "MLB78457348",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 66.0,
     "titulo": "Kit 10 Pote De Vidro Marmita Hermético 370ml Freezer Vitrex"
    },
@@ -30899,7 +30960,7 @@
     "desconto": 0.568,
     "espelho": true,
     "id": "MLB57673381",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 69.0,
     "titulo": "Mesa Camping Dobrável USD Portátil Alumínio Praia Acampamento Camping Churrasco "
    },
@@ -30915,7 +30976,7 @@
     "desconto": 0.648,
     "espelho": true,
     "id": "MLB54514525",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 29.9,
     "titulo": "Balança Digital Bioimpedância Profissional smart imc Bluetooth Corporal Aparelho"
    },
@@ -30923,7 +30984,7 @@
     "desconto": 0.561,
     "espelho": true,
     "id": "MLB60854252",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 78.9,
     "titulo": "Mesa Lateral Ergonômica Multiuso Com Altura Regulavel E Rodinhas Mesinha Noteboo"
    },
@@ -30947,7 +31008,7 @@
     "desconto": 0.634,
     "espelho": true,
     "id": "MLB69682099",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 439.0,
     "titulo": "Kit Armário De Cozinha Magazin Compacto 7 Portas 1 Gaveta Cor Freijó/off White C"
    },
@@ -31003,7 +31064,7 @@
     "desconto": 0.583,
     "espelho": true,
     "id": "MLB73082680",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 24.99,
     "titulo": "Cabo de áudio P2 X P10 1,8m Blindado Conectores De Metal Som Limpo Sem Chiado Pa"
    },
@@ -31043,7 +31104,7 @@
     "desconto": 0.55,
     "espelho": true,
     "id": "MLB22358027",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 34.15,
     "titulo": "Fechadura Para Portão De Sobrepor Pratice 0231 - Soprano"
    },
@@ -31056,7 +31117,7 @@
     "titulo": "Torradeira Inox Elite Elétrica 230ºc 850w 7 Níveis De Torra 2 Fatias Grossas Com"
    }
   ],
-  "total": 138
+  "total": 137
  },
  "fotos_hash": {
   "MLB10289670": [
@@ -32167,6 +32228,10 @@
    "aa9c95e5d696b6f6",
    "2026-12-04T09:32-03:00"
   ],
+  "SHP22293526793": [
+   "c04c4d6c696968d0",
+   "2026-12-10T14:54-03:00"
+  ],
   "SHP22294726823": [
    "3593135646ccccc9",
    "2026-12-01T08:22-03:00"
@@ -32322,6 +32387,10 @@
   "SHP22694309852": [
    "d8080a0898c26260",
    "2026-12-05T18:17-03:00"
+  ],
+  "SHP22694395436": [
+   "23861b190d4dc9d8",
+   "2026-12-10T14:54-03:00"
   ],
   "SHP22695782878": [
    "3e96962733195107",
@@ -32591,6 +32660,10 @@
    "dadad2e3b3c369e8",
    "2026-12-03T10:41-03:00"
   ],
+  "SHP23297463869": [
+   "66264c68098e4634",
+   "2026-12-10T14:54-03:00"
+  ],
   "SHP23297548342": [
    "b292d0b2b4aee6f4",
    "2026-12-07T19:18-03:00"
@@ -32818,6 +32891,10 @@
   "SHP23793169650": [
    "04cccbaa838aa401",
    "2026-12-06T15:31-03:00"
+  ],
+  "SHP23793467421": [
+   "bbb1c3c46969696a",
+   "2026-12-10T14:54-03:00"
   ],
   "SHP23793711238": [
    "f2e2b2b763626400",
@@ -33947,10 +34024,10 @@
    "shopee": 60
   },
   "2026-12-10": {
-   "copias": 13,
+   "copias": 15,
    "cupons": 9,
-   "posts": 28,
-   "shopee": 27
+   "posts": 32,
+   "shopee": 31
   }
  },
  "links": {
@@ -35865,6 +35942,94 @@
     "tipo": null,
     "titulo": "Martelete Rotativo Furadeira Martelo Rompedor de Impacto 1200w 12 peças com maleta",
     "vendas": 905,
+    "vitrine": false
+   },
+   {
+    "a_partir": true,
+    "categoria": "utilidades",
+    "cupom": false,
+    "de": null,
+    "fonte": null,
+    "hora": "14:54",
+    "id": "SHP22694395436",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mq6ms2d57lz508",
+    "link": "https://s.shopee.com.br/60TprmNSLR",
+    "link_wa": "https://s.shopee.com.br/6fjWf0KVOp",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.8,
+    "preco": 12.03,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Fita Multiuso Veda Tudo Autoadesiva Reparos Rufo Calha Telhado Impermeabilizante Laje 10cm 20cm 30cm",
+    "vendas": 2908,
+    "vitrine": false
+   },
+   {
+    "a_partir": true,
+    "categoria": "limpeza",
+    "cupom": false,
+    "de": null,
+    "fonte": "shopeepromoecupons",
+    "hora": "14:54",
+    "id": "SHP22293526793",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-ms64rtv49xxi80",
+    "link": "https://s.shopee.com.br/9AQre2QtSH",
+    "link_wa": "https://s.shopee.com.br/3VmUtcm3N0",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.9,
+    "preco": 26.91,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Rodinho De Pia Oikos Luxo cabo De Bambu - Rodo de pia multiuso",
+    "vendas": 1003,
+    "vitrine": false
+   },
+   {
+    "a_partir": true,
+    "categoria": "moveis",
+    "cupom": false,
+    "de": null,
+    "fonte": null,
+    "hora": "14:54",
+    "id": "SHP23297463869",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mneprgodvwn5c2",
+    "link": "https://s.shopee.com.br/7KzDT2T37G",
+    "link_wa": "https://s.shopee.com.br/60TpsaY3Yo",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.7,
+    "preco": 62.9,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Penteadeira Suspensa com Gaveta Multifuncional Organizadora Maquiagens",
+    "vendas": 2220,
+    "vitrine": false
+   },
+   {
+    "a_partir": true,
+    "categoria": "banheiro",
+    "cupom": false,
+    "de": null,
+    "fonte": "promocoesssdodia",
+    "hora": "14:54",
+    "id": "SHP23793467421",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-mrvy99hn40skc7",
+    "link": "https://s.shopee.com.br/4LLbtsn76H",
+    "link_wa": "https://s.shopee.com.br/4fySIUlqQR",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.9,
+    "preco": 27.99,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Rejunte Acrílico 1KG Ou 5KG Impermeável Banheiro Porcelanato + Aplicador",
+    "vendas": 666,
     "vitrine": false
    }
   ]
@@ -40075,6 +40240,30 @@
    "2026-12-10T14:14-03:00",
    212.42,
    "Martelete Rotativo Furadeira Martelo Rompedor de Impacto 1200w 12 peças com male"
+  ],
+  [
+   "SHP22694395436",
+   "2026-12-10T14:54-03:00",
+   12.03,
+   "Fita Multiuso Veda Tudo Autoadesiva Reparos Rufo Calha Telhado Impermeabilizante"
+  ],
+  [
+   "SHP22293526793",
+   "2026-12-10T14:54-03:00",
+   26.91,
+   "Rodinho De Pia Oikos Luxo cabo De Bambu - Rodo de pia multiuso"
+  ],
+  [
+   "SHP23297463869",
+   "2026-12-10T14:54-03:00",
+   62.9,
+   "Penteadeira Suspensa com Gaveta Multifuncional Organizadora Maquiagens"
+  ],
+  [
+   "SHP23793467421",
+   "2026-12-10T14:54-03:00",
+   27.99,
+   "Rejunte Acrílico 1KG Ou 5KG Impermeável Banheiro Porcelanato + Aplicador"
   ]
  ],
  "precos": {
@@ -52279,6 +52468,15 @@
    ],
    "min": 53.9
   },
+  "SHP10117855820": {
+   "historico": [
+    [
+     "2026-12-10",
+     44.99
+    ]
+   ],
+   "min": 44.99
+  },
   "SHP10157766739": {
    "historico": [
     [
@@ -53140,6 +53338,10 @@
     [
      "2026-12-06",
      75.9
+    ],
+    [
+     "2026-12-10",
+     72.9
     ]
    ],
    "min": 58.0
@@ -53284,6 +53486,15 @@
     ]
    ],
    "min": 99.96
+  },
+  "SHP14562755891": {
+   "historico": [
+    [
+     "2026-12-10",
+     85.9
+    ]
+   ],
+   "min": 85.9
   },
   "SHP14564384494": {
    "historico": [
@@ -53755,6 +53966,15 @@
    ],
    "min": 79.0
   },
+  "SHP16720217229": {
+   "historico": [
+    [
+     "2026-12-10",
+     48.0
+    ]
+   ],
+   "min": 48.0
+  },
   "SHP16722206904": {
    "historico": [
     [
@@ -53763,6 +53983,15 @@
     ]
    ],
    "min": 32.99
+  },
+  "SHP16803817403": {
+   "historico": [
+    [
+     "2026-12-10",
+     49.9
+    ]
+   ],
+   "min": 49.9
   },
   "SHP16835855916": {
    "historico": [
@@ -53798,6 +54027,15 @@
     ]
    ],
    "min": 799.0
+  },
+  "SHP16910360364": {
+   "historico": [
+    [
+     "2026-12-10",
+     48.9
+    ]
+   ],
+   "min": 48.9
   },
   "SHP16920299737": {
    "historico": [
@@ -54249,6 +54487,15 @@
     ]
    ],
    "min": 22.9
+  },
+  "SHP18196917436": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.49
+    ]
+   ],
+   "min": 42.49
   },
   "SHP18197626961": {
    "historico": [
@@ -54918,9 +55165,13 @@
     [
      "2026-12-03",
      220.96
+    ],
+    [
+     "2026-12-10",
+     205.9
     ]
    ],
-   "min": 220.96
+   "min": 205.9
   },
   "SHP18497729689": {
    "historico": [
@@ -55087,6 +55338,24 @@
    ],
    "min": 18.99
   },
+  "SHP18499924262": {
+   "historico": [
+    [
+     "2026-12-10",
+     36.29
+    ]
+   ],
+   "min": 36.29
+  },
+  "SHP18499924729": {
+   "historico": [
+    [
+     "2026-12-10",
+     37.89
+    ]
+   ],
+   "min": 37.89
+  },
   "SHP18523280938": {
    "historico": [
     [
@@ -55140,6 +55409,10 @@
     [
      "2026-12-09",
      220.71
+    ],
+    [
+     "2026-12-10",
+     239.9
     ]
    ],
    "min": 205.6
@@ -55463,9 +55736,13 @@
     [
      "2026-12-03",
      173.9
+    ],
+    [
+     "2026-12-10",
+     169.0
     ]
    ],
-   "min": 173.9
+   "min": 169.0
   },
   "SHP18699335921": {
    "historico": [
@@ -55493,6 +55770,15 @@
     ]
    ],
    "min": 354.9
+  },
+  "SHP18700362954": {
+   "historico": [
+    [
+     "2026-12-10",
+     53.9
+    ]
+   ],
+   "min": 53.9
   },
   "SHP18725087530": {
    "historico": [
@@ -56245,6 +56531,15 @@
    ],
    "min": 40.89
   },
+  "SHP19099004632": {
+   "historico": [
+    [
+     "2026-12-10",
+     43.99
+    ]
+   ],
+   "min": 43.99
+  },
   "SHP19099262419": {
    "historico": [
     [
@@ -56369,6 +56664,15 @@
     ]
    ],
    "min": 28.99
+  },
+  "SHP19177393877": {
+   "historico": [
+    [
+     "2026-12-10",
+     48.0
+    ]
+   ],
+   "min": 48.0
   },
   "SHP19196929714": {
    "historico": [
@@ -57606,6 +57910,15 @@
     ]
    ],
    "min": 28.9
+  },
+  "SHP19699590961": {
+   "historico": [
+    [
+     "2026-12-10",
+     229.9
+    ]
+   ],
+   "min": 229.9
   },
   "SHP19699603282": {
    "historico": [
@@ -59340,6 +59653,10 @@
     [
      "2026-12-09",
      266.71
+    ],
+    [
+     "2026-12-10",
+     289.9
     ]
    ],
    "min": 266.71
@@ -59828,6 +60145,15 @@
     ]
    ],
    "min": 139.99
+  },
+  "SHP20499714533": {
+   "historico": [
+    [
+     "2026-12-10",
+     75.0
+    ]
+   ],
+   "min": 75.0
   },
   "SHP20526625893": {
    "historico": [
@@ -60551,6 +60877,15 @@
     ]
    ],
    "min": 53.97
+  },
+  "SHP20797988375": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.89
+    ]
+   ],
+   "min": 42.89
   },
   "SHP20798002414": {
    "historico": [
@@ -61995,6 +62330,15 @@
    ],
    "min": 25.7
   },
+  "SHP21398075533": {
+   "historico": [
+    [
+     "2026-12-10",
+     79.89
+    ]
+   ],
+   "min": 79.89
+  },
   "SHP21398261955": {
    "historico": [
     [
@@ -62362,6 +62706,15 @@
    ],
    "min": 28.99
   },
+  "SHP21597514654": {
+   "historico": [
+    [
+     "2026-12-10",
+     47.0
+    ]
+   ],
+   "min": 47.0
+  },
   "SHP21597521564": {
    "historico": [
     [
@@ -62622,6 +62975,15 @@
     ]
    ],
    "min": 24.88
+  },
+  "SHP21599887317": {
+   "historico": [
+    [
+     "2026-12-10",
+     85.6
+    ]
+   ],
+   "min": 85.6
   },
   "SHP21697266061": {
    "historico": [
@@ -63171,6 +63533,15 @@
    ],
    "min": 13.99
   },
+  "SHP21899663499": {
+   "historico": [
+    [
+     "2026-12-10",
+     62.99
+    ]
+   ],
+   "min": 62.99
+  },
   "SHP21944291783": {
    "historico": [
     [
@@ -63406,6 +63777,15 @@
     ]
    ],
    "min": 22.59
+  },
+  "SHP21999603675": {
+   "historico": [
+    [
+     "2026-12-10",
+     33.9
+    ]
+   ],
+   "min": 33.9
   },
   "SHP21999665770": {
    "historico": [
@@ -64210,6 +64590,15 @@
    ],
    "min": 39.99
   },
+  "SHP22098337417": {
+   "historico": [
+    [
+     "2026-12-10",
+     44.79
+    ]
+   ],
+   "min": 44.79
+  },
   "SHP22098354211": {
    "historico": [
     [
@@ -64638,6 +65027,15 @@
    ],
    "min": 39.9
   },
+  "SHP22121232295": {
+   "historico": [
+    [
+     "2026-12-10",
+     52.99
+    ]
+   ],
+   "min": 52.99
+  },
   "SHP22133757126": {
    "historico": [
     [
@@ -64811,6 +65209,15 @@
     ]
    ],
    "min": 35.5
+  },
+  "SHP22193744236": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.79
+    ]
+   ],
+   "min": 42.79
   },
   "SHP22193842968": {
    "historico": [
@@ -65192,6 +65599,15 @@
    ],
    "min": 1621.7
   },
+  "SHP22197128009": {
+   "historico": [
+    [
+     "2026-12-10",
+     46.99
+    ]
+   ],
+   "min": 46.99
+  },
   "SHP22197152684": {
    "historico": [
     [
@@ -65508,6 +65924,10 @@
     [
      "2026-12-09",
      78.0
+    ],
+    [
+     "2026-12-10",
+     79.0
     ]
    ],
    "min": 78.0
@@ -65796,9 +66216,13 @@
     [
      "2026-12-07",
      85.0
+    ],
+    [
+     "2026-12-10",
+     58.98
     ]
    ],
-   "min": 64.99
+   "min": 58.98
   },
   "SHP22199049136": {
    "historico": [
@@ -66219,6 +66643,15 @@
    ],
    "min": 179.99
   },
+  "SHP22293526793": {
+   "historico": [
+    [
+     "2026-12-10",
+     26.91
+    ]
+   ],
+   "min": 26.91
+  },
   "SHP22293557620": {
    "historico": [
     [
@@ -66422,6 +66855,15 @@
     ]
    ],
    "min": 167.9
+  },
+  "SHP22294336709": {
+   "historico": [
+    [
+     "2026-12-10",
+     36.99
+    ]
+   ],
+   "min": 36.99
   },
   "SHP22294340320": {
    "historico": [
@@ -67357,6 +67799,15 @@
    ],
    "min": 57.99
   },
+  "SHP22393051795": {
+   "historico": [
+    [
+     "2026-12-10",
+     123.99
+    ]
+   ],
+   "min": 123.99
+  },
   "SHP22393101898": {
    "historico": [
     [
@@ -67777,6 +68228,15 @@
     ]
    ],
    "min": 9.9
+  },
+  "SHP22394661413": {
+   "historico": [
+    [
+     "2026-12-10",
+     99.99
+    ]
+   ],
+   "min": 99.99
   },
   "SHP22394682524": {
    "historico": [
@@ -68244,6 +68704,15 @@
     ]
    ],
    "min": 57.99
+  },
+  "SHP22398886528": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.8
+    ]
+   ],
+   "min": 42.8
   },
   "SHP22398932240": {
    "historico": [
@@ -68994,6 +69463,15 @@
     ]
    ],
    "min": 135.98
+  },
+  "SHP22497322591": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.9
+    ]
+   ],
+   "min": 42.9
   },
   "SHP22497351545": {
    "historico": [
@@ -70027,6 +70505,15 @@
    ],
    "min": 11.31
   },
+  "SHP22597473725": {
+   "historico": [
+    [
+     "2026-12-10",
+     62.99
+    ]
+   ],
+   "min": 62.99
+  },
   "SHP22597613303": {
    "historico": [
     [
@@ -70089,6 +70576,15 @@
     ]
    ],
    "min": 145.99
+  },
+  "SHP22598063182": {
+   "historico": [
+    [
+     "2026-12-10",
+     158.99
+    ]
+   ],
+   "min": 158.99
   },
   "SHP22598325164": {
    "historico": [
@@ -70425,6 +70921,15 @@
     ]
    ],
    "min": 387.99
+  },
+  "SHP22692577362": {
+   "historico": [
+    [
+     "2026-12-10",
+     97.99
+    ]
+   ],
+   "min": 97.99
   },
   "SHP22692648519": {
    "historico": [
@@ -71111,6 +71616,15 @@
    ],
    "min": 128.9
   },
+  "SHP22698144371": {
+   "historico": [
+    [
+     "2026-12-10",
+     33.9
+    ]
+   ],
+   "min": 33.9
+  },
   "SHP22698231418": {
    "historico": [
     [
@@ -71412,6 +71926,10 @@
     [
      "2026-12-09",
      136.02
+    ],
+    [
+     "2026-12-10",
+     124.9
     ]
    ],
    "min": 124.9
@@ -72079,6 +72597,10 @@
     [
      "2026-12-03",
      53.99
+    ],
+    [
+     "2026-12-10",
+     54.89
     ]
    ],
    "min": 53.99
@@ -72253,6 +72775,15 @@
     ]
    ],
    "min": 39.9
+  },
+  "SHP22798814387": {
+   "historico": [
+    [
+     "2026-12-10",
+     36.9
+    ]
+   ],
+   "min": 36.9
   },
   "SHP22798820331": {
    "historico": [
@@ -72702,6 +73233,15 @@
     ]
    ],
    "min": 369.0
+  },
+  "SHP22893939765": {
+   "historico": [
+    [
+     "2026-12-10",
+     120.0
+    ]
+   ],
+   "min": 120.0
   },
   "SHP22893986885": {
    "historico": [
@@ -74906,6 +75446,10 @@
     [
      "2026-12-09",
      39.5
+    ],
+    [
+     "2026-12-10",
+     42.97
     ]
    ],
    "min": 39.5
@@ -75963,6 +76507,15 @@
    ],
    "min": 299.9
   },
+  "SHP23133494603": {
+   "historico": [
+    [
+     "2026-12-10",
+     26.9
+    ]
+   ],
+   "min": 26.9
+  },
   "SHP23191147410": {
    "historico": [
     [
@@ -76038,6 +76591,15 @@
     ]
    ],
    "min": 42.99
+  },
+  "SHP23193058938": {
+   "historico": [
+    [
+     "2026-12-10",
+     79.49
+    ]
+   ],
+   "min": 79.49
   },
   "SHP23193093960": {
    "historico": [
@@ -77245,6 +77807,15 @@
    ],
    "min": 36.82
   },
+  "SHP23200526188": {
+   "historico": [
+    [
+     "2026-12-10",
+     34.0
+    ]
+   ],
+   "min": 34.0
+  },
   "SHP23218022612": {
    "historico": [
     [
@@ -77801,6 +78372,10 @@
     [
      "2026-12-05",
      60.9
+    ],
+    [
+     "2026-12-10",
+     62.9
     ]
    ],
    "min": 59.9
@@ -79338,6 +79913,15 @@
    ],
    "min": 13.89
   },
+  "SHP23398791883": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.8
+    ]
+   ],
+   "min": 42.8
+  },
   "SHP23398826243": {
    "historico": [
     [
@@ -80220,6 +80804,15 @@
     ]
    ],
    "min": 32.44
+  },
+  "SHP23494792491": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.8
+    ]
+   ],
+   "min": 42.8
   },
   "SHP23494825478": {
    "historico": [
@@ -81331,6 +81924,15 @@
    ],
    "min": 42.91
   },
+  "SHP23596251204": {
+   "historico": [
+    [
+     "2026-12-10",
+     25.55
+    ]
+   ],
+   "min": 25.55
+  },
   "SHP23597035403": {
    "historico": [
     [
@@ -82069,9 +82671,13 @@
     [
      "2026-12-07",
      246.91
+    ],
+    [
+     "2026-12-10",
+     174.48
     ]
    ],
-   "min": 174.5
+   "min": 174.48
   },
   "SHP23693498511": {
    "historico": [
@@ -83254,6 +83860,15 @@
    ],
    "min": 30.79
   },
+  "SHP23793467421": {
+   "historico": [
+    [
+     "2026-12-10",
+     27.99
+    ]
+   ],
+   "min": 27.99
+  },
   "SHP23793476519": {
    "historico": [
     [
@@ -83292,6 +83907,15 @@
     ]
    ],
    "min": 22.9
+  },
+  "SHP23793556906": {
+   "historico": [
+    [
+     "2026-12-10",
+     34.0
+    ]
+   ],
+   "min": 34.0
   },
   "SHP23793592187": {
    "historico": [
@@ -85025,6 +85649,15 @@
    ],
    "min": 12.99
   },
+  "SHP23897548737": {
+   "historico": [
+    [
+     "2026-12-10",
+     80.89
+    ]
+   ],
+   "min": 80.89
+  },
   "SHP23897603951": {
    "historico": [
     [
@@ -85274,9 +85907,13 @@
     [
      "2026-12-07",
      18.0
+    ],
+    [
+     "2026-12-10",
+     14.9
     ]
    ],
-   "min": 18.0
+   "min": 14.9
   },
   "SHP23898912710": {
    "historico": [
@@ -85308,6 +85945,15 @@
     ]
    ],
    "min": 389.35
+  },
+  "SHP23899138282": {
+   "historico": [
+    [
+     "2026-12-10",
+     37.99
+    ]
+   ],
+   "min": 37.99
   },
   "SHP23899149767": {
    "historico": [
@@ -88093,6 +88739,15 @@
    ],
    "min": 32.88
   },
+  "SHP3074119953": {
+   "historico": [
+    [
+     "2026-12-10",
+     44.99
+    ]
+   ],
+   "min": 44.99
+  },
   "SHP3192099834": {
    "historico": [
     [
@@ -89127,6 +89782,15 @@
     ]
    ],
    "min": 119.69
+  },
+  "SHP42479175956": {
+   "historico": [
+    [
+     "2026-12-10",
+     18.99
+    ]
+   ],
+   "min": 18.99
   },
   "SHP42508830767": {
    "historico": [
@@ -90347,6 +91011,10 @@
     [
      "2026-12-09",
      339.9
+    ],
+    [
+     "2026-12-10",
+     339.99
     ]
    ],
    "min": 339.9
@@ -91874,6 +92542,10 @@
     [
      "2026-12-09",
      167.9
+    ],
+    [
+     "2026-12-10",
+     151.9
     ]
    ],
    "min": 151.9
@@ -91966,6 +92638,15 @@
     ]
    ],
    "min": 86.75
+  },
+  "SHP48408144730": {
+   "historico": [
+    [
+     "2026-12-10",
+     69.8
+    ]
+   ],
+   "min": 69.8
   },
   "SHP48458146733": {
    "historico": [
@@ -92314,6 +92995,15 @@
     ]
    ],
    "min": 39.59
+  },
+  "SHP49410882791": {
+   "historico": [
+    [
+     "2026-12-10",
+     99.9
+    ]
+   ],
+   "min": 99.9
   },
   "SHP49419190039": {
    "historico": [
@@ -93188,6 +93878,15 @@
     ]
    ],
    "min": 119.99
+  },
+  "SHP51459312560": {
+   "historico": [
+    [
+     "2026-12-10",
+     38.9
+    ]
+   ],
+   "min": 38.9
   },
   "SHP51460567566": {
    "historico": [
@@ -98689,6 +99388,10 @@
     [
      "2026-12-03",
      150.71
+    ],
+    [
+     "2026-12-10",
+     152.44
     ]
    ],
    "min": 150.71
@@ -99000,6 +99703,15 @@
     ]
    ],
    "min": 1303.01
+  },
+  "SHP58206195413": {
+   "historico": [
+    [
+     "2026-12-10",
+     30.9
+    ]
+   ],
+   "min": 30.9
   },
   "SHP58206209035": {
    "historico": [
@@ -99904,6 +100616,15 @@
     ]
    ],
    "min": 28.9
+  },
+  "SHP58208922762": {
+   "historico": [
+    [
+     "2026-12-10",
+     53.91
+    ]
+   ],
+   "min": 53.91
   },
   "SHP58208967670": {
    "historico": [
@@ -105295,6 +106016,33 @@
    ],
    "min": 32.19
   },
+  "SHP58250256858": {
+   "historico": [
+    [
+     "2026-12-10",
+     136.99
+    ]
+   ],
+   "min": 136.99
+  },
+  "SHP58250256868": {
+   "historico": [
+    [
+     "2026-12-10",
+     69.99
+    ]
+   ],
+   "min": 69.99
+  },
+  "SHP58250256881": {
+   "historico": [
+    [
+     "2026-12-10",
+     37.99
+    ]
+   ],
+   "min": 37.99
+  },
   "SHP58250283820": {
    "historico": [
     [
@@ -105744,6 +106492,10 @@
     [
      "2026-12-03",
      53.38
+    ],
+    [
+     "2026-12-10",
+     53.39
     ]
    ],
    "min": 53.38
@@ -106645,6 +107397,15 @@
     ]
    ],
    "min": 119.91
+  },
+  "SHP58253824364": {
+   "historico": [
+    [
+     "2026-12-10",
+     99.92
+    ]
+   ],
+   "min": 99.92
   },
   "SHP58253844574": {
    "historico": [
@@ -107931,6 +108692,15 @@
    ],
    "min": 279.0
   },
+  "SHP58256743029": {
+   "historico": [
+    [
+     "2026-12-10",
+     42.99
+    ]
+   ],
+   "min": 42.99
+  },
   "SHP58256745848": {
    "historico": [
     [
@@ -108678,6 +109448,10 @@
     [
      "2026-12-09",
      79.98
+    ],
+    [
+     "2026-12-10",
+     79.99
     ]
    ],
    "min": 79.98
@@ -114647,9 +115421,13 @@
     [
      "2026-12-03",
      35.0
+    ],
+    [
+     "2026-12-10",
+     24.0
     ]
    ],
-   "min": 35.0
+   "min": 24.0
   },
   "SHP58271253949": {
    "historico": [
@@ -115009,6 +115787,10 @@
     [
      "2026-12-09",
      61.9
+    ],
+    [
+     "2026-12-10",
+     61.95
     ]
    ],
    "min": 61.9
@@ -115229,6 +116011,15 @@
    ],
    "min": 91.09
   },
+  "SHP8277296765": {
+   "historico": [
+    [
+     "2026-12-10",
+     29.99
+    ]
+   ],
+   "min": 29.99
+  },
   "SHP8278615261": {
    "historico": [
     [
@@ -115252,6 +116043,10 @@
     [
      "2026-12-03",
      34.64
+    ],
+    [
+     "2026-12-10",
+     39.51
     ]
    ],
    "min": 34.64
@@ -115670,8 +116465,8 @@
     "visto": "2026-12-10T13:27-03:00"
    },
    "SHP13696620932": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP13985458428": {
     "ate": "2027-01-09",
@@ -115835,7 +116630,7 @@
    },
    "SHP18097770592": {
     "ate": "2027-01-01",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP18098490209": {
     "ate": "2027-01-07",
@@ -115990,8 +116785,8 @@
     "visto": "2026-12-08T19:07-03:00"
    },
    "SHP18597729660": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP18597753531": {
     "ate": "2027-01-07",
@@ -116203,7 +116998,7 @@
    },
    "SHP19199777818": {
     "ate": "2027-01-04",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP19297985006": {
     "ate": "2027-01-05",
@@ -116369,9 +117164,13 @@
     "ate": "2027-01-08",
     "visto": "2026-12-09T17:14-03:00"
    },
+   "SHP19698315702": {
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
+   },
    "SHP19699383016": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP19699603282": {
     "ate": "2027-01-02",
@@ -116442,8 +117241,8 @@
     "visto": "2026-12-10T12:51-03:00"
    },
    "SHP19897682210": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP19898141274": {
     "ate": "2027-01-08",
@@ -117114,8 +117913,8 @@
     "visto": "2026-12-08T19:07-03:00"
    },
    "SHP21599248399": {
-    "ate": "2027-01-02",
-    "visto": "2026-12-10T10:12-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP21599256782": {
     "ate": "2027-01-08",
@@ -117291,7 +118090,7 @@
    },
    "SHP22093527112": {
     "ate": "2027-01-03",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22093622152": {
     "ate": "2027-01-05",
@@ -117531,7 +118330,7 @@
    },
    "SHP22196944016": {
     "ate": "2027-01-03",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22197373105": {
     "ate": "2027-01-08",
@@ -117594,12 +118393,12 @@
     "visto": "2026-12-09T13:49-03:00"
    },
    "SHP22198393127": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22198468997": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22198503451": {
     "ate": "2027-01-09",
@@ -117639,7 +118438,7 @@
    },
    "SHP22198913132": {
     "ate": "2027-01-03",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22199141949": {
     "ate": "2027-01-09",
@@ -117702,12 +118501,16 @@
     "visto": "2026-12-09T13:49-03:00"
    },
    "SHP22293073613": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22293092776": {
     "ate": "2027-01-06",
     "visto": "2026-12-09T18:56-03:00"
+   },
+   "SHP22293526793": {
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22293698148": {
     "ate": "2027-01-08",
@@ -117794,8 +118597,8 @@
     "visto": "2026-12-09T13:49-03:00"
    },
    "SHP22297570286": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22297604549": {
     "ate": "2027-01-08",
@@ -117830,8 +118633,8 @@
     "visto": "2026-12-09T17:43-03:00"
    },
    "SHP22298239791": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22298328892": {
     "ate": "2027-01-05",
@@ -117862,8 +118665,8 @@
     "visto": "2026-12-10T14:14-03:00"
    },
    "SHP22298921137": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22299006476": {
     "ate": "2027-01-08",
@@ -117931,7 +118734,7 @@
    },
    "SHP22393867478": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T12:51-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22393902068": {
     "ate": "2027-01-08",
@@ -118122,8 +118925,8 @@
     "visto": "2026-12-09T17:14-03:00"
    },
    "SHP22493862477": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22493876691": {
     "ate": "2027-01-09",
@@ -118347,7 +119150,7 @@
    },
    "SHP22594192134": {
     "ate": "2027-01-04",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22594198721": {
     "ate": "2027-01-08",
@@ -118370,8 +119173,8 @@
     "visto": "2026-12-09T18:21-03:00"
    },
    "SHP22594709486": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22594965206": {
     "ate": "2027-01-09",
@@ -118498,16 +119301,16 @@
     "visto": "2026-12-10T13:27-03:00"
    },
    "SHP22694395436": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T21:10-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22694420696": {
     "ate": "2027-01-08",
     "visto": "2026-12-09T19:29-03:00"
    },
    "SHP22694463593": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22694499191": {
     "ate": "2027-01-07",
@@ -118594,8 +119397,8 @@
     "visto": "2026-12-10T12:51-03:00"
    },
    "SHP22791571713": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22793144768": {
     "ate": "2027-01-08",
@@ -118730,8 +119533,8 @@
     "visto": "2026-12-08T21:09-03:00"
    },
    "SHP22831074617": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22892381336": {
     "ate": "2027-01-06",
@@ -118799,7 +119602,7 @@
    },
    "SHP22893986885": {
     "ate": "2027-01-03",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22893986890": {
     "ate": "2027-01-09",
@@ -118890,8 +119693,8 @@
     "visto": "2026-12-09T18:21-03:00"
    },
    "SHP22897070261": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22897503043": {
     "ate": "2027-01-02",
@@ -118942,8 +119745,8 @@
     "visto": "2026-12-10T12:51-03:00"
    },
    "SHP22899196965": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22899200257": {
     "ate": "2027-01-08",
@@ -118962,8 +119765,8 @@
     "visto": "2026-12-09T19:29-03:00"
    },
    "SHP22899656996": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22902804172": {
     "ate": "2027-01-09",
@@ -118971,7 +119774,7 @@
    },
    "SHP22921194520": {
     "ate": "2027-01-03",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22991174745": {
     "ate": "2027-01-08",
@@ -119059,7 +119862,7 @@
    },
    "SHP22996496867": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T12:51-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP22997277763": {
     "ate": "2027-01-08",
@@ -119231,7 +120034,7 @@
    },
    "SHP23094140657": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23094191598": {
     "ate": "2027-01-08",
@@ -119510,8 +120313,8 @@
     "visto": "2026-12-08T09:48-03:00"
    },
    "SHP23198343216": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23198395365": {
     "ate": "2027-01-08",
@@ -119670,8 +120473,8 @@
     "visto": "2026-12-09T17:14-03:00"
    },
    "SHP23297463869": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T17:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23297548342": {
     "ate": "2027-01-06",
@@ -120034,8 +120837,8 @@
     "visto": "2026-12-09T16:35-03:00"
    },
    "SHP23493583730": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T21:10-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23493727185": {
     "ate": "2027-01-02",
@@ -120082,8 +120885,8 @@
     "visto": "2026-12-09T15:38-03:00"
    },
    "SHP23494658742": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23494666571": {
     "ate": "2027-01-08",
@@ -120386,8 +121189,8 @@
     "visto": "2026-12-08T14:21-03:00"
    },
    "SHP23599366816": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23599527856": {
     "ate": "2027-01-09",
@@ -120419,7 +121222,7 @@
    },
    "SHP23694145234": {
     "ate": "2027-01-06",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23694185254": {
     "ate": "2027-01-05",
@@ -120430,8 +121233,8 @@
     "visto": "2026-12-08T16:28-03:00"
    },
    "SHP23694309299": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23694382993": {
     "ate": "2027-01-08",
@@ -120613,6 +121416,10 @@
     "ate": "2027-01-08",
     "visto": "2026-12-09T13:49-03:00"
    },
+   "SHP23793467421": {
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
+   },
    "SHP23793476519": {
     "ate": "2027-01-08",
     "visto": "2026-12-09T18:56-03:00"
@@ -120710,8 +121517,8 @@
     "visto": "2026-12-09T20:19-03:00"
    },
    "SHP23797992848": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23798128210": {
     "ate": "2027-01-08",
@@ -120734,8 +121541,8 @@
     "visto": "2026-12-09T18:09-03:00"
    },
    "SHP23798458344": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23798534321": {
     "ate": "2027-01-08",
@@ -120839,7 +121646,7 @@
    },
    "SHP23893313535": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23893404997": {
     "ate": "2027-01-03",
@@ -120947,7 +121754,7 @@
    },
    "SHP23898906209": {
     "ate": "2027-01-06",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP23899155311": {
     "ate": "2027-01-08",
@@ -121238,8 +122045,8 @@
     "visto": "2026-12-09T14:33-03:00"
    },
    "SHP25991586789": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP26030270562": {
     "ate": "2027-01-08",
@@ -121363,7 +122170,7 @@
    },
    "SHP29087968682": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP2923348635": {
     "ate": "2027-01-08",
@@ -121446,8 +122253,8 @@
     "visto": "2026-12-09T18:21-03:00"
    },
    "SHP40179010571": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP40221364130": {
     "ate": "2027-01-08",
@@ -121587,7 +122394,7 @@
    },
    "SHP42104317372": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP42226908068": {
     "ate": "2027-01-08",
@@ -121803,7 +122610,7 @@
    },
    "SHP45567953959": {
     "ate": "2027-01-06",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP45756823732": {
     "ate": "2027-01-07",
@@ -122035,7 +122842,7 @@
    },
    "SHP48662847587": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP48668048663": {
     "ate": "2027-01-08",
@@ -122078,8 +122885,8 @@
     "visto": "2026-12-10T13:27-03:00"
    },
    "SHP49300897316": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP49469121130": {
     "ate": "2027-01-06",
@@ -122090,8 +122897,8 @@
     "visto": "2026-12-10T10:12-03:00"
    },
    "SHP49556310737": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T21:10-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP49610072279": {
     "ate": "2026-12-30",
@@ -122410,8 +123217,8 @@
     "visto": "2026-12-09T14:33-03:00"
    },
    "SHP54005026361": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP54020092566": {
     "ate": "2027-01-08",
@@ -122486,8 +123293,8 @@
     "visto": "2026-12-09T19:29-03:00"
    },
    "SHP54706746030": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP54850610196": {
     "ate": "2027-01-06",
@@ -122690,8 +123497,8 @@
     "visto": "2026-12-08T15:18-03:00"
    },
    "SHP57815484305": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP57863165599": {
     "ate": "2027-01-09",
@@ -122750,8 +123557,8 @@
     "visto": "2026-12-10T14:14-03:00"
    },
    "SHP58200873688": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58200980920": {
     "ate": "2027-01-08",
@@ -122906,8 +123713,8 @@
     "visto": "2026-12-09T15:38-03:00"
    },
    "SHP58203189706": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58203212212": {
     "ate": "2027-01-02",
@@ -123099,7 +123906,7 @@
    },
    "SHP58205749462": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58205797063": {
     "ate": "2027-01-08",
@@ -123182,8 +123989,8 @@
     "visto": "2026-12-09T17:43-03:00"
    },
    "SHP58206364011": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58206420202": {
     "ate": "2027-01-08",
@@ -123242,8 +124049,8 @@
     "visto": "2026-12-09T20:49-03:00"
    },
    "SHP58207699302": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T10:02-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58207818265": {
     "ate": "2027-01-03",
@@ -124255,7 +125062,7 @@
    },
    "SHP58250502547": {
     "ate": "2027-01-06",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58250618042": {
     "ate": "2027-01-08",
@@ -124275,7 +125082,7 @@
    },
    "SHP58250969552": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58250985764": {
     "ate": "2027-01-08",
@@ -124339,7 +125146,7 @@
    },
    "SHP58251712624": {
     "ate": "2027-01-06",
-    "visto": "2026-12-07T21:38-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58251720053": {
     "ate": "2027-01-08",
@@ -124794,8 +125601,8 @@
     "visto": "2026-12-10T13:27-03:00"
    },
    "SHP58258527307": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T11:14-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58258562285": {
     "ate": "2027-01-09",
@@ -125447,7 +126254,7 @@
    },
    "SHP58267147587": {
     "ate": "2027-01-04",
-    "visto": "2026-12-07T21:18-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58267161942": {
     "ate": "2027-01-08",
@@ -125551,7 +126358,7 @@
    },
    "SHP58268292120": {
     "ate": "2027-01-09",
-    "visto": "2026-12-10T14:14-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58268296201": {
     "ate": "2027-01-09",
@@ -125790,8 +126597,8 @@
     "visto": "2026-12-08T18:15-03:00"
    },
    "SHP58270107598": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T18:56-03:00"
+    "ate": "2027-01-09",
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58270128289": {
     "ate": "2027-01-09",
@@ -125887,7 +126694,7 @@
    },
    "SHP58271220812": {
     "ate": "2027-01-06",
-    "visto": "2026-12-07T21:18-03:00"
+    "visto": "2026-12-10T14:54-03:00"
    },
    "SHP58271253949": {
     "ate": "2027-01-01",
@@ -126007,12 +126814,15 @@
    }
   },
   "hora": [
-   "2026-12-10T13:27-03:00",
-   "2026-12-10T13:27-03:00",
    "2026-12-10T14:14-03:00",
-   "2026-12-10T14:14-03:00"
+   "2026-12-10T14:14-03:00",
+   "2026-12-10T14:54-03:00",
+   "2026-12-10T14:54-03:00"
   ],
-  "hora_copias": [],
+  "hora_copias": [
+   "2026-12-10T14:54-03:00",
+   "2026-12-10T14:54-03:00"
+  ],
   "postados": {
    "SHP10386271122": "2026-11-30T20:51-03:00",
    "SHP11415015865": "2026-12-08T16:04-03:00",
@@ -126160,6 +126970,7 @@
    "SHP22198226469": "2026-12-06T09:38-03:00",
    "SHP22198679435": "2026-12-09T10:02-03:00",
    "SHP22198913132": "2026-12-04T09:32-03:00",
+   "SHP22293526793": "2026-12-10T14:54-03:00",
    "SHP22294726823": "2026-12-01T08:22-03:00",
    "SHP22294882115": "2026-12-09T13:49-03:00",
    "SHP22296095229": "2026-11-30T18:38-03:00",
@@ -126201,6 +127012,7 @@
    "SHP22599528820": "2026-11-30T17:21-03:00",
    "SHP22694204664": "2026-12-09T13:03-03:00",
    "SHP22694309852": "2026-12-05T18:17-03:00",
+   "SHP22694395436": "2026-12-10T14:54-03:00",
    "SHP22695782878": "2026-12-09T08:54-03:00",
    "SHP22697063003": "2026-11-30T12:18-03:00",
    "SHP22698358748": "2026-12-04T16:46-03:00",
@@ -126278,6 +127090,7 @@
    "SHP23199033857": "2026-12-09T11:14-03:00",
    "SHP23294018118": "2026-12-07T12:20-03:00",
    "SHP23294199075": "2026-12-03T10:41-03:00",
+   "SHP23297463869": "2026-12-10T14:54-03:00",
    "SHP23297548342": "2026-12-07T19:18-03:00",
    "SHP23298244757": "2026-12-06T13:59-03:00",
    "SHP23298359374": "2026-12-08T12:40-03:00",
@@ -126343,6 +127156,7 @@
    "SHP23792135247": "2026-12-06T14:39-03:00",
    "SHP23792564539": "2026-12-03T13:46-03:00",
    "SHP23793169650": "2026-12-06T15:31-03:00",
+   "SHP23793467421": "2026-12-10T14:54-03:00",
    "SHP23793711238": "2026-12-08T09:48-03:00",
    "SHP23794994613": "2026-11-30T14:36-03:00",
    "SHP23796064307": "2026-12-04T16:32-03:00",
@@ -126629,7 +127443,7 @@
    "SHP8020679826": "2026-12-07T13:24-03:00",
    "SHP9355255471": "2026-12-07T09:31-03:00"
   },
-  "termo": 65,
+  "termo": 68,
   "tipos": {
    "2026-12-10": [
     "almofada",
@@ -126640,6 +127454,7 @@
     "climatizador",
     "condicionado",
     "escorredor",
+    "fita",
     "forma",
     "forno",
     "geladeira",
@@ -126654,10 +127469,13 @@
     "metro",
     "panela",
     "pedaco",
+    "penteadeira",
     "porta",
     "pote",
     "rede",
     "regua",
+    "rejunte",
+    "rodinho",
     "suporte",
     "tapete"
    ]
@@ -127393,6 +128211,11 @@
     "quando": "2026-12-04T09:32-03:00",
     "titulo": "Esfregão Elétrico Sem fio Escova 9 Em 1 Recarregável De Limpeza Ajustável Janela"
    },
+   "SHP22293526793": {
+    "preco": 26.91,
+    "quando": "2026-12-10T14:54-03:00",
+    "titulo": "Rodinho De Pia Oikos Luxo cabo De Bambu - Rodo de pia multiuso"
+   },
    "SHP22294726823": {
     "preco": 1.89,
     "quando": "2026-12-01T08:22-03:00",
@@ -127597,6 +128420,11 @@
     "preco": 52.36,
     "quando": "2026-12-05T18:17-03:00",
     "titulo": "Kit 2 Mantas Decorativas Para Sofá Luxuosa Tamanho 210X120 Tecido 100% Algodão C"
+   },
+   "SHP22694395436": {
+    "preco": 12.03,
+    "quando": "2026-12-10T14:54-03:00",
+    "titulo": "Fita Multiuso Veda Tudo Autoadesiva Reparos Rufo Calha Telhado Impermeabilizante"
    },
    "SHP22695782878": {
     "preco": 103.99,
@@ -127983,6 +128811,11 @@
     "quando": "2026-12-03T10:41-03:00",
     "titulo": "Escada Banqueta De Alumínio Tesoura Baq003 Ágata Suporta Até 120kg"
    },
+   "SHP23297463869": {
+    "preco": 62.9,
+    "quando": "2026-12-10T14:54-03:00",
+    "titulo": "Penteadeira Suspensa com Gaveta Multifuncional Organizadora Maquiagens"
+   },
    "SHP23297548342": {
     "preco": 31.97,
     "quando": "2026-12-07T19:18-03:00",
@@ -128307,6 +129140,11 @@
     "preco": 78.9,
     "quando": "2026-12-06T15:31-03:00",
     "titulo": "Aparelho De Jantar 30 Peças - 6 Pratos Fundos, 6 Taças 340ml e 18 Talheres Inox"
+   },
+   "SHP23793467421": {
+    "preco": 27.99,
+    "quando": "2026-12-10T14:54-03:00",
+    "titulo": "Rejunte Acrílico 1KG Ou 5KG Impermeável Banheiro Porcelanato + Aplicador"
    },
    "SHP23793711238": {
     "preco": 32.99,
@@ -129737,7 +130575,7 @@
  },
  "tendencias": {
   "dia": "2026-12-10",
-  "i": 26,
+  "i": 27,
   "termos": [
    "penteadeira infantil",
    "bendita canfora",
@@ -129789,6 +130627,54 @@
   ]
  },
  "vitrine_shopee": [
+  {
+   "a_partir": true,
+   "categoria": "banheiro",
+   "de": null,
+   "em": "2026-12-10T14:54-03:00",
+   "id": "SHP23793467421",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-mrvy99hn40skc7",
+   "link": "https://s.shopee.com.br/1159vl48Mm",
+   "loja": "shopee",
+   "preco": 27.99,
+   "titulo": "Rejunte Acrílico 1KG Ou 5KG Impermeável Banheiro Porcelanato + Aplicador"
+  },
+  {
+   "a_partir": true,
+   "categoria": "moveis",
+   "de": null,
+   "em": "2026-12-10T14:54-03:00",
+   "id": "SHP23297463869",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mneprgodvwn5c2",
+   "link": "https://s.shopee.com.br/8VBArBOXVc",
+   "loja": "shopee",
+   "preco": 62.9,
+   "titulo": "Penteadeira Suspensa com Gaveta Multifuncional Organizadora Maquiagens"
+  },
+  {
+   "a_partir": true,
+   "categoria": "limpeza",
+   "de": null,
+   "em": "2026-12-10T14:54-03:00",
+   "id": "SHP22293526793",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-ms64rtv49xxi80",
+   "link": "https://s.shopee.com.br/6AnG4Yohk9",
+   "loja": "shopee",
+   "preco": 26.91,
+   "titulo": "Rodinho De Pia Oikos Luxo cabo De Bambu - Rodo de pia multiuso"
+  },
+  {
+   "a_partir": true,
+   "categoria": "utilidades",
+   "de": null,
+   "em": "2026-12-10T14:54-03:00",
+   "id": "SHP22694395436",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mq6ms2d57lz508",
+   "link": "https://s.shopee.com.br/AUwFE3AJPp",
+   "loja": "shopee",
+   "preco": 12.03,
+   "titulo": "Fita Multiuso Veda Tudo Autoadesiva Reparos Rufo Calha Telhado Impermeabilizante Laje 10cm 20cm 30cm"
+  },
   {
    "a_partir": true,
    "categoria": "utilidades",
@@ -130100,54 +130986,6 @@
    "loja": "shopee",
    "preco": 76.8,
    "titulo": "Kit Manta + Capas de Almofada Sued Drapeada Decoração Sala Sofá Manta P 1,40 x 1,70m"
-  },
-  {
-   "a_partir": false,
-   "categoria": "quarto",
-   "de": null,
-   "em": "2026-12-10T09:00-03:00",
-   "id": "SHP19599887857",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meowba4i12bl50",
-   "link": "https://s.shopee.com.br/W8svOVyTe",
-   "loja": "shopee",
-   "preco": 20.68,
-   "titulo": "200 Pedaços Cortadinhos Manta de Ímã de Geladeira Magnética Adesiva 2,9 X 1,9 Cm, Lembrancinha, Brinde, Person"
-  },
-  {
-   "a_partir": false,
-   "categoria": "organizacao",
-   "de": null,
-   "em": "2026-12-09T21:10-03:00",
-   "id": "SHP5457454422",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkci240auvb6ea",
-   "link": "https://s.shopee.com.br/2LaWLlrhfk",
-   "loja": "shopee",
-   "preco": 44.89,
-   "titulo": "Prateleira De Canto Livros Nicho Mdf Decoração Branca Preta"
-  },
-  {
-   "a_partir": true,
-   "categoria": "cozinha",
-   "de": null,
-   "em": "2026-12-09T21:10-03:00",
-   "id": "SHP21097972978",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7req9-m28ites1ehlv48",
-   "link": "https://s.shopee.com.br/1gKpY60o9l",
-   "loja": "shopee",
-   "preco": 199.99,
-   "titulo": "Prato de Bolo / Boleira de Cristal com Pé e Tampa Pearl / Corações / New Butterfly - Wolff"
-  },
-  {
-   "a_partir": true,
-   "categoria": "organizacao",
-   "de": null,
-   "em": "2026-12-09T21:10-03:00",
-   "id": "SHP22396710686",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ntzxcbzyxg63",
-   "link": "https://s.shopee.com.br/50bHVsabQe",
-   "loja": "shopee",
-   "preco": 34.99,
-   "titulo": "Carrinho Organizador Móvel Facil Montar 4 andares Multiuso - Prateleira Carrinho 4 camadas P, M, G"
   }
  ],
  "wa_conferidos": {
