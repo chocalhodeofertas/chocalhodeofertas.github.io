@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-10",
-  "enviados": 37,
-  "ultimo": "2026-12-10T15:58:33.272Z",
+  "enviados": 40,
+  "ultimo": "2026-12-10T16:24:35.045Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,7 +17,7 @@
     "2026-12-09": 24,
     "2026-12-10": 24
   },
-  "membros_em": "2026-12-10T16:01:23.749Z",
+  "membros_em": "2026-12-10T16:09:26.671Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -322,6 +322,30 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/2qWnxLZDjQ",
         "p": 0
+      },
+      {
+        "h": "2026-12-10T16:11:56.856Z",
+        "n": "📂 Itens Bebês e Pets",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
+      },
+      {
+        "h": "2026-12-10T16:18:10.888Z",
+        "n": "✨ Mochila Escolar Xeryus Bella Y 18L 14712",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://meli.la/27nWqRq",
+        "p": 0.36
+      },
+      {
+        "h": "2026-12-10T16:24:35.045Z",
+        "n": "📚 Patrulha Canina - Livro Fofo - Cute e Comfy Kids",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/70MMx5y3XB",
+        "p": 0.1895
       }
     ]
   },
@@ -594,8 +618,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-10T16:02:18.330Z",
-  "ultima_categoria": "brinquedo",
+  "proximo_em": "2026-12-10T16:28:57.626Z",
+  "ultima_categoria": "livro",
   "virada_dia": "2026-11-27",
   "virada_enviados": 6
 }
