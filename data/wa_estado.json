@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-12",
-  "enviados": 75,
-  "ultimo": "2026-12-12T21:43:19.282Z",
+  "enviados": 76,
+  "ultimo": "2026-12-12T22:19:15.395Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-12": 24
   },
   "membros_em": "2026-12-12T21:45:10.044Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -674,6 +674,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/907UsMCg5m",
         "p": 0
+      },
+      {
+        "h": "2026-12-12T22:19:15.395Z",
+        "n": "⏰ Válido até 13/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
       }
     ]
   },
@@ -946,7 +954,7 @@
       ]
     }
   },
-  "proximo_em": "2026-12-12T21:47:15.411Z",
+  "proximo_em": "2026-12-12T22:27:13.293Z",
   "ultima_categoria": "outros",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
