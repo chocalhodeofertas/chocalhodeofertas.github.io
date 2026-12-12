@@ -7,7 +7,6 @@
   "caiu_em": null,
   "avisou_queda": false,
   "membros": {
-    "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 5,
     "2026-12-05": 5,
@@ -16,9 +15,10 @@
     "2026-12-08": 5,
     "2026-12-09": 5,
     "2026-12-10": 5,
-    "2026-12-11": 5
+    "2026-12-11": 5,
+    "2026-12-12": 5
   },
-  "membros_em": "2026-12-12T02:30:05.249Z",
+  "membros_em": "2026-12-12T03:30:19.505Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-12",
   "enviados": 0,
@@ -32,13 +32,21 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-12-12T03:12:27.966Z",
+        "n": "🛏️ KIT até 4 Capas de Almofada Costura Drapeado 40x40cm Decorativas em Suede To",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/7AfpSbnKVK",
+        "p": 0
       }
     ]
   },
-  "ultimo": "2026-12-12T03:04:42.798Z",
-  "proximo_em": "2026-12-12T03:12:20.275Z",
-  "ultima_loja": "ml",
-  "ultima_categoria": "limpeza",
+  "ultimo": "2026-12-12T03:12:27.966Z",
+  "proximo_em": "2026-12-12T03:18:14.406Z",
+  "ultima_loja": "shopee",
+  "ultima_categoria": "quarto",
   "radar": {
     "2026-11-30": {
       "10": [
@@ -49,5 +57,5 @@
     }
   },
   "virada_dia": "2026-12-12",
-  "virada_enviados": 1
+  "virada_enviados": 2
 }
