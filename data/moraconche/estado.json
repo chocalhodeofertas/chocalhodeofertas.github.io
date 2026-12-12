@@ -519,14 +519,8 @@
  },
  "aguardando_link": 180,
  "alertas": {
-  "dia": "2026-12-11",
-  "ids": [
-   "SHP23093217249",
-   "SHP22697063003",
-   "SHP23197273842",
-   "SHP50803346915",
-   "SHP23394988549"
-  ]
+  "dia": "2026-12-12",
+  "ids": []
  },
  "aviso_ml_bloqueado": "2026-12-12",
  "cache": {
@@ -6108,7 +6102,7 @@
   ]
  },
  "contagem_dia": {
-  "2026-12-11": 19
+  "2026-12-12": 2
  },
  "cupons": {
   "AOPLFFKWFJIOQWFN": {
@@ -7766,98 +7760,13 @@
   }
  },
  "destaques": {
-  "MLB21018022": [
-   "2026-12-11",
-   9,
-   "Caixa de Ferramentas Vonder"
-  ],
-  "MLB22616604": [
-   "2026-12-11",
-   10,
-   "Escovas Elétricas"
-  ],
-  "MLB22753557": [
-   "2026-12-11",
-   null,
-   null
-  ],
-  "MLB27616664": [
-   "2026-12-11",
-   4,
-   "Piscinas Estruturais"
-  ],
-  "MLB36771182": [
-   "2026-12-11",
-   5,
-   "Sofás Adonai Estofados"
-  ],
-  "MLB38714294": [
-   "2026-12-11",
-   8,
-   "Trimmers"
-  ],
-  "MLB47126979": [
-   "2026-12-11",
-   14,
-   "Cooktop"
-  ],
-  "MLB53975150": [
-   "2026-12-11",
-   1,
-   "Lâmpadas Alut By Avant"
-  ],
-  "MLB61838689": [
-   "2026-12-11",
-   5,
-   "Sapateiras"
-  ],
-  "MLB61994338": [
-   "2026-12-11",
-   1,
-   "Canecas e Copos Térmicos Romantic Crown"
-  ],
-  "MLB62705555": [
-   "2026-12-11",
-   6,
-   "Travesseiros"
-  ],
-  "MLB64858420": [
-   "2026-12-11",
-   12,
-   "Aspiradores"
-  ],
-  "MLB64911296": [
-   "2026-12-11",
+  "MLB27146487": [
+   "2026-12-12",
    2,
-   "Campainhas"
+   "Potes para Alimentos"
   ],
-  "MLB67328410": [
-   "2026-12-11",
-   12,
-   "De Ar"
-  ],
-  "MLB68590004": [
-   "2026-12-11",
-   null,
-   null
-  ],
-  "MLB74952764": [
-   "2026-12-11",
-   1,
-   "Kits de Ferramentas Combinadas"
-  ],
-  "MLB75226034": [
-   "2026-12-11",
-   null,
-   null
-  ],
-  "MLB79769777": [
-   "2026-12-11",
-   null,
-   null
-  ],
-  "MLB80113299": [
-   "2026-12-11",
+  "MLB75355616": [
+   "2026-12-12",
    null,
    null
   ]
@@ -20327,7 +20236,7 @@
      "cupom": null,
      "de": 55.9,
      "item": "MLB6824615010",
-     "lido": "2026-12-11T09:43-03:00",
+     "lido": "2026-12-12T00:35-03:00",
      "pix": null,
      "preco": 28.89,
      "rotulo": "48% OFF",
@@ -29433,7 +29342,7 @@
      "cupom": null,
      "de": 999,
      "item": "MLB7144285824",
-     "lido": "2026-12-10T08:58-03:00",
+     "lido": "2026-12-12T00:35-03:00",
      "pix": null,
      "preco": 359.64,
      "rotulo": "64% OFF",
@@ -31891,6 +31800,10 @@
     "fonte": "ofertashubcasaecozinha",
     "fora": "poucas vendas"
    },
+   "SHP20498184007": {
+    "ate": "2026-12-13T13:50-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "SHP20597021635": {
     "ate": "2026-12-13T19:21-03:00",
     "fonte": "promocoesssdodia"
@@ -32154,6 +32067,11 @@
     "ate": "2026-12-13T18:43-03:00",
     "fonte": "promocoesssdodia"
    },
+   "SHP22718996359": {
+    "ate": "2026-12-13T17:44-03:00",
+    "fonte": "promocoesssdodia",
+    "fora": "não parece de casa"
+   },
    "SHP22798657962": {
     "ate": "2026-12-13T18:43-03:00",
     "fonte": "ofertashubcasaecozinha",
@@ -32184,6 +32102,10 @@
     "ate": "2026-12-12T11:14-03:00",
     "fonte": "ofertashubcasaecozinha",
     "fora": "nota baixa"
+   },
+   "SHP22895154190": {
+    "ate": "2026-12-13T21:04-03:00",
+    "fonte": "promocoesssdodia"
    },
    "SHP22898483344": {
     "ate": "2026-12-12T08:58-03:00",
@@ -32363,6 +32285,11 @@
     "fonte": "DopaminaDoLar",
     "fora": "poucas vendas"
    },
+   "SHP23897481815": {
+    "ate": "2026-12-13T23:47-03:00",
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "poucas vendas"
+   },
    "SHP23898833010": {
     "ate": "2026-12-12T08:58-03:00",
     "fonte": "achadosshopebrasil",
@@ -32446,6 +32373,11 @@
    "SHP41908657612": {
     "ate": "2026-12-12T11:14-03:00",
     "fonte": "shopeepromoecupons"
+   },
+   "SHP42078741260": {
+    "ate": "2026-12-13T16:23-03:00",
+    "fonte": "shopeepromoecupons",
+    "fora": "poucas vendas"
    },
    "SHP42104317372": {
     "ate": "2026-12-12T08:58-03:00",
@@ -32836,6 +32768,10 @@
     "fonte": "shopeepromoecupons",
     "fora": "poucas vendas"
    },
+   "SHP58221807817": {
+    "ate": "2026-12-13T19:21-03:00",
+    "fonte": "shopeepromoecupons"
+   },
    "SHP58221821441": {
     "ate": "2026-12-13T18:43-03:00",
     "fonte": "promocoesssdodia"
@@ -32872,6 +32808,11 @@
    "SHP58260064597": {
     "ate": "2026-12-12T15:34-03:00",
     "fonte": "DopaminaDoLar"
+   },
+   "SHP58260551887": {
+    "ate": "2026-12-13T16:23-03:00",
+    "fonte": "promocoesssdodia",
+    "fora": "produto para pet"
    },
    "SHP58261198810": {
     "ate": "2026-12-13T18:43-03:00",
@@ -32944,6 +32885,10 @@
     "fonte": "promocoesdodiacanal",
     "fora": "poucas vendas"
    },
+   "SHP58270584278": {
+    "ate": "2026-12-13T08:42-03:00",
+    "fonte": "ofertashubcasaecozinha"
+   },
    "SHP58270992698": {
     "ate": "2026-12-12T16:51-03:00",
     "fonte": "ofertashubcasaecozinha",
@@ -32983,6 +32928,11 @@
     "fonte": "ofertashubcasaecozinha",
     "fora": "poucas vendas"
    },
+   "SHP58272634532": {
+    "ate": "2026-12-13T13:50-03:00",
+    "fonte": "achadosshopebrasil",
+    "fora": "nota baixa"
+   },
    "SHP8448761357": {
     "ate": "2026-12-13T12:03-03:00",
     "fonte": "ofertashubcasaecozinha",
@@ -33021,7 +32971,8 @@
    },
    "3PCS Organizador/Enrollador De Fio Flexível Com Cabo De Cozinha/3/6 Pcs Suporte Do Cabo Clipe Universal O Invólucro Cord": {
     "ate": "2026-12-13T23:47-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "não achei na API"
    },
    "5 imagens disponíveis Pote Hermético Retangular de Vidro 1040ml - 1 Pote Hermético Retangular de Vidro 1040ml - 2 Pote": {
     "ate": "2026-12-13T18:43-03:00",
@@ -33145,7 +33096,8 @@
    },
    "Aparelho de Jantar e Chá 20 Peças Biona de Cerâmica Redondo Bege e Preto Donna": {
     "ate": "2026-12-14T00:35-03:00",
-    "fonte": "DopaminaDoLar"
+    "fonte": "DopaminaDoLar",
+    "fora": "resolvido"
    },
    "Aparelho de Jantar e Chá 20 Peças Cerâmica Brasilia Redondo": {
     "ate": "2026-12-13T19:47-03:00",
@@ -33769,11 +33721,13 @@
    },
    "Forma de Silicone Air Fryer Redonda Cesto Silicone Air Fryer Reutilizável Forma Fácil Limpeza": {
     "ate": "2026-12-13T23:47-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "resolvido"
    },
    "Forma de Silicone para Air Fryer 17cm Redonda Cesto de Cozinha Reutilizável para Assar e Preparar Receitas na Air Fryer": {
     "ate": "2026-12-13T23:47-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "não achei na API"
    },
    "Forma de silicone para airfryer Cesto Forro Protetor para air fryer Assadeira redonda Bolos Tortas": {
     "ate": "2026-12-12T21:17-03:00",
@@ -34484,7 +34438,8 @@
    },
    "Kit Forma Air Fryer De Papel descartável Antiaderente Fritadeira Cozimento Protetor Forro Tapete": {
     "ate": "2026-12-13T08:42-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "resolvido"
    },
    "Kit Forma Dourada Descartável - Forro Antiaderente Air Fryer Airfryer - 100 200 300 Unidades": {
     "ate": "2026-12-12T15:34-03:00",
@@ -34498,15 +34453,18 @@
    },
    "Kit Jogo de cama São Paulo Solteiro + Toalha de Banho SPFC Oficial Jogo de Cama 150 Fios Macio e Confortável": {
     "ate": "2026-12-13T09:43-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "não achei na API"
    },
    "Kit Lavabo Luxo com Dispenser de Sabonete Líquido, Porta Escovas, Aromatizador e Bandeja": {
     "ate": "2026-12-13T17:44-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Kit Lavabo Pet Kit Completo 300 ML Luxo Com Bandeja Promoção Decorativo Escritorio Casa Nova": {
     "ate": "2026-12-13T16:23-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Kit Limpa Lentes Óculos Telas Celular Note Computador + 5 Flanelas": {
     "ate": "2026-12-12T20:33-03:00",
@@ -34515,23 +34473,28 @@
    },
    "Kit Manta + Capas de Almofada Sued Drapeada Decoração Sala Sofá Manta P 1,40 x 1,70m": {
     "ate": "2026-12-13T13:50-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Kit Médica Infantil com Maleta 14 Peças": {
     "ate": "2026-12-13T13:50-03:00",
-    "fonte": "achadosshopebrasil"
+    "fonte": "achadosshopebrasil",
+    "fora": "resolvido"
    },
    "Kit Panelas em OFERTA de Alumínio Jogo 5 Peças + Espátulas Panela 18 Caçarola 18 Panela 16 Frigideira 18 + Caneco 12": {
     "ate": "2026-12-13T21:46-03:00",
-    "fonte": "ofertashubcasaecozinha"
+    "fonte": "ofertashubcasaecozinha",
+    "fora": "não achei na API"
    },
    "Kit Panos de Prato Natal 4 Peças 100% Algodão Alta Absorção Decoração de Natal Cozinha Pé de Galinha": {
     "ate": "2026-12-13T16:23-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "não achei na API"
    },
    "Kit Peseira para Cama com 2 Capas de Almofada Tricô Luxo Decorativo Casal Queen Elegante.": {
     "ate": "2026-12-13T21:04-03:00",
-    "fonte": "promocoesssdodia"
+    "fonte": "promocoesssdodia",
+    "fora": "resolvido"
    },
    "Kit Porta-Lata para Energético 473ml com Abridor e Tampa": {
     "ate": "2026-12-12T13:25-03:00",
@@ -34540,7 +34503,8 @@
    },
    "Kit Sorveteira Manual Chapa Gelada com 2 Espátulas para Fazer Sorvete Rolinho Frozen Yogurt em Casa": {
     "ate": "2026-12-13T19:21-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "resolvido"
    },
    "Kit Utensilio De Cozinha Amassador Batata Alho Martelo De Carne Aço Inox Kit Preto Utensilio Cozinha": {
     "ate": "2026-12-12T10:09-03:00",
@@ -34549,7 +34513,8 @@
    },
    "Kit casa completa - frascos âmbar organizadores 500ml": {
     "ate": "2026-12-13T16:23-03:00",
-    "fonte": "shopeepromoecupons"
+    "fonte": "shopeepromoecupons",
+    "fora": "resolvido"
    },
    "Kit com 10 Taças de Champanhe / Espumante Branca com Borda Dourada - Liso, sem personalização. Excelente acabamento": {
     "ate": "2026-12-13T13:50-03:00",
@@ -35489,13 +35454,13 @@
   }
  },
  "fila_link": {
-  "em": "2026-12-11T23:47-03:00",
+  "em": "2026-12-12T00:35-03:00",
   "itens": [
    {
     "desconto": 0.78,
     "espelho": true,
     "id": "MLB73202523",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 219.9,
     "titulo": "Suporte Monitor Articulado Elements Axion Duplo Branco"
    },
@@ -35503,7 +35468,7 @@
     "desconto": 0.756,
     "espelho": true,
     "id": "MLB72755438",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 219.9,
     "titulo": "Suporte Monitor Articulado Duplo Elements Axion Preto"
    },
@@ -35511,7 +35476,7 @@
     "desconto": 0.753,
     "espelho": true,
     "id": "MLB34703466",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 98.99,
     "titulo": "Cadeira De Escritório Executiva Pro Com Altura Ajustável Magazine Decor Cor Pret"
    },
@@ -35519,7 +35484,7 @@
     "desconto": 0.563,
     "espelho": true,
     "id": "MLB23340089",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 393.0,
     "titulo": "Painel para TV até 60 Polegadas Ripado com Nichos DJ Móveis Bento Freijó Off Whi"
    },
@@ -35527,7 +35492,7 @@
     "desconto": 0.695,
     "espelho": true,
     "id": "MLB50456732",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 64.01,
     "titulo": "Kit 21 Organizador Multiuso Modular Gavetas Acrilico Rebirth"
    },
@@ -35535,7 +35500,7 @@
     "desconto": 0.431,
     "espelho": true,
     "id": "MLB43954645",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 35.99,
     "titulo": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de"
    },
@@ -35543,7 +35508,7 @@
     "desconto": 0.672,
     "espelho": true,
     "id": "MLB65523480",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 1619.0,
     "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Zen Agratto 9.000 BTUs Só Frio Monof"
    },
@@ -35559,7 +35524,7 @@
     "desconto": 0.53,
     "espelho": true,
     "id": "MLB22306109",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 277.29,
     "titulo": "Ventilador de Mesa Arno Ultra Silence Force Bluetooth VDBT"
    },
@@ -35567,7 +35532,7 @@
     "desconto": 0.625,
     "espelho": true,
     "id": "MLB76009639",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 675.0,
     "titulo": "Cômoda Gaveteiro Georgia 8 Gavetas Freijó Off White Ampla Moderna para Quarto Or"
    },
@@ -35591,7 +35556,7 @@
     "desconto": 0.601,
     "espelho": true,
     "id": "MLB80498644",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 69.9,
     "titulo": "Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetooth LED RGB Compatível"
    },
@@ -35599,15 +35564,39 @@
     "desconto": 0.6,
     "espelho": true,
     "id": "MLB67958933",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 1239.0,
     "titulo": "Cooktop Elétrico Cuisinart Arkton 60cm 4 Zonas Preto 220v"
+   },
+   {
+    "desconto": 0.586,
+    "espelho": true,
+    "id": "MLB16078592",
+    "no_lote": true,
+    "preco": 119.9,
+    "titulo": "Aspirador de Pó Compacto Britânia 3 Acessórios 1250W BAS1430"
+   },
+   {
+    "desconto": 0.585,
+    "espelho": true,
+    "id": "MLB34292665",
+    "no_lote": true,
+    "preco": 59.0,
+    "titulo": "Frigideira Wok Antiaderente De Indução Granilite 28cm Lyor Cor Cinza"
+   },
+   {
+    "desconto": 0.573,
+    "espelho": true,
+    "id": "MLB48259203",
+    "no_lote": true,
+    "preco": 299.0,
+    "titulo": "Air Fryer Philco 9L Visor Glass Painel Digital PAF90C"
    },
    {
     "desconto": 0.571,
     "espelho": true,
     "id": "MLB51529100",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 257.3,
     "titulo": "Panela de Pressão Elétrica 1100W Eletrozon Elt-808 de 6 Litros com Revestimento "
    },
@@ -35615,7 +35604,7 @@
     "desconto": 0.565,
     "espelho": true,
     "id": "MLB66850426",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 26.09,
     "titulo": "Bobina De Saco Plástico A Vácuo Gofrada 25cm X 5 Metros Embalagem A Vacuo Rolo P"
    },
@@ -35623,23 +35612,15 @@
     "desconto": 0.553,
     "espelho": true,
     "id": "MLB54250598",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 268.43,
     "titulo": "Rack Suspenso Multiuso Branco Para Sala TV Até 50\" Polegadas Home Organizadora C"
-   },
-   {
-    "desconto": 0.425,
-    "espelho": true,
-    "id": "MLB66271625",
-    "no_lote": false,
-    "preco": 476.0,
-    "titulo": "Philco PAF15C Fritadeira Air Fryer Oven 15 Litros Revestimento Redstone Porta Re"
    },
    {
     "desconto": 0.54,
     "espelho": true,
     "id": "MLB67534408",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 34.45,
     "titulo": "Copo Térmico Inox Garrafa Café Com Display Digital Temperatura Para Quente E Fri"
    },
@@ -35647,7 +35628,7 @@
     "desconto": 0.539,
     "espelho": true,
     "id": "MLB65007575",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 184.2,
     "titulo": "Escrivaninha Para Computador notebook Home Office Com Porta E Nicho Mesa De Escr"
    },
@@ -35655,7 +35636,7 @@
     "desconto": 0.535,
     "espelho": true,
     "id": "MLB23054857",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 37.23,
     "titulo": "Extensão Elétrica 15 Metros 10a Cabo Pp 2x1,0 Reforçada Cor Preto Click Cabos"
    },
@@ -35663,7 +35644,7 @@
     "desconto": 0.533,
     "espelho": true,
     "id": "MLB70030764",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 279.9,
     "titulo": "Rack Para Sala Tv Até 50\" Polegadas Berlin 107cm Branco Retrô Amadeirado Com Por"
    },
@@ -35671,28 +35652,12 @@
     "desconto": 0.526,
     "espelho": true,
     "id": "MLB62595096",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 73.99,
     "titulo": "Arandela de Parede LED Tieesa 16W, Dourada Com Luz Tricolor para Sala e Quarto"
-   },
-   {
-    "desconto": 0.525,
-    "espelho": true,
-    "id": "MLB50182029",
-    "no_lote": false,
-    "preco": 189.91,
-    "titulo": "Escrivaninha Mesa Home Office De Escritório Para Notebook Computador PC Com Prat"
-   },
-   {
-    "desconto": 0.393,
-    "espelho": true,
-    "id": "MLB76799749",
-    "no_lote": false,
-    "preco": 242.9,
-    "titulo": "Painel Suspenso Siena Para Tv 55 Polegadas Nicho Organizador Ripado/preto"
    }
   ],
-  "total": 171
+  "total": 180
  },
  "fotos_hash": {
   "MLB10289670": [
@@ -36067,6 +36032,10 @@
    "cfa6a77276339cc4",
    "2026-12-03T09:25-03:00"
   ],
+  "MLB60854252": [
+   "e0fc21b1bcee8698",
+   "2026-12-12T00:35-03:00"
+  ],
   "MLB61210688": [
    "669c7464d196bc81",
    "2026-12-05T20:50-03:00"
@@ -36266,6 +36235,10 @@
   "MLB75226034": [
    "f8b99afa9a5b53b1",
    "2026-12-11T15:38-03:00"
+  ],
+  "MLB75355616": [
+   "29096923230e9fb1",
+   "2026-12-12T00:35-03:00"
   ],
   "MLB75430600": [
    "e6a6e56c6c6c6431",
@@ -36534,6 +36507,10 @@
   "SHP17934801158": [
    "f2f333737371139e",
    "2026-12-09T15:01-03:00"
+  ],
+  "SHP18063390375": [
+   "1f21654f4c617121",
+   "2026-12-12T00:44-03:00"
   ],
   "SHP18097770592": [
    "b2b2b2b230b290b2",
@@ -37242,6 +37219,10 @@
   "SHP22794526953": [
    "8c0c26f0d0ccf94d",
    "2026-12-01T19:53-03:00"
+  ],
+  "SHP22794554573": [
+   "3e7d7979fb7efc86",
+   "2026-12-12T00:44-03:00"
   ],
   "SHP22798340971": [
    "fcfcfefefef6f6ff",
@@ -38539,6 +38520,10 @@
    "cfded8dce6b6dacf",
    "2026-12-08T17:43-03:00"
   ],
+  "SHP58221807817": [
+   "e6a76379b9b89696",
+   "2026-12-12T00:44-03:00"
+  ],
   "SHP58221822844": [
    "fefefefefefefeee",
    "2026-12-02T13:37-03:00"
@@ -39004,7 +38989,10 @@
    "shopee": 64
   },
   "2026-12-12": {
-   "cupons": 4
+   "copias": 3,
+   "cupons": 4,
+   "posts": 7,
+   "shopee": 5
   }
  },
  "links": {
@@ -39617,7 +39605,7 @@
   "MLB27146487": {
    "desconto": 0.483,
    "preco": 28.89,
-   "quando": "2026-12-02T11:04-03:00",
+   "quando": "2026-12-12T00:35-03:00",
    "titulo": "Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reuti"
   },
   "MLB27341794": {
@@ -39859,6 +39847,12 @@
    "preco": 61.7,
    "quando": "2026-12-11T15:38-03:00",
    "titulo": "Garrafa Térmica Sólar Bule Inox 1 Litro com Gatilho Parede Dupla Ampola Vidro An"
+  },
+  "MLB75355616": {
+   "desconto": 0.64,
+   "preco": 359.64,
+   "quando": "2026-12-12T00:35-03:00",
+   "titulo": "Mesa De Cabeceira Branco Madeira Moderna 3 Níveis 2 Gavetas Branco"
   },
   "MLB75524409": {
    "desconto": 0.429,
@@ -40658,27 +40652,27 @@
   }
  },
  "posts_dia": {
-  "dia": "2026-12-11",
+  "dia": "2026-12-12",
   "itens": [
    {
     "a_partir": false,
     "categoria": "outros",
     "cupom": false,
-    "de": 899.9,
-    "fonte": "promocoesdodiacanal",
-    "hora": "08:42",
-    "id": "MLB27616664",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_602926-MLA99902807789_112025-F.jpg",
-    "link": "https://meli.la/2bawJZx",
-    "link_wa": "https://meli.la/2bawJZx",
+    "de": 999.0,
+    "fonte": "promocoesecupons_casaemoveis",
+    "hora": "00:35",
+    "id": "MLB75355616",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_931722-MLA113151202654_072026-F.jpg",
+    "link": "https://meli.la/26x8hV9",
+    "link_wa": "https://meli.la/26x8hV9",
     "loja": "ml",
     "normal": null,
     "nota": 0,
-    "preco": 589.0,
+    "preco": 359.64,
     "repete": null,
     "selo": null,
     "tipo": "catalogo",
-    "titulo": "Piscina estrutural redonda Bestway Steel Pro 4678 litros Azul",
+    "titulo": "Mesa De Cabeceira Branco Madeira Moderna 3 Níveis 2 Gavetas Branco",
     "vendas": 0,
     "vitrine": false
    },
@@ -40686,198 +40680,22 @@
     "a_partir": false,
     "categoria": "outros",
     "cupom": false,
-    "de": 69.9,
-    "fonte": "so_promocoesdodia",
-    "hora": "08:42",
-    "id": "MLB61838689",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_986562-MLA116514706052_092026-F.jpg",
-    "link": "https://meli.la/1kaLAdg",
-    "link_wa": "https://meli.la/1kaLAdg",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 42.63,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Arara Prateleira Organizadora 5 Andares Epsilon EPS-9160 Preto com Ganchos",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "08:50",
-    "id": "SHP41908657612",
-    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mln892loxv5x06",
-    "link": "https://s.shopee.com.br/9pgZcplUzD",
-    "link_wa": "https://s.shopee.com.br/9pgZcplMSp",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 28.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "almofada inflável apoio pé pernas portátil cunha elevada",
-    "vendas": 1117,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": 7.5,
-    "fonte": null,
-    "hora": "08:50",
-    "id": "SHP23093217249",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwn-lyrcrrtqos2w39",
-    "link": "https://s.shopee.com.br/8VBC2l7c74",
-    "link_wa": "https://s.shopee.com.br/9fN9Qu3F1c",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 4.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "1/5/10/20 Par Gancho Adesivo Dupla Face Super Forte Ate 2kg Sem Furos Pregos Para Banheiro E Cozinha",
-    "vendas": 5193,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "banheiro",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "08:50",
-    "id": "SHP18898103550",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd61-m7ia773sr4za2c",
-    "link": "https://s.shopee.com.br/115B7Fy625",
-    "link_wa": "https://s.shopee.com.br/qlkuwyJpD",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 16.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Estilo 5D de Pedra Tapetes De Secagem Rápida Em Microfibra Antiderrapante Para Banheiro",
-    "vendas": 5161,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "lavanderia",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "08:50",
-    "id": "SHP58206486632",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262n-mljbtn2w9qthef",
-    "link": "https://s.shopee.com.br/1qeI7BTE62",
-    "link_wa": "https://s.shopee.com.br/3VmW6FMoVs",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 12.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Prendedor Batetor Trava Fixador Para Porta Imã Magnético Adesivo Inox Preto e BrancoANJIN",
-    "vendas": 1710,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "08:50",
-    "id": "SHP44331446634",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mp2b0tqrvp4xb9",
-    "link": "https://s.shopee.com.br/4Vf3IUmA20",
-    "link_wa": "https://s.shopee.com.br/5LEAI1jKeZ",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 26.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Chaleira de Vidro Borossilicato para Fogão com Filtro Inox e Tampa de Bambu 1000ml",
-    "vendas": 2572,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 109.99,
+    "de": 55.9,
     "fonte": "DopaminaDoLar",
-    "hora": "09:43",
-    "id": "MLB62705555",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-F.jpg",
-    "link": "https://meli.la/2ZktYiF",
-    "link_wa": "https://meli.la/2ZktYiF",
+    "hora": "00:35",
+    "id": "MLB27146487",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748154-MLA114700023633_072026-F.jpg",
+    "link": "https://meli.la/2CbrN5B",
+    "link_wa": "https://meli.la/2CbrN5B",
     "loja": "ml",
     "normal": null,
     "nota": 0,
-    "preco": 63.99,
+    "preco": 28.89,
     "repete": null,
     "selo": null,
     "tipo": "catalogo",
-    "titulo": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
+    "titulo": "Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reutilizável Micro E Freezer Mantim",
     "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": true,
-    "de": 1599.0,
-    "fonte": "so_promocoesdodia",
-    "hora": "09:43",
-    "id": "MLB36771182",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_930855-MLA97347050495_112025-F.jpg",
-    "link": "https://meli.la/14MiG7G",
-    "link_wa": "https://meli.la/14MiG7G",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 989.9,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Sofá Retrátil Reclinável 2 Lugares 1,70m com Molas Mirela Suede Cinza Adonai Estofados",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "banheiro",
-    "cupom": false,
-    "de": 25.9,
-    "fonte": null,
-    "hora": "09:51",
-    "id": "SHP53616416772",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
-    "link": "https://s.shopee.com.br/AKcqHsLJM9",
-    "link_wa": "https://s.shopee.com.br/AKcqHsPdsX",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 19.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat",
-    "vendas": 6498,
     "vitrine": false
    },
    {
@@ -40885,1632 +40703,127 @@
     "categoria": "quarto",
     "cupom": false,
     "de": null,
-    "fonte": null,
-    "hora": "09:51",
-    "id": "SHP18099658757",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxujjur9nus5e",
-    "link": "https://s.shopee.com.br/40imkls1Mf",
-    "link_wa": "https://s.shopee.com.br/3LT5xXuhG8",
+    "fonte": "promocoesssdodia",
+    "hora": "00:44",
+    "id": "SHP18063390375",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mm26x0mmt9mv95",
+    "link": "https://s.shopee.com.br/2BH9Y6eunN",
+    "link_wa": "https://s.shopee.com.br/AKcrH7EDyd",
     "loja": "shopee",
     "normal": null,
-    "nota": 4.9,
-    "preco": 31.89,
+    "nota": 4.8,
+    "preco": 134.76,
     "repete": null,
     "selo": null,
     "tipo": null,
-    "titulo": "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs  Cores Promoção",
-    "vendas": 6255,
+    "titulo": "Jogo de Cama Queen 4 pecas 180 Fios com Detalhe no SOUTACHE.",
+    "vendas": 1061,
     "vitrine": false
    },
    {
     "a_partir": false,
     "categoria": "cozinha",
     "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "09:51",
-    "id": "SHP23893313535",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-muwnsli3fuo1c6",
-    "link": "https://s.shopee.com.br/7AfoWxSPgJ",
-    "link_wa": "https://s.shopee.com.br/6q2y8LTc74",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 220.3,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Conjunto de Panelas 10 Peças Luxo Alumínio Antiaderente Com Utensílios e Tampa de Vidro Fogão a Gás",
-    "vendas": 852,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "organizacao",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "09:51",
-    "id": "SHP58262354366",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mpcak7mhw0ld44",
-    "link": "https://s.shopee.com.br/qlkzdmm9H",
-    "link_wa": "https://s.shopee.com.br/40imlSaiiw",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 65.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Carrinho Organizador 3 Andares com Rodas 360° Multiuso Cozinha Banheiro Escritório Preto Luxo",
-    "vendas": 365,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "ofertashubcasaecozinha",
-    "hora": "09:51",
-    "id": "SHP23094140657",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-murqhyey8u0w20",
-    "link": "https://s.shopee.com.br/80EvX6ropk",
-    "link_wa": "https://s.shopee.com.br/W8ubKJxTf",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 59.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Pote de Vidro Hermético Tampa de Bambu Kit 2 ou 3 Potes Porta Mantimentos Canelado Âmbar Cozinha",
-    "vendas": 374,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 219.0,
-    "fonte": "DopaminaDoLar",
-    "hora": "10:44",
-    "id": "MLB68590004",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_869166-MLA110851691689_042026-F.jpg",
-    "link": "https://meli.la/2fHx8oq",
-    "link_wa": "https://meli.la/2fHx8oq",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 78.79,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Espelho Orgânico 70x30cm Moldura De Couro Café Decorativos Sala Premium Luxo Closet Corpo Inteiro Para Quarto ",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 381.0,
-    "fonte": "promocoesdodiacanal",
-    "hora": "10:44",
-    "id": "MLB67328410",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_600633-MLA109658799177_032026-F.jpg",
-    "link": "https://meli.la/1JniLQm",
-    "link_wa": "https://meli.la/1JniLQm",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 238.0,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Wap Af01 Airfryer 4,5l Visor Com Luz Interna Antiaderente 127V",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
+    "de": 32.99,
     "fonte": null,
-    "hora": "10:54",
-    "id": "SHP20997368385",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98s-llgvn94wb8k602",
-    "link": "https://s.shopee.com.br/9KkJAMMSBi",
-    "link_wa": "https://s.shopee.com.br/2qWpQPkmnf",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 16.8,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Cortina Janela Blackout PVC 1,10 X 1,30 - Folha Unica - 1 lado - 1 Metro - Somente 1 Lado",
-    "vendas": 5294,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "10:54",
-    "id": "SHP21944291783",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mriwhcxmgxl272",
-    "link": "https://s.shopee.com.br/1gKs2o72Uz",
-    "link_wa": "https://s.shopee.com.br/1gKs2o6hAz",
+    "hora": "00:44",
+    "id": "SHP24740902631",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg66onj1vipad",
+    "link": "https://s.shopee.com.br/5fr1j26KzK",
+    "link_wa": "https://s.shopee.com.br/3g5xLMDslu",
     "loja": "shopee",
     "normal": null,
     "nota": 4.9,
-    "preco": 47.9,
-    "repete": null,
+    "preco": 26.49,
+    "repete": {
+     "bloqueado": false,
+     "menor": 29.98,
+     "mesmo_anuncio": false,
+     "pela_foto": false,
+     "preco": 29.98,
+     "quando": "2026-12-09T13:03-03:00",
+     "queda": 0.116,
+     "vezes": 1
+    },
     "selo": null,
     "tipo": null,
-    "titulo": "Cobertor de Microfibra Manta Casal Antialérgico Estampado Poá Quentinho",
-    "vendas": 1765,
+    "titulo": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v",
+    "vendas": 7968,
     "vitrine": false
    },
    {
     "a_partir": false,
     "categoria": "eletro",
     "cupom": false,
-    "de": null,
-    "fonte": "DopaminaDoLar",
-    "hora": "10:54",
-    "id": "SHP42104317372",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-max4eo83s427b8",
-    "link": "https://s.shopee.com.br/7fc5CF9Mgj",
-    "link_wa": "https://s.shopee.com.br/5AukDeIoYJ",
+    "de": 599.0,
+    "fonte": null,
+    "hora": "00:44",
+    "id": "SHP22794554573",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv2-mimr97xprbi923",
+    "link": "https://s.shopee.com.br/2VtzxXae0j",
+    "link_wa": "https://s.shopee.com.br/80EwVeFhqs",
     "loja": "shopee",
     "normal": null,
     "nota": 4.9,
-    "preco": 316.9,
+    "preco": 479.0,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Micro-ondas Electrolux 20L cor Inox Espelhado com Função Tira Odor (MT30S)",
+    "vendas": 3107,
+    "vitrine": false
+   },
+   {
+    "a_partir": false,
+    "categoria": "",
+    "cupom": false,
+    "de": null,
+    "fonte": "shopeepromoecupons",
+    "hora": "00:44",
+    "id": "SHP58221807817",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-muwgfwsn6upx7a",
+    "link": "https://s.shopee.com.br/4qHukAsPGc",
+    "link_wa": "https://s.shopee.com.br/4B2DwwuwcY",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.9,
+    "preco": 42.99,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Kit Sorveteira Manual Chapa Gelada com 2 Espátulas para Fazer Sorvete Rolinho Frozen Yogurt em Casa",
+    "vendas": 225,
+    "vitrine": false
+   },
+   {
+    "a_partir": true,
+    "categoria": "cozinha",
+    "cupom": false,
+    "de": 329.9,
+    "fonte": "ofertashubcasaecozinha",
+    "hora": "00:44",
+    "id": "SHP23493067013",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-murzkz9g2txd22",
+    "link": "https://s.shopee.com.br/3g5xMUgs6f",
+    "link_wa": "https://s.shopee.com.br/7VIfvXS8ma",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.7,
+    "preco": 224.99,
     "repete": {
      "bloqueado": false,
-     "menor": 349.9,
+     "menor": 364.9,
      "mesmo_anuncio": false,
      "pela_foto": false,
-     "preco": 349.9,
-     "quando": "2026-12-10T11:15-03:00",
-     "queda": 0.094,
+     "preco": 364.9,
+     "quando": "2026-12-08T15:16-03:00",
+     "queda": 0.383,
      "vezes": 1
     },
     "selo": null,
     "tipo": null,
-    "titulo": "Forno Elétrico Britânia BFE41P 36L 1500W 127V",
+    "titulo": "Jogo de Panelas Antiaderente Teflon  Mônaco 10 Peças Panela de Pressão Fechamento Externo 2.5L",
     "vendas": 635,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "limpeza",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "10:54",
-    "id": "SHP20099203294",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrvr5q0var0b5d",
-    "link": "https://s.shopee.com.br/1BObSk9X1W",
-    "link_wa": "https://s.shopee.com.br/5VXacht6Uz",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 12.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Suporte para mangueira e vassoura Multi-uso + Parafusos e Buchas",
-    "vendas": 283,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "organizacao",
-    "cupom": false,
-    "de": null,
-    "fonte": "DopaminaDoLar",
-    "hora": "10:54",
-    "id": "SHP58205749462",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mwabbeubo8hu52",
-    "link": "https://s.shopee.com.br/60TrE5b9eY",
-    "link_wa": "https://s.shopee.com.br/4Vf3RKgrhJ",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 12.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Porta Ovos Deslizante Organizador Para Geladeira De 4 Camadas Automática Rolantes",
-    "vendas": 1572,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 76.99,
-    "fonte": "shopeepromoecupons",
-    "hora": "12:03",
-    "id": "MLB61994338",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_762324-MLA114173652868_082026-F.jpg",
-    "link": "https://meli.la/2xk2m9a",
-    "link_wa": "https://meli.la/2xk2m9a",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 48.99,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Copo Térmico Gigante 1,2l Inox Com Tampa E Inox Canudo Cor Preto Cor Pura / Material Fosco",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 79.9,
-    "fonte": "so_promocoesdodia",
-    "hora": "12:03",
-    "id": "MLB64911296",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_701594-MLA105122058078_012026-F.jpg",
-    "link": "https://meli.la/1VenXQ9",
-    "link_wa": "https://meli.la/1VenXQ9",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 58.75,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Campainha Sem Fio Com Bateria Cib 101s Branca",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "iluminacao",
-    "cupom": false,
-    "de": 22.99,
-    "fonte": null,
-    "hora": "12:15",
-    "id": "SHP22697063003",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mvo62enquarrf9",
-    "link": "https://s.shopee.com.br/7VIf4gIpYn",
-    "link_wa": "https://s.shopee.com.br/1BObX2gWqJ",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 14.35,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Courtyard Light Promoção",
-    "vendas": 4969,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "iluminacao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "12:15",
-    "id": "SHP23098686875",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpku4t6ql3t16",
-    "link": "https://s.shopee.com.br/7pvVTb5UFX",
-    "link_wa": "https://s.shopee.com.br/5fr0tcDnuU",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 32.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Abajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente Ajustável-USB",
-    "vendas": 4585,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
-    "fonte": "ofertashubcasaecozinha",
-    "hora": "12:15",
-    "id": "SHP58267799637",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mswtxof4wiyyfe",
-    "link": "https://s.shopee.com.br/1W1RwQLs1I",
-    "link_wa": "https://s.shopee.com.br/AUwGexnblv",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 40.54,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Colcha de Cama Casal e Queen 2,30x2,50m Estampada com Fronhas Jogo de Cama 800 Fios",
-    "vendas": 471,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "eletro",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "12:15",
-    "id": "SHP22893986949",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262v-mk1ee9ukwjr6f8",
-    "link": "https://s.shopee.com.br/AKcqT25Llp",
-    "link_wa": "https://s.shopee.com.br/7fc5I8FukS",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 5249.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Geladeira Electrolux Frost Free Inverter 484L Efficient AutoSense 3 Portas Inox Look (IM7S)",
-    "vendas": 219,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 169.9,
-    "fonte": "so_promocoesdodia",
-    "hora": "12:55",
-    "id": "MLB38714294",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_999787-MLA100009174297_122025-F.jpg",
-    "link": "https://meli.la/1ZvLEEF",
-    "link_wa": "https://meli.la/1ZvLEEF",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 115.74,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Aparador de Pelos Philco Multigroom 8 Em 1 Pap16 Cor Chumbo",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 309.0,
-    "fonte": "DopaminaDoLar",
-    "hora": "12:55",
-    "id": "MLB21018022",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_648782-MLA99982359675_112025-F.jpg",
-    "link": "https://meli.la/2kfWm2o",
-    "link_wa": "https://meli.la/2kfWm2o",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 219.99,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Estante metálica, com gaveteiros modelo prático estrutura preta e gavetas azuis, 25/3 VONDER",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "limpeza",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "13:06",
-    "id": "SHP22595038279",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-mq6ibqp3ow7j5f",
-    "link": "https://s.shopee.com.br/AKcqVEcotS",
-    "link_wa": "https://s.shopee.com.br/1W1Rz0A2FF",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 19.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "100 peças de filtro de aspirador de pó descartável capa protetora-tecido não lavável portátil",
-    "vendas": 1897,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "limpeza",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "13:06",
-    "id": "SHP22599316691",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mw1gnmexwirma8",
-    "link": "https://s.shopee.com.br/4Vf3YsYCpf",
-    "link_wa": "https://s.shopee.com.br/6L6hkFQkHC",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 1249.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Limpador de pisos 3 em 1 aspirar lavar secar Bivolt motor de tração bateria extra grande inclui balde autolimp",
-    "vendas": 1217,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "decoracao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "13:06",
-    "id": "SHP58214258138",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqnsofkoxybk75",
-    "link": "https://s.shopee.com.br/6AnHYDy6v8",
-    "link_wa": "https://s.shopee.com.br/3B9fyi9sIn",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 24.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Oração pai nosso mandala painel quadro decorativo parede",
-    "vendas": 1963,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "moveis",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "13:06",
-    "id": "SHP23293419322",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra2a-mb8a4w1lv61d19",
-    "link": "https://s.shopee.com.br/1Li1nmaoZj",
-    "link_wa": "https://s.shopee.com.br/3VmWNlSZBC",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 1900.92,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Cama Box Queen Colchão OrtoFirm + Box 158x198x71 Double Face Espuma D33 Dourado",
-    "vendas": 269,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 189.9,
-    "fonte": "so_promocoesdodia",
-    "hora": "13:50",
-    "id": "MLB22616604",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_740506-MLA99588742918_122025-F.jpg",
-    "link": "https://meli.la/2DxNEtQ",
-    "link_wa": "https://meli.la/2DxNEtQ",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 87.34,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Escova Cadence Secadora Alisadora Volumizadora Esc710-biv Cinza",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 200.0,
-    "fonte": "promocoesecupons_casaemoveis",
-    "hora": "13:50",
-    "id": "MLB22753557",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_620361-MLA99972969583_112025-F.jpg",
-    "link": "https://meli.la/1ZRtN7e",
-    "link_wa": "https://meli.la/1ZRtN7e",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 55.9,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Mesa De Cabeceira Nicho De Mdp Mesinha Quarto Sala Decoração Brovália Marrom",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "13:59",
-    "id": "SHP58264858784",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258j-mr0ead6ee3np9c",
-    "link": "https://s.shopee.com.br/1CeFqMntJ",
-    "link_wa": "https://s.shopee.com.br/2gDPQkH7T8",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 17.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Misturador Elétrico Recarregável USB 3 Velocidades Espumador de Leite Batedor de Ovos Mini Mixer Portátil",
-    "vendas": 1968,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "eletro",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "13:59",
-    "id": "SHP58268883361",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mthm0spw9zia5b",
-    "link": "https://s.shopee.com.br/7KzEzc4rzP",
-    "link_wa": "https://s.shopee.com.br/9AQtAyyN65",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 149.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "SOARFLY Ventilador portátil recarregável 20000mah carregador c/led pendurar ângulo ajustável premium viagem",
-    "vendas": 2913,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "moveis",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "13:59",
-    "id": "SHP22893920918",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reph-m8wcr0nl62hhb9",
-    "link": "https://s.shopee.com.br/4Vf3cwbrqp",
-    "link_wa": "https://s.shopee.com.br/4qHu1YajhR",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 1581.51,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Armário de Cozinha Completa 310cm Reims Madesa 02",
-    "vendas": 381,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 78.9,
-    "fonte": "so_promocoesdodia",
-    "hora": "14:47",
-    "id": "MLB80113299",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_998620-MLA118520791059_092026-F.jpg",
-    "link": "https://meli.la/12jRkAm",
-    "link_wa": "https://meli.la/12jRkAm",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 39.45,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Maquina de Acabamento Cortar Aparador Cabelo Barba e Pelos Sem fio - Crowley",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 114.9,
-    "fonte": "promocoesecupons_casaemoveis",
-    "hora": "14:47",
-    "id": "MLB79769777",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_937038-MLA118121056065_092026-F.jpg",
-    "link": "https://meli.la/17C47hS",
-    "link_wa": "https://meli.la/17C47hS",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 22.98,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Tapete Para Banheiro Felpudo Macio Antiderrapante Decorativo Retangular Com Relevo Confortável Para Saída De B",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "14:55",
-    "id": "SHP58255488276",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81zug-mkwz5xpqeio1dd",
-    "link": "https://s.shopee.com.br/8fUcdetilZ",
-    "link_wa": "https://s.shopee.com.br/6VQ83g6RAS",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 79.8,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestimento Amadeirado Madeira Parede Autocolante Quarto Sala",
-    "vendas": 3236,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "14:55",
-    "id": "SHP58253145740",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262e-mjejrub4w35z78",
-    "link": "https://s.shopee.com.br/6VQ83yGlWO",
-    "link_wa": "https://s.shopee.com.br/3VmWUSS7Ll",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 74.98,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "2L/3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
-    "vendas": 6643,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 99.9,
-    "fonte": "shopeepromoecupons",
-    "hora": "15:38",
-    "id": "MLB75226034",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_831990-MLA120308006763_102026-F.jpg",
-    "link": "https://meli.la/28SLYrK",
-    "link_wa": "https://meli.la/28SLYrK",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 61.7,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Garrafa Térmica Sólar Bule Inox 1 Litro com Gatilho Parede Dupla Ampola Vidro Antirrespingo Preta Café Chá Chi",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 1899.0,
-    "fonte": "DopaminaDoLar",
-    "hora": "15:38",
-    "id": "MLB47126979",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_641064-MLA99395512516_112025-F.jpg",
-    "link": "https://meli.la/18quH4J",
-    "link_wa": "https://meli.la/18quH4J",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 1088.0,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Cooktop 4 Bocas De Indução Even Pro Midea Cor Preto",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "organizacao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "15:48",
-    "id": "SHP29535501772",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mwauxip4v2to7e",
-    "link": "https://s.shopee.com.br/1BOblbcxAm",
-    "link_wa": "https://s.shopee.com.br/60TrWUKU6x",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 29.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
-    "vendas": 4767,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "decoracao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "15:48",
-    "id": "SHP20497725442",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mw91oouanw1sda",
-    "link": "https://s.shopee.com.br/AAJQUU8zm5",
-    "link_wa": "https://s.shopee.com.br/9AQtIeD96N",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 15.57,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 4 Mini Vasinhos Com Planta Artificiais Decoração De Casas Escritórios",
-    "vendas": 9968,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "ofertashubcasaecozinha",
-    "hora": "15:48",
-    "id": "SHP21597627557",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mw1wwaa90h718d",
-    "link": "https://s.shopee.com.br/5qARKqV1ZI",
-    "link_wa": "https://s.shopee.com.br/BW4aQqfM7",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 199.9,
-    "repete": {
-     "bloqueado": false,
-     "menor": 254.2,
-     "mesmo_anuncio": false,
-     "pela_foto": false,
-     "preco": 254.2,
-     "quando": "2026-12-07T13:24-03:00",
-     "queda": 0.214,
-     "vezes": 1
-    },
-    "selo": null,
-    "tipo": null,
-    "titulo": "Air Fryer Britânia 4,2L  Antiaderente 1500W BFR37",
-    "vendas": 966,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 169.9,
-    "fonte": "promocoesssdodia",
-    "hora": "16:23",
-    "id": "MLB74952764",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_666540-MLA114108111681_072026-F.jpg",
-    "link": "https://meli.la/17FTF8V",
-    "link_wa": "https://meli.la/17FTF8V",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 74.0,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Kit Jogo De Ferramentas Completo 122 Peças Com Soquetes Chaves Martelo Trena Alicate Bits Maleta TBNT13 The Bl",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 2499.0,
-    "fonte": "shopeepromoecupons",
-    "hora": "16:23",
-    "id": "MLB64858420",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_814939-MLA118333522359_092026-F.jpg",
-    "link": "https://meli.la/2skVtDo",
-    "link_wa": "https://meli.la/2skVtDo",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 1679.0,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Aspirador Vertical Redroad W15 Sem Fio 200W para Limpeza Seca e Úmida",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "eletro",
-    "cupom": false,
-    "de": 966.3,
-    "fonte": null,
-    "hora": "16:34",
-    "id": "SHP22893854531",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratl-mb4317s4tber51",
-    "link": "https://s.shopee.com.br/2qWpnrVtIE",
-    "link_wa": "https://s.shopee.com.br/70MOlWG1q8",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 866.31,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Smart TV HQ 32\" HD tela sem Bordas Sistema Android Design Slim HQS32NKHM",
-    "vendas": 5976,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "eletro",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "16:34",
-    "id": "SHP23398127241",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mnno4m7wiayo70",
-    "link": "https://s.shopee.com.br/3B9gCo8wNM",
-    "link_wa": "https://s.shopee.com.br/7pvVlNvZcx",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 18.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Papel de Parede Madeira 3D 5m x 45cm Autoadesivo Removível Fácil Aplicação Lavável Para Móveis Paredes Geladei",
-    "vendas": 23231,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 189.9,
-    "fonte": "DopaminaDoLar",
-    "hora": "17:13",
-    "id": "MLB53975150",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_609866-MLA113929786632_072026-F.jpg",
-    "link": "https://meli.la/1Er9S1q",
-    "link_wa": "https://meli.la/1Er9S1q",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 137.9,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Kit 10 Lâmpadas LED Bulbo Alut 50W, E27 e 6500K Branco-Frio",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "eletro",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "17:16",
-    "id": "SHP58260414105",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mo1f0r2ockqsc8",
-    "link": "https://s.shopee.com.br/5fr1Dq01Sk",
-    "link_wa": "https://s.shopee.com.br/6AnHokxdb6",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 29.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Pastilha Aromatizante para Ar Condicionado elimina mau cheiro Bactericida 25g odorizador BaClean",
-    "vendas": 4295,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "utilidades",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "17:16",
-    "id": "SHP58217913863",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-msyuhdcxerk4a3",
-    "link": "https://s.shopee.com.br/3qPN2rElhy",
-    "link_wa": "https://s.shopee.com.br/6L6i1S5Juh",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 22.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Adaptador Tomada 20A para 10A 90° Reforçado Cabo 25cm 127/220V 3 Pinos Ar Condicionado Air Fry Micro-ondas",
-    "vendas": 5024,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "17:46",
-    "id": "SHP22898339820",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4t-m7joypmiamnpcf",
-    "link": "https://s.shopee.com.br/4fyU46uuSP",
-    "link_wa": "https://s.shopee.com.br/3LT6TezzAH",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 12.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Cutelo lnox Profissional Cabo King Artesanal Churrasco Cozinha",
-    "vendas": 1369,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "decoracao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "17:46",
-    "id": "SHP58218239398",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mt720jxg0vlz0e",
-    "link": "https://s.shopee.com.br/AKcqoxFYuk",
-    "link_wa": "https://s.shopee.com.br/BW4iGsCGj",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 19.7,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Fixador de Tubo para Irrigação Grampo para Mangueira em PLA Rega em Vasos Hortas Jardins e Canteiros",
-    "vendas": 3062,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "17:46",
-    "id": "SHP45406359383",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuf-ml3m8leflhq85e",
-    "link": "https://s.shopee.com.br/6AnHrrdDSP",
-    "link_wa": "https://s.shopee.com.br/5VXb4dftMh",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 11.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Amassador Batatas Espremedor Manual Legumes Multiuso Aço Inox Com Cabo Plastico Cozinha Multiuso",
-    "vendas": 2406,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "17:46",
-    "id": "SHP10747178878",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjy9mdfrflz7cf",
-    "link": "https://s.shopee.com.br/3qPN6ASp0P",
-    "link_wa": "https://s.shopee.com.br/3g5wtrTO7G",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 45.49,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Jogo De Frigideiras Francesas 3 Peças 14 18 24Cm Nacional",
-    "vendas": 1424,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "organizacao",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "17:46",
-    "id": "SHP20999229230",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdl-ltdxdm3c43p6ab",
-    "link": "https://s.shopee.com.br/4B2DVHjPqF",
-    "link_wa": "https://s.shopee.com.br/6q2ygBZbk7",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 39.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Bandeja Organizadora Multiuso Redonda Retangular Cesto para servir Café Frios Doces Petiscos Casa Cozinha",
-    "vendas": 212,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "18:47",
-    "id": "SHP22594639462",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mg807tzn3kzu47",
-    "link": "https://s.shopee.com.br/AAJQgMXLlt",
-    "link_wa": "https://s.shopee.com.br/2gDPkZzlTM",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 18.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 4 Utensílios de Cozinha em Aço Inoxidável Colher De Arroz e Sopa,Espátula e Escumadeira",
-    "vendas": 2251,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "18:47",
-    "id": "SHP23095288479",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82586-mtqpv2whjkli07",
-    "link": "https://s.shopee.com.br/qllZezyFs",
-    "link_wa": "https://s.shopee.com.br/7KzFJbb9ob",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 129.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Jogo de Talheres Tramontina Inox para Churrasco Dynamic Jumbo Quantidade 12 Peças",
-    "vendas": 2065,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "iluminacao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "18:47",
-    "id": "SHP21599832350",
-    "imagem": "https://cf.shopee.com.br/file/br-11134201-820l6-mw5wur305hj5e0",
-    "link": "https://s.shopee.com.br/7Afp7m84ei",
-    "link_wa": "https://s.shopee.com.br/9AQtVS0SbA",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 27.85,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Cordão de Luz Solar com Flores Coloridas LED Jardim Decoração Externa à Prova d’Água",
-    "vendas": 1090,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": 13.98,
-    "fonte": null,
-    "hora": "19:23",
-    "id": "SHP23197273842",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpqnh9lffwnz2f",
-    "link": "https://s.shopee.com.br/7KzFLdH3e4",
-    "link_wa": "https://s.shopee.com.br/6AnHxULV1m",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 8.43,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Adesivos de cozinha Resistente a Agua/Óleo/Fogo/Alta Temperatura - Usável em fogão/armário/porta Inovação com ",
-    "vendas": 2285,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "moveis",
-    "cupom": false,
-    "de": 665.99,
-    "fonte": null,
-    "hora": "19:23",
-    "id": "SHP50803346915",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-mseh6sipsu10f6",
-    "link": "https://s.shopee.com.br/5Aukm2XD5Y",
-    "link_wa": "https://s.shopee.com.br/8KrmXrLDw4",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 530.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Rack Retrô para TV até 70 polegadas, Pés em Madeira Maciça Shop 2,20m – Moderno e de Alta Qualidade",
-    "vendas": 672,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "utilidades",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "19:49",
-    "id": "SHP57863165599",
-    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mq4gc0bwb1flde",
-    "link": "https://s.shopee.com.br/60TrmxCpQG",
-    "link_wa": "https://s.shopee.com.br/70MOyn8g5L",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 99.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Parafusadeira Furadeira 48V Íon-Lítio Sem Fio, 2 Baterias, Maleta Resistente e Kit Completo de Acessórios",
-    "vendas": 3116,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "utilidades",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "19:49",
-    "id": "SHP51212825503",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpwh7fe03bb43d",
-    "link": "https://s.shopee.com.br/qlldxBJTi",
-    "link_wa": "https://s.shopee.com.br/1gKsdU88mv",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 20.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Haste Adaptador Disco Para Furadeira Parafusadeira Rosca M10 UN",
-    "vendas": 12863,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "utilidades",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "20:16",
-    "id": "SHP58256045806",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mts47v1mjgg0c6",
-    "link": "https://s.shopee.com.br/6AnI1ACzey",
-    "link_wa": "https://s.shopee.com.br/907TON2Cup",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 8.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Tomadas e Interruptores Placas e Módulos Ilumi Linha i9 Design Moderno Escolha seus Modelos",
-    "vendas": 3606,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "utilidades",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "20:16",
-    "id": "SHP19597688313",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd56-lw2wee615ucjf9",
-    "link": "https://s.shopee.com.br/40inRVH9QW",
-    "link_wa": "https://s.shopee.com.br/8KrmbT5Ofh",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 11.78,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Pino Adaptador Tomada Dobravel Articulado Flex 3 Saída 16A",
-    "vendas": 3811,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "banheiro",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "20:16",
-    "id": "SHP58200716192",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnujblh5w6wyb4",
-    "link": "https://s.shopee.com.br/5LEB2UBwYP",
-    "link_wa": "https://s.shopee.com.br/AKcqzftOFj",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 89.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Ducha Lorenzetti Bella Ducha 4T 6800W 220V– 4 Temperaturas, Alta Pressão, Branco",
-    "vendas": 306,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "20:16",
-    "id": "SHP11492052061",
-    "imagem": "https://cf.shopee.com.br/file/212057581f689fdb93316689b1755901",
-    "link": "https://s.shopee.com.br/5VXbFIuOZ2",
-    "link_wa": "https://s.shopee.com.br/50bKeNwMqN",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 22.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Café Ananias 100% arábica em pó para coador aroma caramelo com 250 gramas",
-    "vendas": 351,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "20:16",
-    "id": "SHP23398795315",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ba-mv6uj2fv00zq49",
-    "link": "https://s.shopee.com.br/2VtzgCzIjb",
-    "link_wa": "https://s.shopee.com.br/A000bzX5nK",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 99.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Cafeteira 2 em 1 Coffee To Go Oster 600ml",
-    "vendas": 8345,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "limpeza",
-    "cupom": false,
-    "de": 34.35,
-    "fonte": null,
-    "hora": "21:06",
-    "id": "SHP23394988549",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-muwbuw8f8d8j0c",
-    "link": "https://s.shopee.com.br/1CejEPxn6",
-    "link_wa": "https://s.shopee.com.br/115Bv4M9lO",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 23.72,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Detergente em Pó para lava louças 1kg Limpeza Profunda - Remove Gordura Pesada - AlvejaPro",
-    "vendas": 4623,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "shopeepromoecupons",
-    "hora": "21:06",
-    "id": "SHP10486965287",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-muyn0dlsv2tc9e",
-    "link": "https://s.shopee.com.br/1gKsigs3ha",
-    "link_wa": "https://s.shopee.com.br/115BvSuSVx",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 16.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 3 Peças Peneira Coador Em Aço Inox Para Cozinha - 3 Tamanhos P M G 8/10/12 cm",
-    "vendas": 4667,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "escritorio",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "21:06",
-    "id": "SHP23493583730",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3ropr8hbm0l45",
-    "link": "https://s.shopee.com.br/AKcr31stWg",
-    "link_wa": "https://s.shopee.com.br/3LT6iAJc1B",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 72.69,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Escrivaninha Com Gaveta Computador Prateleira Quarto Home Office Bonatto",
-    "vendas": 2620,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "decoracao",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "21:06",
-    "id": "SHP20597021635",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lhrppowq7l9zb1",
-    "link": "https://s.shopee.com.br/1qeIvuqGAZ",
-    "link_wa": "https://s.shopee.com.br/30qGK3lxKY",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 138.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 3 Quadros Decorativos Folhagem Dourada Gold Moldura 40X60 cm Sala Grande Moderno",
-    "vendas": 274,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "21:06",
-    "id": "SHP58202806814",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mrn8v4re6vpi94",
-    "link": "https://s.shopee.com.br/907TTaPn7p",
-    "link_wa": "https://s.shopee.com.br/5LEB6qdGiw",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 35.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 2 Fronhas Snoopy 70x50 Micropercal 400 Fios Toque Macio",
-    "vendas": 215,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "utilidades",
-    "cupom": false,
-    "de": 135.99,
-    "fonte": null,
-    "hora": "21:48",
-    "id": "SHP22497179567",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m11327i75tzy7e",
-    "link": "https://s.shopee.com.br/1qeIxSMQ0R",
-    "link_wa": "https://s.shopee.com.br/9AQtgvuMZY",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 115.01,
-    "repete": {
-     "bloqueado": false,
-     "menor": 149.66,
-     "mesmo_anuncio": false,
-     "pela_foto": false,
-     "preco": 149.66,
-     "quando": "2026-12-06T16:10-03:00",
-     "queda": 0.232,
-     "vezes": 1
-    },
-    "selo": null,
-    "tipo": null,
-    "titulo": "Câmera De Segurança a Prova de água Lente Dupla APP YOOSEE IP66 Camera IP WiFi 360 Sensor Visão Noturna Extern",
-    "vendas": 1250,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": 26.98,
-    "fonte": null,
-    "hora": "21:48",
-    "id": "SHP23694914652",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82301-mo9s17vtcxz4f9",
-    "link": "https://s.shopee.com.br/BW4yiGDPB",
-    "link_wa": "https://s.shopee.com.br/W8vNKEwjH",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 21.14,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Balança de Cozinha Digital 10kg em Inox Alta Precisão 1g Dieta Fit com Tara LCD Pilhas Inclusas",
-    "vendas": 2672,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": "acheiproape",
-    "hora": "21:48",
-    "id": "SHP10799129972",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mwa3jyx60bgi61",
-    "link": "https://s.shopee.com.br/LpVBOoM7y",
-    "link_wa": "https://s.shopee.com.br/5VXbKtUY85",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 36.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Jogo de 6 Pratos Fundos de Vidro Liso - Ideal Para Almoço e Jantar",
-    "vendas": 1884,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "externa",
-    "cupom": false,
-    "de": null,
-    "fonte": "promocoesssdodia",
-    "hora": "21:48",
-    "id": "SHP22699150063",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mqdberfu7ima45",
-    "link": "https://s.shopee.com.br/3B9gZ31iv4",
-    "link_wa": "https://s.shopee.com.br/9pgaVIc06H",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 68.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 3 Metros Cerca De Madeira Contenção de Jardim Limitador de Grama Divisor",
-    "vendas": 223,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "cozinha",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "23:50",
-    "id": "SHP58251720053",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mt0y58my6q6ee3",
-    "link": "https://s.shopee.com.br/7VIfqFbRXH",
-    "link_wa": "https://s.shopee.com.br/4qHufLlFdX",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 10.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "5/10/20 PÇS Gancho de Parede Adesivo Multiuso Para Pendurar Quadros Utensílios De Cozinha Banheiros Parafuso",
-    "vendas": 4601,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "limpeza",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "23:50",
-    "id": "SHP23891732730",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rblp-lmkqj16uwzfd84",
-    "link": "https://s.shopee.com.br/8fUdEuK90k",
-    "link_wa": "https://s.shopee.com.br/60Ts40UMgI",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 6.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Aço inoxidável Suporte Porta Esponja para bucha de pia Prateleira de cozinha(Enviamos imediatamente)",
-    "vendas": 3503,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
-    "fonte": "achadosshopebrasil",
-    "hora": "23:50",
-    "id": "SHP58262629737",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpjqxifggt8j63",
-    "link": "https://s.shopee.com.br/2qWqIe4J9H",
-    "link_wa": "https://s.shopee.com.br/7AfpSbnKVK",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 22.89,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "KIT até 4 Capas de Almofada Costura Drapeado 40x40cm Decorativas em Suede Toque Aveludado Luxo",
-    "vendas": 1012,
     "vitrine": false
    }
   ]
@@ -47507,6 +45820,48 @@
    "2026-12-11T23:50-03:00",
    22.89,
    "KIT até 4 Capas de Almofada Costura Drapeado 40x40cm Decorativas em Suede Toque "
+  ],
+  [
+   "MLB75355616",
+   "2026-12-12T00:35-03:00",
+   359.64,
+   "Mesa De Cabeceira Branco Madeira Moderna 3 Níveis 2 Gavetas Branco"
+  ],
+  [
+   "MLB27146487",
+   "2026-12-12T00:35-03:00",
+   28.89,
+   "Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reuti"
+  ],
+  [
+   "SHP18063390375",
+   "2026-12-12T00:44-03:00",
+   134.76,
+   "Jogo de Cama Queen 4 pecas 180 Fios com Detalhe no SOUTACHE."
+  ],
+  [
+   "SHP24740902631",
+   "2026-12-12T00:44-03:00",
+   26.49,
+   "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v"
+  ],
+  [
+   "SHP22794554573",
+   "2026-12-12T00:44-03:00",
+   479.0,
+   "Micro-ondas Electrolux 20L cor Inox Espelhado com Função Tira Odor (MT30S)"
+  ],
+  [
+   "SHP58221807817",
+   "2026-12-12T00:44-03:00",
+   42.99,
+   "Kit Sorveteira Manual Chapa Gelada com 2 Espátulas para Fazer Sorvete Rolinho Fr"
+  ],
+  [
+   "SHP23493067013",
+   "2026-12-12T00:44-03:00",
+   224.99,
+   "Jogo de Panelas Antiaderente Teflon  Mônaco 10 Peças Panela de Pressão Fechament"
   ]
  ],
  "precos": {
@@ -63605,9 +61960,13 @@
     [
      "2026-12-11",
      145.4
+    ],
+    [
+     "2026-12-12",
+     134.76
     ]
    ],
-   "min": 145.4
+   "min": 134.76
   },
   "SHP18068092647": {
    "historico": [
@@ -63881,9 +62240,13 @@
     [
      "2026-12-10",
      217.9
+    ],
+    [
+     "2026-12-12",
+     196.11
     ]
    ],
-   "min": 207.9
+   "min": 196.11
   },
   "SHP18199529292": {
    "historico": [
@@ -64102,6 +62465,10 @@
     [
      "2026-12-09",
      219.9
+    ],
+    [
+     "2026-12-12",
+     233.76
     ]
    ],
    "min": 161.42
@@ -64340,6 +62707,10 @@
     [
      "2026-12-10",
      410.16
+    ],
+    [
+     "2026-12-12",
+     359.99
     ]
    ],
    "min": 359.99
@@ -68772,9 +67143,13 @@
     [
      "2026-12-07",
      199.0
+    ],
+    [
+     "2026-12-12",
+     179.0
     ]
    ],
-   "min": 180.9
+   "min": 179.0
   },
   "SHP20199242478": {
    "historico": [
@@ -71744,6 +70119,10 @@
     [
      "2026-12-10",
      37.99
+    ],
+    [
+     "2026-12-12",
+     38.99
     ]
    ],
    "min": 37.99
@@ -72452,6 +70831,10 @@
     [
      "2026-12-03",
      17.88
+    ],
+    [
+     "2026-12-12",
+     16.99
     ]
    ],
    "min": 16.99
@@ -72734,6 +71117,10 @@
     [
      "2026-12-05",
      46.9
+    ],
+    [
+     "2026-12-12",
+     50.25
     ]
    ],
    "min": 46.9
@@ -72756,9 +71143,13 @@
     [
      "2026-12-08",
      66.8
+    ],
+    [
+     "2026-12-12",
+     62.86
     ]
    ],
-   "min": 65.8
+   "min": 62.86
   },
   "SHP21597681338": {
    "historico": [
@@ -74632,6 +73023,10 @@
     [
      "2026-11-30",
      24.82
+    ],
+    [
+     "2026-12-12",
+     23.92
     ]
    ],
    "min": 23.92
@@ -76907,9 +75302,13 @@
     [
      "2026-12-10",
      132.91
+    ],
+    [
+     "2026-12-12",
+     117.9
     ]
    ],
-   "min": 132.91
+   "min": 117.9
   },
   "SHP22293011149": {
    "historico": [
@@ -77099,6 +75498,10 @@
     [
      "2026-12-10",
      52.16
+    ],
+    [
+     "2026-12-12",
+     53.3
     ]
    ],
    "min": 52.16
@@ -77200,9 +75603,13 @@
     [
      "2026-12-09",
      27.9
+    ],
+    [
+     "2026-12-12",
+     24.9
     ]
    ],
-   "min": 27.9
+   "min": 24.9
   },
   "SHP22294187426": {
    "historico": [
@@ -78183,9 +76590,13 @@
     [
      "2026-12-03",
      54.97
+    ],
+    [
+     "2026-12-12",
+     47.9
     ]
    ],
-   "min": 52.9
+   "min": 47.9
   },
   "SHP22392827086": {
    "historico": [
@@ -78260,9 +76671,13 @@
     [
      "2026-12-03",
      18.69
+    ],
+    [
+     "2026-12-12",
+     16.81
     ]
    ],
-   "min": 17.75
+   "min": 16.81
   },
   "SHP22393004242": {
    "historico": [
@@ -82032,9 +80447,13 @@
     [
      "2026-12-03",
      29.98
+    ],
+    [
+     "2026-12-12",
+     26.72
     ]
    ],
-   "min": 28.21
+   "min": 26.72
   },
   "SHP22694222132": {
    "historico": [
@@ -82788,6 +81207,15 @@
    ],
    "min": 24.99
   },
+  "SHP22718996359": {
+   "historico": [
+    [
+     "2026-12-12",
+     79.9
+    ]
+   ],
+   "min": 79.9
+  },
   "SHP22791523448": {
    "historico": [
     [
@@ -83276,9 +81704,13 @@
     [
      "2026-12-08",
      529.0
+    ],
+    [
+     "2026-12-12",
+     479.0
     ]
    ],
-   "min": 529.0
+   "min": 479.0
   },
   "SHP22794687518": {
    "historico": [
@@ -85520,9 +83952,13 @@
     [
      "2026-12-03",
      549.9
+    ],
+    [
+     "2026-12-12",
+     519.9
     ]
    ],
-   "min": 549.9
+   "min": 519.9
   },
   "SHP22994273170": {
    "historico": [
@@ -85790,6 +84226,10 @@
     [
      "2026-12-10",
      34.39
+    ],
+    [
+     "2026-12-12",
+     34.49
     ]
    ],
    "min": 34.39
@@ -86652,9 +85092,13 @@
     [
      "2026-12-10",
      46.98
+    ],
+    [
+     "2026-12-12",
+     30.99
     ]
    ],
-   "min": 32.98
+   "min": 30.99
   },
   "SHP23093119154": {
    "historico": [
@@ -87228,6 +85672,10 @@
     [
      "2026-12-10",
      28.99
+    ],
+    [
+     "2026-12-12",
+     28.59
     ]
    ],
    "min": 26.98
@@ -89050,9 +87498,13 @@
     [
      "2026-11-30",
      30.98
+    ],
+    [
+     "2026-12-12",
+     29.69
     ]
    ],
-   "min": 30.98
+   "min": 29.69
   },
   "SHP23199031439": {
    "historico": [
@@ -91968,9 +90420,13 @@
     [
      "2026-12-06",
      249.9
+    ],
+    [
+     "2026-12-12",
+     224.99
     ]
    ],
-   "min": 249.9
+   "min": 224.99
   },
   "SHP23493088476": {
    "historico": [
@@ -94766,6 +93222,10 @@
     [
      "2026-12-05",
      27.99
+    ],
+    [
+     "2026-12-12",
+     28.99
     ]
    ],
    "min": 27.99
@@ -95075,6 +93535,10 @@
     [
      "2026-12-05",
      61.99
+    ],
+    [
+     "2026-12-12",
+     62.9
     ]
    ],
    "min": 53.99
@@ -96283,9 +94747,13 @@
     [
      "2026-12-11",
      155.9
+    ],
+    [
+     "2026-12-12",
+     140.99
     ]
    ],
-   "min": 155.9
+   "min": 140.99
   },
   "SHP23797317242": {
    "historico": [
@@ -96842,9 +95310,13 @@
     [
      "2026-12-11",
      2909.0
+    ],
+    [
+     "2026-12-12",
+     2705.37
     ]
    ],
-   "min": 2909.0
+   "min": 2705.37
   },
   "SHP23799025943": {
    "historico": [
@@ -97672,9 +96144,13 @@
     [
      "2026-12-08",
      30.94
+    ],
+    [
+     "2026-12-12",
+     29.34
     ]
    ],
-   "min": 30.89
+   "min": 29.34
   },
   "SHP23897649203": {
    "historico": [
@@ -98909,9 +97385,13 @@
     [
      "2026-12-11",
      12.97
+    ],
+    [
+     "2026-12-12",
+     11.99
     ]
    ],
-   "min": 12.97
+   "min": 11.99
   },
   "SHP23996505055": {
    "historico": [
@@ -99731,9 +98211,13 @@
     [
      "2026-12-05",
      29.68
+    ],
+    [
+     "2026-12-12",
+     26.49
     ]
    ],
-   "min": 27.96
+   "min": 26.49
   },
   "SHP24748605198": {
    "historico": [
@@ -100045,6 +98529,10 @@
     [
      "2026-12-10",
      45.9
+    ],
+    [
+     "2026-12-12",
+     39.12
     ]
    ],
    "min": 38.69
@@ -100384,6 +98872,10 @@
     [
      "2026-12-08",
      549.99
+    ],
+    [
+     "2026-12-12",
+     559.99
     ]
    ],
    "min": 549.99
@@ -101704,9 +100196,13 @@
     [
      "2026-12-02",
      41.99
+    ],
+    [
+     "2026-12-12",
+     35.68
     ]
    ],
-   "min": 38.99
+   "min": 35.68
   },
   "SHP41431933338": {
    "historico": [
@@ -102025,6 +100521,15 @@
     ]
    ],
    "min": 799.0
+  },
+  "SHP42078741260": {
+   "historico": [
+    [
+     "2026-12-12",
+     59.23
+    ]
+   ],
+   "min": 59.23
   },
   "SHP42104317372": {
    "historico": [
@@ -103098,6 +101603,10 @@
     [
      "2026-12-01",
      43.9
+    ],
+    [
+     "2026-12-12",
+     43.89
     ]
    ],
    "min": 35.9
@@ -104062,6 +102571,10 @@
     [
      "2026-12-09",
      49.9
+    ],
+    [
+     "2026-12-12",
+     48.89
     ]
    ],
    "min": 48.89
@@ -104146,9 +102659,13 @@
     [
      "2026-12-03",
      39.99
+    ],
+    [
+     "2026-12-12",
+     34.99
     ]
    ],
-   "min": 38.99
+   "min": 34.99
   },
   "SHP46367990495": {
    "historico": [
@@ -105173,6 +103690,10 @@
     [
      "2026-12-01",
      37.99
+    ],
+    [
+     "2026-12-12",
+     37.49
     ]
    ],
    "min": 36.99
@@ -105559,9 +104080,13 @@
     [
      "2026-12-10",
      79.9
+    ],
+    [
+     "2026-12-12",
+     69.99
     ]
    ],
-   "min": 79.4
+   "min": 69.99
   },
   "SHP49117890730": {
    "historico": [
@@ -105888,9 +104413,13 @@
     [
      "2026-12-08",
      37.95
+    ],
+    [
+     "2026-12-12",
+     35.53
     ]
    ],
-   "min": 37.9
+   "min": 35.53
   },
   "SHP49807102372": {
    "historico": [
@@ -106094,9 +104623,13 @@
     [
      "2026-12-04",
      97.66
+    ],
+    [
+     "2026-12-12",
+     97.65
     ]
    ],
-   "min": 97.66
+   "min": 97.65
   },
   "SHP50215458913": {
    "historico": [
@@ -107515,9 +106048,13 @@
     [
      "2026-11-30",
      48.99
+    ],
+    [
+     "2026-12-12",
+     44.09
     ]
    ],
-   "min": 48.99
+   "min": 44.09
   },
   "SHP52912884979": {
    "historico": [
@@ -108304,9 +106841,13 @@
     [
      "2026-12-11",
      44.99
+    ],
+    [
+     "2026-12-12",
+     39.48
     ]
    ],
-   "min": 40.35
+   "min": 39.48
   },
   "SHP54566863078": {
    "historico": [
@@ -108514,6 +107055,10 @@
     [
      "2026-12-09",
      119.97
+    ],
+    [
+     "2026-12-12",
+     39.9
     ]
    ],
    "min": 39.9
@@ -108702,6 +107247,10 @@
     [
      "2026-12-10",
      12.99
+    ],
+    [
+     "2026-12-12",
+     12.97
     ]
    ],
    "min": 12.97
@@ -109116,6 +107665,10 @@
     [
      "2026-12-09",
      44.99
+    ],
+    [
+     "2026-12-12",
+     25.9
     ]
    ],
    "min": 22.99
@@ -109511,6 +108064,10 @@
     [
      "2026-12-09",
      179.9
+    ],
+    [
+     "2026-12-12",
+     179.87
     ]
    ],
    "min": 165.99
@@ -112164,6 +110721,10 @@
     [
      "2026-12-10",
      349.9
+    ],
+    [
+     "2026-12-12",
+     315.9
     ]
    ],
    "min": 315.9
@@ -112757,6 +111318,10 @@
     [
      "2026-12-03",
      22.87
+    ],
+    [
+     "2026-12-12",
+     20.99
     ]
    ],
    "min": 20.99
@@ -113833,9 +112398,13 @@
     [
      "2026-12-03",
      31.99
+    ],
+    [
+     "2026-12-12",
+     27.99
     ]
    ],
-   "min": 31.99
+   "min": 27.99
   },
   "SHP58208580921": {
    "historico": [
@@ -114837,6 +113406,10 @@
     [
      "2026-12-08",
      109.94
+    ],
+    [
+     "2026-12-12",
+     109.9
     ]
    ],
    "min": 95.9
@@ -115516,9 +114089,13 @@
     [
      "2026-11-30",
      22.99
+    ],
+    [
+     "2026-12-12",
+     19.99
     ]
    ],
-   "min": 22.99
+   "min": 19.99
   },
   "SHP58213144457": {
    "historico": [
@@ -119333,9 +117910,13 @@
     [
      "2026-11-30",
      37.99
+    ],
+    [
+     "2026-12-12",
+     34.99
     ]
    ],
-   "min": 37.99
+   "min": 34.99
   },
   "SHP58220796939": {
    "historico": [
@@ -119559,6 +118140,15 @@
     ]
    ],
    "min": 37.98
+  },
+  "SHP58221807817": {
+   "historico": [
+    [
+     "2026-12-12",
+     42.99
+    ]
+   ],
+   "min": 42.99
   },
   "SHP58221821441": {
    "historico": [
@@ -120727,6 +119317,10 @@
     [
      "2026-12-08",
      73.99
+    ],
+    [
+     "2026-12-12",
+     74.99
     ]
    ],
    "min": 72.88
@@ -121583,9 +120177,13 @@
     [
      "2026-12-10",
      176.99
+    ],
+    [
+     "2026-12-12",
+     157.99
     ]
    ],
-   "min": 161.99
+   "min": 157.99
   },
   "SHP58254441358": {
    "historico": [
@@ -123584,6 +122182,10 @@
     [
      "2026-12-10",
      15.99
+    ],
+    [
+     "2026-12-12",
+     13.99
     ]
    ],
    "min": 3.99
@@ -123917,6 +122519,10 @@
     [
      "2026-12-10",
      16.5
+    ],
+    [
+     "2026-12-12",
+     15.87
     ]
    ],
    "min": 15.87
@@ -124559,6 +123165,15 @@
     ]
    ],
    "min": 42.98
+  },
+  "SHP58260551887": {
+   "historico": [
+    [
+     "2026-12-12",
+     43.9
+    ]
+   ],
+   "min": 43.9
   },
   "SHP58260559345": {
    "historico": [
@@ -125611,6 +124226,10 @@
     [
      "2026-12-03",
      15.99
+    ],
+    [
+     "2026-12-12",
+     16.99
     ]
    ],
    "min": 15.99
@@ -126952,6 +125571,10 @@
     [
      "2026-11-30",
      26.99
+    ],
+    [
+     "2026-12-12",
+     28.99
     ]
    ],
    "min": 26.99
@@ -130336,6 +128959,15 @@
    ],
    "min": 989.9
   },
+  "SHP58272634532": {
+   "historico": [
+    [
+     "2026-12-12",
+     84.91
+    ]
+   ],
+   "min": 84.91
+  },
   "SHP58272671508": {
    "historico": [
     [
@@ -130605,9 +129237,13 @@
     [
      "2026-12-11",
      112.99
+    ],
+    [
+     "2026-12-12",
+     103.99
     ]
    ],
-   "min": 111.99
+   "min": 103.99
   },
   "SHP8049715938": {
    "historico": [
@@ -131092,7 +129728,7 @@
    },
    "SHP11686365544": {
     "ate": "2027-01-08",
-    "visto": "2026-12-09T13:49-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP11689556760": {
     "ate": "2027-01-10",
@@ -131131,8 +129767,8 @@
     "visto": "2026-12-11T10:54-03:00"
    },
    "SHP12237278339": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T13:59-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP12696730743": {
     "ate": "2027-01-06",
@@ -131319,8 +129955,8 @@
     "visto": "2026-12-11T10:54-03:00"
    },
    "SHP18063390375": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP18071105004": {
     "ate": "2027-01-09",
@@ -131355,8 +129991,8 @@
     "visto": "2026-12-11T20:16-03:00"
    },
    "SHP18199069887": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP18199529292": {
     "ate": "2027-01-10",
@@ -131407,8 +130043,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP18298022046": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP18298305366": {
     "ate": "2026-12-31",
@@ -131439,8 +130075,8 @@
     "visto": "2026-12-09T15:01-03:00"
    },
    "SHP18398159764": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP18399253901": {
     "ate": "2027-01-07",
@@ -132067,8 +130703,8 @@
     "visto": "2026-12-11T15:48-03:00"
    },
    "SHP20199206047": {
-    "ate": "2026-12-31",
-    "visto": "2026-12-09T18:21-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP20199319431": {
     "ate": "2027-01-10",
@@ -132263,8 +130899,8 @@
     "visto": "2026-12-11T13:06-03:00"
    },
    "SHP20599839975": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP20642939818": {
     "ate": "2027-01-07",
@@ -132295,8 +130931,8 @@
     "visto": "2026-12-11T19:49-03:00"
    },
    "SHP20699665137": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP20699836502": {
     "ate": "2027-01-06",
@@ -132411,8 +131047,8 @@
     "visto": "2026-12-11T21:06-03:00"
    },
    "SHP20999381894": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP20999443022": {
     "ate": "2027-01-09",
@@ -132463,8 +131099,8 @@
     "visto": "2026-12-11T15:48-03:00"
    },
    "SHP21099247807": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP21099262187": {
     "ate": "2027-01-09",
@@ -132495,8 +131131,8 @@
     "visto": "2026-12-10T17:41-03:00"
    },
    "SHP21197690424": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP21197749562": {
     "ate": "2027-01-10",
@@ -132547,8 +131183,8 @@
     "visto": "2026-12-11T13:59-03:00"
    },
    "SHP21299367155": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP21299379722": {
     "ate": "2027-01-01",
@@ -132567,8 +131203,8 @@
     "visto": "2026-12-10T12:16-03:00"
    },
    "SHP21397806660": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP21397999131": {
     "ate": "2027-01-10",
@@ -132627,8 +131263,8 @@
     "visto": "2026-12-11T16:34-03:00"
    },
    "SHP21597521564": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP21597627557": {
     "ate": "2027-01-10",
@@ -132675,8 +131311,8 @@
     "visto": "2026-12-11T18:47-03:00"
    },
    "SHP21697632167": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP21697982542": {
     "ate": "2027-01-10",
@@ -132823,8 +131459,8 @@
     "visto": "2026-12-10T21:25-03:00"
    },
    "SHP22093291651": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22093527112": {
     "ate": "2027-01-03",
@@ -132879,8 +131515,8 @@
     "visto": "2026-12-11T15:48-03:00"
    },
    "SHP22095341949": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22097686046": {
     "ate": "2027-01-09",
@@ -133015,8 +131651,8 @@
     "visto": "2026-12-11T19:49-03:00"
    },
    "SHP22193842968": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22193920776": {
     "ate": "2027-01-10",
@@ -133243,8 +131879,8 @@
     "visto": "2026-12-11T18:47-03:00"
    },
    "SHP22292953138": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22293073613": {
     "ate": "2027-01-10",
@@ -133263,8 +131899,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP22293819343": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22294000516": {
     "ate": "2027-01-10",
@@ -133279,8 +131915,8 @@
     "visto": "2026-12-11T10:54-03:00"
    },
    "SHP22294171220": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T13:49-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22294236401": {
     "ate": "2027-01-09",
@@ -133311,8 +131947,8 @@
     "visto": "2026-12-11T19:49-03:00"
    },
    "SHP22294723074": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22294726823": {
     "ate": "2027-01-10",
@@ -133328,7 +131964,7 @@
    },
    "SHP22294882115": {
     "ate": "2027-01-08",
-    "visto": "2026-12-09T13:49-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22295182593": {
     "ate": "2027-01-09",
@@ -133403,8 +132039,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP22298671639": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22298748495": {
     "ate": "2027-01-10",
@@ -133443,8 +132079,8 @@
     "visto": "2026-12-11T18:47-03:00"
    },
    "SHP22392816924": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22393485784": {
     "ate": "2027-01-09",
@@ -133695,8 +132331,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP22493986176": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22494074814": {
     "ate": "2027-01-10",
@@ -133795,8 +132431,8 @@
     "visto": "2026-12-11T21:06-03:00"
    },
    "SHP22498566032": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22498569123": {
     "ate": "2027-01-10",
@@ -133908,11 +132544,11 @@
    },
    "SHP22594221605": {
     "ate": "2026-12-30",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22594229732": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22594430531": {
     "ate": "2027-01-10",
@@ -134048,7 +132684,7 @@
    },
    "SHP22694204664": {
     "ate": "2027-01-08",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22694301002": {
     "ate": "2027-01-10",
@@ -134187,8 +132823,8 @@
     "visto": "2026-12-11T19:49-03:00"
    },
    "SHP22794275506": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22794294758": {
     "ate": "2027-01-10",
@@ -134207,12 +132843,12 @@
     "visto": "2026-12-11T09:51-03:00"
    },
    "SHP22794554573": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22794711985": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22794844757": {
     "ate": "2027-01-09",
@@ -134452,7 +133088,7 @@
    },
    "SHP22894848502": {
     "ate": "2026-12-30",
-    "visto": "2026-12-09T13:49-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22894940096": {
     "ate": "2027-01-10",
@@ -134463,8 +133099,8 @@
     "visto": "2026-12-11T15:48-03:00"
    },
    "SHP22895032247": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22895154190": {
     "ate": "2027-01-04",
@@ -134603,8 +133239,8 @@
     "visto": "2026-12-10T12:51-03:00"
    },
    "SHP22994268937": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22994273170": {
     "ate": "2027-01-08",
@@ -134639,8 +133275,8 @@
     "visto": "2026-12-10T20:41-03:00"
    },
    "SHP22995388492": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22996496867": {
     "ate": "2027-01-10",
@@ -134703,8 +133339,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP22998383507": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22998383875": {
     "ate": "2027-01-09",
@@ -134715,20 +133351,20 @@
     "visto": "2026-12-09T20:49-03:00"
    },
    "SHP22998472345": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22998515832": {
     "ate": "2027-01-10",
     "visto": "2026-12-11T08:50-03:00"
    },
    "SHP22998524934": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22998524942": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP22998559264": {
     "ate": "2027-01-10",
@@ -134851,8 +133487,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP23095166390": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23095288479": {
     "ate": "2027-01-10",
@@ -134895,8 +133531,8 @@
     "visto": "2026-12-11T13:59-03:00"
    },
    "SHP23098579259": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23098651097": {
     "ate": "2027-01-09",
@@ -134931,8 +133567,8 @@
     "visto": "2026-12-11T13:59-03:00"
    },
    "SHP23099337262": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T13:59-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23099464858": {
     "ate": "2027-01-10",
@@ -135127,16 +133763,16 @@
     "visto": "2026-12-11T17:16-03:00"
    },
    "SHP23198550733": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T14:55-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23198557412": {
     "ate": "2027-01-10",
     "visto": "2026-12-11T16:34-03:00"
    },
    "SHP23198651952": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23198672165": {
     "ate": "2027-01-03",
@@ -135163,8 +133799,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP23199020709": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23199031439": {
     "ate": "2027-01-10",
@@ -135251,8 +133887,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP23294994165": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23295058293": {
     "ate": "2027-01-08",
@@ -135287,8 +133923,8 @@
     "visto": "2026-12-11T15:48-03:00"
    },
    "SHP23297722595": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23298244757": {
     "ate": "2027-01-05",
@@ -135559,8 +134195,8 @@
     "visto": "2026-12-10T21:59-03:00"
    },
    "SHP23398776792": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23398795315": {
     "ate": "2027-01-10",
@@ -135615,8 +134251,8 @@
     "visto": "2026-12-11T13:59-03:00"
    },
    "SHP23493067013": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23493088476": {
     "ate": "2027-01-06",
@@ -136071,8 +134707,8 @@
     "visto": "2026-12-11T13:06-03:00"
    },
    "SHP23694694519": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23694699675": {
     "ate": "2027-01-09",
@@ -136124,7 +134760,7 @@
    },
    "SHP23698179357": {
     "ate": "2027-01-08",
-    "visto": "2026-12-09T13:49-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23698372897": {
     "ate": "2027-01-09",
@@ -136319,8 +134955,8 @@
     "visto": "2026-12-10T09:00-03:00"
    },
    "SHP23797300507": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23797350991": {
     "ate": "2027-01-09",
@@ -136407,8 +135043,8 @@
     "visto": "2026-12-11T20:16-03:00"
    },
    "SHP23799018889": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23799025943": {
     "ate": "2027-01-05",
@@ -136455,8 +135091,8 @@
     "visto": "2026-12-10T10:12-03:00"
    },
    "SHP23892669902": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T14:55-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23892805606": {
     "ate": "2027-01-09",
@@ -136535,8 +135171,8 @@
     "visto": "2026-12-09T18:09-03:00"
    },
    "SHP23897603951": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23897974664": {
     "ate": "2027-01-10",
@@ -136663,12 +135299,12 @@
     "visto": "2026-12-10T19:19-03:00"
    },
    "SHP23993893325": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23993933147": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23994033378": {
     "ate": "2027-01-09",
@@ -136715,8 +135351,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP23994653653": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23994798337": {
     "ate": "2027-01-10",
@@ -136731,8 +135367,8 @@
     "visto": "2026-12-11T17:16-03:00"
    },
    "SHP23996016192": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23996982139": {
     "ate": "2027-01-10",
@@ -136844,7 +135480,7 @@
    },
    "SHP23999479115": {
     "ate": "2027-01-05",
-    "visto": "2026-12-09T13:49-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP23999510707": {
     "ate": "2027-01-10",
@@ -136863,8 +135499,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP24740902631": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP25596980741": {
     "ate": "2027-01-04",
@@ -136943,8 +135579,8 @@
     "visto": "2026-12-11T19:49-03:00"
    },
    "SHP27636006527": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP27690228939": {
     "ate": "2027-01-02",
@@ -136971,8 +135607,8 @@
     "visto": "2026-12-11T21:48-03:00"
    },
    "SHP28466665903": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP28763885203": {
     "ate": "2027-01-09",
@@ -137163,8 +135799,8 @@
     "visto": "2026-12-11T17:16-03:00"
    },
    "SHP41234837860": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP41236442328": {
     "ate": "2027-01-04",
@@ -137315,8 +135951,8 @@
     "visto": "2026-12-11T12:15-03:00"
    },
    "SHP43327284969": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP43329097809": {
     "ate": "2027-01-09",
@@ -137375,8 +136011,8 @@
     "visto": "2026-12-11T13:06-03:00"
    },
    "SHP44431795903": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP44435353178": {
     "ate": "2027-01-10",
@@ -137387,8 +136023,8 @@
     "visto": "2026-12-10T21:59-03:00"
    },
    "SHP44514915266": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP44669335539": {
     "ate": "2027-01-10",
@@ -137415,8 +136051,8 @@
     "visto": "2026-12-11T12:15-03:00"
    },
    "SHP45011279450": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP45056823760": {
     "ate": "2027-01-08",
@@ -137495,8 +136131,8 @@
     "visto": "2026-12-11T17:16-03:00"
    },
    "SHP46158151960": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP46166401342": {
     "ate": "2027-01-10",
@@ -137511,8 +136147,8 @@
     "visto": "2026-12-10T17:00-03:00"
    },
    "SHP46264258913": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP46267570507": {
     "ate": "2027-01-08",
@@ -137559,8 +136195,8 @@
     "visto": "2026-12-11T17:46-03:00"
    },
    "SHP46715858855": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP46762401926": {
     "ate": "2027-01-10",
@@ -137632,7 +136268,7 @@
    },
    "SHP47511766124": {
     "ate": "2027-01-05",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP47550807236": {
     "ate": "2027-01-09",
@@ -137727,8 +136363,8 @@
     "visto": "2026-12-10T21:59-03:00"
    },
    "SHP49108107903": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP49117890730": {
     "ate": "2027-01-10",
@@ -137743,8 +136379,8 @@
     "visto": "2026-12-10T09:00-03:00"
    },
    "SHP49516260857": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP49556310737": {
     "ate": "2027-01-10",
@@ -137767,8 +136403,8 @@
     "visto": "2026-12-09T19:29-03:00"
    },
    "SHP49770510002": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP49868352076": {
     "ate": "2027-01-10",
@@ -137783,12 +136419,12 @@
     "visto": "2026-12-09T15:38-03:00"
    },
    "SHP49967185767": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP50115427566": {
     "ate": "2026-12-31",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP50256132220": {
     "ate": "2027-01-10",
@@ -137947,8 +136583,8 @@
     "visto": "2026-12-11T09:51-03:00"
    },
    "SHP52202523071": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP52212057384": {
     "ate": "2027-01-07",
@@ -138003,12 +136639,12 @@
     "visto": "2026-12-09T15:01-03:00"
    },
    "SHP52860870675": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP52905774499": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T13:59-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP52914479839": {
     "ate": "2027-01-09",
@@ -138079,8 +136715,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP54206497779": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP54219139737": {
     "ate": "2027-01-01",
@@ -138127,8 +136763,8 @@
     "visto": "2026-12-09T17:43-03:00"
    },
    "SHP54557028525": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T13:59-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP5457454422": {
     "ate": "2027-01-08",
@@ -138167,12 +136803,12 @@
     "visto": "2026-12-11T08:50-03:00"
    },
    "SHP55006996925": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP55057204520": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP55117595815": {
     "ate": "2027-01-09",
@@ -138191,8 +136827,8 @@
     "visto": "2026-12-10T20:04-03:00"
    },
    "SHP55209280437": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP55306746122": {
     "ate": "2026-12-31",
@@ -138251,8 +136887,8 @@
     "visto": "2026-12-11T20:16-03:00"
    },
    "SHP56208528457": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP56256072713": {
     "ate": "2027-01-05",
@@ -138267,8 +136903,8 @@
     "visto": "2026-12-10T21:25-03:00"
    },
    "SHP56459429966": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T13:49-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP56507328840": {
     "ate": "2027-01-05",
@@ -138307,8 +136943,8 @@
     "visto": "2026-12-10T20:04-03:00"
    },
    "SHP57205646686": {
-    "ate": "2027-01-08",
-    "visto": "2026-12-09T13:03-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP57208357922": {
     "ate": "2027-01-10",
@@ -138364,7 +137000,7 @@
    },
    "SHP57955156907": {
     "ate": "2026-12-31",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP5796026674": {
     "ate": "2027-01-08",
@@ -138647,8 +137283,8 @@
     "visto": "2026-12-11T10:54-03:00"
    },
    "SHP58204057552": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58204199297": {
     "ate": "2027-01-08",
@@ -138791,8 +137427,8 @@
     "visto": "2026-12-10T19:19-03:00"
    },
    "SHP58205910881": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58205941305": {
     "ate": "2027-01-10",
@@ -138819,12 +137455,12 @@
     "visto": "2026-12-11T13:59-03:00"
    },
    "SHP58206075341": {
-    "ate": "2027-01-05",
-    "visto": "2026-12-11T17:46-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58206103491": {
     "ate": "2026-12-31",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58206122756": {
     "ate": "2027-01-10",
@@ -138960,7 +137596,7 @@
    },
    "SHP58208580036": {
     "ate": "2027-01-02",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58208580921": {
     "ate": "2027-01-10",
@@ -139107,16 +137743,16 @@
     "visto": "2026-12-11T16:34-03:00"
    },
    "SHP58211524874": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58211536223": {
     "ate": "2027-01-08",
     "visto": "2026-12-09T15:01-03:00"
    },
    "SHP58211657106": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58211808936": {
     "ate": "2027-01-08",
@@ -139435,8 +138071,8 @@
     "visto": "2026-12-11T19:23-03:00"
    },
    "SHP58216007495": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58216027283": {
     "ate": "2027-01-02",
@@ -139459,8 +138095,8 @@
     "visto": "2026-12-11T19:49-03:00"
    },
    "SHP58216413019": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58216421212": {
     "ate": "2027-01-05",
@@ -139483,8 +138119,8 @@
     "visto": "2026-12-11T20:16-03:00"
    },
    "SHP58216601427": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58216637820": {
     "ate": "2027-01-10",
@@ -139808,7 +138444,7 @@
    },
    "SHP58219531063": {
     "ate": "2027-01-02",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58219583747": {
     "ate": "2027-01-10",
@@ -139859,8 +138495,8 @@
     "visto": "2026-12-09T18:21-03:00"
    },
    "SHP58220479447": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58220498917": {
     "ate": "2027-01-03",
@@ -139875,8 +138511,8 @@
     "visto": "2026-12-11T14:55-03:00"
    },
    "SHP58220720751": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58221099903": {
     "ate": "2027-01-05",
@@ -139901,6 +138537,10 @@
    "SHP58221645078": {
     "ate": "2027-01-10",
     "visto": "2026-12-11T21:48-03:00"
+   },
+   "SHP58221807817": {
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58221821441": {
     "ate": "2027-01-10",
@@ -139939,8 +138579,8 @@
     "visto": "2026-12-11T19:23-03:00"
    },
    "SHP58250361148": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58250364907": {
     "ate": "2027-01-10",
@@ -140103,8 +138743,8 @@
     "visto": "2026-12-11T15:48-03:00"
    },
    "SHP58252192013": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58252265596": {
     "ate": "2027-01-01",
@@ -140195,12 +138835,12 @@
     "visto": "2026-12-11T17:46-03:00"
    },
    "SHP58254256002": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58254256694": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58254281065": {
     "ate": "2027-01-03",
@@ -140211,8 +138851,8 @@
     "visto": "2026-12-11T20:16-03:00"
    },
    "SHP58254432544": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58254601572": {
     "ate": "2027-01-09",
@@ -140247,8 +138887,8 @@
     "visto": "2026-12-11T10:54-03:00"
    },
    "SHP58254852587": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58254858029": {
     "ate": "2027-01-10",
@@ -140291,8 +138931,8 @@
     "visto": "2026-12-11T09:51-03:00"
    },
    "SHP58255453372": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58255466067": {
     "ate": "2027-01-09",
@@ -140479,8 +139119,8 @@
     "visto": "2026-12-09T18:09-03:00"
    },
    "SHP58257782000": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58257795270": {
     "ate": "2027-01-10",
@@ -140515,8 +139155,8 @@
     "visto": "2026-12-11T21:06-03:00"
    },
    "SHP58258562285": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T23:50-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58258580689": {
     "ate": "2027-01-10",
@@ -140563,8 +139203,8 @@
     "visto": "2026-12-11T13:06-03:00"
    },
    "SHP58259326908": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58259402930": {
     "ate": "2027-01-10",
@@ -140584,7 +139224,7 @@
    },
    "SHP58259728371": {
     "ate": "2027-01-02",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58259814120": {
     "ate": "2027-01-10",
@@ -140759,8 +139399,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP58262247050": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58262309675": {
     "ate": "2027-01-09",
@@ -140844,7 +139484,7 @@
    },
    "SHP58263281535": {
     "ate": "2027-01-03",
-    "visto": "2026-12-09T13:03-03:00"
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58263426422": {
     "ate": "2027-01-10",
@@ -140987,8 +139627,8 @@
     "visto": "2026-12-10T20:41-03:00"
    },
    "SHP58265083673": {
-    "ate": "2027-01-10",
-    "visto": "2026-12-11T16:34-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58265177630": {
     "ate": "2027-01-10",
@@ -141095,8 +139735,8 @@
     "visto": "2026-12-10T13:27-03:00"
    },
    "SHP58266286408": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58266306391": {
     "ate": "2027-01-10",
@@ -141215,8 +139855,8 @@
     "visto": "2026-12-10T12:51-03:00"
    },
    "SHP58267485793": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58267500235": {
     "ate": "2027-01-03",
@@ -141239,8 +139879,8 @@
     "visto": "2026-12-10T18:32-03:00"
    },
    "SHP58267735345": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58267776581": {
     "ate": "2027-01-10",
@@ -141279,8 +139919,8 @@
     "visto": "2026-12-09T17:43-03:00"
    },
    "SHP58268210425": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58268277624": {
     "ate": "2027-01-10",
@@ -141347,8 +139987,8 @@
     "visto": "2026-12-10T19:19-03:00"
    },
    "SHP58268747783": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T17:41-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58268815078": {
     "ate": "2027-01-10",
@@ -141387,8 +140027,8 @@
     "visto": "2026-12-09T17:43-03:00"
    },
    "SHP58269166284": {
-    "ate": "2027-01-09",
-    "visto": "2026-12-10T18:32-03:00"
+    "ate": "2027-01-11",
+    "visto": "2026-12-12T00:44-03:00"
    },
    "SHP58269208278": {
     "ate": "2027-01-04",
@@ -141769,10 +140409,15 @@
   },
   "hora": [
    "2026-12-11T23:50-03:00",
-   "2026-12-11T23:50-03:00"
+   "2026-12-11T23:50-03:00",
+   "2026-12-12T00:44-03:00",
+   "2026-12-12T00:44-03:00"
   ],
   "hora_copias": [
-   "2026-12-11T23:50-03:00"
+   "2026-12-11T23:50-03:00",
+   "2026-12-12T00:44-03:00",
+   "2026-12-12T00:44-03:00",
+   "2026-12-12T00:44-03:00"
   ],
   "postados": {
    "SHP10386271122": "2026-11-30T20:51-03:00",
@@ -141799,6 +140444,7 @@
    "SHP17168094031": "2026-12-01T20:48-03:00",
    "SHP17389286360": "2026-12-03T13:46-03:00",
    "SHP17934801158": "2026-12-09T15:01-03:00",
+   "SHP18063390375": "2026-12-12T00:44-03:00",
    "SHP18071105004": "2026-12-01T13:32-03:00",
    "SHP18097770592": "2026-12-02T14:27-03:00",
    "SHP18098490209": "2026-12-08T17:43-03:00",
@@ -141992,6 +140638,7 @@
    "SHP22794275506": "2026-12-02T11:06-03:00",
    "SHP22794440847": "2026-12-05T09:41-03:00",
    "SHP22794526953": "2026-12-01T19:53-03:00",
+   "SHP22794554573": "2026-12-12T00:44-03:00",
    "SHP22798340971": "2026-12-08T09:48-03:00",
    "SHP22798460184": "2026-12-05T18:17-03:00",
    "SHP22798726034": "2026-12-08T19:45-03:00",
@@ -142097,6 +140744,7 @@
    "SHP23399044730": "2026-12-10T12:51-03:00",
    "SHP23492630391": "2026-12-03T18:30-03:00",
    "SHP23492686231": "2026-12-08T09:48-03:00",
+   "SHP23493067013": "2026-12-12T00:44-03:00",
    "SHP23493088476": "2026-12-07T09:31-03:00",
    "SHP23493399766": "2026-12-07T10:45-03:00",
    "SHP23493406971": "2026-12-08T21:09-03:00",
@@ -142165,6 +140813,7 @@
    "SHP23999246369": "2026-12-02T09:22-03:00",
    "SHP23999538845": "2026-12-07T19:18-03:00",
    "SHP23999799886": "2026-12-04T10:34-03:00",
+   "SHP24740902631": "2026-12-12T00:44-03:00",
    "SHP25596980741": "2026-12-05T12:55-03:00",
    "SHP26673082121": "2026-12-06T10:47-03:00",
    "SHP26841826773": "2026-12-08T08:41-03:00",
@@ -142344,6 +140993,7 @@
    "SHP58219623616": "2026-12-10T15:46-03:00",
    "SHP58220458473": "2026-12-05T11:53-03:00",
    "SHP58220660869": "2026-12-08T17:43-03:00",
+   "SHP58221807817": "2026-12-12T00:44-03:00",
    "SHP58221822844": "2026-12-02T13:37-03:00",
    "SHP58250150886": "2026-12-04T16:07-03:00",
    "SHP58250184742": "2026-12-02T14:27-03:00",
@@ -142451,92 +141101,16 @@
    "SHP8020679826": "2026-12-07T13:24-03:00",
    "SHP9355255471": "2026-12-07T09:31-03:00"
   },
-  "termo": 1,
+  "termo": 4,
   "tipos": {
-   "2026-12-11": [
-    "abajur",
-    "aco",
-    "adaptador",
-    "adesivo",
-    "air",
-    "almofada",
-    "amassador",
-    "aparador",
-    "arara",
-    "armario",
-    "aspirador",
-    "ate",
-    "balanca",
-    "bandeja",
-    "berco",
-    "cafe",
-    "cafeteira",
+   "2026-12-12": [
     "cama",
-    "camera",
-    "campainha",
-    "carrinho",
-    "chaleira",
-    "chave",
-    "cobertor",
-    "colcha",
-    "cooktop",
-    "copo",
-    "cordao",
-    "cortina",
-    "cutelo",
-    "detergente",
-    "ducha",
-    "escova",
-    "escrivaninha",
-    "espelho",
-    "estante",
-    "estilo",
-    "ferramenta",
-    "filtro",
-    "fixador",
-    "forno",
-    "frigideira",
-    "fronha",
-    "gancho",
-    "garrafa",
-    "geladeira",
-    "haste",
-    "lampada",
-    "limpador",
-    "luminaria",
-    "maquina",
+    "cozedor",
     "mesa",
-    "metro",
-    "misturador",
-    "oracao",
-    "painel",
+    "micro",
     "panela",
-    "papel",
-    "parafusadeira",
-    "pastilha",
-    "pc",
-    "peneira",
-    "picador",
-    "pino",
-    "piscina",
-    "porta",
     "pote",
-    "prato",
-    "quadro",
-    "rack",
-    "smart",
-    "soarfly",
-    "sofa",
-    "suporte",
-    "talhere",
-    "tapete",
-    "toalha",
-    "tomada",
-    "trava de seguranca",
-    "travesseiro",
-    "utensilio",
-    "vasinho",
-    "wap"
+    "sorveteira"
    ]
   },
   "titulos": {
@@ -142659,6 +141233,11 @@
     "preco": 567.99,
     "quando": "2026-12-09T15:01-03:00",
     "titulo": "Micro-ondas Mondial Mo 01 21 B Potencia 1200w 60hz 21 Litros"
+   },
+   "SHP18063390375": {
+    "preco": 134.76,
+    "quando": "2026-12-12T00:44-03:00",
+    "titulo": "Jogo de Cama Queen 4 pecas 180 Fios com Detalhe no SOUTACHE."
    },
    "SHP18071105004": {
     "preco": 52.9,
@@ -143625,6 +142204,11 @@
     "quando": "2026-12-01T19:53-03:00",
     "titulo": "Travesseiro ortopédico borboleta cervical para combate a dores na coluna, dores "
    },
+   "SHP22794554573": {
+    "preco": 479.0,
+    "quando": "2026-12-12T00:44-03:00",
+    "titulo": "Micro-ondas Electrolux 20L cor Inox Espelhado com Função Tira Odor (MT30S)"
+   },
    "SHP22798340971": {
     "preco": 3395.51,
     "quando": "2026-12-08T09:48-03:00",
@@ -144150,6 +142734,11 @@
     "quando": "2026-12-08T09:48-03:00",
     "titulo": "Cama Box Baú Casal Colchão Molas Flora Bege 138x188x61cm"
    },
+   "SHP23493067013": {
+    "preco": 224.99,
+    "quando": "2026-12-12T00:44-03:00",
+    "titulo": "Jogo de Panelas Antiaderente Teflon  Mônaco 10 Peças Panela de Pressão Fechament"
+   },
    "SHP23493088476": {
     "preco": 135.79,
     "quando": "2026-12-07T09:31-03:00",
@@ -144489,6 +143078,11 @@
     "preco": 86.6,
     "quando": "2026-12-04T10:34-03:00",
     "titulo": "Chaleira Brinox Inox com Apito 2, 7L Roma"
+   },
+   "SHP24740902631": {
+    "preco": 26.49,
+    "quando": "2026-12-12T00:44-03:00",
+    "titulo": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v"
    },
    "SHP25596980741": {
     "preco": 36.0,
@@ -145385,6 +143979,11 @@
     "quando": "2026-12-08T17:43-03:00",
     "titulo": "Cafeteira Elétrica de Filtro 127V 650W com Jarra de Vidro e Indicador de Nível d"
    },
+   "SHP58221807817": {
+    "preco": 42.99,
+    "quando": "2026-12-12T00:44-03:00",
+    "titulo": "Kit Sorveteira Manual Chapa Gelada com 2 Espátulas para Fazer Sorvete Rolinho Fr"
+   },
    "SHP58221822844": {
     "preco": 712.98,
     "quando": "2026-12-02T13:37-03:00",
@@ -145919,7 +144518,7 @@
  },
  "tendencias": {
   "dia": "2026-12-12",
-  "i": 24,
+  "i": 25,
   "termos": [
    "penteadeira infantil",
    "bendita canfora",
@@ -146103,6 +144702,66 @@
   ]
  },
  "vitrine_shopee": [
+  {
+   "a_partir": true,
+   "categoria": "cozinha",
+   "de": 329.9,
+   "em": "2026-12-12T00:44-03:00",
+   "id": "SHP23493067013",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-murzkz9g2txd22",
+   "link": "https://s.shopee.com.br/1BOcNtuJ7P",
+   "loja": "shopee",
+   "preco": 224.99,
+   "titulo": "Jogo de Panelas Antiaderente Teflon  Mônaco 10 Peças Panela de Pressão Fechamento Externo 2.5L"
+  },
+  {
+   "a_partir": false,
+   "categoria": "outros",
+   "de": null,
+   "em": "2026-12-12T00:44-03:00",
+   "id": "SHP58221807817",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-muwgfwsn6upx7a",
+   "link": "https://s.shopee.com.br/BW5BbEdmI",
+   "loja": "shopee",
+   "preco": 42.99,
+   "titulo": "Kit Sorveteira Manual Chapa Gelada com 2 Espátulas para Fazer Sorvete Rolinho Frozen Yogurt em Casa"
+  },
+  {
+   "a_partir": false,
+   "categoria": "eletro",
+   "de": 599.0,
+   "em": "2026-12-12T00:44-03:00",
+   "id": "SHP22794554573",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv2-mimr97xprbi923",
+   "link": "https://s.shopee.com.br/3LT6x4bs1u",
+   "loja": "shopee",
+   "preco": 479.0,
+   "titulo": "Micro-ondas Electrolux 20L cor Inox Espelhado com Função Tira Odor (MT30S)"
+  },
+  {
+   "a_partir": false,
+   "categoria": "cozinha",
+   "de": 32.99,
+   "em": "2026-12-12T00:44-03:00",
+   "id": "SHP24740902631",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg66onj1vipad",
+   "link": "https://s.shopee.com.br/30qGY8G0Zz",
+   "loja": "shopee",
+   "preco": 26.49,
+   "titulo": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v"
+  },
+  {
+   "a_partir": true,
+   "categoria": "quarto",
+   "de": null,
+   "em": "2026-12-12T00:44-03:00",
+   "id": "SHP18063390375",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mm26x0mmt9mv95",
+   "link": "https://s.shopee.com.br/9V3kHaHOgX",
+   "loja": "shopee",
+   "preco": 134.76,
+   "titulo": "Jogo de Cama Queen 4 pecas 180 Fios com Detalhe no SOUTACHE."
+  },
   {
    "a_partir": true,
    "categoria": "quarto",
@@ -146402,66 +145061,6 @@
    "loja": "shopee",
    "preco": 39.99,
    "titulo": "Bandeja Organizadora Multiuso Redonda Retangular Cesto para servir Café Frios Doces Petiscos Casa Cozinha"
-  },
-  {
-   "a_partir": true,
-   "categoria": "cozinha",
-   "de": null,
-   "em": "2026-12-11T17:46-03:00",
-   "id": "SHP10747178878",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjy9mdfrflz7cf",
-   "link": "https://s.shopee.com.br/7KzFGdRxTH",
-   "loja": "shopee",
-   "preco": 45.49,
-   "titulo": "Jogo De Frigideiras Francesas 3 Peças 14 18 24Cm Nacional"
-  },
-  {
-   "a_partir": true,
-   "categoria": "cozinha",
-   "de": null,
-   "em": "2026-12-11T17:46-03:00",
-   "id": "SHP45406359383",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuf-ml3m8leflhq85e",
-   "link": "https://s.shopee.com.br/8AYMFZi8BH",
-   "loja": "shopee",
-   "preco": 11.9,
-   "titulo": "Amassador Batatas Espremedor Manual Legumes Multiuso Aço Inox Com Cabo Plastico Cozinha Multiuso"
-  },
-  {
-   "a_partir": false,
-   "categoria": "decoracao",
-   "de": null,
-   "em": "2026-12-11T17:46-03:00",
-   "id": "SHP58218239398",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mt720jxg0vlz0e",
-   "link": "https://s.shopee.com.br/20xitfxkKY",
-   "loja": "shopee",
-   "preco": 19.7,
-   "titulo": "Fixador de Tubo para Irrigação Grampo para Mangueira em PLA Rega em Vasos Hortas Jardins e Canteiros"
-  },
-  {
-   "a_partir": true,
-   "categoria": "cozinha",
-   "de": null,
-   "em": "2026-12-11T17:46-03:00",
-   "id": "SHP22898339820",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4t-m7joypmiamnpcf",
-   "link": "https://s.shopee.com.br/2VtzU874nC",
-   "loja": "shopee",
-   "preco": 12.9,
-   "titulo": "Cutelo lnox Profissional Cabo King Artesanal Churrasco Cozinha"
-  },
-  {
-   "a_partir": false,
-   "categoria": "utilidades",
-   "de": null,
-   "em": "2026-12-11T17:16-03:00",
-   "id": "SHP58217913863",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-msyuhdcxerk4a3",
-   "link": "https://s.shopee.com.br/6L6i1S9J5m",
-   "loja": "shopee",
-   "preco": 22.99,
-   "titulo": "Adaptador Tomada 20A para 10A 90° Reforçado Cabo 25cm 127/220V 3 Pinos Ar Condicionado Air Fry Micro-ondas"
   }
  ],
  "wa_conferidos": {
