@@ -4,7 +4,7 @@
   "intervalo_min": 3,
   "intervalo_max": 8,
   "conectado": true,
-  "caiu_em": "2026-12-13T22:36:09.858Z",
+  "caiu_em": null,
   "avisou_queda": false,
   "membros": {
     "2026-12-04": 5,
@@ -18,10 +18,10 @@
     "2026-12-12": 5,
     "2026-12-13": 5
   },
-  "membros_em": "2026-12-13T21:46:09.310Z",
+  "membros_em": "2026-12-13T22:37:11.183Z",
   "grupo": "120363414257968680@g.us",
   "dia": "2026-12-13",
-  "enviados": 73,
+  "enviados": 74,
   "historico": {
     "dia": "2026-12-13",
     "itens": [
@@ -616,13 +616,21 @@
         "r": "erro",
         "k": "https://s.shopee.com.br/4B2Gm3VTaI",
         "p": 0
+      },
+      {
+        "h": "2026-12-13T22:37:36.249Z",
+        "n": "🍳 Batedeira Mondial 400W Prática",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/AUwKK3pHAX",
+        "p": 0.0976
       }
     ]
   },
-  "ultimo": "2026-12-13T22:29:34.146Z",
-  "proximo_em": "2026-12-13T22:36:08.351Z",
+  "ultimo": "2026-12-13T22:37:36.249Z",
+  "proximo_em": "2026-12-13T22:42:46.424Z",
   "ultima_loja": "shopee",
-  "ultima_categoria": "eletro",
+  "ultima_categoria": "cozinha",
   "radar": {
     "2026-11-30": {
       "10": [
