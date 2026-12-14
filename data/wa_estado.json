@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-14",
-  "enviados": 12,
-  "ultimo": "2026-12-14T12:48:04.793Z",
+  "enviados": 14,
+  "ultimo": "2026-12-14T13:02:47.209Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,7 +17,7 @@
     "2026-12-13": 24,
     "2026-12-14": 24
   },
-  "membros_em": "2026-12-14T12:12:23.410Z",
+  "membros_em": "2026-12-14T13:12:48.354Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -122,6 +122,22 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/6AnM6HvuDc",
         "p": 0
+      },
+      {
+        "h": "2026-12-14T12:54:40.111Z",
+        "n": "Antes de fechar a compra, passe na página de cupons e ative os que servem para v",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/8fTxwjM742",
+        "p": 9
+      },
+      {
+        "h": "2026-12-14T13:02:47.209Z",
+        "n": "🧷 Fralda Pampers Confort Sec Jumbo Plus XXG com 112un",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/4qHwyNXDSg",
+        "p": 0.1409
       }
     ]
   },
@@ -394,8 +410,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-14T12:54:32.434Z",
-  "ultima_categoria": "brinquedo",
+  "proximo_em": "2026-12-14T13:07:58.629Z",
+  "ultima_categoria": "fralda",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
