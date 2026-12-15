@@ -9935,13 +9935,9 @@
  },
  "aguardando_link": 44,
  "alertas": {
-  "dia": "2026-12-14",
+  "dia": "2026-12-15",
   "ids": [
-   "MLB19994576",
-   "MLB43204201",
-   "MLB18568479",
-   "SHP21797669729",
-   "MLB67746701"
+   "MLB23893374"
   ]
  },
  "areas_novas": true,
@@ -25325,7 +25321,7 @@
   }
  },
  "contagem_dia": {
-  "2026-12-14": 17
+  "2026-12-15": 2
  },
  "cupons": {
   "APROVEITA22": {
@@ -25535,7 +25531,7 @@
   "JRMELI": {
    "criado": "2026-12-13T12:23-03:00",
    "post": 3556,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-14T23:59-03:00"
   },
   "LEVEAGORA15": {
@@ -25577,7 +25573,7 @@
   "MELI21": {
    "criado": "2026-12-13T19:06-03:00",
    "post": 3599,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-14T23:59-03:00"
   },
   "MELI2E": {
@@ -25601,7 +25597,7 @@
   "MELI8T": {
    "criado": "2026-12-13T09:24-03:00",
    "post": 3535,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-14T23:59-03:00"
   },
   "MELIB5": {
@@ -25721,7 +25717,7 @@
   "NKMELI": {
    "criado": "2026-12-13T19:06-03:00",
    "post": 3599,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-14T23:59-03:00"
   },
   "OFERTAEXCLUSIVAML": {
@@ -25835,7 +25831,7 @@
   "RNMELI": {
    "criado": "2026-12-13T19:06-03:00",
    "post": 3599,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-14T23:59-03:00"
   },
   "SELECAODEOFERTAS": {
@@ -25929,7 +25925,7 @@
    "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 5995,
+ "cupons_extra_ultimo:cupombr": 5996,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6699,
  "cupons_shopee_enviado": "2026-12-14",
@@ -33203,90 +33199,15 @@
   }
  },
  "destaques": {
-  "MLB17336059": [
-   "2026-12-14",
+  "MLB23893374": [
+   "2026-12-15",
    3,
-   "Descartáveis Huggies"
-  ],
-  "MLB17336067": [
-   "2026-12-14",
-   5,
-   "Descartáveis Huggies"
-  ],
-  "MLB18392608": [
-   "2026-12-14",
-   13,
-   "Descartáveis"
-  ],
-  "MLB18392647": [
-   "2026-12-14",
-   10,
-   "Descartáveis"
-  ],
-  "MLB18392651": [
-   "2026-12-14",
-   6,
-   "Descartáveis"
-  ],
-  "MLB18392841": [
-   "2026-12-14",
-   1,
-   "Lenços Umedecidos"
-  ],
-  "MLB18568479": [
-   "2026-12-14",
-   null,
-   null
-  ],
-  "MLB19994576": [
-   "2026-12-14",
-   10,
-   "Cadeiras de Bebê para Carro"
-  ],
-  "MLB21669792": [
-   "2026-12-14",
-   8,
-   "Cadeiras de Descanso"
-  ],
-  "MLB28368344": [
-   "2026-12-14",
-   1,
-   "Assentos para Banheiras"
-  ],
-  "MLB43204201": [
-   "2026-12-14",
-   1,
-   "Bicicletas sem Pedais"
-  ],
-  "MLB50615521": [
-   "2026-12-14",
-   1,
-   "Cangurus"
-  ],
-  "MLB67746701": [
-   "2026-12-14",
-   2,
-   "Cozinhas de Brinquedo"
-  ],
-  "MLB74536232": [
-   "2026-12-14",
-   3,
-   "Berços Simples"
-  ],
-  "MLB76323083": [
-   "2026-12-14",
-   4,
-   "Veículos em Miniatura"
-  ],
-  "MLB80524557": [
-   "2026-12-14",
-   5,
    "Carrinhos de Bebês"
   ],
-  "MLB9412100": [
-   "2026-12-14",
-   11,
-   "Jogos de Tabuleiro e Cartas"
+  "MLB34837081": [
+   "2026-12-15",
+   9,
+   "Berços Cercado Maxi Baby"
   ]
  },
  "espelho": {
@@ -48702,27 +48623,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB19550317": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "OfertasdaAdil",
-    "pagina": {
-     "cupom": null,
-     "de": 55,
-     "item": "MLB5720518296",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 37.0,
-     "rotulo": "32% OFF",
-     "titulo": "Nutri Yeast Flakes Levedura Nutricional 100g Nutrify",
-     "url": "https://www.mercadolivre.com.br/social/ei20251130091312",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB19558426": {
     "ate": "2026-12-16T15:03-03:00",
     "categoria": "outros",
@@ -49588,27 +49488,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB22528368": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "economiadasmamaes",
-    "pagina": {
-     "cupom": null,
-     "de": 24.79,
-     "item": "MLB3894255460",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 13.07,
-     "rotulo": "47% OFF",
-     "titulo": "Shampoo Para Bebê Johnson's Baby De Glicerina 200ml",
-     "url": "https://www.mercadolivre.com.br/social/economiadelas",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB22547085": {
     "ate": "2026-12-16T12:55-03:00",
     "categoria": "outros",
@@ -49834,7 +49713,7 @@
      "cupom": null,
      "de": 999,
      "item": "MLB3527276447",
-     "lido": "2026-12-14T16:03-03:00",
+     "lido": "2026-12-15T08:02-03:00",
      "pix": 663.47,
      "preco": 683.99,
      "rotulo": "33% OFF no Pix",
@@ -50257,29 +50136,6 @@
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
-   },
-   "MLB25931494": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "economiadasmamaes",
-    "pagina": {
-     "cupom": {
-      "preco": 99.36
-     },
-     "de": 199.9,
-     "item": "MLB5724724496",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": 110.41,
-     "preco": 129.89,
-     "rotulo": "44% OFF no Pix",
-     "titulo": "Ração Pedigree Adulto High Protein Carne E Frango 10,1kg 28",
-     "url": "https://www.mercadolivre.com.br/social/economiadelas",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
    },
    "MLB26213267": {
     "ate": "2026-12-15T10:15-03:00",
@@ -51378,10 +51234,10 @@
      "cupom": null,
      "de": 698.15,
      "item": "MLB6087504952",
-     "lido": "2026-12-14T20:08-03:00",
+     "lido": "2026-12-15T08:02-03:00",
      "pix": null,
-     "preco": 299.9,
-     "rotulo": "57% OFF",
+     "preco": 329.9,
+     "rotulo": "52% OFF",
      "titulo": "Maxi Baby Comfy 20962 Cor Cinza Berço Moisés Portátil Com Balanço 9kgs",
      "url": "https://meli.la/2fy2oUQ"
     },
@@ -51910,27 +51766,6 @@
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
-   },
-   "MLB38404757": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "alebabykids",
-    "pagina": {
-     "cupom": null,
-     "de": null,
-     "item": "MLB8128255830",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 145.91,
-     "rotulo": "",
-     "titulo": "Furadeira Parafusadeira Bateria 12V Kit WAP BPF 12K3 BLACK",
-     "url": "https://www.mercadolivre.com.br/social/economiadelas",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
    },
    "MLB38480489": {
     "ate": "2026-12-16T09:12-03:00",
@@ -52481,27 +52316,6 @@
      "rotulo": "55% OFF",
      "titulo": "Caixa de Som LG XBOOM GO XG2T-BK Bluetooth, 10W, Som Compacto e Potente, à prova d'água (IP67), Bateria de Longa Duração, Ideal para Uso ao Ar Livre",
      "url": "https://www.mercadolivre.com.br/social/promocoesdemamae",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
-   "MLB42155533": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "OfertasdaAdil",
-    "pagina": {
-     "cupom": null,
-     "de": null,
-     "item": "MLB5132404819",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 129.62,
-     "rotulo": "",
-     "titulo": "Kit 3 Óleo Wd40 Multiusos - Desengripante Lubrifica 300ml",
-     "url": "https://www.mercadolivre.com.br/social/ei20251130091312",
      "vitrine": true
     },
     "pos": 30,
@@ -56027,27 +55841,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB67816886": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "OfertasdaAdil",
-    "pagina": {
-     "cupom": null,
-     "de": 239,
-     "item": "MLB7313982558",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 139.0,
-     "rotulo": "41% OFF",
-     "titulo": "Relógio TOMI Masculino Social com 2 Pulseiras de Couro PU, T106-3 Analógico e Data",
-     "url": "https://www.mercadolivre.com.br/social/ei20251130091312",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB67882478": {
     "ate": "2026-12-16T09:12-03:00",
     "categoria": "outros",
@@ -57411,25 +57204,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB75884908": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "blackoutmamaeebebe",
-    "pagina": {
-     "cupom": null,
-     "de": 2089,
-     "item": "MLB7277413222",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 1499.0,
-     "rotulo": "28% OFF",
-     "titulo": "Midea MA512W145/GK-05 Energia Elétrica Titânio",
-     "url": "https://meli.la/2myjY7t"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB75909453": {
     "ate": "2026-12-16T16:03-03:00",
     "categoria": "outros",
@@ -57978,27 +57752,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB78887639": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "OfertasdaAdil",
-    "pagina": {
-     "cupom": null,
-     "de": 1099,
-     "item": "MLB8043558540",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": 449.88,
-     "preco": 489.0,
-     "rotulo": "59% OFF no Pix",
-     "titulo": "Penteadeira Camarim Inova Nina Glamour Com Espelho LED e 2 Gavetas Branca",
-     "url": "https://www.mercadolivre.com.br/social/ei20251130091312",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB78906575": {
     "ate": "2026-12-16T16:58-03:00",
     "categoria": "outros",
@@ -58069,27 +57822,6 @@
      "rotulo": "60% OFF",
      "titulo": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
      "url": "https://www.mercadolivre.com.br/social/promohype",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
-   "MLB79139734": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "OfertasdaAdil",
-    "pagina": {
-     "cupom": null,
-     "de": 139.9,
-     "item": "MLB5215551261",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 87.49,
-     "rotulo": "37% OFF",
-     "titulo": "Adaptador NOHARA CarPlay e Android Auto Sem Fio p/ USB e USB-C",
-     "url": "https://www.mercadolivre.com.br/social/ei20251130091312",
      "vitrine": true
     },
     "pos": 30,
@@ -58183,14 +57915,6 @@
      "titulo": "Bolsa Transversal Feminina Branca de Couro PU, com Fecho Magnético e Antirroubo",
      "url": "https://meli.la/25Am62P"
     },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB79569386": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "blackoutmamaeebebe",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -58709,27 +58433,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB81044809": {
-    "ate": "2026-12-15T08:02-03:00",
-    "categoria": "outros",
-    "fonte": "economiadasmamaes",
-    "pagina": {
-     "cupom": null,
-     "de": 299,
-     "item": "MLB7889583012",
-     "lido": "2026-12-13T08:02-03:00",
-     "pix": null,
-     "preco": 99.99,
-     "rotulo": "66% OFF",
-     "titulo": "Travesseiro Ortopédico Cervical Ajustável Ergonômico de Espuma Viscoelástica Inodoro para Alívio da Pressão no Pescoço, Suporte Cervical e Dormir de L",
-     "url": "https://www.mercadolivre.com.br/social/economiadelas",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB81081783": {
     "ate": "2026-12-15T19:37-03:00",
     "categoria": "outros",
@@ -59180,6 +58883,10 @@
     "fonte": "blackoutmamaeebebe",
     "fora": "item de casa/adulto (fora do nicho)"
    },
+   "SHP16610445000": {
+    "ate": "2026-12-16T20:08-03:00",
+    "fonte": "blackoutmamaeebebe"
+   },
    "SHP18198372687": {
     "ate": "2026-12-15T14:27-03:00",
     "fonte": "boomdescontos"
@@ -59213,11 +58920,6 @@
     "fonte": "clubekotascriancas",
     "fora": "poucas vendas"
    },
-   "SHP19775174530": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "poucas vendas"
-   },
    "SHP19899604116": {
     "ate": "2026-12-16T14:37-03:00",
     "fonte": "boomdescontos"
@@ -59231,9 +58933,19 @@
     "ate": "2026-12-16T20:08-03:00",
     "fonte": "boomdescontos"
    },
+   "SHP20198272830": {
+    "ate": "2026-12-16T11:40-03:00",
+    "fonte": "blackoutmamaeebebe",
+    "fora": "poucas vendas"
+   },
    "SHP20297974464": {
     "ate": "2026-12-16T16:35-03:00",
     "fonte": "blackoutmamaeebebe"
+   },
+   "SHP20397737322": {
+    "ate": "2026-12-15T15:30-03:00",
+    "fonte": "blackoutmamaeebebe",
+    "fora": "poucas vendas"
    },
    "SHP20497748550": {
     "ate": "2026-12-16T19:38-03:00",
@@ -59279,19 +58991,14 @@
     "fonte": "economiadasmamaes",
     "fora": "poucas vendas"
    },
-   "SHP20957309026": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "poucas vendas"
-   },
    "SHP20997783646": {
     "ate": "2026-12-15T10:15-03:00",
     "fonte": "blackoutmamaeebebe",
     "fora": "poucas vendas"
    },
-   "SHP21797991241": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
+   "SHP21398754362": {
+    "ate": "2026-12-16T21:42-03:00",
+    "fonte": "economiadasmamaes",
     "fora": "poucas vendas"
    },
    "SHP22027095524": {
@@ -59506,11 +59213,6 @@
     "fonte": "blackoutmamaeebebe",
     "fora": "não parece infantil"
    },
-   "SHP23193543697": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "poucas vendas"
-   },
    "SHP23195377525": {
     "ate": "2026-12-16T12:55-03:00",
     "fonte": "boomdescontos",
@@ -59596,15 +59298,6 @@
     "fonte": "shopee_baby",
     "fora": "poucas vendas"
    },
-   "SHP23602204696": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "poucas vendas"
-   },
-   "SHP23692559819": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
-   },
    "SHP23693859967": {
     "ate": "2026-12-15T13:39-03:00",
     "fonte": "blackoutmamaeebebe"
@@ -59636,10 +59329,6 @@
    "SHP23799369338": {
     "ate": "2026-12-15T09:21-03:00",
     "fonte": "boomdescontos"
-   },
-   "SHP23892803207": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
    },
    "SHP23892930335": {
     "ate": "2026-12-15T11:05-03:00",
@@ -59976,6 +59665,11 @@
     "fonte": "shopee_baby",
     "fora": "poucas vendas"
    },
+   "SHP58256720635": {
+    "ate": "2026-12-16T13:55-03:00",
+    "fonte": "OfertasdaAdil",
+    "fora": "não parece infantil"
+   },
    "SHP58256913452": {
     "ate": "2026-12-15T16:13-03:00",
     "fonte": "boomdescontos"
@@ -60005,10 +59699,18 @@
     "fonte": "clubekotascriancas",
     "fora": "poucas vendas"
    },
+   "SHP58263722014": {
+    "ate": "2026-12-16T21:42-03:00",
+    "fonte": "blackoutmamaeebebe"
+   },
    "SHP58264916811": {
     "ate": "2026-12-15T21:00-03:00",
     "fonte": "blackoutmamaeebebe",
     "fora": "poucas vendas"
+   },
+   "SHP58267196490": {
+    "ate": "2026-12-15T15:09-03:00",
+    "fonte": "blackoutmamaeebebe"
    },
    "SHP58267543164": {
     "ate": "2026-12-16T19:38-03:00",
@@ -60339,11 +60041,6 @@
     "fonte": "blackoutmamaeebebe",
     "fora": "resolvido"
    },
-   "Bicicleta Bike Criança 2 A 5 Anos Aro 12 Nathor Infantil Rosa C/ Rodinha Menina e Menino": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "resolvido"
-   },
    "Bicicleta De Equilíbrio Andador Infantil Sem Pedal 4 Rodas": {
     "ate": "2026-12-16T12:55-03:00",
     "fonte": "alebabykids",
@@ -60607,7 +60304,8 @@
    },
    "Carrinho Com Bebê Conforto 2 EM 1 Alça Reversível Travel System Fechamento Compacto Até 15kg Youturn Maxi Baby": {
     "ate": "2026-12-17T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "não achei na API"
    },
    "Carrinho De Bebê 3 em 1 com Amortecedor Dobrável Ajustável Reversível Passeio P7": {
     "ate": "2026-12-15T12:05-03:00",
@@ -60621,11 +60319,13 @@
    },
    "Carrinho De Bebê Passeio Alça Reversível System Até 15 Kg": {
     "ate": "2026-12-16T21:42-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Carrinho De Bebê Passeio Alça Reversível System Até 15 Kg Completo 3 EM 1 Com - Modelo Europeu Luxo": {
     "ate": "2026-12-17T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Carrinho De Boneca Milano Reborn Alive Oliveira Ninar": {
     "ate": "2026-12-16T12:55-03:00",
@@ -60649,11 +60349,6 @@
    },
    "Carrinho de Bebê Cosco Kids Zubby 0 a 15kg": {
     "ate": "2026-12-16T12:55-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "resolvido"
-   },
-   "Carrinho de Bebê Europeu Importado Luxo Tuli Baby Next Generation": {
-    "ate": "2026-12-15T08:02-03:00",
     "fonte": "blackoutmamaeebebe",
     "fora": "resolvido"
    },
@@ -60700,11 +60395,6 @@
    "Casinha Organizadora Infantil Aurora Para Quarto.": {
     "ate": "2026-12-16T18:05-03:00",
     "fonte": "clubekotascriancas",
-    "fora": "resolvido"
-   },
-   "Celular IPhone 15 128gb E 256gb - Novo e Lacrado Original 1 ano de garantia": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
     "fora": "resolvido"
    },
    "Cercado Tela Grade Proteção Cercadinho Portão Infantil Bebê - Rosa 180X150": {
@@ -60755,11 +60445,6 @@
    "Compartilhe com Aquela Amiga que vive Comprando na Shopee": {
     "ate": "2026-12-17T08:02-03:00",
     "fonte": "clubekotascriancas"
-   },
-   "Compartilhe com Aquela Amiga que vive Comprando na Shopee.": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "clubekotascriancas",
-    "fora": "não achei na API"
    },
    "Compras acima de R 999": {
     "ate": "2026-12-16T09:12-03:00",
@@ -60938,15 +60623,18 @@
    },
    "Cupons Shopee": {
     "ate": "2026-12-17T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "não achei na API"
    },
    "Cupons novos Shopee": {
     "ate": "2026-12-17T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "não achei na API"
    },
    "Cupons renovados Shopee": {
     "ate": "2026-12-17T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "não achei na API"
    },
    "Cômoda 4 Gavetas com Porta Sapateira Doce Sonho Qmovi": {
     "ate": "2026-12-15T21:00-03:00",
@@ -61035,7 +60723,8 @@
    },
    "Fralda Descartável Babysec Galinha Pintadinha Ultra Mega XXG Com 28 Tiras": {
     "ate": "2026-12-16T21:42-03:00",
-    "fonte": "economiadasmamaes"
+    "fonte": "economiadasmamaes",
+    "fora": "resolvido"
    },
    "Fralda Descartável Cremer Magic Care Hiper G 60 Tiras": {
     "ate": "2026-12-16T11:40-03:00",
@@ -61054,11 +60743,6 @@
    "Fralda Descartável Pampers Supersequinha Jumbo XG 70 Tiras": {
     "ate": "2026-12-16T12:55-03:00",
     "fonte": "economiadasmamaes",
-    "fora": "resolvido"
-   },
-   "Fralda Descartável Pampers Supersequinha Jumbo XXG 66 Tiras": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
     "fora": "resolvido"
    },
    "Fralda Descartável Pom Pom Protek Hiper M - 80 Unidades": {
@@ -61341,11 +61025,6 @@
     "ate": "2026-12-17T08:02-03:00",
     "fonte": "blackoutmamaeebebe"
    },
-   "Kit 2 Pijamas De Amamentação Para Gestantes Pós Parto": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe",
-    "fora": "resolvido"
-   },
    "Kit 2 Robes Roupão e 2 Camisolas Amamentação Pós Parto Maternidade Roupa Gestante Confortável Estilo": {
     "ate": "2026-12-17T08:02-03:00",
     "fonte": "blackoutmamaeebebe"
@@ -61547,35 +61226,43 @@
    },
    "Kit 5 Macacão Bebê Roupa Menino Ziper Algodão Vira Pé Inverno Enxoval Macio Inverno Verão": {
     "ate": "2026-12-16T21:42-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Kit 5 Macacão Estampado Menina Roupa Infantil Bebê Zíper Algodão Macio": {
     "ate": "2026-12-15T15:09-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Kit 5 Panos de Prato 100% Algodão 45x70 Atoalhado Grosso Copa Premium Jacquard": {
     "ate": "2026-12-16T13:55-03:00",
-    "fonte": "OfertasdaAdil"
+    "fonte": "OfertasdaAdil",
+    "fora": "resolvido"
    },
    "Kit 5 Pecas Body Bebe Manga Curta Algodao Suedine Meninos e meninas Verao 100% algodão-TM-64": {
     "ate": "2026-12-15T20:06-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "não achei na API"
    },
    "Kit 5 Pecas Body Bebe Manga Curta Algodao Suedine Meninos e meninas Verao 60% algodão, 40% poliéster-Dinossauro listrado": {
     "ate": "2026-12-15T15:09-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "não achei na API"
    },
    "Kit 5 Sutiã Reforçado Amamentação Gestante Soutien Sem Bojo Para Amamentar Kit Pós parto": {
     "ate": "2026-12-15T15:30-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Kit 5 Toalhas Umedecidas Turminha da Bagunça 120 Folhas com Tampa Lenço Umedecido": {
     "ate": "2026-12-16T20:08-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Kit 5 babador bandana impermeável de malha 100% algodão tripla camada cores sortidas": {
     "ate": "2026-12-16T11:40-03:00",
-    "fonte": "blackoutmamaeebebe"
+    "fonte": "blackoutmamaeebebe",
+    "fora": "resolvido"
    },
    "Kit 5 peças Body Bebe Manga Curta Menina e unissex 100% Algodao Verao Malha Suedine": {
     "ate": "2026-12-16T16:35-03:00",
@@ -61596,10 +61283,6 @@
    "Kit 6 Cuecas Boxer INFANTIL Sem Costura em Microfibra RP.": {
     "ate": "2026-12-16T18:05-03:00",
     "fonte": "clubekotascriancas"
-   },
-   "Kit 6 Cueiro Bebê Flanelado Estampado e Liso 80cm x 50cm 100% algodão": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
    },
    "Kit 6 Peças Bebe Conjunto Meia Estação Confortável Body e Mijao Menino Menina 3 Body e 3 Mijao": {
     "ate": "2026-12-15T15:09-03:00",
@@ -61753,10 +61436,6 @@
     "ate": "2026-12-16T14:37-03:00",
     "fonte": "OfertasdaAdil"
    },
-   "Kit Com 2 Protetor Solar blackout buba Carro Infantil Para Carro Buba Com Ventosa Protege Sol": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "economiadasmamaes"
-   },
    "Kit Completo Banho De Verniz Forever Liss": {
     "ate": "2026-12-16T16:35-03:00",
     "fonte": "blackoutmamaeebebe"
@@ -61856,10 +61535,6 @@
    "Kit Macacão + Chapéu Proteção Solar UV50+ Praia Verão Menino/Menina Roupa de Banho": {
     "ate": "2026-12-16T16:35-03:00",
     "fonte": "boomdescontos"
-   },
-   "Kit Manicure Completo com Estojo para Bebê Recém-nascido Buba Original Tesoura Lixa Cortador": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
    },
    "Kit Maternidade 2 Peças PERSONALIZADO Térmico e Impermeável Moderno Mamãe e Bebê": {
     "ate": "2026-12-16T16:58-03:00",
@@ -62173,10 +61848,6 @@
     "ate": "2026-12-16T14:37-03:00",
     "fonte": "blackoutmamaeebebe"
    },
-   "Mini Berço Rubi Moises Multifuncional 5 em 1 Rodinhas Acompanha Colchão Suporte Mosquiteiro - AV": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
-   },
    "Mini Maquina Lavadora Portátil Eletro 3,5kg": {
     "ate": "2026-12-16T16:58-03:00",
     "fonte": "blackoutmamaeebebe"
@@ -62212,10 +61883,6 @@
    "Mochila Maternidade Bolsa Fraldas Bebê Luxo Multifuncional Impermeável Menino Menina.": {
     "ate": "2026-12-15T13:02-03:00",
     "fonte": "clubekotascriancas"
-   },
-   "Mochila Maternidade Bolsa Mamãe Bebê Multifunção": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
    },
    "Monitor Bebe Ultrassom + Gel + Pilha Frequencia Cardiaca Doppler Sonar Fetal Display Gravidez Som Batimento": {
     "ate": "2026-12-17T08:02-03:00",
@@ -62373,10 +62040,6 @@
     "ate": "2026-12-16T10:32-03:00",
     "fonte": "clubekotascriancas"
    },
-   "R 15 OFF acima de R 99": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "descontinhodemamae"
-   },
    "R 50 0FF em compras acima de R 450": {
     "ate": "2026-12-16T09:12-03:00",
     "fonte": "clubekotascriancas"
@@ -62529,10 +62192,6 @@
     "ate": "2026-12-17T08:02-03:00",
     "fonte": "blackoutmamaeebebe"
    },
-   "Smart TV 43 Philco QLED HDR10 Roku TV P43KRB": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
-   },
    "Smartphone Motorola Moto G37 5G - 128GB 4GB RAM + 8GB RAM Boost, Camera 50MP, Bateria de 5200 mAh, tela 6.7 120Hz, NFC": {
     "ate": "2026-12-16T10:32-03:00",
     "fonte": "clubekotascriancas"
@@ -62647,10 +62306,6 @@
    },
    "Trança para Berço Algodão Avulsa 4 Metros / 5,5 Metros de Berço Americano/Montessoriano Enxoval Bebê": {
     "ate": "2026-12-16T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
-   },
-   "Triciclo Mega Pedal e Passeio Com Empurrador - KaBaby": {
-    "ate": "2026-12-15T08:02-03:00",
     "fonte": "blackoutmamaeebebe"
    },
    "Trocador Plastificado Impermeável Anatômico Americano de Cômoda Para Troca de Fraldas": {
@@ -62837,10 +62492,6 @@
     "ate": "2026-12-15T19:04-03:00",
     "fonte": "blackoutmamaeebebe"
    },
-   "ou R 137,58 no Pix": {
-    "ate": "2026-12-15T08:02-03:00",
-    "fonte": "blackoutmamaeebebe"
-   },
    "vejam essa fofoca": {
     "ate": "2026-12-15T09:21-03:00",
     "fonte": "clubekotascriancas"
@@ -62988,13 +62639,13 @@
   }
  },
  "fila_link": {
-  "em": "2026-12-14T21:42-03:00",
+  "em": "2026-12-15T08:02-03:00",
   "itens": [
    {
     "desconto": 0.75,
     "espelho": true,
     "id": "MLB75985824",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 29.67,
     "titulo": "Poncho Infantil Natacao Surf Atoalhado Roupão Eps-0383 Praia Piscina Banho Toalh"
    },
@@ -63002,7 +62653,7 @@
     "desconto": 0.542,
     "espelho": true,
     "id": "MLB70182831",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 289.9,
     "titulo": "Andador E Triciclo Infantil Moto Trail Maral Com Empurrador Vermelho"
    },
@@ -63010,7 +62661,7 @@
     "desconto": 0.333,
     "espelho": true,
     "id": "MLB38193987",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 399.9,
     "titulo": "Carrinho de Bebê Passeio Maxi Baby Allday Cor Preto"
    },
@@ -63023,10 +62674,18 @@
     "titulo": "Adora Bebê Reborn Bonecas Realista De Silicone Menina 48 Cm"
    },
    {
+    "desconto": 0.424,
+    "espelho": true,
+    "id": "MLB17336206",
+    "no_lote": true,
+    "preco": 74.24,
+    "titulo": "Huggies Tripla Proteção Fralda g 78 Unidades"
+   },
+   {
     "desconto": 0.572,
     "espelho": true,
     "id": "MLB68591023",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 59.9,
     "titulo": "Almofada Rolinho Atividades Para Bebê Com Mordedor Maxi Baby - Rosa"
    },
@@ -63034,7 +62693,7 @@
     "desconto": 0.385,
     "espelho": true,
     "id": "MLB80854788",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 36.89,
     "titulo": "Jogo de Cartas Sem Misericórdia com Novas Regras e Sanções, Para Crianças de 7 a"
    },
@@ -63042,17 +62701,9 @@
     "desconto": 0.514,
     "espelho": true,
     "id": "MLB45523599",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 170.0,
     "titulo": "Bicicleta Equilíbrio Infantil Z-rader Kids Aro 12 C/ Cesto Amarelo"
-   },
-   {
-    "desconto": 0.424,
-    "espelho": true,
-    "id": "MLB17336206",
-    "no_lote": true,
-    "preco": 74.24,
-    "titulo": "Huggies Tripla Proteção Fralda g 78 Unidades"
    },
    {
     "desconto": 0.415,
@@ -63066,15 +62717,23 @@
     "desconto": 0.482,
     "espelho": true,
     "id": "MLB41746561",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 496.9,
     "titulo": "LEGO® Wicked Bem-vindo ao brinquedo Emerald City 75684"
+   },
+   {
+    "desconto": 0.555,
+    "espelho": true,
+    "id": "MLB54507380",
+    "no_lote": true,
+    "preco": 138.0,
+    "titulo": "Escolar Luxcel Rodas Lancheira Batman 10l Mochila Ic42302bm Vermelho Liso"
    },
    {
     "desconto": 0.436,
     "espelho": true,
     "id": "MLB67162181",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 180.44,
     "titulo": "Rummikub Grow Jogo Tabuleiro Brinquedo Criança Inteligência"
    },
@@ -63082,7 +62741,7 @@
     "desconto": 0.495,
     "espelho": true,
     "id": "MLB80718416",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 196.0,
     "titulo": "Cadeira de Alimentação Infantil Bebê Alta com Bandeja Removível Cinza"
    },
@@ -63098,7 +62757,7 @@
     "desconto": 0.429,
     "espelho": true,
     "id": "MLB50515032",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 68.49,
     "titulo": "Peniquinho Bebê Troninho Musical Desfralde Zebra Maxi Baby"
    },
@@ -63114,7 +62773,7 @@
     "desconto": 0.277,
     "espelho": true,
     "id": "MLB70597711",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 419.0,
     "titulo": "Berço Chiqueirinho Bebê 0-18kg Joly Baby Style - Portátil Cor Rosa"
    },
@@ -63122,7 +62781,7 @@
     "desconto": 0.384,
     "espelho": true,
     "id": "MLB61700638",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 923.23,
     "titulo": "Travel System Cosco Kids, Toffy Trio, Rosa Listras"
    },
@@ -63130,7 +62789,7 @@
     "desconto": 0.449,
     "espelho": true,
     "id": "MLB77434184",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 32.99,
     "titulo": "Protetor De Colchão Impermeável Berço Americano Quadriculado Rosa"
    },
@@ -63154,7 +62813,7 @@
     "desconto": 0.242,
     "espelho": true,
     "id": "MLB68998948",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 599.0,
     "titulo": "Cadeirinha Infantil Para Carro Omni Multikids 0 A 36kg Preto E Cinza i-Size Com "
    },
@@ -63162,7 +62821,7 @@
     "desconto": 0.279,
     "espelho": true,
     "id": "MLB44895198",
-    "no_lote": false,
+    "no_lote": true,
     "preco": 64.9,
     "titulo": "Blocos De Montar 77053 Animal Crossing 78 Peças Lego"
    },
@@ -63181,17 +62840,9 @@
     "no_lote": true,
     "preco": 55.12,
     "titulo": "Garrafa De Alumínio Infantil C/ Canudo Fun 450ml Girafa Buba"
-   },
-   {
-    "desconto": 0.262,
-    "espelho": true,
-    "id": "MLB62786277",
-    "no_lote": false,
-    "preco": 221.46,
-    "titulo": "Conjunto de aceleradores LEGO® Star Wars Cobb Vanth 75437"
    }
   ],
-  "total": 43
+  "total": 44
  },
  "fotos_hash": {
   "MLB10923645": [
@@ -63365,6 +63016,10 @@
   "MLB23882990": [
    "dcfcf82b397921e0",
    "2026-11-21T17:39-03:00"
+  ],
+  "MLB23893374": [
+   "e8b830b49edec5cc",
+   "2026-12-15T08:02-03:00"
   ],
   "MLB23976833": [
    "e1d8e0f80c86cc60",
@@ -64950,6 +64605,10 @@
    "1f11090aa19b17a7",
    "2026-12-04T19:31-03:00"
   ],
+  "SHP20900551199": [
+   "a4a4a4a998ac6cee",
+   "2026-12-15T08:09-03:00"
+  ],
   "SHP20997786796": [
    "0e820498d9f4d4c4",
    "2026-12-11T08:10-03:00"
@@ -65421,6 +65080,10 @@
   "SHP22499253929": [
    "cccecccccceccccc",
    "2026-11-27T10:59-03:00"
+  ],
+  "SHP22592591252": [
+   "8098dcd2e6e6e4c5",
+   "2026-12-15T08:09-03:00"
   ],
   "SHP22593013707": [
    "33d0d570b18292b2",
@@ -67683,12 +67346,6 @@
   }
  },
  "hist_dia": {
-  "2026-11-15": {
-   "com_cupom": 9,
-   "cupons": 7,
-   "posts": 100,
-   "shopee": 50
-  },
   "2026-11-16": {
    "com_cupom": 8,
    "cupons": 9,
@@ -67878,6 +67535,12 @@
    "cupons": 5,
    "posts": 77,
    "shopee": 60
+  },
+  "2026-12-15": {
+   "com_cupom": 1,
+   "copias": 3,
+   "posts": 7,
+   "shopee": 5
   }
  },
  "links": {
@@ -70538,7 +70201,6 @@
   }
  },
  "membros_hist": {
-  "2026-11-15": 2,
   "2026-11-16": 2,
   "2026-11-17": 2,
   "2026-11-18": 2,
@@ -70567,10 +70229,11 @@
   "2026-12-11": 2,
   "2026-12-12": 2,
   "2026-12-13": 2,
-  "2026-12-14": 2
+  "2026-12-14": 2,
+  "2026-12-15": 2
  },
- "membros_lido_em": "2026-12-14T21",
- "numeros_em": "2026-12-14T21:42-03:00",
+ "membros_lido_em": "2026-12-15T08",
+ "numeros_em": "2026-12-15T08:02-03:00",
  "pacote_enviado": "2026-11-08",
  "pacote_usados": {
   "MLB17876024": "2026-11-08",
@@ -71196,6 +70859,12 @@
    "preco": 22.53,
    "quando": "2026-11-21T17:39-03:00",
    "titulo": "Tinta PVA Fosca Verde Maçã 100ml Acrilex Para Artesanato em Madeira MDF"
+  },
+  "MLB23893374": {
+   "desconto": 0.315,
+   "preco": 683.99,
+   "quando": "2026-12-15T08:02-03:00",
+   "titulo": "Travel System Cosco Kids, Reverse, 0 a 15kg, Rosa Rajado"
   },
   "MLB24026269": {
    "desconto": 0.25,
@@ -71842,6 +71511,12 @@
    "preco": 111.98,
    "quando": "2026-12-07T12:43-03:00",
    "titulo": "Lego Harry Potter Ford Anglia Voador - 76424"
+  },
+  "MLB34837081": {
+   "desconto": 0.527,
+   "preco": 329.9,
+   "quando": "2026-12-15T08:02-03:00",
+   "titulo": "Maxi Baby Comfy 20962 Cor Cinza Berço Moisés Portátil Com Balanço 9kgs"
   },
   "MLB35090823": {
    "desconto": 0.352,
@@ -75675,27 +75350,27 @@
   }
  },
  "posts_dia": {
-  "dia": "2026-12-14",
+  "dia": "2026-12-15",
   "itens": [
    {
     "a_partir": false,
     "categoria": "outros",
     "cupom": false,
-    "de": 999.99,
-    "fonte": "blackoutmamaeebebe",
+    "de": 698.15,
+    "fonte": "clubekotascriancas",
     "hora": "08:02",
-    "id": "MLB74536232",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_861400-MLA112555443652_062026-F.jpg",
-    "link": "https://meli.la/1uWRaqV",
-    "link_wa": "https://meli.la/1uWRaqV",
+    "id": "MLB34837081",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_993858-MLU75335887809_032024-F.jpg",
+    "link": "https://meli.la/1jkxjKk",
+    "link_wa": "https://meli.la/1jkxjKk",
     "loja": "ml",
     "normal": null,
     "nota": 0,
-    "preco": 404.16,
+    "preco": 329.9,
     "repete": null,
     "selo": null,
     "tipo": "catalogo",
-    "titulo": "Mini Berço Montessoriano De Chão Com Colchão e Proteção Lateral em Espuma Modelo Lyra Para Quartos Pequenos",
+    "titulo": "Maxi Baby Comfy 20962 Cor Cinza Berço Moisés Portátil Com Balanço 9kgs",
     "vendas": 0,
     "vitrine": false
    },
@@ -75703,88 +75378,66 @@
     "a_partir": false,
     "categoria": "passeio",
     "cupom": true,
-    "de": null,
-    "fonte": "agirafinhababy",
+    "de": 999.0,
+    "fonte": "blackoutmamaeebebe",
     "hora": "08:02",
-    "id": "MLB19994576",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_794828-MLA100074250925_122025-F.jpg",
-    "link": "https://meli.la/24TmcUi",
-    "link_wa": "https://meli.la/24TmcUi",
+    "id": "MLB23893374",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_958317-MLA99956261033_112025-F.jpg",
+    "link": "https://meli.la/2ENwT6K",
+    "link_wa": "https://meli.la/2ENwT6K",
     "loja": "ml",
-    "normal": 679.0,
+    "normal": null,
     "nota": 0,
-    "preco": 299.0,
+    "preco": 683.99,
     "repete": null,
-    "selo": null,
+    "selo": 30,
     "tipo": "catalogo",
-    "titulo": "Bebê Conforto Cosco Kids, Wizz, 0 a 13kg, Rosa",
+    "titulo": "Travel System Cosco Kids, Reverse, 0 a 15kg, Rosa Rajado",
     "vendas": 0,
     "vitrine": false
    },
    {
+    "a_partir": true,
+    "categoria": "roupa",
+    "cupom": false,
+    "de": null,
+    "fonte": null,
+    "hora": "08:09",
+    "id": "SHP20098021991",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mv7ce468sn40a4",
+    "link": "https://s.shopee.com.br/4B2JDDXlhI",
+    "link_wa": "https://s.shopee.com.br/907Yy6FVRN",
+    "loja": "shopee",
+    "normal": null,
+    "nota": 4.9,
+    "preco": 16.9,
+    "repete": null,
+    "selo": null,
+    "tipo": null,
+    "titulo": "Papete Infantil Masculina Sandália Menino Flexível Confortável e Macia",
+    "vendas": 2075,
+    "vitrine": false
+   },
+   {
     "a_partir": false,
     "categoria": "roupa",
     "cupom": false,
     "de": null,
     "fonte": null,
-    "hora": "08:08",
-    "id": "SHP58271144292",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mumffsbn1ern61",
-    "link": "https://s.shopee.com.br/30qKE3wG1f",
-    "link_wa": "https://s.shopee.com.br/40irPtsRzx",
+    "hora": "08:09",
+    "id": "SHP22097368520",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ls72nqbpb21we5",
+    "link": "https://s.shopee.com.br/qlrFRON8l",
+    "link_wa": "https://s.shopee.com.br/LpaeWQLPk",
     "loja": "shopee",
     "normal": null,
     "nota": 4.7,
-    "preco": 23.9,
+    "preco": 27.89,
     "repete": null,
     "selo": null,
     "tipo": null,
-    "titulo": "Kit Roupa de Bebê Natal Short e Body Mesversário Temático Body Bebê Menino Menina Unissex Roupinha",
-    "vendas": 1850,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "08:08",
-    "id": "SHP23294234679",
-    "imagem": "https://cf.shopee.com.br/file/br-11134201-820lb-mvxn65hekdmrea",
-    "link": "https://s.shopee.com.br/8VBGmZIQAP",
-    "link_wa": "https://s.shopee.com.br/9pgeN1DLTY",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 36.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Camiseta infantil menino bebê Festas Natal Fim de ano verao",
-    "vendas": 557,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "08:08",
-    "id": "SHP26395433185",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mr7nzzwd1y4ld3",
-    "link": "https://s.shopee.com.br/70MT0MWoCr",
-    "link_wa": "https://s.shopee.com.br/9fNEBGMj3p",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 44.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Biquini Infantil com Shortinho/ Moda praia menina proteção UV. Roupa de banho criança",
-    "vendas": 326,
+    "titulo": "kit 4 peças mijão calça e body manga longa infantil bebe masculino e feminino",
+    "vendas": 1410,
     "vitrine": false
    },
    {
@@ -75792,131 +75445,43 @@
     "categoria": "roupa",
     "cupom": false,
     "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "08:08",
-    "id": "SHP22293901054",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-motzc2o6xclhb6",
-    "link": "https://s.shopee.com.br/40irRL0yhN",
-    "link_wa": "https://s.shopee.com.br/4fyYEYyRLZ",
+    "fonte": "alebabykids",
+    "hora": "08:09",
+    "id": "SHP22592591252",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvlvtmpx7w8wf2",
+    "link": "https://s.shopee.com.br/4LLjQGW9Sz",
+    "link_wa": "https://s.shopee.com.br/1Li7qkhi66",
     "loja": "shopee",
     "normal": null,
-    "nota": 5.0,
-    "preco": 49.0,
+    "nota": 4.9,
+    "preco": 74.99,
     "repete": null,
     "selo": null,
     "tipo": null,
-    "titulo": "Conjunto bebê menina bordado blusa com botões short fofinha",
-    "vendas": 230,
+    "titulo": "3 Macacão Calor Verão Bebê Amore Curto Sortido Menina e Menino Algodão",
+    "vendas": 442,
     "vitrine": false
    },
    {
-    "a_partir": false,
-    "categoria": "brinquedo",
+    "a_partir": true,
+    "categoria": "roupa",
     "cupom": false,
     "de": null,
     "fonte": "boomdescontos",
-    "hora": "08:08",
-    "id": "SHP58256913452",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mls963ncuyva3c",
-    "link": "https://s.shopee.com.br/2LadSaqRbS",
-    "link_wa": "https://s.shopee.com.br/907XOqR44s",
+    "hora": "08:09",
+    "id": "SHP20900551199",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqxg44fd8efa95",
+    "link": "https://s.shopee.com.br/gSR3x8wWk",
+    "link_wa": "https://s.shopee.com.br/1W1Y3U5lpz",
     "loja": "shopee",
     "normal": null,
-    "nota": 4.9,
+    "nota": 4.7,
     "preco": 24.9,
     "repete": null,
     "selo": null,
     "tipo": null,
-    "titulo": "Jogo Pula Pirata Barril Grande Com 10x16cm e 16 Espadas Brinquedo Infantil Educativo Interativo Divertido",
-    "vendas": 968,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "passeio",
-    "cupom": false,
-    "de": 189.99,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "09:12",
-    "id": "MLB50615521",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_830243-MLA109309714236_042026-F.jpg",
-    "link": "https://meli.la/1X3YCwu",
-    "link_wa": "https://meli.la/1X3YCwu",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 114.99,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Canguru Ergonômico Baby Bear 12 Posições Azul Marinho Premium 4 em 1",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 51.04,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "09:12",
-    "id": "MLB18392647",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_944831-MLA110297599476_052026-F.jpg",
-    "link": "https://meli.la/2C4wyFs",
-    "link_wa": "https://meli.la/2C4wyFs",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 39.99,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Fralda Turma da Mônica Baby Qu4trosec P com 62 Unidades",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "09:22",
-    "id": "SHP58258069601",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mmj9izbplurk4a",
-    "link": "https://s.shopee.com.br/8Krqes9X3r",
-    "link_wa": "https://s.shopee.com.br/8fUh3U8GNx",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 49.98,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit Manta + Naninha Bebê Fleece Pipoquinha | Super Macio e Quentinho",
-    "vendas": 620,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "fralda",
-    "cupom": false,
-    "de": 222.05,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "09:22",
-    "id": "SHP23692559819",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbl5-lmys8lvldix126",
-    "link": "https://s.shopee.com.br/BW8wDMWWq",
-    "link_wa": "https://s.shopee.com.br/9KkNr3o2WE",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 169.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Fralda Pampers Confort Sec Jumbo Plus XG com 116un",
-    "vendas": 3165,
+    "titulo": "Kit 3 Bermudas Bebê Menino Neném Baby Moletinho Algodão Masculino Verão Casual Roupas Shorts Lisa Dia a Dia Ki",
+    "vendas": 321,
     "vitrine": false
    },
    {
@@ -75924,1487 +75489,21 @@
     "categoria": "fralda",
     "cupom": false,
     "de": null,
-    "fonte": null,
-    "hora": "09:22",
-    "id": "SHP23393053571",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-muupredvyi9se5",
-    "link": "https://s.shopee.com.br/7fc9sUqf31",
-    "link_wa": "https://s.shopee.com.br/5LEF6CzTYN",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 43.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN",
-    "vendas": 3601,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": "boomdescontos",
-    "hora": "09:22",
-    "id": "SHP22498709781",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mswsbngk0006f9",
-    "link": "https://s.shopee.com.br/7VIjgjqpV1",
-    "link_wa": "https://s.shopee.com.br/6AnM6HvuDc",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 43.28,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Jogo de Tabuleiro Stop Caça Palavras Português Responda Rápido Infantil Jogos Clássicos",
-    "vendas": 336,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "fralda",
-    "cupom": false,
-    "de": 222.05,
-    "fonte": "clubekotascriancas",
-    "hora": "09:22",
-    "id": "SHP22792565843",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmt-lmyxch0l3uizbb",
-    "link": "https://s.shopee.com.br/8Krp8oKIx6",
-    "link_wa": "https://s.shopee.com.br/4qHwyNXDSg",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 169.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Fralda Pampers Confort Sec Jumbo Plus XXG com 112un",
-    "vendas": 608,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 63.03,
-    "fonte": "OfertasdaAdil",
-    "hora": "10:32",
-    "id": "MLB17336067",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_890717-MLA99920275949_112025-F.jpg",
-    "link": "https://meli.la/1PSZayL",
-    "link_wa": "https://meli.la/1PSZayL",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 43.98,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Huggies Fralda Descartável Máxima Proteção P - 48 Un Sem Gênero",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 51.04,
     "fonte": "blackoutmamaeebebe",
-    "hora": "10:32",
-    "id": "MLB18392651",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_908623-MLA111032843377_042026-F.jpg",
-    "link": "https://meli.la/2iDJHoN",
-    "link_wa": "https://meli.la/2iDJHoN",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 39.99,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Fralda Descartável Turma da Mônica Baby XG Pacote 42 Unidades",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "fralda",
-    "cupom": false,
-    "de": 44.9,
-    "fonte": null,
-    "hora": "10:41",
-    "id": "SHP22597636169",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-max5sj72ie8f28",
-    "link": "https://s.shopee.com.br/2Vu3ncVGHH",
-    "link_wa": "https://s.shopee.com.br/1Cip1emLo",
+    "hora": "08:09",
+    "id": "SHP20497748550",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5c-lwypqrphxvmu86",
+    "link": "https://s.shopee.com.br/1gKyG90AQk",
+    "link_wa": "https://s.shopee.com.br/2Laf3MxyNO",
     "loja": "shopee",
     "normal": null,
     "nota": 4.9,
-    "preco": 38.02,
+    "preco": 149.9,
     "repete": null,
     "selo": null,
     "tipo": null,
-    "titulo": "Promo Pack 4 Lenços Umedecidos Free Wipes nº 2 – Higiene Completa (200 un.)",
-    "vendas": 1512,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "higiene",
-    "cupom": false,
-    "de": 54.99,
-    "fonte": null,
-    "hora": "10:41",
-    "id": "SHP23693223002",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lz575a3eoft2f3",
-    "link": "https://s.shopee.com.br/W8zQH7ufG",
-    "link_wa": "https://s.shopee.com.br/9AQxkCbGNB",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 47.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas",
-    "vendas": 7739,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "clubekotascriancas",
-    "hora": "10:41",
-    "id": "SHP22498646279",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavtnidt0tjjc8",
-    "link": "https://s.shopee.com.br/2Vu3oIn0og",
-    "link_wa": "https://s.shopee.com.br/1BOgDqsQro",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 24.1,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Capa para Documentos do bebê - Porta Certidão de Nascimento",
-    "vendas": 705,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "10:41",
-    "id": "SHP23698208217",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6blco9ot12q08",
-    "link": "https://s.shopee.com.br/50bOnKXKcX",
-    "link_wa": "https://s.shopee.com.br/A004kWEMj5",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 144.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "KIT C/3 Bepantol Baby Creme 120G - Pomada De Assadura Original",
-    "vendas": 676,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "clubekotascriancas",
-    "hora": "10:41",
-    "id": "SHP47067396248",
-    "imagem": "https://cf.shopee.com.br/file/br-11134201-820mc-muikspmwedj4b5",
-    "link": "https://s.shopee.com.br/7fc9yYfV0d",
-    "link_wa": "https://s.shopee.com.br/7fc9yYfdY2",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 12.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "KIT 10 Máscaras infantis KN95. Proteção respiratória PFF2",
-    "vendas": 588,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 197.75,
-    "fonte": "OfertasdaAdil",
-    "hora": "11:40",
-    "id": "MLB17336059",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_787625-MLA99442296758_112025-F.jpg",
-    "link": "https://meli.la/1fr7e3a",
-    "link_wa": "https://meli.la/1fr7e3a",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 145.67,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Huggies Fralda Descartável Máxima Proteção M - 172 Un Sem Gênero",
-    "vendas": 0,
-    "vitrine": true
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 51.04,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "11:40",
-    "id": "MLB18392608",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_738296-MLA110297780960_052026-F.jpg",
-    "link": "https://meli.la/1wYBGNu",
-    "link_wa": "https://meli.la/1wYBGNu",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 39.99,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Fralda Descartável Turma da Mônica Baby M 50 Unidades 12 h",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "11:52",
-    "id": "SHP42611910801",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mut9yupc1iiob8",
-    "link": "https://s.shopee.com.br/4B2HrXzia2",
-    "link_wa": "https://s.shopee.com.br/40irfF0Hep",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 5.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Barbie Fluffy and Cozy",
-    "vendas": 2601,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "11:52",
-    "id": "SHP58257712601",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mt4aj74z0cuc2e",
-    "link": "https://s.shopee.com.br/60Tw3EkWQw",
-    "link_wa": "https://s.shopee.com.br/9fNEPyWdGf",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 46.36,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Short Bermuda Infantil Juvenil Tactel Menino Praia Com Bolso  Premium Escola Lazer",
-    "vendas": 1729,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "11:52",
-    "id": "SHP22797071210",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln33nzdbuo5g18",
-    "link": "https://s.shopee.com.br/LpZJIKqaz",
-    "link_wa": "https://s.shopee.com.br/AUwLPyiDF7",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 70.4,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "KIT 03 Camisolas Amamentação com Detalhe em Renda Saída Maternidade Grávida Gestante Lactante.",
-    "vendas": 416,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "11:52",
-    "id": "SHP22494274076",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyf-mcrvs9be51s0a1",
-    "link": "https://s.shopee.com.br/4Vf8HOc4lp",
-    "link_wa": "https://s.shopee.com.br/AUwLQQEp3L",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 39.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Conjunto Pijama Brilha no Escuro Personagens Menino Infantil Mickey Homem Aranha Malha Levinha",
-    "vendas": 2056,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "11:52",
-    "id": "SHP58217208983",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mu4zyk9wlkoy58",
-    "link": "https://s.shopee.com.br/9fNERFn34L",
-    "link_wa": "https://s.shopee.com.br/1Li6VwIuV9",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 71.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "682 -Tenda Barraca De Praia Jardim Portátil Para Bebês e Crianças Com Piscina",
-    "vendas": 486,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 149.9,
-    "fonte": "clubekotascriancas",
-    "hora": "12:55",
-    "id": "MLB76323083",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_820189-MLA118084702022_102026-F.jpg",
-    "link": "https://meli.la/25F2pmS",
-    "link_wa": "https://meli.la/25F2pmS",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 69.81,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Maleta Container Com 48 Carrinhos Inclui Tapete Pista E Estacionamento Brinquedo Infantil Presente Criança",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 139.9,
-    "fonte": "promohypebaby",
-    "hora": "12:55",
-    "id": "MLB43204201",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_757844-MLA97988766287_112025-F.jpg",
-    "link": "https://meli.la/2fmrE7d",
-    "link_wa": "https://meli.la/2fmrE7d",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 59.9,
-    "repete": {
-     "bloqueado": false,
-     "menor": 98.95,
-     "mesmo_anuncio": false,
-     "pela_foto": false,
-     "preco": 98.95,
-     "quando": "2026-12-13T14:27-03:00",
-     "queda": 0.395,
-     "vezes": 1
-    },
-    "selo": 27,
-    "tipo": "catalogo",
-    "titulo": "Bicicleta Equilíbrio Brinq Kids Sem Pedal Andador Infantil Azul 4 Rodas",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "13:03",
-    "id": "SHP58257672417",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mv5firl79slc2c",
-    "link": "https://s.shopee.com.br/1BOgMvKb3L",
-    "link_wa": "https://s.shopee.com.br/2Vu3xNFacw",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 58.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "macacão curto infantil Feminino Elegante com cinto tecido alfaiataria premium",
-    "vendas": 3781,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "quarto",
-    "cupom": false,
-    "de": 28.9,
-    "fonte": null,
-    "hora": "13:03",
-    "id": "SHP23092250306",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mp0vp3i1r9xf55",
-    "link": "https://s.shopee.com.br/4B2HwislHM",
-    "link_wa": "https://s.shopee.com.br/40irkPtOcL",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 25.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Jogo Lençol Solteiro 02 Peças Microfibra Estampas Infantis Criança Azul Rosa Verde",
-    "vendas": 3889,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "13:03",
-    "id": "SHP58222157650",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mv3bt6pkks8x9d",
-    "link": "https://s.shopee.com.br/907XhuX5Rj",
-    "link_wa": "https://s.shopee.com.br/7fcA7Scdzq",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 38.89,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Balde de Praia Infantil Castelo de Areia Palácio Encantado Kit Brinquedos com Moldes",
-    "vendas": 380,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 690.0,
-    "fonte": "clubekotascriancas",
-    "hora": "13:55",
-    "id": "MLB80524557",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_963427-MLA119268739679_102026-F.jpg",
-    "link": "https://meli.la/1JHwn2G",
-    "link_wa": "https://meli.la/1JHwn2G",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 245.8,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Carrinho Bebê Passeio Dobrável Leve Guarda Chuva Até 15kg - Preto/Preto",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "higiene",
-    "cupom": false,
-    "de": 77.9,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "13:55",
-    "id": "MLB28368344",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_896192-MLA116104875284_092026-F.jpg",
-    "link": "https://meli.la/32SXnV5",
-    "link_wa": "https://meli.la/32SXnV5",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 40.41,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Rede de proteção para banheira Buba - Rosa",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "14:04",
-    "id": "SHP54216160577",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-ms342yxlwd8n10",
-    "link": "https://s.shopee.com.br/60TwC0OpZ1",
-    "link_wa": "https://s.shopee.com.br/qlq2ViZJi",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 39.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Sandália Infantil Menina Colorida Feminina Festa com Brilho e Fivela",
-    "vendas": 4192,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": 70.0,
-    "fonte": null,
-    "hora": "14:04",
-    "id": "SHP58254532564",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mibic3sqygw11a",
-    "link": "https://s.shopee.com.br/3VmbDn6zEh",
-    "link_wa": "https://s.shopee.com.br/70MTODy3rY",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 29.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 2 Pares Sandalia Feminina Papete Plastico Infantil  Sandalia Feminina Varias Cores",
-    "vendas": 1915,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 584.94,
-    "fonte": "clubekotascriancas",
-    "hora": "14:37",
-    "id": "MLB21669792",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_976359-MLA95942574863_102025-F.jpg",
-    "link": "https://meli.la/1VYU8eL",
-    "link_wa": "https://meli.la/1VYU8eL",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 380.21,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Cadeira De Balanço Para Bebê Mastela Techno Premium Elétrica Cinza",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "alimentacao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "14:38",
-    "id": "SHP23799515857",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824jg-mpy5c258uebk3f",
-    "link": "https://s.shopee.com.br/50bP2ZhAyC",
-    "link_wa": "https://s.shopee.com.br/4qHyqGhoJD",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 19.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit Refeição Infantil Prato Com Divisórias P/ Papinha Bebê Pratinho /Jogo Alimentação",
-    "vendas": 2172,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "alimentacao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "14:38",
-    "id": "SHP23799021337",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvl-mmo77rahbw1w14",
-    "link": "https://s.shopee.com.br/A0050Bmpva",
-    "link_wa": "https://s.shopee.com.br/9AQy0epfIf",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 18.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Copo de Transição Infantil 250ml com Canudo Antivazamento Copo de Bebê",
-    "vendas": 858,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 239.0,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "15:03",
-    "id": "MLB18568479",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_871260-MLA123387050879_122026-F.jpg",
-    "link": "https://meli.la/1M7bfkD",
-    "link_wa": "https://meli.la/1M7bfkD",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 160.9,
-    "repete": null,
-    "selo": 19,
-    "tipo": "catalogo",
-    "titulo": "Brastoy Boneca Bebê Reborn Princesa Rosa 55cm Silicone",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "15:06",
-    "id": "SHP58213107256",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mpum1qmrl5vk27",
-    "link": "https://s.shopee.com.br/5AupGoBfQs",
-    "link_wa": "https://s.shopee.com.br/50bP4VCIlr",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 19.48,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Alicate Aplicador De Botão De Pressão 9mm Kit Com 100 Botões Metálicos Para Costura Artesanato Roupa Bebê",
-    "vendas": 4919,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "15:06",
-    "id": "SHP58200154387",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi0483t4pon4b",
-    "link": "https://s.shopee.com.br/4qHysfs5Q1",
-    "link_wa": "https://s.shopee.com.br/50bP4yrWLO",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 21.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Body Bebê Infantil Temático de Natal Papai Noel Mamãe Noel Confortável Macio Promoção Envio Rápido",
-    "vendas": 1184,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "clubekotascriancas",
-    "hora": "15:06",
-    "id": "SHP23192131162",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mvgii3ijp1qb4c",
-    "link": "https://s.shopee.com.br/2qWuVLUobt",
-    "link_wa": "https://s.shopee.com.br/4fyYgiRp4X",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 36.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Chapéu Bucket Infantil Homem Aranha com Óculos de Sol Praia",
-    "vendas": 237,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "15:06",
-    "id": "SHP22296849579",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn5-llcmzn1032blc9",
-    "link": "https://s.shopee.com.br/2Ladujp1rm",
-    "link_wa": "https://s.shopee.com.br/40irtnj64K",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 91.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 12 Pomadas Para Prevenção De Assaduras Babymed Rosa 45g",
-    "vendas": 415,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "15:06",
-    "id": "SHP20697746685",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-ms5zjgoyyeiu3f",
-    "link": "https://s.shopee.com.br/6fjd5DUPD1",
-    "link_wa": "https://s.shopee.com.br/1BOgX6pggK",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 78.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 2 - Lenços Huggies Hidratação e Nutrição Contra Assaduras 4x48Un",
-    "vendas": 279,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "16:07",
-    "id": "SHP22793967394",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9g2lajue7g963",
-    "link": "https://s.shopee.com.br/6AnMWovdCl",
-    "link_wa": "https://s.shopee.com.br/AUwLgmf8Ph",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 12.5,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit  Quebra Cabeças Educativos Infantil 3d Diy Feito À Mão Presente",
-    "vendas": 2521,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "higiene",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "16:07",
-    "id": "SHP23499368309",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82630-mlt0ehfzuosic2",
-    "link": "https://s.shopee.com.br/8AYQuxpdj7",
-    "link_wa": "https://s.shopee.com.br/AAJVIdhxPN",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 8.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "50/100/150/200 Pçs Fio Dental Infantil em Forma de Arco Ultra Fino – Limpeza para Crianças | Pronto Entrega",
-    "vendas": 12299,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "16:38",
-    "id": "SHP58268073953",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mt3s3lhm34lj08",
-    "link": "https://s.shopee.com.br/8AYQwWGrAY",
-    "link_wa": "https://s.shopee.com.br/60TwMXP2J9",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 42.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Conjunto infantil Bermuda e camisa menino coleção verão.",
-    "vendas": 3008,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "higiene",
-    "cupom": false,
-    "de": 14.99,
-    "fonte": null,
-    "hora": "16:38",
-    "id": "SHP21797669729",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6t-lu0y4moshrnzd2",
-    "link": "https://s.shopee.com.br/5fr5yMszof",
-    "link_wa": "https://s.shopee.com.br/4qHyypwAWF",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 9.83,
-    "repete": {
-     "bloqueado": false,
-     "menor": 27.8,
-     "mesmo_anuncio": false,
-     "pela_foto": false,
-     "preco": 27.8,
-     "quando": "2026-12-12T20:33-03:00",
-     "queda": 0.646,
-     "vezes": 3
-    },
-    "selo": 30,
-    "tipo": null,
-    "titulo": "Kit Lenços/Toalhas Umedecida  Kit Higiene Bebe Promoção",
-    "vendas": 654,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "17:19",
-    "id": "SHP21497990187",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mt6st5ngosud5d",
-    "link": "https://s.shopee.com.br/9pgeyTm3p2",
-    "link_wa": "https://s.shopee.com.br/80F0n6t6o3",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 26.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit Brinquedo de Praia Infantil Baldinho Areia Regador Pazinha Verão Castelinho",
-    "vendas": 1358,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "17:19",
-    "id": "SHP23594681691",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mvold2lkykg2d0",
-    "link": "https://s.shopee.com.br/1Li6rLNy6l",
-    "link_wa": "https://s.shopee.com.br/BW9TCSLDK",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 39.89,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit Baldinho de Praia Infantil 8 Peças com Pá Rastelo Peneira e Forminhas de Areia",
-    "vendas": 604,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "17:19",
-    "id": "SHP20297974464",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxl-m1ivzp3brvwo0b",
-    "link": "https://s.shopee.com.br/80F0o0Nkzw",
-    "link_wa": "https://s.shopee.com.br/907XzqJwyE",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 62.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Cueiro Flanelado 1,00 m x 80 cm Baby Joy Fábula",
-    "vendas": 249,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": "boomdescontos",
-    "hora": "17:19",
-    "id": "SHP23897709508",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msupe6ouchzab2",
-    "link": "https://s.shopee.com.br/2Vu4GMjhMG",
-    "link_wa": "https://s.shopee.com.br/1qeNT8mEjF",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 38.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 2 Vestidos Estampados Infantil Juvenil Feminino/Menina Sortidos em Cotton Tam 1 Ao 14",
-    "vendas": 236,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": 129.99,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "18:05",
-    "id": "MLB9412100",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_744134-MLA113111891596_072026-F.jpg",
-    "link": "https://meli.la/1CDVwho",
-    "link_wa": "https://meli.la/1CDVwho",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 87.58,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Jogo Detetive Com Aplicativo Estrela em Português",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "18:14",
-    "id": "SHP23394630338",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mwkpk75s6o764f",
-    "link": "https://s.shopee.com.br/6VQD47WDq9",
-    "link_wa": "https://s.shopee.com.br/40is5WfsRu",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 78.97,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Jogo De Bingo Metal Brinquedo Infantil Profissional Globo Completo Com Cartela 75 bolas Presente Natal",
-    "vendas": 1160,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "alimentacao",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "18:14",
-    "id": "SHP23493179837",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mvr81k6uhypz04",
-    "link": "https://s.shopee.com.br/9V3oe0Ba0j",
-    "link_wa": "https://s.shopee.com.br/LpZj9k42Q",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 40.98,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Conjunto de Alimentação em Silicone para Bebê com Ventosa, Colher, Garfo, Canudo e Babador – 8 Peças",
-    "vendas": 3622,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "higiene",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "18:14",
-    "id": "SHP12595502610",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mvnkdhsmgr9dba",
-    "link": "https://s.shopee.com.br/6fjdHKDMmk",
-    "link_wa": "https://s.shopee.com.br/2gDUVySau6",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 36.7,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 2 unidades - Toalhas Capuz  e Orelhinha infantil nenê recém nascido estampado tecido felpudo",
-    "vendas": 1075,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": 119.9,
-    "fonte": "promobytebaby",
-    "hora": "18:40",
-    "id": "MLB67746701",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_676065-MLA110243997819_042026-F.jpg",
-    "link": "https://meli.la/1p4ugad",
-    "link_wa": "https://meli.la/1p4ugad",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 49.9,
-    "repete": {
-     "bloqueado": false,
-     "menor": 64.9,
-     "mesmo_anuncio": true,
-     "pela_foto": false,
-     "preco": 64.9,
-     "quando": "2026-12-12T17:54-03:00",
-     "queda": 0.231,
-     "vezes": 1
-    },
-    "selo": 30,
-    "tipo": "catalogo",
-    "titulo": "Cozinha Infantil Brinquedo Com Luz 33 Acessórios Sai Água Rosa",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "18:47",
-    "id": "SHP58217941861",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mszm7i9n5iiu3c",
-    "link": "https://s.shopee.com.br/1gKxLMRkvL",
-    "link_wa": "https://s.shopee.com.br/7VIkI55tNx",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 13.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "30/20/10/5 Conjunto Crianças Pintura Brinquedos Cor Fundo Aquarela Graffiti",
-    "vendas": 1884,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "festa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "18:47",
-    "id": "SHP58209523085",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnfx5d6mk1s056",
-    "link": "https://s.shopee.com.br/5qAWJQSfrq",
-    "link_wa": "https://s.shopee.com.br/AKcvfhBTTb",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 22.2,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 10/15/20/25/30 Bolhas de Sabão 60ml Escolha seu TEMA | Lembrancinha Festa Infantil prenda junina dia das c",
-    "vendas": 2727,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "19:05",
-    "id": "SHP58220972134",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mujvyf6ejjlv6e",
-    "link": "https://s.shopee.com.br/6VQD7WHWS7",
-    "link_wa": "https://s.shopee.com.br/2gDUYTW2xo",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 39.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 3 Calças Legging Infantil Menina Elástico Cotton Sem Pelúcia Elastano Escolar",
-    "vendas": 1432,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "19:05",
-    "id": "SHP45212133436",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mp19i28wighxf7",
-    "link": "https://s.shopee.com.br/1BOgmCgpE1",
-    "link_wa": "https://s.shopee.com.br/2qWulGaxhp",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 29.67,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Babuche Papete Infantil MCQueen Menina Menino Confortável Leve Vermelho Personagem",
-    "vendas": 1166,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": 139.99,
-    "fonte": null,
-    "hora": "19:40",
-    "id": "SHP20197109515",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mwhmfs3ywlq982",
-    "link": "https://s.shopee.com.br/1Li70YDIjv",
-    "link_wa": "https://s.shopee.com.br/3LTBOEA196",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 50.4,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "CASINHA de brinquedo infantil masculino feminino (zp-1728)",
-    "vendas": 1358,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "19:40",
-    "id": "SHP22399146737",
-    "imagem": "https://cf.shopee.com.br/file/br-11134201-820lq-mv3vqkje4mbna1",
-    "link": "https://s.shopee.com.br/5VXfyf3eqH",
-    "link_wa": "https://s.shopee.com.br/gSQDmLiML",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 50.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Vestido mamãe Noel conjunto papai Noel roupa infantil fantasia menino e menina Natal fim de ano festa escola",
-    "vendas": 831,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "higiene",
-    "cupom": false,
-    "de": null,
-    "fonte": "clubekotascriancas",
-    "hora": "19:40",
-    "id": "SHP41534014188",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-msgskmo4t62y3d",
-    "link": "https://s.shopee.com.br/3qPRzsyOve",
-    "link_wa": "https://s.shopee.com.br/gSQE4A2l2",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 12.49,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Escova de Dentes Retrátil de Cerdas Macias para Bebês e Crianças com Tema de Tom e Jerry",
-    "vendas": 218,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "20:10",
-    "id": "SHP58219121421",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtn41k6ysirk22",
-    "link": "https://s.shopee.com.br/4fyZ0cDfKX",
-    "link_wa": "https://s.shopee.com.br/2gDUcwLPsd",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 16.11,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 12 a 60 Massinha de Modelar de EVA Pula Pula Infantil Atóxicas e Não Gruda + Acessórios Brinde",
-    "vendas": 1456,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "20:10",
-    "id": "SHP52217239969",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-msneyuoqqjnoe0",
-    "link": "https://s.shopee.com.br/3qPS1WwnPL",
-    "link_wa": "https://s.shopee.com.br/8KrrNnffHd",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.7,
-    "preco": 12.74,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Trem De Natal Mini Brinquedos Decorativos Infantis Confortáveis Presente",
-    "vendas": 3123,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "outros",
-    "cupom": false,
-    "de": 39.23,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "20:43",
-    "id": "MLB18392841",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_753827-MLA80015367155_102024-F.jpg",
-    "link": "https://meli.la/2hkByUN",
-    "link_wa": "https://meli.la/2hkByUN",
-    "loja": "ml",
-    "normal": null,
-    "nota": 0,
-    "preco": 27.26,
-    "repete": null,
-    "selo": null,
-    "tipo": "catalogo",
-    "titulo": "Lenços Umedecidos Huggies Rosto E Corpo 4 pcts - 192 Un",
-    "vendas": 0,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": 44.9,
-    "fonte": null,
-    "hora": "20:52",
-    "id": "SHP22797482782",
-    "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mtiax6h7l7ghbf",
-    "link": "https://s.shopee.com.br/2qWus8s4Gy",
-    "link_wa": "https://s.shopee.com.br/5AupeQihgs",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 39.9,
-    "repete": {
-     "bloqueado": false,
-     "menor": 44.9,
-     "mesmo_anuncio": false,
-     "pela_foto": false,
-     "preco": 44.9,
-     "quando": "2026-12-14T08:08-03:00",
-     "queda": 0.111,
-     "vezes": 1
-    },
-    "selo": null,
-    "tipo": null,
-    "titulo": "Maiô Infantil Biquíni Roupa De Banho Moda Praia Criança Verão",
-    "vendas": 733,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "20:52",
-    "id": "SHP55607328494",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mlxly3c0szr825",
-    "link": "https://s.shopee.com.br/6fjdRfI4mC",
-    "link_wa": "https://s.shopee.com.br/2Vu4U0ckY1",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 29.99,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Saco de Dormir Bebê Pipoquinha 100% Algodão com Zíper e Babado Delicado",
-    "vendas": 782,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": 34.99,
-    "fonte": null,
-    "hora": "21:19",
-    "id": "SHP29342195493",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mffnb4oqbn5w77",
-    "link": "https://s.shopee.com.br/2LaeJ87QAI",
-    "link_wa": "https://s.shopee.com.br/AUwM28h8tc",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 22.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Devocional Café Com Deus Pai | Porções Diárias De Amor | Junior Rostirola | Edição 2026",
-    "vendas": 1102,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": 36.95,
-    "fonte": null,
-    "hora": "21:19",
-    "id": "SHP29172623548",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra2q-m4lsz55ahjfm37",
-    "link": "https://s.shopee.com.br/AKcvqBysNA",
-    "link_wa": "https://s.shopee.com.br/gSQKQa1Ig",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 30.95,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Conjunto Infantil 2 Peças para Menino - Camiseta Gola Polo Manga Curta + Bermuda, 100% Algodão, 0 a 5 Anos, Ta",
-    "vendas": 1932,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "roupa",
-    "cupom": false,
-    "de": null,
-    "fonte": "boomdescontos",
-    "hora": "21:19",
-    "id": "SHP56911561011",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mp0ttzdpj01x49",
-    "link": "https://s.shopee.com.br/5fr6Hy86Ak",
-    "link_wa": "https://s.shopee.com.br/8KrrSrxbTb",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 40.9,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 3 ou 2 Conjuntos Minimalista Regatas Bebê Menino Neném Baby Básica Lisa Camiseta Masculino Verão Roupa em ",
-    "vendas": 1298,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "21:44",
-    "id": "SHP58258416682",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mw8agimmtfy938",
-    "link": "https://s.shopee.com.br/2qWuvkKIZw",
-    "link_wa": "https://s.shopee.com.br/30qL83JfF1",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 5.0,
-    "preco": 63.0,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Microfone infantil conectável ao celular, luzes LED e karaokê, para acima de 3 anos | Presente de Natal",
-    "vendas": 1371,
-    "vitrine": false
-   },
-   {
-    "a_partir": true,
-    "categoria": "brinquedo",
-    "cupom": false,
-    "de": null,
-    "fonte": null,
-    "hora": "21:44",
-    "id": "SHP58221303319",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-muowgacqwsu8cd",
-    "link": "https://s.shopee.com.br/115Gkpgi36",
-    "link_wa": "https://s.shopee.com.br/8VBHgcDoWH",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.8,
-    "preco": 21.5,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Squishy Cubo de Gelo Macio Anti Estresse Brinquedo de Apertar Infantil Elástico Sensorial",
-    "vendas": 9344,
-    "vitrine": false
-   },
-   {
-    "a_partir": false,
-    "categoria": "",
-    "cupom": false,
-    "de": null,
-    "fonte": "blackoutmamaeebebe",
-    "hora": "21:44",
-    "id": "SHP22797147604",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mvomoyodocu851",
-    "link": "https://s.shopee.com.br/LpZy13wlS",
-    "link_wa": "https://s.shopee.com.br/5fr6Jojdx0",
-    "loja": "shopee",
-    "normal": null,
-    "nota": 4.9,
-    "preco": 110.2,
-    "repete": null,
-    "selo": null,
-    "tipo": null,
-    "titulo": "Kit 4 Macacões Bebê Amore Vira Pé com Ziper Sortidos Estampados 100% Algodão",
-    "vendas": 308,
+    "titulo": "Fralda Descartável Turma da Mônica Tamanho G - 4 Pacotes com 44 Fraldas - Total 176 Tiras",
+    "vendas": 615,
     "vitrine": false
    }
   ]
@@ -96693,6 +94792,48 @@
    "2026-12-14T21:44-03:00",
    110.2,
    "Kit 4 Macacões Bebê Amore Vira Pé com Ziper Sortidos Estampados 100% Algodão"
+  ],
+  [
+   "MLB34837081",
+   "2026-12-15T08:02-03:00",
+   329.9,
+   "Maxi Baby Comfy 20962 Cor Cinza Berço Moisés Portátil Com Balanço 9kgs"
+  ],
+  [
+   "MLB23893374",
+   "2026-12-15T08:02-03:00",
+   683.99,
+   "Travel System Cosco Kids, Reverse, 0 a 15kg, Rosa Rajado"
+  ],
+  [
+   "SHP20098021991",
+   "2026-12-15T08:09-03:00",
+   16.9,
+   "Papete Infantil Masculina Sandália Menino Flexível Confortável e Macia"
+  ],
+  [
+   "SHP22097368520",
+   "2026-12-15T08:09-03:00",
+   27.89,
+   "kit 4 peças mijão calça e body manga longa infantil bebe masculino e feminino"
+  ],
+  [
+   "SHP22592591252",
+   "2026-12-15T08:09-03:00",
+   74.99,
+   "3 Macacão Calor Verão Bebê Amore Curto Sortido Menina e Menino Algodão"
+  ],
+  [
+   "SHP20900551199",
+   "2026-12-15T08:09-03:00",
+   24.9,
+   "Kit 3 Bermudas Bebê Menino Neném Baby Moletinho Algodão Masculino Verão Casual R"
+  ],
+  [
+   "SHP20497748550",
+   "2026-12-15T08:09-03:00",
+   149.9,
+   "Fralda Descartável Turma da Mônica Tamanho G - 4 Pacotes com 44 Fraldas - Total "
   ]
  ],
  "precos": {
@@ -157188,6 +155329,10 @@
     [
      "2026-11-18",
      36.0
+    ],
+    [
+     "2026-12-15",
+     39.99
     ]
    ],
    "min": 34.4
@@ -163577,6 +161722,10 @@
     [
      "2026-12-11",
      19.22
+    ],
+    [
+     "2026-12-15",
+     19.53
     ]
    ],
    "min": 15.6
@@ -164040,6 +162189,15 @@
     ]
    ],
    "min": 52.38
+  },
+  "SHP20198272830": {
+   "historico": [
+    [
+     "2026-12-15",
+     49.9
+    ]
+   ],
+   "min": 49.9
   },
   "SHP20198295142": {
    "historico": [
@@ -165137,6 +163295,15 @@
    ],
    "min": 247.9
   },
+  "SHP20397737322": {
+   "historico": [
+    [
+     "2026-12-15",
+     79.9
+    ]
+   ],
+   "min": 79.9
+  },
   "SHP20397986527": {
    "historico": [
     [
@@ -165580,9 +163747,13 @@
     [
      "2026-12-14",
      374.9
+    ],
+    [
+     "2026-12-15",
+     369.9
     ]
    ],
-   "min": 374.9
+   "min": 369.9
   },
   "SHP20497983068": {
    "historico": [
@@ -173666,6 +171837,10 @@
     [
      "2026-12-11",
      22.99
+    ],
+    [
+     "2026-12-15",
+     19.99
     ]
    ],
    "min": 14.0
@@ -177290,6 +175465,10 @@
     [
      "2026-12-13",
      49.99
+    ],
+    [
+     "2026-12-15",
+     48.88
     ]
    ],
    "min": 48.88
@@ -178442,6 +176621,10 @@
     [
      "2026-12-08",
      162.9
+    ],
+    [
+     "2026-12-15",
+     160.8
     ]
    ],
    "min": 97.9
@@ -179895,6 +178078,10 @@
     [
      "2026-12-12",
      19.11
+    ],
+    [
+     "2026-12-15",
+     20.79
     ]
    ],
    "min": 17.16
@@ -183700,6 +181887,10 @@
     [
      "2026-12-12",
      69.4
+    ],
+    [
+     "2026-12-15",
+     69.95
     ]
    ],
    "min": 62.5
@@ -186130,9 +184321,13 @@
     [
      "2026-12-10",
      38.9
+    ],
+    [
+     "2026-12-15",
+     36.66
     ]
    ],
-   "min": 38.9
+   "min": 36.66
   },
   "SHP22798130401": {
    "historico": [
@@ -188170,6 +186365,10 @@
     [
      "2026-12-13",
      20.9
+    ],
+    [
+     "2026-12-15",
+     17.9
     ]
    ],
    "min": 17.9
@@ -188372,6 +186571,10 @@
     [
      "2026-12-12",
      15.75
+    ],
+    [
+     "2026-12-15",
+     15.99
     ]
    ],
    "min": 14.4
@@ -188764,6 +186967,10 @@
     [
      "2026-12-14",
      37.6
+    ],
+    [
+     "2026-12-15",
+     37.3
     ]
    ],
    "min": 31.5
@@ -190009,6 +188216,10 @@
     [
      "2026-11-10",
      48.97
+    ],
+    [
+     "2026-12-15",
+     49.77
     ]
    ],
    "min": 48.97
@@ -193899,6 +192110,10 @@
     [
      "2026-12-10",
      38.9
+    ],
+    [
+     "2026-12-15",
+     40.74
     ]
    ],
    "min": 38.9
@@ -196599,6 +194814,10 @@
     [
      "2026-12-13",
      78.99
+    ],
+    [
+     "2026-12-15",
+     78.49
     ]
    ],
    "min": 69.99
@@ -199966,6 +198185,10 @@
     [
      "2026-12-10",
      14.9
+    ],
+    [
+     "2026-12-15",
+     16.57
     ]
    ],
    "min": 14.49
@@ -202664,9 +200887,13 @@
     [
      "2026-12-10",
      38.9
+    ],
+    [
+     "2026-12-15",
+     36.66
     ]
    ],
-   "min": 38.9
+   "min": 36.66
   },
   "SHP23598129164": {
    "historico": [
@@ -207808,6 +206035,10 @@
     [
      "2026-12-13",
      38.24
+    ],
+    [
+     "2026-12-15",
+     53.42
     ]
    ],
    "min": 27.99
@@ -208839,6 +207070,10 @@
     [
      "2026-12-14",
      35.0
+    ],
+    [
+     "2026-12-15",
+     34.85
     ]
    ],
    "min": 34.85
@@ -209928,9 +208163,13 @@
     [
      "2026-12-10",
      38.9
+    ],
+    [
+     "2026-12-15",
+     36.66
     ]
    ],
-   "min": 38.9
+   "min": 36.66
   },
   "SHP23998102621": {
    "historico": [
@@ -223305,6 +221544,10 @@
     [
      "2026-12-13",
      48.5
+    ],
+    [
+     "2026-12-15",
+     52.9
     ]
    ],
    "min": 48.5
@@ -226823,6 +225066,10 @@
     [
      "2026-12-13",
      40.49
+    ],
+    [
+     "2026-12-15",
+     39.99
     ]
    ],
    "min": 36.49
@@ -230527,6 +228774,10 @@
     [
      "2026-12-14",
      24.95
+    ],
+    [
+     "2026-12-15",
+     22.95
     ]
    ],
    "min": 19.9
@@ -234344,6 +232595,10 @@
     [
      "2026-12-11",
      28.35
+    ],
+    [
+     "2026-12-15",
+     30.72
     ]
    ],
    "min": 26.6
@@ -235736,6 +233991,10 @@
     [
      "2026-12-10",
      45.8
+    ],
+    [
+     "2026-12-15",
+     48.52
     ]
    ],
    "min": 45.8
@@ -236229,6 +234488,10 @@
     [
      "2026-12-10",
      45.8
+    ],
+    [
+     "2026-12-15",
+     48.52
     ]
    ],
    "min": 45.8
@@ -236773,6 +235036,10 @@
     [
      "2026-12-10",
      26.94
+    ],
+    [
+     "2026-12-15",
+     47.41
     ]
    ],
    "min": 26.94
@@ -238834,6 +237101,10 @@
     [
      "2026-12-11",
      45.0
+    ],
+    [
+     "2026-12-15",
+     41.0
     ]
    ],
    "min": 41.0
@@ -238979,9 +237250,13 @@
     [
      "2026-12-10",
      399.99
+    ],
+    [
+     "2026-12-15",
+     49.9
     ]
    ],
-   "min": 399.99
+   "min": 49.9
   },
   "SHP58217578146": {
    "historico": [
@@ -239237,9 +237512,13 @@
     [
      "2026-12-10",
      399.99
+    ],
+    [
+     "2026-12-15",
+     49.9
     ]
    ],
-   "min": 399.99
+   "min": 49.9
   },
   "SHP58217805856": {
    "historico": [
@@ -244319,6 +242598,10 @@
     [
      "2026-12-05",
      49.49
+    ],
+    [
+     "2026-12-15",
+     49.99
     ]
    ],
    "min": 44.67
@@ -246545,6 +244828,15 @@
     ]
    ],
    "min": 15.67
+  },
+  "SHP58256720635": {
+   "historico": [
+    [
+     "2026-12-15",
+     30.99
+    ]
+   ],
+   "min": 30.99
   },
   "SHP58256810590": {
    "historico": [
@@ -254124,9 +252416,13 @@
     [
      "2026-12-10",
      399.99
+    ],
+    [
+     "2026-12-15",
+     49.9
     ]
    ],
-   "min": 399.99
+   "min": 49.9
   },
   "SHP58267787623": {
    "historico": [
@@ -255511,6 +253807,10 @@
     [
      "2026-12-13",
      69.99
+    ],
+    [
+     "2026-12-15",
+     49.99
     ]
    ],
    "min": 45.99
@@ -260300,7 +258600,7 @@
    },
    "SHP16787147503": {
     "ate": "2027-01-01",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP16984748586": {
     "ate": "2027-01-13",
@@ -260319,8 +258619,8 @@
     "visto": "2026-12-14T16:07-03:00"
    },
    "SHP17301365970": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP17410359024": {
     "ate": "2027-01-01",
@@ -260371,8 +258671,8 @@
     "visto": "2026-12-12T19:19-03:00"
    },
    "SHP18097691606": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP18097773676": {
     "ate": "2026-12-22",
@@ -260399,8 +258699,8 @@
     "visto": "2026-12-13T09:31-03:00"
    },
    "SHP18156372156": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP18197686294": {
     "ate": "2027-01-13",
@@ -260532,7 +258832,7 @@
    },
    "SHP18599564784": {
     "ate": "2027-01-08",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP18599584291": {
     "ate": "2027-01-04",
@@ -260551,8 +258851,8 @@
     "visto": "2026-12-12T21:29-03:00"
    },
    "SHP18699720783": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP18735508593": {
     "ate": "2027-01-13",
@@ -260567,12 +258867,12 @@
     "visto": "2026-12-13T13:45-03:00"
    },
    "SHP18799006736": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP18799096812": {
-    "ate": "2027-01-07",
-    "visto": "2026-12-14T11:52-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP18827605238": {
     "ate": "2027-01-12",
@@ -260708,7 +259008,7 @@
    },
    "SHP19099902603": {
     "ate": "2026-12-15",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP19132144851": {
     "ate": "2027-01-13",
@@ -260875,8 +259175,8 @@
     "visto": "2026-12-14T20:10-03:00"
    },
    "SHP19506798179": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP19597760734": {
     "ate": "2027-01-12",
@@ -261007,8 +259307,8 @@
     "visto": "2026-12-13T19:06-03:00"
    },
    "SHP19899604116": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP19899648224": {
     "ate": "2027-01-13",
@@ -261043,8 +259343,8 @@
     "visto": "2026-12-12T14:55-03:00"
    },
    "SHP19998334991": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP19999546388": {
     "ate": "2027-01-13",
@@ -261063,16 +259363,16 @@
     "visto": "2026-12-13T15:51-03:00"
    },
    "SHP20097685110": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20097794601": {
     "ate": "2027-01-13",
     "visto": "2026-12-14T16:59-03:00"
    },
    "SHP20098021991": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20098185023": {
     "ate": "2027-01-13",
@@ -261188,7 +259488,7 @@
    },
    "SHP20298033438": {
     "ate": "2027-01-01",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20299603962": {
     "ate": "2027-01-13",
@@ -261248,7 +259548,7 @@
    },
    "SHP20399549464": {
     "ate": "2027-01-08",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20407976291": {
     "ate": "2027-01-06",
@@ -261263,12 +259563,12 @@
     "visto": "2026-12-14T13:03-03:00"
    },
    "SHP20497748550": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20497785417": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20497983068": {
     "ate": "2026-12-29",
@@ -261279,8 +259579,8 @@
     "visto": "2026-12-12T21:04-03:00"
    },
    "SHP20498131325": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20499032842": {
     "ate": "2027-01-13",
@@ -261379,8 +259679,8 @@
     "visto": "2026-12-14T16:38-03:00"
    },
    "SHP20699908198": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20763975620": {
     "ate": "2027-01-05",
@@ -261391,8 +259691,8 @@
     "visto": "2026-12-14T13:03-03:00"
    },
    "SHP20797746340": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20799649626": {
     "ate": "2027-01-13",
@@ -261423,16 +259723,16 @@
     "visto": "2026-12-14T14:38-03:00"
    },
    "SHP20899598197": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20899649695": {
     "ate": "2027-01-10",
     "visto": "2026-12-13T21:04-03:00"
    },
    "SHP20900551199": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20937668892": {
     "ate": "2027-01-13",
@@ -261463,8 +259763,8 @@
     "visto": "2026-12-14T13:03-03:00"
    },
    "SHP20999385585": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP20999680446": {
     "ate": "2027-01-13",
@@ -261507,8 +259807,8 @@
     "visto": "2026-12-14T16:59-03:00"
    },
    "SHP21099320303": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP21099356682": {
     "ate": "2027-01-13",
@@ -261728,7 +260028,7 @@
    },
    "SHP21699576094": {
     "ate": "2027-01-06",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP21699609382": {
     "ate": "2027-01-13",
@@ -261766,10 +260066,6 @@
     "ate": "2027-01-13",
     "visto": "2026-12-14T21:44-03:00"
    },
-   "SHP21799358323": {
-    "ate": "2026-12-14",
-    "visto": "2026-12-13T13:10-03:00"
-   },
    "SHP21799382992": {
     "ate": "2027-01-12",
     "visto": "2026-12-13T18:32-03:00"
@@ -261803,16 +260099,16 @@
     "visto": "2026-12-14T19:05-03:00"
    },
    "SHP21899901744": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP21997624588": {
     "ate": "2027-01-06",
     "visto": "2026-12-12T15:55-03:00"
    },
    "SHP21998265402": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP21998795787": {
     "ate": "2027-01-13",
@@ -261847,8 +260143,8 @@
     "visto": "2026-12-13T21:49-03:00"
    },
    "SHP22092500141": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:59-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22092987038": {
     "ate": "2027-01-11",
@@ -261903,8 +260199,8 @@
     "visto": "2026-12-14T20:10-03:00"
    },
    "SHP22094442475": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22094457498": {
     "ate": "2027-01-04",
@@ -261927,8 +260223,8 @@
     "visto": "2026-12-14T19:05-03:00"
    },
    "SHP22094723670": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22094950615": {
     "ate": "2027-01-13",
@@ -261943,8 +260239,8 @@
     "visto": "2026-12-14T19:40-03:00"
    },
    "SHP22097368520": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22097432390": {
     "ate": "2027-01-13",
@@ -261987,16 +260283,16 @@
     "visto": "2026-12-14T16:38-03:00"
    },
    "SHP22098763169": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22098864312": {
     "ate": "2027-01-13",
     "visto": "2026-12-14T19:05-03:00"
    },
    "SHP22098867505": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22098901215": {
     "ate": "2027-01-10",
@@ -262019,8 +260315,8 @@
     "visto": "2026-12-13T15:15-03:00"
    },
    "SHP22099414815": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22193059446": {
     "ate": "2027-01-06",
@@ -262039,12 +260335,12 @@
     "visto": "2026-12-14T18:47-03:00"
    },
    "SHP22193592077": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22193965722": {
     "ate": "2027-01-11",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22194159162": {
     "ate": "2026-12-21",
@@ -262083,8 +260379,8 @@
     "visto": "2026-12-14T20:10-03:00"
    },
    "SHP22194698355": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22194721623": {
     "ate": "2026-12-15",
@@ -262127,8 +260423,8 @@
     "visto": "2026-12-13T15:15-03:00"
    },
    "SHP22196227745": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22196969195": {
     "ate": "2027-01-13",
@@ -262207,8 +260503,8 @@
     "visto": "2026-12-14T16:38-03:00"
    },
    "SHP22198953859": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22199262085": {
     "ate": "2027-01-13",
@@ -262295,8 +260591,8 @@
     "visto": "2026-12-14T16:38-03:00"
    },
    "SHP22294423427": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22294439852": {
     "ate": "2027-01-13",
@@ -262631,8 +260927,8 @@
     "visto": "2026-12-14T09:22-03:00"
    },
    "SHP22494170267": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22494274076": {
     "ate": "2027-01-13",
@@ -262659,8 +260955,8 @@
     "visto": "2026-12-14T19:05-03:00"
    },
    "SHP22495070957": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22497311280": {
     "ate": "2026-12-28",
@@ -262799,8 +261095,8 @@
     "visto": "2026-12-13T15:51-03:00"
    },
    "SHP22592591252": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22593013707": {
     "ate": "2027-01-10",
@@ -262935,8 +261231,8 @@
     "visto": "2026-12-13T19:40-03:00"
    },
    "SHP22694017124": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22694023070": {
     "ate": "2027-01-13",
@@ -262983,8 +261279,8 @@
     "visto": "2026-12-14T13:03-03:00"
    },
    "SHP22694714419": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22694850006": {
     "ate": "2027-01-02",
@@ -263023,8 +261319,8 @@
     "visto": "2026-12-14T19:40-03:00"
    },
    "SHP22698007300": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22698022733": {
     "ate": "2027-01-13",
@@ -263163,8 +261459,8 @@
     "visto": "2026-12-13T19:40-03:00"
    },
    "SHP22794859387": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:59-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22794863411": {
     "ate": "2027-01-13",
@@ -263223,8 +261519,8 @@
     "visto": "2026-12-12T16:37-03:00"
    },
    "SHP22798777266": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22798954323": {
     "ate": "2027-01-13",
@@ -263299,8 +261595,8 @@
     "visto": "2026-12-14T20:52-03:00"
    },
    "SHP22894741735": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22894783063": {
     "ate": "2027-01-13",
@@ -263355,8 +261651,8 @@
     "visto": "2026-12-14T18:14-03:00"
    },
    "SHP22899029826": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22899046836": {
     "ate": "2027-01-12",
@@ -263383,8 +261679,8 @@
     "visto": "2026-12-14T11:52-03:00"
    },
    "SHP22991067921": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:38-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22992221542": {
     "ate": "2027-01-13",
@@ -263403,16 +261699,16 @@
     "visto": "2026-12-13T14:36-03:00"
    },
    "SHP22993631621": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22993825326": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22993825970": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22993826085": {
     "ate": "2027-01-13",
@@ -263495,8 +261791,8 @@
     "visto": "2026-12-13T16:46-03:00"
    },
    "SHP22997623491": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:59-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22997830774": {
     "ate": "2027-01-10",
@@ -263527,8 +261823,8 @@
     "visto": "2026-12-12T18:31-03:00"
    },
    "SHP22998768336": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP22998875750": {
     "ate": "2027-01-13",
@@ -263671,8 +261967,8 @@
     "visto": "2026-12-14T21:44-03:00"
    },
    "SHP23098322636": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23098341201": {
     "ate": "2027-01-13",
@@ -263856,7 +262152,7 @@
    },
    "SHP23197595875": {
     "ate": "2027-01-08",
-    "visto": "2026-12-12T11:15-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23197970562": {
     "ate": "2027-01-06",
@@ -263939,8 +262235,8 @@
     "visto": "2026-12-14T19:40-03:00"
    },
    "SHP23199556698": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23199667191": {
     "ate": "2027-01-13",
@@ -263967,8 +262263,8 @@
     "visto": "2026-12-12T21:04-03:00"
    },
    "SHP23292945743": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23292958904": {
     "ate": "2027-01-12",
@@ -264107,8 +262403,8 @@
     "visto": "2026-12-14T20:10-03:00"
    },
    "SHP23298844166": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23298925192": {
     "ate": "2027-01-12",
@@ -264379,8 +262675,8 @@
     "visto": "2026-12-13T19:40-03:00"
    },
    "SHP23494952528": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23494961552": {
     "ate": "2027-01-13",
@@ -264463,8 +262759,8 @@
     "visto": "2026-12-14T08:08-03:00"
    },
    "SHP23498656445": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23498694913": {
     "ate": "2027-01-13",
@@ -264503,8 +262799,8 @@
     "visto": "2026-12-13T15:51-03:00"
    },
    "SHP23499550822": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23499559174": {
     "ate": "2027-01-13",
@@ -264751,8 +263047,8 @@
     "visto": "2026-12-14T18:47-03:00"
    },
    "SHP23694859235": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23694876577": {
     "ate": "2027-01-13",
@@ -264885,10 +263181,6 @@
    "SHP23793614332": {
     "ate": "2027-01-01",
     "visto": "2026-12-12T19:49-03:00"
-   },
-   "SHP23793700948": {
-    "ate": "2026-12-14",
-    "visto": "2026-12-12T21:04-03:00"
    },
    "SHP23793856777": {
     "ate": "2027-01-13",
@@ -265067,8 +263359,8 @@
     "visto": "2026-12-14T20:52-03:00"
    },
    "SHP23894133081": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:40-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23894179062": {
     "ate": "2027-01-13",
@@ -265163,8 +263455,8 @@
     "visto": "2026-12-13T21:04-03:00"
    },
    "SHP23991805523": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23992252560": {
     "ate": "2027-01-13",
@@ -265183,8 +263475,8 @@
     "visto": "2026-12-12T13:59-03:00"
    },
    "SHP23993408966": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23993478726": {
     "ate": "2027-01-13",
@@ -265275,8 +263567,8 @@
     "visto": "2026-12-13T09:31-03:00"
    },
    "SHP23998026771": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP23998102621": {
     "ate": "2027-01-08",
@@ -265379,8 +263671,8 @@
     "visto": "2026-12-14T16:59-03:00"
    },
    "SHP26367132692": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP26395433185": {
     "ate": "2027-01-13",
@@ -265419,16 +263711,16 @@
     "visto": "2026-12-14T13:03-03:00"
    },
    "SHP27306117629": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:40-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP27388066569": {
     "ate": "2027-01-11",
     "visto": "2026-12-12T18:02-03:00"
    },
    "SHP27485006818": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP27497021322": {
     "ate": "2027-01-07",
@@ -265471,8 +263763,8 @@
     "visto": "2026-12-14T18:14-03:00"
    },
    "SHP28322992709": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:40-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP28341456148": {
     "ate": "2027-01-13",
@@ -265515,8 +263807,8 @@
     "visto": "2026-12-13T11:12-03:00"
    },
    "SHP28987091811": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:14-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP29044632741": {
     "ate": "2027-01-13",
@@ -265631,8 +263923,8 @@
     "visto": "2026-12-13T16:21-03:00"
    },
    "SHP40579805420": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP40580791607": {
     "ate": "2027-01-13",
@@ -265891,8 +264183,8 @@
     "visto": "2026-12-14T17:19-03:00"
    },
    "SHP43007791633": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T14:38-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP43109433446": {
     "ate": "2027-01-13",
@@ -265939,8 +264231,8 @@
     "visto": "2026-12-14T16:59-03:00"
    },
    "SHP43583536664": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP43622486197": {
     "ate": "2027-01-13",
@@ -266283,8 +264575,8 @@
     "visto": "2026-12-14T20:10-03:00"
    },
    "SHP48502982958": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP48667630546": {
     "ate": "2026-12-16",
@@ -266443,8 +264735,8 @@
     "visto": "2026-12-14T21:44-03:00"
    },
    "SHP51006015979": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP51006226758": {
     "ate": "2027-01-11",
@@ -266479,8 +264771,8 @@
     "visto": "2026-12-14T19:05-03:00"
    },
    "SHP51400292461": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP51451071483": {
     "ate": "2027-01-13",
@@ -266523,8 +264815,8 @@
     "visto": "2026-12-14T16:59-03:00"
    },
    "SHP52410066436": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP52453586517": {
     "ate": "2026-12-15",
@@ -266563,8 +264855,8 @@
     "visto": "2026-12-14T18:47-03:00"
    },
    "SHP53116407292": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP53217650506": {
     "ate": "2027-01-13",
@@ -266643,8 +264935,8 @@
     "visto": "2026-12-14T21:44-03:00"
    },
    "SHP54505641752": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:44-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP54556835799": {
     "ate": "2027-01-02",
@@ -266694,10 +264986,6 @@
     "ate": "2027-01-13",
     "visto": "2026-12-14T20:52-03:00"
    },
-   "SHP55615214779": {
-    "ate": "2026-12-14",
-    "visto": "2026-12-14T17:19-03:00"
-   },
    "SHP55617864535": {
     "ate": "2027-01-13",
     "visto": "2026-12-14T16:07-03:00"
@@ -266719,8 +265007,8 @@
     "visto": "2026-12-14T20:52-03:00"
    },
    "SHP56063356954": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:40-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP56115895035": {
     "ate": "2027-01-13",
@@ -266815,8 +265103,8 @@
     "visto": "2026-12-12T18:02-03:00"
    },
    "SHP57560849785": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP57608339841": {
     "ate": "2027-01-12",
@@ -266847,8 +265135,8 @@
     "visto": "2026-12-13T18:01-03:00"
    },
    "SHP58010377463": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58010381012": {
     "ate": "2027-01-08",
@@ -266955,16 +265243,16 @@
     "visto": "2026-12-12T11:15-03:00"
    },
    "SHP58201303041": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58201396106": {
     "ate": "2027-01-13",
     "visto": "2026-12-14T18:47-03:00"
    },
    "SHP58201517017": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58201517935": {
     "ate": "2027-01-13",
@@ -266991,12 +265279,12 @@
     "visto": "2026-12-13T15:15-03:00"
    },
    "SHP58201791571": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58201806179": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58201868122": {
     "ate": "2027-01-13",
@@ -267036,7 +265324,7 @@
    },
    "SHP58202731495": {
     "ate": "2027-01-08",
-    "visto": "2026-12-12T10:27-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58202772791": {
     "ate": "2027-01-13",
@@ -267067,8 +265355,8 @@
     "visto": "2026-12-13T09:31-03:00"
    },
    "SHP58203278376": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58203281311": {
     "ate": "2027-01-13",
@@ -267187,8 +265475,8 @@
     "visto": "2026-12-14T09:22-03:00"
    },
    "SHP58206619450": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:40-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58206663601": {
     "ate": "2027-01-13",
@@ -267291,8 +265579,8 @@
     "visto": "2026-12-13T19:06-03:00"
    },
    "SHP58209330202": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58209355566": {
     "ate": "2027-01-13",
@@ -267319,8 +265607,8 @@
     "visto": "2026-12-14T20:10-03:00"
    },
    "SHP58209968589": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58209975358": {
     "ate": "2027-01-13",
@@ -267375,8 +265663,8 @@
     "visto": "2026-12-14T18:47-03:00"
    },
    "SHP58210681509": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58210756198": {
     "ate": "2027-01-12",
@@ -267423,8 +265711,8 @@
     "visto": "2026-12-12T12:22-03:00"
    },
    "SHP58211960956": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58211990380": {
     "ate": "2027-01-13",
@@ -267448,11 +265736,7 @@
    },
    "SHP58212447764": {
     "ate": "2027-01-01",
-    "visto": "2026-12-12T10:27-03:00"
-   },
-   "SHP58212515147": {
-    "ate": "2026-12-14",
-    "visto": "2026-12-13T15:37-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58212730373": {
     "ate": "2027-01-13",
@@ -267506,10 +265790,6 @@
     "ate": "2026-12-28",
     "visto": "2026-12-12T18:31-03:00"
    },
-   "SHP58213474889": {
-    "ate": "2026-12-14",
-    "visto": "2026-12-14T10:41-03:00"
-   },
    "SHP58213476836": {
     "ate": "2027-01-13",
     "visto": "2026-12-14T21:44-03:00"
@@ -267523,8 +265803,8 @@
     "visto": "2026-12-14T19:40-03:00"
    },
    "SHP58213582887": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58213638427": {
     "ate": "2027-01-09",
@@ -267535,8 +265815,8 @@
     "visto": "2026-12-13T13:10-03:00"
    },
    "SHP58213828237": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58214060256": {
     "ate": "2027-01-13",
@@ -267611,12 +265891,12 @@
     "visto": "2026-12-12T18:02-03:00"
    },
    "SHP58215119008": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58215240531": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58215301946": {
     "ate": "2026-12-30",
@@ -267635,8 +265915,8 @@
     "visto": "2026-12-12T17:28-03:00"
    },
    "SHP58215633609": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:14-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58215669630": {
     "ate": "2027-01-13",
@@ -267651,8 +265931,8 @@
     "visto": "2026-12-14T14:38-03:00"
    },
    "SHP58215984165": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58216174376": {
     "ate": "2027-01-05",
@@ -267759,8 +266039,8 @@
     "visto": "2026-12-14T19:05-03:00"
    },
    "SHP58217221839": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T17:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58217231900": {
     "ate": "2027-01-13",
@@ -267779,8 +266059,8 @@
     "visto": "2026-12-12T17:28-03:00"
    },
    "SHP58217323167": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58217394810": {
     "ate": "2027-01-13",
@@ -267804,7 +266084,7 @@
    },
    "SHP58217472320": {
     "ate": "2027-01-08",
-    "visto": "2026-12-12T10:27-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58217491348": {
     "ate": "2027-01-12",
@@ -267979,8 +266259,8 @@
     "visto": "2026-12-14T21:19-03:00"
    },
    "SHP58219267814": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T20:10-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58219448784": {
     "ate": "2027-01-13",
@@ -268007,12 +266287,12 @@
     "visto": "2026-12-13T09:31-03:00"
    },
    "SHP58219686445": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58219689262": {
     "ate": "2027-01-08",
-    "visto": "2026-12-12T10:27-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58219725844": {
     "ate": "2027-01-13",
@@ -268207,8 +266487,8 @@
     "visto": "2026-12-14T08:08-03:00"
    },
    "SHP58251518035": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58251605344": {
     "ate": "2027-01-04",
@@ -268252,7 +266532,7 @@
    },
    "SHP58252558760": {
     "ate": "2027-01-05",
-    "visto": "2026-12-12T10:27-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58252561349": {
     "ate": "2027-01-05",
@@ -268323,8 +266603,8 @@
     "visto": "2026-12-13T17:21-03:00"
    },
    "SHP58253633838": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58253938494": {
     "ate": "2027-01-13",
@@ -268427,8 +266707,8 @@
     "visto": "2026-12-14T09:22-03:00"
    },
    "SHP58255859733": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58255895687": {
     "ate": "2027-01-13",
@@ -268571,8 +266851,8 @@
     "visto": "2026-12-14T09:22-03:00"
    },
    "SHP58258326698": {
-    "ate": "2027-01-07",
-    "visto": "2026-12-14T08:08-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58258341439": {
     "ate": "2027-01-06",
@@ -268587,12 +266867,12 @@
     "visto": "2026-12-14T21:44-03:00"
    },
    "SHP58258510557": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58258524163": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58258616610": {
     "ate": "2027-01-13",
@@ -268707,8 +266987,8 @@
     "visto": "2026-12-14T19:40-03:00"
    },
    "SHP58260888975": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58260901853": {
     "ate": "2026-12-23",
@@ -268735,8 +267015,8 @@
     "visto": "2026-12-13T19:40-03:00"
    },
    "SHP58261329299": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58261343567": {
     "ate": "2027-01-13",
@@ -268836,7 +267116,7 @@
    },
    "SHP58262089545": {
     "ate": "2027-01-11",
-    "visto": "2026-12-12T10:27-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58262131036": {
     "ate": "2027-01-13",
@@ -268967,8 +267247,8 @@
     "visto": "2026-12-13T19:40-03:00"
    },
    "SHP58264520528": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:38-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58264604598": {
     "ate": "2027-01-01",
@@ -268983,8 +267263,8 @@
     "visto": "2026-12-14T16:38-03:00"
    },
    "SHP58264718750": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T19:05-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58264904412": {
     "ate": "2026-12-21",
@@ -268992,7 +267272,7 @@
    },
    "SHP58264962192": {
     "ate": "2027-01-05",
-    "visto": "2026-12-12T10:27-03:00"
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58264966066": {
     "ate": "2027-01-04",
@@ -269047,8 +267327,8 @@
     "visto": "2026-12-14T16:07-03:00"
    },
    "SHP58265646582": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58265830112": {
     "ate": "2027-01-13",
@@ -269219,8 +267499,8 @@
     "visto": "2026-12-14T17:19-03:00"
    },
    "SHP58267238971": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T21:19-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58267268789": {
     "ate": "2027-01-13",
@@ -269231,12 +267511,12 @@
     "visto": "2026-12-14T21:44-03:00"
    },
    "SHP58267274777": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58267280949": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58267293787": {
     "ate": "2027-01-08",
@@ -269311,8 +267591,8 @@
     "visto": "2026-12-14T20:52-03:00"
    },
    "SHP58268063625": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58268073953": {
     "ate": "2027-01-13",
@@ -269343,12 +267623,12 @@
     "visto": "2026-12-14T17:19-03:00"
    },
    "SHP58268394814": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T10:41-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58268397281": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T18:47-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58268408385": {
     "ate": "2027-01-09",
@@ -269475,8 +267755,8 @@
     "visto": "2026-12-14T19:40-03:00"
    },
    "SHP58270222023": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:59-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58270295277": {
     "ate": "2027-01-13",
@@ -269487,8 +267767,8 @@
     "visto": "2026-12-12T20:33-03:00"
    },
    "SHP58270412741": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58270432288": {
     "ate": "2027-01-07",
@@ -269511,8 +267791,8 @@
     "visto": "2026-12-12T13:21-03:00"
    },
    "SHP58270838854": {
-    "ate": "2027-01-13",
-    "visto": "2026-12-14T16:07-03:00"
+    "ate": "2027-01-14",
+    "visto": "2026-12-15T08:09-03:00"
    },
    "SHP58270975610": {
     "ate": "2027-01-13",
@@ -269619,18 +267899,15 @@
     "visto": "2026-12-13T11:12-03:00"
    }
   },
-  "cat": 2,
+  "cat": 4,
   "hora": [
-   "2026-12-14T20:52-03:00",
-   "2026-12-14T20:52-03:00",
-   "2026-12-14T21:19-03:00",
-   "2026-12-14T21:19-03:00",
-   "2026-12-14T21:44-03:00",
-   "2026-12-14T21:44-03:00"
+   "2026-12-15T08:09-03:00",
+   "2026-12-15T08:09-03:00"
   ],
   "hora_copias": [
-   "2026-12-14T21:19-03:00",
-   "2026-12-14T21:44-03:00"
+   "2026-12-15T08:09-03:00",
+   "2026-12-15T08:09-03:00",
+   "2026-12-15T08:09-03:00"
   ],
   "postados": {
    "SHP10963877435": "2026-12-08T14:53-03:00",
@@ -269765,7 +268042,7 @@
    "SHP19998334991": "2026-11-22T12:12-03:00",
    "SHP20076900215": "2026-12-05T09:06-03:00",
    "SHP20097364134": "2026-12-10T17:17-03:00",
-   "SHP20098021991": "2026-12-06T21:47-03:00",
+   "SHP20098021991": "2026-12-15T08:09-03:00",
    "SHP20098316406": "2026-12-03T15:52-03:00",
    "SHP20099233176": "2026-12-12T19:49-03:00",
    "SHP20099260324": "2026-12-10T10:47-03:00",
@@ -269789,6 +268066,7 @@
    "SHP20399494574": "2026-11-27T11:13-03:00",
    "SHP20399549464": "2026-12-09T14:07-03:00",
    "SHP20407976291": "2026-12-07T13:50-03:00",
+   "SHP20497748550": "2026-12-15T08:09-03:00",
    "SHP20498003168": "2026-12-12T21:04-03:00",
    "SHP20499032842": "2026-12-08T15:34-03:00",
    "SHP20499033903": "2026-12-09T19:56-03:00",
@@ -269803,6 +268081,7 @@
    "SHP20845276759": "2026-12-06T08:04-03:00",
    "SHP20898105059": "2026-11-30T11:49-03:00",
    "SHP20899215101": "2026-12-04T19:31-03:00",
+   "SHP20900551199": "2026-12-15T08:09-03:00",
    "SHP20957309060": "2026-12-03T20:26-03:00",
    "SHP20997656316": "2026-11-18T12:33-03:00",
    "SHP20997786796": "2026-12-11T08:10-03:00",
@@ -269866,7 +268145,7 @@
    "SHP22094541944": "2026-12-09T12:45-03:00",
    "SHP22094723670": "2026-11-25T10:03-03:00",
    "SHP22094950615": "2026-11-16T18:36-03:00",
-   "SHP22097368520": "2026-12-05T18:00-03:00",
+   "SHP22097368520": "2026-12-15T08:09-03:00",
    "SHP22097567388": "2026-12-02T11:33-03:00",
    "SHP22098066200": "2026-12-01T11:39-03:00",
    "SHP22098569008": "2026-12-01T14:53-03:00",
@@ -269972,9 +268251,9 @@
    "SHP22592462291": "2026-12-13T13:10-03:00",
    "SHP22592462301": "2026-11-30T21:08-03:00",
    "SHP22592462303": "2026-11-29T20:16-03:00",
+   "SHP22592591252": "2026-12-15T08:09-03:00",
    "SHP22593013707": "2026-12-11T19:31-03:00",
    "SHP22594196096": "2026-12-13T13:10-03:00",
-   "SHP22594275380": "2026-11-14T21:47-03:00",
    "SHP22595172854": "2026-12-12T21:29-03:00",
    "SHP22597172030": "2026-12-03T11:07-03:00",
    "SHP22597355663": "2026-11-26T11:19-03:00",
@@ -270700,77 +268979,17 @@
    "SHP9379081984": "2026-11-29T09:04-03:00",
    "SHP9879082764": "2026-12-10T11:48-03:00"
   },
-  "termo": 2,
-  "termo_epoca": 1,
+  "termo": 5,
+  "termo_epoca": 2,
   "tipos": {
-   "2026-12-14": [
-    "alicate",
-    "alimentacao",
-    "andador",
-    "babuche",
-    "balde",
-    "baldinho",
-    "banheira",
-    "barbie",
-    "bepantol",
+   "2026-12-15": [
     "berco",
     "bermuda",
-    "bingo",
-    "biquini",
-    "body",
-    "bolha",
-    "boneca",
-    "cadeira",
-    "cadeirinha de carro",
-    "calca",
-    "camiseta",
-    "camisola",
-    "canguru",
-    "capa",
     "carrinho de bebe",
-    "carrinho de brinquedo",
-    "casinha",
-    "chapeu",
-    "conjunto",
-    "copo",
-    "cozinha de brinquedo",
-    "crianca",
-    "cueiro",
-    "detetive",
-    "devocional",
-    "escova",
-    "fantasia",
     "fralda",
-    "instrumento musical",
-    "lenco",
-    "lenco umedecido",
-    "lencol",
     "macacao",
-    "macacoe",
-    "maio",
-    "manta",
-    "mascara",
-    "menina",
-    "menino",
-    "pare",
-    "pc",
-    "pijama",
-    "piscina",
-    "pomada",
-    "praia",
-    "pula",
-    "pula pula",
-    "quebra",
-    "refeicao",
-    "roupa",
-    "saco",
-    "sandalia",
-    "short",
-    "squishy",
-    "tabuleiro",
-    "toalha",
-    "trem",
-    "vestido"
+    "mijao",
+    "papete"
    ]
   },
   "titulos": {
@@ -271436,7 +269655,7 @@
    },
    "SHP20098021991": {
     "preco": 16.9,
-    "quando": "2026-12-06T21:47-03:00",
+    "quando": "2026-12-15T08:09-03:00",
     "titulo": "Papete Infantil Masculina Sandália Menino Flexível Confortável e Macia"
    },
    "SHP20098316406": {
@@ -271554,6 +269773,11 @@
     "quando": "2026-12-07T13:50-03:00",
     "titulo": "Kit 2 Macacão Pelúcia Bebe Inverno De Pelo Carneiro Menina"
    },
+   "SHP20497748550": {
+    "preco": 149.9,
+    "quando": "2026-12-15T08:09-03:00",
+    "titulo": "Fralda Descartável Turma da Mônica Tamanho G - 4 Pacotes com 44 Fraldas - Total "
+   },
    "SHP20498003168": {
     "preco": 59.9,
     "quando": "2026-12-12T21:04-03:00",
@@ -271623,6 +269847,11 @@
     "preco": 32.9,
     "quando": "2026-12-04T19:31-03:00",
     "titulo": "Garrafa térmica infantil  com canudo e alça 500/520ml Copo em aço inox --1330"
+   },
+   "SHP20900551199": {
+    "preco": 24.9,
+    "quando": "2026-12-15T08:09-03:00",
+    "titulo": "Kit 3 Bermudas Bebê Menino Neném Baby Moletinho Algodão Masculino Verão Casual R"
    },
    "SHP20957309060": {
     "preco": 97.9,
@@ -271941,7 +270170,7 @@
    },
    "SHP22097368520": {
     "preco": 27.89,
-    "quando": "2026-12-05T18:00-03:00",
+    "quando": "2026-12-15T08:09-03:00",
     "titulo": "kit 4 peças mijão calça e body manga longa infantil bebe masculino e feminino"
    },
    "SHP22097567388": {
@@ -272469,6 +270698,11 @@
     "quando": "2026-11-29T20:16-03:00",
     "titulo": "Fralda Turma da Mônica Baby Mega P com 62un"
    },
+   "SHP22592591252": {
+    "preco": 74.99,
+    "quando": "2026-12-15T08:09-03:00",
+    "titulo": "3 Macacão Calor Verão Bebê Amore Curto Sortido Menina e Menino Algodão"
+   },
    "SHP22593013707": {
     "preco": 62.01,
     "quando": "2026-12-11T19:31-03:00",
@@ -272478,11 +270712,6 @@
     "preco": 10.0,
     "quando": "2026-12-13T13:10-03:00",
     "titulo": "Toalha Banho Bebê Capuz Roupão Infantil Recém Nascido Criança Bichinho Bordado A"
-   },
-   "SHP22594275380": {
-    "preco": 29.9,
-    "quando": "2026-11-14T21:47-03:00",
-    "titulo": "Conjunto Infantil Menina Regata Ribana e Short Saia Ana ruga Confortável e Estil"
    },
    "SHP22595172854": {
     "preco": 10.99,
@@ -276113,7 +274342,7 @@
  },
  "tendencias": {
   "dia": "2026-12-15",
-  "i": 27,
+  "i": 28,
   "termos": [
    "babador bebe",
    "lembrancinhas natal",
@@ -276349,9 +274578,69 @@
    }
   ]
  },
- "vitrine_assinatura": "567811e9646f44ef6d7a8e8c52345535a256a606",
- "vitrine_publicada_em": "2026-12-14T21:17-03:00",
+ "vitrine_assinatura": "c0a6e6d7755f57d41c31dbd865b3424abebdceb1",
+ "vitrine_publicada_em": "2026-12-15T08:02-03:00",
  "vitrine_shopee": [
+  {
+   "a_partir": false,
+   "categoria": "fralda",
+   "de": null,
+   "em": "2026-12-15T08:09-03:00",
+   "id": "SHP20497748550",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5c-lwypqrphxvmu86",
+   "link": "https://s.shopee.com.br/6L6noin944",
+   "loja": "shopee",
+   "preco": 149.9,
+   "titulo": "Fralda Descartável Turma da Mônica Tamanho G - 4 Pacotes com 44 Fraldas - Total 176 Tiras"
+  },
+  {
+   "a_partir": true,
+   "categoria": "roupa",
+   "de": null,
+   "em": "2026-12-15T08:09-03:00",
+   "id": "SHP20900551199",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqxg44fd8efa95",
+   "link": "https://s.shopee.com.br/A006B6i8qe",
+   "loja": "shopee",
+   "preco": 24.9,
+   "titulo": "Kit 3 Bermudas Bebê Menino Neném Baby Moletinho Algodão Masculino Verão Casual Roupas Shorts Lisa Dia a Dia Ki"
+  },
+  {
+   "a_partir": false,
+   "categoria": "roupa",
+   "de": null,
+   "em": "2026-12-15T08:09-03:00",
+   "id": "SHP22592591252",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvlvtmpx7w8wf2",
+   "link": "https://s.shopee.com.br/7VIlC5XQsa",
+   "loja": "shopee",
+   "preco": 74.99,
+   "titulo": "3 Macacão Calor Verão Bebê Amore Curto Sortido Menina e Menino Algodão"
+  },
+  {
+   "a_partir": false,
+   "categoria": "roupa",
+   "de": null,
+   "em": "2026-12-15T08:09-03:00",
+   "id": "SHP22097368520",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ls72nqbpb21we5",
+   "link": "https://s.shopee.com.br/1gKyEyPjkk",
+   "loja": "shopee",
+   "preco": 27.89,
+   "titulo": "kit 4 peças mijão calça e body manga longa infantil bebe masculino e feminino"
+  },
+  {
+   "a_partir": true,
+   "categoria": "roupa",
+   "de": null,
+   "em": "2026-12-15T08:09-03:00",
+   "id": "SHP20098021991",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mv7ce468sn40a4",
+   "link": "https://s.shopee.com.br/3qPSobltQc",
+   "loja": "shopee",
+   "preco": 16.9,
+   "titulo": "Papete Infantil Masculina Sandália Menino Flexível Confortável e Macia"
+  },
   {
    "a_partir": false,
    "categoria": "outros",
@@ -276651,70 +274940,10 @@
    "loja": "shopee",
    "preco": 9.83,
    "titulo": "Kit Lenços/Toalhas Umedecida  Kit Higiene Bebe Promoção"
-  },
-  {
-   "a_partir": true,
-   "categoria": "roupa",
-   "de": null,
-   "em": "2026-12-14T16:38-03:00",
-   "id": "SHP58268073953",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mt3s3lhm34lj08",
-   "link": "https://s.shopee.com.br/9fNEjHF45g",
-   "loja": "shopee",
-   "preco": 42.9,
-   "titulo": "Conjunto infantil Bermuda e camisa menino coleção verão."
-  },
-  {
-   "a_partir": true,
-   "categoria": "higiene",
-   "de": null,
-   "em": "2026-12-14T16:07-03:00",
-   "id": "SHP23499368309",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82630-mlt0ehfzuosic2",
-   "link": "https://s.shopee.com.br/2LadyFGFMR",
-   "loja": "shopee",
-   "preco": 8.99,
-   "titulo": "50/100/150/200 Pçs Fio Dental Infantil em Forma de Arco Ultra Fino – Limpeza para Crianças | Pronto Entrega"
-  },
-  {
-   "a_partir": true,
-   "categoria": "brinquedo",
-   "de": null,
-   "em": "2026-12-14T16:07-03:00",
-   "id": "SHP22793967394",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9g2lajue7g963",
-   "link": "https://s.shopee.com.br/6L6mj7zXBd",
-   "loja": "shopee",
-   "preco": 12.5,
-   "titulo": "Kit  Quebra Cabeças Educativos Infantil 3d Diy Feito À Mão Presente"
-  },
-  {
-   "a_partir": false,
-   "categoria": "outros",
-   "de": null,
-   "em": "2026-12-14T15:06-03:00",
-   "id": "SHP20697746685",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-ms5zjgoyyeiu3f",
-   "link": "https://s.shopee.com.br/3B9kumvPVx",
-   "loja": "shopee",
-   "preco": 78.9,
-   "titulo": "Kit 2 - Lenços Huggies Hidratação e Nutrição Contra Assaduras 4x48Un"
-  },
-  {
-   "a_partir": false,
-   "categoria": "outros",
-   "de": null,
-   "em": "2026-12-14T15:06-03:00",
-   "id": "SHP22296849579",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn5-llcmzn1032blc9",
-   "link": "https://s.shopee.com.br/2LadujtQeU",
-   "loja": "shopee",
-   "preco": 91.99,
-   "titulo": "Kit 12 Pomadas Para Prevenção De Assaduras Babymed Rosa 45g"
   }
  ],
  "wa_conferidos": {
-  "dia": "2026-12-14",
+  "dia": "2026-12-15",
   "itens": []
  }
 }
