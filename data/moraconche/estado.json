@@ -7828,12 +7828,6 @@
    "status": "ativo",
    "validade": "2027-01-11T23:59-03:00"
   },
-  "CBMELI": {
-   "criado": "2026-12-06T08:01-03:00",
-   "post": 443,
-   "status": "encerrado",
-   "validade": "2026-12-07T23:59-03:00"
-  },
   "CCMELI": {
    "criado": "2026-12-12T09:05-03:00",
    "post": 919,
@@ -8326,6 +8320,12 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
+  "SJLUME": {
+   "criado": "2026-12-17T08:01-03:00",
+   "post": 1333,
+   "status": "ativo",
+   "validade": "2026-12-18T23:59-03:00"
+  },
   "TOYSPLUS10": {
    "criado": "2026-12-09T15:06-03:00",
    "post": 699,
@@ -8387,7 +8387,7 @@
    "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6004,
+ "cupons_extra_ultimo:cupombr": 6006,
  "cupons_ml_ultimo": 6710,
  "descoberta_em": "2026-12-16T08:36-03:00",
  "descobertos": {
@@ -47094,6 +47094,9 @@
    "cupons": 5,
    "posts": 64,
    "shopee": 58
+  },
+  "2026-12-17": {
+   "cupons": 1
   }
  },
  "links": {
@@ -48711,14 +48714,14 @@
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
-  "443": {
+  "1333": {
    "blocos": [
     {
-     "codigo": "CBMELI",
-     "html": "<b>🎟️ CBMELI</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 07/12"
+     "codigo": "SJLUME",
+     "html": "<b>🎟️ SJLUME</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 18/12"
     }
    ],
-   "criado": "2026-12-06T08:01-03:00",
+   "criado": "2026-12-17T08:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   },

@@ -27129,12 +27129,6 @@
    "status": "ativo",
    "validade": "2027-01-11T23:59-03:00"
   },
-  "CBMELI": {
-   "criado": "2026-12-06T08:01-03:00",
-   "post": 2826,
-   "status": "encerrado",
-   "validade": "2026-12-07T23:59-03:00"
-  },
   "CCMELI": {
    "criado": "2026-12-12T09:01-03:00",
    "post": 3431,
@@ -27633,6 +27627,12 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
+  "SJLUME": {
+   "criado": "2026-12-17T08:01-03:00",
+   "post": 3891,
+   "status": "ativo",
+   "validade": "2026-12-18T23:59-03:00"
+  },
   "SUPERPROMO35": {
    "criado": "2026-12-07T14:03-03:00",
    "post": 2950,
@@ -27700,7 +27700,7 @@
    "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6004,
+ "cupons_extra_ultimo:cupombr": 6006,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6710,
  "cupons_shopee_enviado": "2026-12-16",
@@ -74213,12 +74213,6 @@
   }
  },
  "hist_dia": {
-  "2026-11-17": {
-   "com_cupom": 2,
-   "cupons": 6,
-   "posts": 100,
-   "shopee": 50
-  },
   "2026-11-18": {
    "com_cupom": 1,
    "cupons": 11,
@@ -74410,6 +74404,9 @@
    "cupons": 5,
    "posts": 86,
    "shopee": 69
+  },
+  "2026-12-17": {
+   "cupons": 1
   }
  },
  "links": {
@@ -81453,17 +81450,6 @@
   }
  },
  "posts_cupom": {
-  "2826": {
-   "blocos": [
-    {
-     "codigo": "CBMELI",
-     "html": "<b>🎟️ CBMELI</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 07/12"
-    }
-   ],
-   "criado": "2026-12-06T08:01-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
   "2832": {
    "blocos": [
     {
@@ -82201,6 +82187,17 @@
    "criado": "2026-12-16T10:30-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "3891": {
+   "blocos": [
+    {
+     "codigo": "SJLUME",
+     "html": "<b>🎟️ SJLUME</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 18/12"
+    }
+   ],
+   "criado": "2026-12-17T08:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
