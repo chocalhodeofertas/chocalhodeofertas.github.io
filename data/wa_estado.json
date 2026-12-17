@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-17",
-  "enviados": 25,
-  "ultimo": "2026-12-17T14:00:14.862Z",
+  "enviados": 27,
+  "ultimo": "2026-12-17T14:38:43.441Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,8 +17,8 @@
     "2026-12-16": 24,
     "2026-12-17": 24
   },
-  "membros_em": "2026-12-17T13:51:16.768Z",
-  "ultima_loja": "ml",
+  "membros_em": "2026-12-17T14:25:32.592Z",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -226,6 +226,22 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/7Afy9a4xGQ",
         "p": 9
+      },
+      {
+        "h": "2026-12-17T14:27:40.500Z",
+        "n": "✨ Fralda Descartável Turma da Mônica Baby XG Pacote 42 Unidades",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://meli.la/2iDJHoN",
+        "p": 0.1299
+      },
+      {
+        "h": "2026-12-17T14:38:43.441Z",
+        "n": "🎉 Fantasia Menino Papai Noel Infantil Criança Natal Com Gorro Presente Aniversá",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/20xs36t1NZ",
+        "p": 0.066
       }
     ]
   },
@@ -498,8 +514,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-17T14:05:00.098Z",
-  "ultima_categoria": "brinquedo",
+  "proximo_em": "2026-12-17T14:43:06.844Z",
+  "ultima_categoria": "festa",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
