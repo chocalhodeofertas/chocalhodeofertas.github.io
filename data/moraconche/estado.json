@@ -6719,6 +6719,12 @@
    "status": "ativo",
    "validade": "2027-01-11T23:59-03:00"
   },
+  "BHDJEBU": {
+   "criado": "2026-12-19T08:01-03:00",
+   "post": 1477,
+   "status": "ativo",
+   "validade": "2026-12-20T23:59-03:00"
+  },
   "CCMELI": {
    "criado": "2026-12-12T09:05-03:00",
    "post": 919,
@@ -6728,7 +6734,7 @@
   "CERAVE15OFF": {
    "criado": "2026-12-17T17:08-03:00",
    "post": 1380,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "CHEGUEIML30": {
@@ -6944,7 +6950,7 @@
   "LAROCHE15OFF": {
    "criado": "2026-12-17T17:08-03:00",
    "post": 1380,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "LEVEAGORA35": {
@@ -6998,7 +7004,7 @@
   "MELIBY": {
    "criado": "2026-12-17T12:31-03:00",
    "post": 1356,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "MELIGARANTE35": {
@@ -7148,7 +7154,7 @@
   "PARABABYS": {
    "criado": "2026-12-13T09:12-03:00",
    "post": 1024,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "PISTAEMDIA": {
@@ -7232,7 +7238,7 @@
   "SJLUME": {
    "criado": "2026-12-17T08:01-03:00",
    "post": 1333,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "SOUVIP22": {
@@ -7280,7 +7286,7 @@
   "VICHY15OFF": {
    "criado": "2026-12-17T17:08-03:00",
    "post": 1380,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "VIDASAUDAVEL": {
@@ -7308,7 +7314,7 @@
    "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6020,
+ "cupons_extra_ultimo:cupombr": 6022,
  "cupons_ml_ultimo": 6719,
  "descoberta_em": "2026-12-18T08:39-03:00",
  "descobertos": {
@@ -41850,6 +41856,9 @@
    "cupons": 10,
    "posts": 66,
    "shopee": 62
+  },
+  "2026-12-19": {
+   "cupons": 1
   }
  },
  "links": {
@@ -43626,6 +43635,17 @@
    "criado": "2026-12-18T17:16-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "1477": {
+   "blocos": [
+    {
+     "codigo": "BHDJEBU",
+     "html": "<b>🎟️ BHDJEBU</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 20/12"
+    }
+   ],
+   "criado": "2026-12-19T08:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   },
   "589": {
    "blocos": [

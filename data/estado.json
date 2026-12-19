@@ -27732,6 +27732,12 @@
    "status": "ativo",
    "validade": "2027-01-11T23:59-03:00"
   },
+  "BHDJEBU": {
+   "criado": "2026-12-19T08:01-03:00",
+   "post": 4073,
+   "status": "ativo",
+   "validade": "2026-12-20T23:59-03:00"
+  },
   "CCMELI": {
    "criado": "2026-12-12T09:01-03:00",
    "post": 3431,
@@ -27741,7 +27747,7 @@
   "CERAVE15OFF": {
    "criado": "2026-12-17T17:26-03:00",
    "post": 3954,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "CHEGUEIML30": {
@@ -27957,7 +27963,7 @@
   "LAROCHE15OFF": {
    "criado": "2026-12-17T17:26-03:00",
    "post": 3954,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "LEVEAGORA35": {
@@ -28011,7 +28017,7 @@
   "MELIBY": {
    "criado": "2026-12-17T12:02-03:00",
    "post": 3919,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "MELIGARANTE35": {
@@ -28167,7 +28173,7 @@
   "PARABABYS": {
    "criado": "2026-12-13T09:24-03:00",
    "post": 3534,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "PISTAEMDIA": {
@@ -28251,7 +28257,7 @@
   "SJLUME": {
    "criado": "2026-12-17T08:01-03:00",
    "post": 3891,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "SOUVIP22": {
@@ -28263,7 +28269,7 @@
   "TECHMELIMAIS": {
    "criado": "2026-12-17T09:20-03:00",
    "post": 3899,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "TOYSPLUS10": {
@@ -28299,7 +28305,7 @@
   "VICHY15OFF": {
    "criado": "2026-12-17T17:26-03:00",
    "post": 3954,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
   "VIDASAUDAVEL": {
@@ -28327,7 +28333,7 @@
    "validade": "2026-12-11T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6020,
+ "cupons_extra_ultimo:cupombr": 6022,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6719,
  "cupons_shopee_enviado": "2026-12-18",
@@ -76434,12 +76440,6 @@
   }
  },
  "hist_dia": {
-  "2026-11-19": {
-   "com_cupom": 4,
-   "cupons": 11,
-   "posts": 100,
-   "shopee": 50
-  },
   "2026-11-20": {
    "com_cupom": 1,
    "cupons": 5,
@@ -76633,6 +76633,9 @@
    "cupons": 10,
    "posts": 82,
    "shopee": 72
+  },
+  "2026-12-19": {
+   "cupons": 1
   }
  },
  "links": {
@@ -84480,6 +84483,17 @@
    "criado": "2026-12-18T17:05-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "4073": {
+   "blocos": [
+    {
+     "codigo": "BHDJEBU",
+     "html": "<b>🎟️ BHDJEBU</b> 👉 <b>20% OFF</b>\nCompra mín.: R$119 · Desconto máx.: R$40\n⏰ Válido até 20/12"
+    }
+   ],
+   "criado": "2026-12-19T08:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
