@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-20",
-  "enviados": 21,
-  "ultimo": "2026-12-20T14:08:13.218Z",
+  "enviados": 22,
+  "ultimo": "2026-12-20T14:15:31.318Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -15,9 +15,9 @@
     "2026-12-17": 24,
     "2026-12-18": 24,
     "2026-12-19": 24,
-    "2026-12-20": 24
+    "2026-12-20": 25
   },
-  "membros_em": "2026-12-20T13:36:10.710Z",
+  "membros_em": "2026-12-20T14:36:23.697Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -194,6 +194,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/3B9uBpTDCq",
         "p": 0
+      },
+      {
+        "h": "2026-12-20T14:15:31.318Z",
+        "n": "🧷 Fralda Descartável Infantil Huggies Máxima Proteção XXG Pacote 80 Unidades Le",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/6AnVlpeWg8",
+        "p": 0.2023
       }
     ]
   },
@@ -478,8 +486,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-20T14:15:19.946Z",
-  "ultima_categoria": "quarto",
+  "proximo_em": "2026-12-20T14:19:02.052Z",
+  "ultima_categoria": "fralda",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
