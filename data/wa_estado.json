@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-21",
-  "enviados": 52,
-  "ultimo": "2026-12-21T18:13:39.008Z",
+  "enviados": 53,
+  "ultimo": "2026-12-21T18:18:34.867Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-21": 27
   },
   "membros_em": "2026-12-21T18:05:33.793Z",
-  "ultima_loja": "ml",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -442,6 +442,14 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-12-21T18:18:34.867Z",
+        "n": "✨ Kit 72 Elásticos de Cabelo Colorido/Xuxinha/Rabicó/Meia/Feminino/Infantil",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/3LTMFzi6UO",
+        "p": 0
       }
     ]
   },
@@ -741,8 +749,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-21T18:18:26.170Z",
-  "ultima_categoria": "roupa",
+  "proximo_em": "2026-12-21T18:25:02.334Z",
+  "ultima_categoria": "outros",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
