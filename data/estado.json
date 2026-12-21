@@ -26905,6 +26905,12 @@
    "status": "encerrado",
    "validade": "2026-12-20T23:59-03:00"
   },
+  "BOASFESTAS": {
+   "criado": "2026-12-21T15:03-03:00",
+   "post": 4303,
+   "status": "ativo",
+   "validade": "2026-12-22T23:59-03:00"
+  },
   "CAVSHCJ": {
    "criado": "2026-12-20T08:39-03:00",
    "post": 4164,
@@ -27102,6 +27108,12 @@
    "post": 3457,
    "status": "encerrado",
    "validade": "2026-12-12T23:59-03:00"
+  },
+  "ICMELI": {
+   "criado": "2026-12-21T15:03-03:00",
+   "post": 4304,
+   "status": "ativo",
+   "validade": "2026-12-22T23:59-03:00"
   },
   "JRMELI": {
    "criado": "2026-12-13T12:23-03:00",
@@ -27470,9 +27482,9 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6043,
+ "cupons_extra_ultimo:cupombr": 6044,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
- "cupons_ml_ultimo": 6724,
+ "cupons_ml_ultimo": 6725,
  "cupons_shopee_enviado": "2026-12-21",
  "descoberta_em": "2026-12-21T08:02-03:00",
  "descobertos": {
@@ -69008,7 +69020,7 @@
   },
   "2026-12-21": {
    "copias": 11,
-   "cupons": 8,
+   "cupons": 10,
    "posts": 44,
    "shopee": 33
   }
@@ -76852,6 +76864,28 @@
    "criado": "2026-12-21T14:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "4303": {
+   "blocos": [
+    {
+     "codigo": "BOASFESTAS",
+     "html": "<b>🎟️ BOASFESTAS</b> 👉 <b>10% OFF</b>\nCompra mín.: R$10 · Desconto máx.: R$300\n👉 <a href=\"https://bit.ly/4D5fLMS\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-21T15:03-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "4304": {
+   "blocos": [
+    {
+     "codigo": "ICMELI",
+     "html": "<b>🎟️ ICMELI</b> 👉 <b>10% OFF</b>\n📂 Moda e Bem - Estar\nDesconto máx.: R$40\n⏰ Válido até 22/12"
+    }
+   ],
+   "criado": "2026-12-21T15:03-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
