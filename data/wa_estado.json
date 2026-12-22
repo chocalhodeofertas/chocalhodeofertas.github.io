@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-22",
-  "enviados": 68,
-  "ultimo": "2026-12-22T18:47:38.741Z",
+  "enviados": 69,
+  "ultimo": "2026-12-22T18:51:47.365Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-22": 26
   },
   "membros_em": "2026-12-22T18:04:29.976Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -570,6 +570,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/4LLv4wxr4i",
         "p": 0.2621
+      },
+      {
+        "h": "2026-12-22T18:51:47.365Z",
+        "n": "✨ Fralda Pampers Pants Premium Care XXG 60 unidades",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://meli.la/1SaVxqS",
+        "p": 0.1641
       }
     ]
   },
@@ -876,8 +884,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-22T18:51:41.003Z",
-  "ultima_categoria": "outros",
+  "proximo_em": "2026-12-22T18:56:51.536Z",
+  "ultima_categoria": "fralda",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
