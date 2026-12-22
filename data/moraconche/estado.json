@@ -2837,12 +2837,6 @@
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
   },
-  "DESCONTODAHORA": {
-   "criado": "2026-12-11T17:46-03:00",
-   "post": 877,
-   "status": "encerrado",
-   "validade": "2026-12-12T23:59-03:00"
-  },
   "DESCONTOEXTRA": {
    "criado": "2026-12-16T10:09-03:00",
    "post": 1269,
@@ -3160,12 +3154,6 @@
    "post": 1490,
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
-  },
-  "PRECOREDUZIDO": {
-   "criado": "2026-12-11T17:46-03:00",
-   "post": 877,
-   "status": "ativo",
-   "validade": "2027-01-11T23:59-03:00"
   },
   "PRECOSPECIALML": {
    "criado": "2026-12-21T14:25-03:00",
@@ -35951,21 +35939,6 @@
     }
    ],
    "criado": "2026-12-22T14:02-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
-  "877": {
-   "blocos": [
-    {
-     "codigo": "DESCONTODAHORA",
-     "html": "<b>🎟️ DESCONTODAHORA</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n👉 <a href=\"https://bit.ly/4BvvnYw\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "PRECOREDUZIDO",
-     "html": "<b>🎟️ PRECOREDUZIDO</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 11/01\n👉 <a href=\"https://bit.ly/3WmAJX1\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-11T17:46-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
