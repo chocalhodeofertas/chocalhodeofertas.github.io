@@ -2939,23 +2939,11 @@
    "status": "ativo",
    "validade": "2027-01-31T23:59-03:00"
   },
-  "LEVEAGORA35": {
-   "criado": "2026-12-12T16:07-03:00",
-   "post": 972,
-   "status": "ativo",
-   "validade": "2027-01-10T23:59-03:00"
-  },
   "MAISOFERTAS15": {
    "criado": "2026-12-20T10:28-03:00",
    "post": 1564,
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
-  },
-  "MAISOFERTAS35": {
-   "criado": "2026-12-12T16:07-03:00",
-   "post": 972,
-   "status": "ativo",
-   "validade": "2027-01-02T23:59-03:00"
   },
   "MATRIXMELI": {
    "criado": "2026-12-18T17:16-03:00",
@@ -2968,12 +2956,6 @@
    "post": 1517,
    "status": "encerrado",
    "validade": "2026-12-20T23:59-03:00"
-  },
-  "MELHORESOFERTAS": {
-   "criado": "2026-12-12T16:07-03:00",
-   "post": 972,
-   "status": "encerrado",
-   "validade": "2026-12-12T23:59-03:00"
   },
   "MELI21": {
    "criado": "2026-12-13T19:01-03:00",
@@ -35839,25 +35821,6 @@
    "criado": "2026-12-23T15:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
-  "972": {
-   "blocos": [
-    {
-     "codigo": "MELHORESOFERTAS",
-     "html": "<b>🎟️ MELHORESOFERTAS</b> 👉 <b>12% OFF</b>\nCompra mín.: R$129 · Desconto máx.: R$80\n⏰ Válido até 12/12\n👉 <a href=\"https://bit.ly/3VHZZqg\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MAISOFERTAS35",
-     "html": "<b>🎟️ MAISOFERTAS35</b> 👉 <b>35% OFF</b> ⬆️\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 02/01\n👉 <a href=\"https://bit.ly/49Wdu9e\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "LEVEAGORA35",
-     "html": "<b>🎟️ LEVEAGORA35</b> 👉 <b>35% OFF</b> ⬆️\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 10/01\n👉 <a href=\"https://bit.ly/3WpLQOT\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-12T16:07-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
   "991": {
    "blocos": [
