@@ -2891,12 +2891,6 @@
    "status": "encerrado",
    "validade": "2026-12-13T23:59-03:00"
   },
-  "GARANTENOML": {
-   "criado": "2026-12-12T12:01-03:00",
-   "post": 943,
-   "status": "encerrado",
-   "validade": "2026-12-12T23:59-03:00"
-  },
   "ICMELI": {
    "criado": "2026-12-21T14:59-03:00",
    "post": 1666,
@@ -3113,6 +3107,12 @@
    "status": "ativo",
    "validade": "2027-01-06T23:59-03:00"
   },
+  "OXMELI": {
+   "criado": "2026-12-23T12:01-03:00",
+   "post": 1705,
+   "status": "ativo",
+   "validade": "2026-12-24T23:59-03:00"
+  },
   "PARABABYS": {
    "criado": "2026-12-13T09:12-03:00",
    "post": 1024,
@@ -3210,8 +3210,8 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6059,
- "cupons_ml_ultimo": 6732,
+ "cupons_extra_ultimo:cupombr": 6060,
+ "cupons_ml_ultimo": 6733,
  "descoberta_em": "2026-12-23T08:39-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -33778,7 +33778,7 @@
    "cupons": 5
   },
   "2026-12-23": {
-   "cupons": 3
+   "cupons": 4
   }
  },
  "links": {
@@ -35859,14 +35859,14 @@
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
-  "943": {
+  "1705": {
    "blocos": [
     {
-     "codigo": "GARANTENOML",
-     "html": "<b>🎟️ GARANTENOML</b> 👉 <b>20% OFF</b>\nCompra mín.: R$129 · Desconto máx.: R$60\n⏰ Válido até 12/12\n👉 <a href=\"https://bit.ly/4fu0xXJ\">Ativar o cupom</a>"
+     "codigo": "OXMELI",
+     "html": "<b>🎟️ OXMELI</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$399\n⏰ Válido até 24/12"
     }
    ],
-   "criado": "2026-12-12T12:01-03:00",
+   "criado": "2026-12-23T12:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   },

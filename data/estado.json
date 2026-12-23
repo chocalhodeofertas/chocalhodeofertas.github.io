@@ -27597,6 +27597,12 @@
    "status": "ativo",
    "validade": "2027-01-06T23:59-03:00"
   },
+  "OXMELI": {
+   "criado": "2026-12-23T12:01-03:00",
+   "post": 4507,
+   "status": "ativo",
+   "validade": "2026-12-24T23:59-03:00"
+  },
   "PARABABYS": {
    "criado": "2026-12-13T09:24-03:00",
    "post": 3534,
@@ -27694,9 +27700,9 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6059,
+ "cupons_extra_ultimo:cupombr": 6060,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
- "cupons_ml_ultimo": 6732,
+ "cupons_ml_ultimo": 6733,
  "cupons_shopee_enviado": "2026-12-23",
  "descoberta_em": "2026-12-23T08:02-03:00",
  "descobertos": {
@@ -72267,7 +72273,7 @@
   },
   "2026-12-23": {
    "copias": 17,
-   "cupons": 3,
+   "cupons": 4,
    "posts": 37,
    "shopee": 29
   }
@@ -80020,6 +80026,17 @@
    "criado": "2026-12-23T09:55-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "4507": {
+   "blocos": [
+    {
+     "codigo": "OXMELI",
+     "html": "<b>🎟️ OXMELI</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$399\n⏰ Válido até 24/12"
+    }
+   ],
+   "criado": "2026-12-23T12:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {
