@@ -27347,6 +27347,12 @@
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
   },
+  "AVANT20OFF": {
+   "criado": "2026-12-23T15:01-03:00",
+   "post": 4529,
+   "status": "ativo",
+   "validade": "2026-12-24T23:59-03:00"
+  },
   "BHDJEBU": {
    "criado": "2026-12-19T08:01-03:00",
    "post": 4073,
@@ -27797,12 +27803,6 @@
    "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
   },
-  "TQMELI1": {
-   "criado": "2026-12-12T15:00-03:00",
-   "post": 3481,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
   "VALEAGORA18": {
    "criado": "2026-12-15T10:31-03:00",
    "post": 3719,
@@ -27822,9 +27822,9 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6060,
+ "cupons_extra_ultimo:cupombr": 6062,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
- "cupons_ml_ultimo": 6734,
+ "cupons_ml_ultimo": 6735,
  "cupons_shopee_enviado": "2026-12-23",
  "descoberta_em": "2026-12-23T08:02-03:00",
  "descobertos": {
@@ -72825,7 +72825,7 @@
   },
   "2026-12-23": {
    "copias": 22,
-   "cupons": 6,
+   "cupons": 7,
    "posts": 57,
    "shopee": 47
   }
@@ -79979,17 +79979,6 @@
   }
  },
  "posts_cupom": {
-  "3481": {
-   "blocos": [
-    {
-     "codigo": "TQMELI1",
-     "html": "<b>🎟️ TQMELI1</b> 👉 <b>20% OFF</b>\n📂 Moda e Beleza\nDesconto máx.: R$25\n⏰ Válido até 13/12"
-    }
-   ],
-   "criado": "2026-12-12T15:00-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
   "3489": {
    "blocos": [
     {
@@ -80571,6 +80560,17 @@
    "criado": "2026-12-23T14:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "4529": {
+   "blocos": [
+    {
+     "codigo": "AVANT20OFF",
+     "html": "<b>🎟️ AVANT20OFF</b> 👉 <b>20% OFF</b>\n👉 <a href=\"https://bit.ly/4AoFflL\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-23T15:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
  },
  "posts_dia": {

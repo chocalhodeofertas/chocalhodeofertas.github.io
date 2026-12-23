@@ -2729,6 +2729,12 @@
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
   },
+  "AVANT20OFF": {
+   "criado": "2026-12-23T15:01-03:00",
+   "post": 1707,
+   "status": "ativo",
+   "validade": "2026-12-24T23:59-03:00"
+  },
   "BHDJEBU": {
    "criado": "2026-12-19T08:01-03:00",
    "post": 1477,
@@ -3210,8 +3216,8 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6060,
- "cupons_ml_ultimo": 6734,
+ "cupons_extra_ultimo:cupombr": 6062,
+ "cupons_ml_ultimo": 6735,
  "descoberta_em": "2026-12-23T08:39-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -33992,7 +33998,7 @@
    "cupons": 5
   },
   "2026-12-23": {
-   "cupons": 6
+   "cupons": 7
   }
  },
  "links": {
@@ -36098,6 +36104,17 @@
    "criado": "2026-12-23T14:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "1707": {
+   "blocos": [
+    {
+     "codigo": "AVANT20OFF",
+     "html": "<b>🎟️ AVANT20OFF</b> 👉 <b>20% OFF</b>\n👉 <a href=\"https://bit.ly/4AoFflL\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-23T15:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   },
   "963": {
    "blocos": [
