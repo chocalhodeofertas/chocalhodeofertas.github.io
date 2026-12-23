@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-23",
-  "enviados": 67,
-  "ultimo": "2026-12-23T18:42:21.582Z",
+  "enviados": 69,
+  "ultimo": "2026-12-23T18:52:45.178Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,12 +17,12 @@
     "2026-12-22": 26,
     "2026-12-23": 26
   },
-  "membros_em": "2026-12-23T17:46:58.579Z",
+  "membros_em": "2026-12-23T18:47:24.314Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
-  "caiu_em": "2026-12-23T18:46:23.254Z",
+  "caiu_em": null,
   "avisou_queda": false,
   "historico": {
     "dia": "2026-12-23",
@@ -562,6 +562,22 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/1W1lI8hSpH",
         "p": 0
+      },
+      {
+        "h": "2026-12-23T18:48:43.288Z",
+        "n": "✨ Cômoda Infantil Bartira Ternura com 5 Gavetas e 1 Porta",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/gSeJ2qzAe",
+        "p": 0
+      },
+      {
+        "h": "2026-12-23T18:52:45.178Z",
+        "n": "🧸 Brinquedo de Blocos Magneticos De Montar Construção Bloco Construção menina m",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/907mEiLAqV",
+        "p": 0
       }
     ]
   },
@@ -868,8 +884,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-23T18:48:34.074Z",
-  "ultima_categoria": "fralda",
+  "proximo_em": "2026-12-23T18:57:30.278Z",
+  "ultima_categoria": "brinquedo",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
