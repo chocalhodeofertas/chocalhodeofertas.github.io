@@ -27447,6 +27447,12 @@
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
   },
+  "ECONOMIZAMAIS30": {
+   "criado": "2026-12-23T14:01-03:00",
+   "post": 4520,
+   "status": "ativo",
+   "validade": "2027-01-07T23:59-03:00"
+  },
   "FERRAMENTAS": {
    "criado": "2026-12-12T14:03-03:00",
    "post": 3474,
@@ -27693,6 +27699,12 @@
    "status": "ativo",
    "validade": "2027-01-06T23:59-03:00"
   },
+  "PRECOSPECIALML30": {
+   "criado": "2026-12-23T14:01-03:00",
+   "post": 4520,
+   "status": "ativo",
+   "validade": "2027-01-07T23:59-03:00"
+  },
   "QUEROCUPONS22": {
    "criado": "2026-12-18T10:26-03:00",
    "post": 4000,
@@ -27762,7 +27774,7 @@
  },
  "cupons_extra_ultimo:cupombr": 6060,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
- "cupons_ml_ultimo": 6733,
+ "cupons_ml_ultimo": 6734,
  "cupons_shopee_enviado": "2026-12-23",
  "descoberta_em": "2026-12-23T08:02-03:00",
  "descobertos": {
@@ -72687,7 +72699,7 @@
   },
   "2026-12-23": {
    "copias": 18,
-   "cupons": 4,
+   "cupons": 6,
    "posts": 49,
    "shopee": 40
   }
@@ -80429,6 +80441,21 @@
    "criado": "2026-12-23T12:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "4520": {
+   "blocos": [
+    {
+     "codigo": "PRECOSPECIALML30",
+     "html": "<b>🎟️ PRECOSPECIALML30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 07/01\n👉 <a href=\"https://bit.ly/49rAY66\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "ECONOMIZAMAIS30",
+     "html": "<b>🎟️ ECONOMIZAMAIS30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 07/01\n👉 <a href=\"https://bit.ly/4jWF9Me\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-23T14:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
  },
  "posts_dia": {
