@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-23",
-  "enviados": 46,
-  "ultimo": "2026-12-23T15:51:53.534Z",
+  "enviados": 47,
+  "ultimo": "2026-12-23T15:56:54.177Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-23": 26
   },
   "membros_em": "2026-12-23T15:21:33.966Z",
-  "ultima_loja": "ml",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -394,6 +394,14 @@
         "r": "enviado",
         "k": "https://meli.la/1fr7e3a",
         "p": 0.1406
+      },
+      {
+        "h": "2026-12-23T15:56:54.177Z",
+        "n": "✨ Cards Para Colorir Variados 6 Cards em cada pacote 17x9cm",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/3VmpUQmONL",
+        "p": 0.1717
       }
     ]
   },
@@ -700,8 +708,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-23T15:56:48.957Z",
-  "ultima_categoria": "fralda",
+  "proximo_em": "2026-12-23T16:00:03.599Z",
+  "ultima_categoria": "outros",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
