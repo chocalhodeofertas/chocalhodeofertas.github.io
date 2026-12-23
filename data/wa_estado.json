@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-23",
-  "enviados": 62,
-  "ultimo": "2026-12-23T17:55:32.793Z",
+  "enviados": 63,
+  "ultimo": "2026-12-23T18:01:58.319Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-23": 26
   },
   "membros_em": "2026-12-23T17:46:58.579Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -522,6 +522,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/8poLyDm3KG",
         "p": 0
+      },
+      {
+        "h": "2026-12-23T18:01:58.319Z",
+        "n": "*🎟️ Cupons do Mercado Livre*",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://bit.ly/4AoFflL",
+        "p": 9
       }
     ]
   },
@@ -828,7 +836,7 @@
       ]
     }
   },
-  "proximo_em": "2026-12-23T17:59:18.463Z",
+  "proximo_em": "2026-12-23T18:08:05.516Z",
   "ultima_categoria": "roupa",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
