@@ -2723,6 +2723,12 @@
   "2026-12-21": 7
  },
  "cupons": {
+  "AQUITEMCUPOM22": {
+   "criado": "2026-12-23T10:03-03:00",
+   "post": 1704,
+   "status": "ativo",
+   "validade": "2027-01-07T23:59-03:00"
+  },
   "BHDJEBU": {
    "criado": "2026-12-19T08:01-03:00",
    "post": 1477,
@@ -2732,7 +2738,7 @@
   "BOASFESTAS": {
    "criado": "2026-12-21T15:03-03:00",
    "post": 1667,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
   "CAVSHCJ": {
@@ -2740,12 +2746,6 @@
    "post": 1556,
    "status": "encerrado",
    "validade": "2026-12-21T23:59-03:00"
-  },
-  "CCMELI": {
-   "criado": "2026-12-12T09:05-03:00",
-   "post": 919,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
   },
   "CERAVE15OFF": {
    "criado": "2026-12-17T17:08-03:00",
@@ -2756,12 +2756,6 @@
   "CORREAGORA": {
    "criado": "2026-12-12T18:55-03:00",
    "post": 993,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
-  "CSMELI": {
-   "criado": "2026-12-12T00:01-03:00",
-   "post": 906,
    "status": "encerrado",
    "validade": "2026-12-13T23:59-03:00"
   },
@@ -2825,12 +2819,6 @@
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
   },
-  "D4MELI": {
-   "criado": "2026-12-12T09:05-03:00",
-   "post": 919,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
   "DATADUPLAMELI": {
    "criado": "2026-12-12T18:40-03:00",
    "post": 991,
@@ -2867,6 +2855,12 @@
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
   },
+  "ECONOMIACOMMELI25": {
+   "criado": "2026-12-23T10:03-03:00",
+   "post": 1704,
+   "status": "ativo",
+   "validade": "2027-01-07T23:59-03:00"
+  },
   "ECONOMIANACOMPRA25": {
    "criado": "2026-12-17T10:04-03:00",
    "post": 1342,
@@ -2885,6 +2879,12 @@
    "status": "ativo",
    "validade": "2027-01-01T23:59-03:00"
   },
+  "ECONOMIZAMAIS25": {
+   "criado": "2026-12-23T10:03-03:00",
+   "post": 1704,
+   "status": "ativo",
+   "validade": "2027-01-07T23:59-03:00"
+  },
   "FERRAMENTAS": {
    "criado": "2026-12-12T14:18-03:00",
    "post": 956,
@@ -2900,7 +2900,7 @@
   "ICMELI": {
    "criado": "2026-12-21T14:59-03:00",
    "post": 1666,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
   "JRMELI": {
@@ -2924,7 +2924,7 @@
   "KITSDEPRESENTE": {
    "criado": "2026-12-21T09:00-03:00",
    "post": 1631,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
   "LAROCHE15OFF": {
@@ -3035,12 +3035,6 @@
    "status": "encerrado",
    "validade": "2026-12-19T23:59-03:00"
   },
-  "MELIVALEMAIS": {
-   "criado": "2026-12-12T10:01-03:00",
-   "post": 928,
-   "status": "ativo",
-   "validade": "2027-01-02T23:59-03:00"
-  },
   "MELIZN": {
    "criado": "2026-12-20T19:07-03:00",
    "post": 1613,
@@ -3059,16 +3053,10 @@
    "status": "encerrado",
    "validade": "2026-12-12T23:59-03:00"
   },
-  "MODANOMELI": {
-   "criado": "2026-12-12T09:05-03:00",
-   "post": 915,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
   "NATALDIVERTIDO": {
    "criado": "2026-12-21T12:20-03:00",
    "post": 1653,
-   "status": "ativo",
+   "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
   "NKMELI": {
@@ -3131,29 +3119,11 @@
    "status": "ativo",
    "validade": "2027-01-06T23:59-03:00"
   },
-  "OFFAQUIHOJE": {
-   "criado": "2026-12-12T10:01-03:00",
-   "post": 928,
-   "status": "encerrado",
-   "validade": "2026-12-12T23:59-03:00"
-  },
-  "OQMELI": {
-   "criado": "2026-12-12T00:01-03:00",
-   "post": 906,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
   "PARABABYS": {
    "criado": "2026-12-13T09:12-03:00",
    "post": 1024,
    "status": "encerrado",
    "validade": "2026-12-18T23:59-03:00"
-  },
-  "PISTAEMDIA": {
-   "criado": "2026-12-12T09:05-03:00",
-   "post": 918,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
   },
   "POUPAAGORA15": {
    "criado": "2026-12-19T10:01-03:00",
@@ -3173,23 +3143,11 @@
    "status": "ativo",
    "validade": "2027-01-06T23:59-03:00"
   },
-  "QKMELI": {
-   "criado": "2026-12-12T00:01-03:00",
-   "post": 906,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
   "QUEROCUPONS22": {
    "criado": "2026-12-18T10:13-03:00",
    "post": 1417,
    "status": "ativo",
    "validade": "2027-01-31T23:59-03:00"
-  },
-  "RBMELI": {
-   "criado": "2026-12-12T09:05-03:00",
-   "post": 916,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
   },
   "REDKENMELI": {
    "criado": "2026-12-18T17:16-03:00",
@@ -3208,12 +3166,6 @@
    "post": 1269,
    "status": "encerrado",
    "validade": "2026-12-17T23:59-03:00"
-  },
-  "SEMPREOFF": {
-   "criado": "2026-12-12T09:05-03:00",
-   "post": 915,
-   "status": "encerrado",
-   "validade": "2026-12-12T23:59-03:00"
   },
   "SJLUME": {
    "criado": "2026-12-17T08:01-03:00",
@@ -3236,12 +3188,6 @@
   "TQMELI1": {
    "criado": "2026-12-12T15:15-03:00",
    "post": 963,
-   "status": "encerrado",
-   "validade": "2026-12-13T23:59-03:00"
-  },
-  "TTMELI": {
-   "criado": "2026-12-12T00:01-03:00",
-   "post": 906,
    "status": "encerrado",
    "validade": "2026-12-13T23:59-03:00"
   },
@@ -3270,8 +3216,8 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6052,
- "cupons_ml_ultimo": 6731,
+ "cupons_extra_ultimo:cupombr": 6059,
+ "cupons_ml_ultimo": 6732,
  "descoberta_em": "2026-12-23T08:39-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -33388,6 +33334,9 @@
   },
   "2026-12-22": {
    "cupons": 5
+  },
+  "2026-12-23": {
+   "cupons": 3
   }
  },
  "links": {
@@ -35449,93 +35398,22 @@
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
-  "906": {
+  "1704": {
    "blocos": [
     {
-     "codigo": "OQMELI",
-     "html": "<b>🎟️ OQMELI</b> 👉 <b>25% OFF</b>\nDesconto máx.: R$70\n⏰ Válido até 13/12"
+     "codigo": "ECONOMIZAMAIS25",
+     "html": "<b>🎟️ ECONOMIZAMAIS25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 07/01\n👉 <a href=\"https://bit.ly/4AQgQXm\">Ativar o cupom</a>"
     },
     {
-     "codigo": "QKMELI",
-     "html": "<b>🎟️ QKMELI</b> 👉 <b>30% OFF</b>\nDesconto máx.: R$50\n⏰ Válido até 13/12"
+     "codigo": "ECONOMIACOMMELI25",
+     "html": "<b>🎟️ ECONOMIACOMMELI25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 07/01\n👉 <a href=\"https://bit.ly/4AQk3q2\">Ativar o cupom</a>"
     },
     {
-     "codigo": "CSMELI",
-     "html": "<b>🎟️ CSMELI</b> 👉 <b>30% OFF</b>\nDesconto máx.: R$60\n⏰ Válido até 13/12"
-    },
-    {
-     "codigo": "TTMELI",
-     "html": "<b>🎟️ TTMELI</b> 👉 <b>30% OFF</b>\nDesconto máx.: R$170\n⏰ Válido até 13/12"
+     "codigo": "AQUITEMCUPOM22",
+     "html": "<b>🎟️ AQUITEMCUPOM22</b> 👉 <b>22% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 07/01\n👉 <a href=\"https://bit.ly/4BU2yoX\">Ativar o cupom</a>"
     }
    ],
-   "criado": "2026-12-12T00:01-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
-  "915": {
-   "blocos": [
-    {
-     "codigo": "SEMPREOFF",
-     "html": "<b>🎟️ SEMPREOFF</b> 👉 <b>15% OFF</b>\nCompra mín.: R$149 · Desconto máx.: R$150\n⏰ Válido até 12/12\n👉 <a href=\"https://bit.ly/4Bo1qJD\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MODANOMELI",
-     "html": "<b>🎟️ MODANOMELI</b> 👉 <b>10% OFF</b> ⬆️\n📂 Moda\nCompra mín.: R$149 · Desconto máx.: R$30\n⏰ Válido até 13/12\n👉 <a href=\"https://bit.ly/4Bo1qJD\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-12T09:05-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
-  "916": {
-   "blocos": [
-    {
-     "codigo": "RBMELI",
-     "html": "<b>🎟️ RBMELI</b> 👉 <b>R$120 OFF</b>\n⭐ Vale para o site todo\nCompra mín.: R$599\n⏰ Válido até 13/12"
-    }
-   ],
-   "criado": "2026-12-12T09:05-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
-  "918": {
-   "blocos": [
-    {
-     "codigo": "PISTAEMDIA",
-     "html": "<b>🎟️ PISTAEMDIA</b> 👉 <b>8% OFF</b>\nDesconto máx.: R$20\n⏰ Válido até 13/12"
-    }
-   ],
-   "criado": "2026-12-12T09:05-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
-  "919": {
-   "blocos": [
-    {
-     "codigo": "D4MELI",
-     "html": "<b>🎟️ D4MELI</b> 👉 <b>R$150 OFF</b>\n⏰ Válido até 13/12"
-    },
-    {
-     "codigo": "CCMELI",
-     "html": "<b>🎟️ CCMELI</b> 👉 <b>R$90 OFF</b>\n⏰ Válido até 13/12"
-    }
-   ],
-   "criado": "2026-12-12T09:05-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
-  "928": {
-   "blocos": [
-    {
-     "codigo": "OFFAQUIHOJE",
-     "html": "<b>🎟️ OFFAQUIHOJE</b> 👉 <b>10% OFF</b>\nCompra mín.: R$199 · Desconto máx.: R$200\n⏰ Válido até 12/12\n👉 <a href=\"https://bit.ly/4lHsKhp\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MELIVALEMAIS",
-     "html": "<b>🎟️ MELIVALEMAIS</b> 👉 <b>35% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 02/01\n👉 <a href=\"https://bit.ly/4k8caWO\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-12T10:01-03:00",
+   "criado": "2026-12-23T10:03-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   },
