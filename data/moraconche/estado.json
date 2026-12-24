@@ -2969,12 +2969,6 @@
    "status": "encerrado",
    "validade": "2026-12-20T23:59-03:00"
   },
-  "MELI21": {
-   "criado": "2026-12-13T19:01-03:00",
-   "post": 1086,
-   "status": "encerrado",
-   "validade": "2026-12-14T23:59-03:00"
-  },
   "MELI63N": {
    "criado": "2026-12-19T15:10-03:00",
    "post": 1517,
@@ -3058,12 +3052,6 @@
    "post": 1653,
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
-  },
-  "NKMELI": {
-   "criado": "2026-12-13T19:01-03:00",
-   "post": 1086,
-   "status": "encerrado",
-   "validade": "2026-12-14T23:59-03:00"
   },
   "OFERTACOMDESCONTO30": {
    "criado": "2026-12-16T10:09-03:00",
@@ -3160,12 +3148,6 @@
    "post": 1454,
    "status": "encerrado",
    "validade": "2026-12-19T23:59-03:00"
-  },
-  "RNMELI": {
-   "criado": "2026-12-13T19:01-03:00",
-   "post": 1086,
-   "status": "encerrado",
-   "validade": "2026-12-14T23:59-03:00"
   },
   "SELECAONOML30": {
    "criado": "2026-12-16T10:09-03:00",
@@ -34654,25 +34636,6 @@
   }
  },
  "posts_cupom": {
-  "1086": {
-   "blocos": [
-    {
-     "codigo": "NKMELI",
-     "html": "<b>🎟️ NKMELI</b> 👉 <b>R$180 OFF</b>\n⏰ Válido até 14/12"
-    },
-    {
-     "codigo": "RNMELI",
-     "html": "<b>🎟️ RNMELI</b> 👉 <b>R$65 OFF</b>\n⏰ Válido até 14/12"
-    },
-    {
-     "codigo": "MELI21",
-     "html": "<b>🎟️ MELI21</b> 👉 <b>R$20 OFF</b>\n⏰ Válido até 14/12"
-    }
-   ],
-   "criado": "2026-12-13T19:01-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1120": {
    "blocos": [
     {
