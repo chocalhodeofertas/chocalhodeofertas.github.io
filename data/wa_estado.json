@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-24",
-  "enviados": 41,
-  "ultimo": "2026-12-24T15:06:28.303Z",
+  "enviados": 42,
+  "ultimo": "2026-12-24T15:20:44.895Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-24": 26
   },
   "membros_em": "2026-12-24T14:42:16.739Z",
-  "ultima_loja": "ml",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -354,6 +354,14 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-12-24T15:20:44.895Z",
+        "n": "👕 Kit Sortido 2, 6 ou 10 Peças Pijama Manga Longa Bebê Menino Comprido Infantil",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/qm5s5T1JH",
+        "p": 0.1457
       }
     ]
   },
@@ -660,8 +668,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-24T15:13:31.447Z",
-  "ultima_categoria": "alimentacao",
+  "proximo_em": "2026-12-24T15:25:14.928Z",
+  "ultima_categoria": "roupa",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
