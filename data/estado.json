@@ -28228,6 +28228,12 @@
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
   },
+  "MELIGE": {
+   "criado": "2026-12-24T08:00-03:00",
+   "post": 4566,
+   "status": "ativo",
+   "validade": "2026-12-25T23:59-03:00"
+  },
   "MELIMAISTECH": {
    "criado": "2026-12-16T09:14-03:00",
    "post": 3803,
@@ -28421,7 +28427,7 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6063,
+ "cupons_extra_ultimo:cupombr": 6066,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6736,
  "cupons_shopee_enviado": "2026-12-23",
@@ -74796,11 +74802,6 @@
   }
  },
  "hist_dia": {
-  "2026-11-24": {
-   "cupons": 15,
-   "posts": 50,
-   "shopee": 50
-  },
   "2026-11-25": {
    "com_cupom": 8,
    "copias": 36,
@@ -74996,6 +74997,9 @@
    "cupons": 7,
    "posts": 92,
    "shopee": 81
+  },
+  "2026-12-24": {
+   "cupons": 1
   }
  },
  "links": {
@@ -82695,6 +82699,17 @@
     }
    ],
    "criado": "2026-12-23T15:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "4566": {
+   "blocos": [
+    {
+     "codigo": "MELIGE",
+     "html": "<b>🎟️ MELIGE</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$199\n⏰ Válido até 25/12"
+    }
+   ],
+   "criado": "2026-12-24T08:00-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
