@@ -2987,11 +2987,11 @@
    "status": "encerrado",
    "validade": "2026-12-20T23:59-03:00"
   },
-  "MELI8T": {
-   "criado": "2026-12-13T09:05-03:00",
-   "post": 1022,
-   "status": "encerrado",
-   "validade": "2026-12-14T23:59-03:00"
+  "MELI8W": {
+   "criado": "2026-12-24T09:51-03:00",
+   "post": 1709,
+   "status": "ativo",
+   "validade": "2026-12-25T23:59-03:00"
   },
   "MELIACHA22": {
    "criado": "2026-12-17T10:04-03:00",
@@ -3125,12 +3125,6 @@
    "status": "ativo",
    "validade": "2026-12-24T23:59-03:00"
   },
-  "PARABABYS": {
-   "criado": "2026-12-13T09:12-03:00",
-   "post": 1024,
-   "status": "encerrado",
-   "validade": "2026-12-18T23:59-03:00"
-  },
   "POUPAAGORA15": {
    "criado": "2026-12-19T10:01-03:00",
    "post": 1490,
@@ -3216,7 +3210,7 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6066,
+ "cupons_extra_ultimo:cupombr": 6069,
  "cupons_ml_ultimo": 6736,
  "descoberta_em": "2026-12-24T08:39-03:00",
  "descobertos": {
@@ -32819,7 +32813,7 @@
    "cupons": 7
   },
   "2026-12-24": {
-   "cupons": 1
+   "cupons": 2
   }
  },
  "links": {
@@ -34381,28 +34375,6 @@
   }
  },
  "posts_cupom": {
-  "1022": {
-   "blocos": [
-    {
-     "codigo": "MELI8T",
-     "html": "<b>🎟️ MELI8T</b> 👉 <b>15% OFF</b>\n📂 moda e perfumes\n⏰ Válido até 14/12"
-    }
-   ],
-   "criado": "2026-12-13T09:05-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
-  "1024": {
-   "blocos": [
-    {
-     "codigo": "PARABABYS",
-     "html": "<b>🎟️ PARABABYS</b> 👉 <b>12% OFF</b>\n📂 Brinquedos e bebês\nCompra mín.: R$129 · Desconto máx.: R$50\n⏰ Válido até 18/12\n👉 <a href=\"https://bit.ly/4AKS62S\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-13T09:12-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
-  },
   "1048": {
    "blocos": [
     {
@@ -34945,6 +34917,17 @@
     }
    ],
    "criado": "2026-12-24T08:00-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "1709": {
+   "blocos": [
+    {
+     "codigo": "MELI8W",
+     "html": "<b>🎟️ MELI8W</b> 👉 <b>R$40 OFF</b>\n⏰ Válido até 25/12"
+    }
+   ],
+   "criado": "2026-12-24T09:51-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
