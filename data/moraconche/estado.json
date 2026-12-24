@@ -2987,6 +2987,12 @@
    "status": "encerrado",
    "validade": "2026-12-20T23:59-03:00"
   },
+  "MELI8J": {
+   "criado": "2026-12-24T12:01-03:00",
+   "post": 1710,
+   "status": "ativo",
+   "validade": "2026-12-25T23:59-03:00"
+  },
   "MELI8W": {
    "criado": "2026-12-24T09:51-03:00",
    "post": 1709,
@@ -3210,7 +3216,7 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6069,
+ "cupons_extra_ultimo:cupombr": 6070,
  "cupons_ml_ultimo": 6736,
  "descoberta_em": "2026-12-24T08:39-03:00",
  "descobertos": {
@@ -33003,7 +33009,7 @@
    "cupons": 7
   },
   "2026-12-24": {
-   "cupons": 2
+   "cupons": 3
   }
  },
  "links": {
@@ -35118,6 +35124,17 @@
     }
    ],
    "criado": "2026-12-24T09:51-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "1710": {
+   "blocos": [
+    {
+     "codigo": "MELI8J",
+     "html": "<b>🎟️ MELI8J</b> 👉 <b>15% OFF</b>\n📂 Moda e bem-estar\nDesconto máx.: R$40\n⏰ Válido até 25/12"
+    }
+   ],
+   "criado": "2026-12-24T12:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }

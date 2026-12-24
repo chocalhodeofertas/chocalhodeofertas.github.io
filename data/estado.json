@@ -27437,6 +27437,12 @@
    "status": "encerrado",
    "validade": "2026-12-20T23:59-03:00"
   },
+  "MELI8J": {
+   "criado": "2026-12-24T12:01-03:00",
+   "post": 4607,
+   "status": "ativo",
+   "validade": "2026-12-25T23:59-03:00"
+  },
   "MELI8W": {
    "criado": "2026-12-24T09:00-03:00",
    "post": 4578,
@@ -27654,7 +27660,7 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6069,
+ "cupons_extra_ultimo:cupombr": 6070,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-11-14",
  "cupons_ml_ultimo": 6736,
  "cupons_shopee_enviado": "2026-12-24",
@@ -72562,7 +72568,7 @@
   },
   "2026-12-24": {
    "copias": 17,
-   "cupons": 2,
+   "cupons": 3,
    "posts": 36,
    "shopee": 29
   }
@@ -80272,6 +80278,17 @@
     }
    ],
    "criado": "2026-12-24T09:00-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "4607": {
+   "blocos": [
+    {
+     "codigo": "MELI8J",
+     "html": "<b>🎟️ MELI8J</b> 👉 <b>15% OFF</b>\n📂 Moda e bem-estar\nDesconto máx.: R$40\n⏰ Válido até 25/12"
+    }
+   ],
+   "criado": "2026-12-24T12:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
