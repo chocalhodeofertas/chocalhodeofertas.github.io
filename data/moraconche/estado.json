@@ -2831,12 +2831,6 @@
    "status": "ativo",
    "validade": "2027-01-04T23:59-03:00"
   },
-  "CUPOMESPECIAL30": {
-   "criado": "2026-12-14T11:08-03:00",
-   "post": 1120,
-   "status": "ativo",
-   "validade": "2027-01-14T23:59-03:00"
-  },
   "CUPOMNAHORA": {
    "criado": "2026-12-17T10:04-03:00",
    "post": 1342,
@@ -2854,12 +2848,6 @@
    "post": 1662,
    "status": "ativo",
    "validade": "2027-01-05T23:59-03:00"
-  },
-  "CUPOMRELAMPAGO30": {
-   "criado": "2026-12-14T11:08-03:00",
-   "post": 1120,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
   },
   "DESCONTEI22": {
    "criado": "2026-12-18T10:13-03:00",
@@ -3088,12 +3076,6 @@
    "post": 1703,
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
-  },
-  "OFERTANAMAO": {
-   "criado": "2026-12-14T11:08-03:00",
-   "post": 1120,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
   },
   "OFERTANAMAO30": {
    "criado": "2026-12-16T10:09-03:00",
@@ -32007,25 +31989,6 @@
   }
  },
  "posts_cupom": {
-  "1120": {
-   "blocos": [
-    {
-     "codigo": "OFERTANAMAO",
-     "html": "<b>🎟️ OFERTANAMAO</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/4DeqsNp\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMRELAMPAGO30",
-     "html": "<b>🎟️ CUPOMRELAMPAGO30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4tV56QT\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMESPECIAL30",
-     "html": "<b>🎟️ CUPOMESPECIAL30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 14/01\n👉 <a href=\"https://bit.ly/4CWREje\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-14T11:08-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1142": {
    "blocos": [
     {
