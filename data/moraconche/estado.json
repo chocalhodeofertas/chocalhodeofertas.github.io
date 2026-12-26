@@ -2831,12 +2831,6 @@
    "status": "ativo",
    "validade": "2027-01-11T23:59-03:00"
   },
-  "CUPOMESPECIAL": {
-   "criado": "2026-12-15T11:03-03:00",
-   "post": 1200,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
-  },
   "CUPOMESPECIAL25": {
    "criado": "2026-12-21T10:02-03:00",
    "post": 1638,
@@ -2885,12 +2879,6 @@
    "status": "ativo",
    "validade": "2027-01-04T23:59-03:00"
   },
-  "DESCONTOMELI30": {
-   "criado": "2026-12-15T11:03-03:00",
-   "post": 1200,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
-  },
   "ECONOMIACOMMELI25": {
    "criado": "2026-12-23T10:03-03:00",
    "post": 1704,
@@ -2902,12 +2890,6 @@
    "post": 1342,
    "status": "ativo",
    "validade": "2027-01-30T23:59-03:00"
-  },
-  "ECONOMIANACOMPRA30": {
-   "criado": "2026-12-15T11:03-03:00",
-   "post": 1200,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
   },
   "ECONOMIZAMAIS": {
    "criado": "2026-12-18T10:13-03:00",
@@ -3172,12 +3154,6 @@
    "post": 1342,
    "status": "encerrado",
    "validade": "2026-12-17T23:59-03:00"
-  },
-  "VALEAGORA18": {
-   "criado": "2026-12-15T11:03-03:00",
-   "post": 1200,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
   },
   "VICHY15OFF": {
    "criado": "2026-12-17T17:08-03:00",
@@ -29812,29 +29788,6 @@
   }
  },
  "posts_cupom": {
-  "1200": {
-   "blocos": [
-    {
-     "codigo": "CUPOMESPECIAL",
-     "html": "<b>🎟️ CUPOMESPECIAL</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/4ApBr3P\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "DESCONTOMELI30",
-     "html": "<b>🎟️ DESCONTOMELI30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4tVOwQP\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "ECONOMIANACOMPRA30",
-     "html": "<b>🎟️ ECONOMIANACOMPRA30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4g4ymPa\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "VALEAGORA18",
-     "html": "<b>🎟️ VALEAGORA18</b> 👉 <b>18% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4lcywYo\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-15T11:03-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1265": {
    "blocos": [
     {
