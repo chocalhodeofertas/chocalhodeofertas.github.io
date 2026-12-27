@@ -3047,6 +3047,12 @@
    "status": "encerrado",
    "validade": "2026-12-19T23:59-03:00"
   },
+  "MELIN27": {
+   "criado": "2026-12-27T19:12-03:00",
+   "post": 1712,
+   "status": "ativo",
+   "validade": "2026-12-28T23:59-03:00"
+  },
   "MELIOI": {
    "criado": "2026-12-27T12:01-03:00",
    "post": 1711,
@@ -3064,6 +3070,12 @@
    "post": 1613,
    "status": "encerrado",
    "validade": "2026-12-21T23:59-03:00"
+  },
+  "MILIKBS": {
+   "criado": "2026-12-27T19:12-03:00",
+   "post": 1712,
+   "status": "ativo",
+   "validade": "2026-12-28T23:59-03:00"
   },
   "NATALDIVERTIDO": {
    "criado": "2026-12-21T12:20-03:00",
@@ -3161,6 +3173,12 @@
    "status": "encerrado",
    "validade": "2026-12-17T23:59-03:00"
   },
+  "VADSJYE": {
+   "criado": "2026-12-27T19:12-03:00",
+   "post": 1712,
+   "status": "ativo",
+   "validade": "2026-12-28T23:59-03:00"
+  },
   "VICHY15OFF": {
    "criado": "2026-12-17T17:08-03:00",
    "post": 1380,
@@ -3174,7 +3192,7 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6077,
+ "cupons_extra_ultimo:cupombr": 6078,
  "cupons_ml_ultimo": 6736,
  "descoberta_em": "2026-12-27T08:40-03:00",
  "descobertos": {
@@ -28176,7 +28194,7 @@
    "cupons": 3
   },
   "2026-12-27": {
-   "cupons": 1
+   "cupons": 4
   }
  },
  "links": {
@@ -30194,6 +30212,25 @@
    "criado": "2026-12-27T12:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "1712": {
+   "blocos": [
+    {
+     "codigo": "MELIN27",
+     "html": "<b>🎟️ MELIN27</b> 👉 <b>R$120 OFF</b>\n⏰ Válido até 28/12"
+    },
+    {
+     "codigo": "VADSJYE",
+     "html": "<b>🎟️ VADSJYE</b> 👉 <b>R$45 OFF</b>\n⏰ Válido até 28/12"
+    },
+    {
+     "codigo": "MILIKBS",
+     "html": "<b>🎟️ MILIKBS</b> 👉 <b>R$15 OFF</b>\n⏰ Válido até 28/12"
+    }
+   ],
+   "criado": "2026-12-27T19:12-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
  },
  "posts_dia": {
