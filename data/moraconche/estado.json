@@ -3047,6 +3047,12 @@
    "status": "encerrado",
    "validade": "2026-12-19T23:59-03:00"
   },
+  "MELIOI": {
+   "criado": "2026-12-27T12:01-03:00",
+   "post": 1711,
+   "status": "ativo",
+   "validade": "2026-12-28T23:59-03:00"
+  },
   "MELIZN": {
    "criado": "2026-12-20T19:07-03:00",
    "post": 1613,
@@ -3168,7 +3174,7 @@
    "validade": "2026-12-21T23:59-03:00"
   }
  },
- "cupons_extra_ultimo:cupombr": 6075,
+ "cupons_extra_ultimo:cupombr": 6076,
  "cupons_ml_ultimo": 6736,
  "descoberta_em": "2026-12-27T08:40-03:00",
  "descobertos": {
@@ -27369,6 +27375,9 @@
   },
   "2026-12-24": {
    "cupons": 3
+  },
+  "2026-12-27": {
+   "cupons": 1
   }
  },
  "links": {
@@ -29373,6 +29382,17 @@
     }
    ],
    "criado": "2026-12-24T12:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
+  },
+  "1711": {
+   "blocos": [
+    {
+     "codigo": "MELIOI",
+     "html": "<b>🎟️ MELIOI</b> 👉 <b>10% OFF</b>\n⏰ Válido até 28/12"
+    }
+   ],
+   "criado": "2026-12-27T12:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupom do Mercado Livre</b>"
   }
