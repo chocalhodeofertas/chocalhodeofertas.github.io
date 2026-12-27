@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-27",
-  "enviados": 31,
-  "ultimo": "2026-12-27T15:01:53.424Z",
+  "enviados": 33,
+  "ultimo": "2026-12-27T15:18:03.878Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-27": 25
   },
   "membros_em": "2026-12-27T14:43:16.846Z",
-  "ultima_loja": "ml",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -274,6 +274,22 @@
         "r": "enviado",
         "k": null,
         "p": 9
+      },
+      {
+        "h": "2026-12-27T15:10:43.300Z",
+        "n": "🧷 Promo Pack 4 Lenços Umedecidos Free Wipes nº 2 – Higiene Completa (200 un.)",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/1LiREzj3YG",
+        "p": 0.083
+      },
+      {
+        "h": "2026-12-27T15:18:03.878Z",
+        "n": "✨ Bíblia Sagrada Tamanho Grande Capa Dura Com Harpa Palavras de Jesus em Vermelh",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/Lpu3f58cj",
+        "p": 0
       }
     ]
   },
@@ -587,8 +603,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-27T15:08:22.698Z",
-  "ultima_categoria": "brinquedo",
+  "proximo_em": "2026-12-27T15:21:43.984Z",
+  "ultima_categoria": "outros",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
