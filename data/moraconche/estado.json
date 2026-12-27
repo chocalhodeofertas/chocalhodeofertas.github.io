@@ -2891,12 +2891,6 @@
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
   },
-  "DESCONTOEXTRA": {
-   "criado": "2026-12-16T10:09-03:00",
-   "post": 1269,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
-  },
   "DESCONTOEXTRA25": {
    "criado": "2026-12-21T10:02-03:00",
    "post": 1638,
@@ -3071,12 +3065,6 @@
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
-  "OFERTACOMDESCONTO30": {
-   "criado": "2026-12-16T10:09-03:00",
-   "post": 1269,
-   "status": "encerrado",
-   "validade": "2026-12-17T23:59-03:00"
-  },
   "OFERTAMELI25": {
    "criado": "2026-12-22T10:34-03:00",
    "post": 1702,
@@ -3088,12 +3076,6 @@
    "post": 1703,
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
-  },
-  "OFERTANAMAO30": {
-   "criado": "2026-12-16T10:09-03:00",
-   "post": 1269,
-   "status": "ativo",
-   "validade": "2027-01-04T23:59-03:00"
   },
   "OFERTASELECIONADA": {
    "criado": "2026-12-17T10:04-03:00",
@@ -3154,12 +3136,6 @@
    "post": 1454,
    "status": "encerrado",
    "validade": "2026-12-19T23:59-03:00"
-  },
-  "SELECAONOML30": {
-   "criado": "2026-12-16T10:09-03:00",
-   "post": 1269,
-   "status": "encerrado",
-   "validade": "2026-12-17T23:59-03:00"
   },
   "SJLUME": {
    "criado": "2026-12-17T08:01-03:00",
@@ -28976,29 +28952,6 @@
   }
  },
  "posts_cupom": {
-  "1269": {
-   "blocos": [
-    {
-     "codigo": "DESCONTOEXTRA",
-     "html": "<b>🎟️ DESCONTOEXTRA</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/4lLUx0b\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "OFERTANAMAO30",
-     "html": "<b>🎟️ OFERTANAMAO30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 04/01\n👉 <a href=\"https://bit.ly/4jEGrfU\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "OFERTACOMDESCONTO30",
-     "html": "<b>🎟️ OFERTACOMDESCONTO30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n👉 <a href=\"https://bit.ly/4fAU3q0\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "SELECAONOML30",
-     "html": "<b>🎟️ SELECAONOML30</b> 👉 <b>30% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n👉 <a href=\"https://bit.ly/4tWH5Zn\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-16T10:09-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1333": {
    "blocos": [
     {
