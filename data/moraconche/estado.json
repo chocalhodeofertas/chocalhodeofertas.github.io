@@ -4396,10 +4396,10 @@
    "anunciosdasho": 75875,
    "docelar_ofertas_achadinhos": 266465,
    "economizandonascompras": 11038,
-   "ofertashubcasaecozinha": 11287,
+   "ofertashubcasaecozinha": 11288,
    "promocoesdodiacanal": 263610,
    "promocoesecupons_casaemoveis": 664,
-   "promocoesssdodia": 96393,
+   "promocoesssdodia": 96394,
    "shopachadinhos": 16084,
    "shopeepromoecupons": 34215,
    "so_promocoesdodia": 235322
@@ -8651,6 +8651,7 @@
    "https://s.shopee.com.br/2BHYqG2zLF": "2026-12-27",
    "https://s.shopee.com.br/2BHZjCD3RF": "2026-12-28",
    "https://s.shopee.com.br/2BHZnJkma6": "2026-12-28",
+   "https://s.shopee.com.br/2BHZoaIvWa": "2026-12-28",
    "https://s.shopee.com.br/2LanAfORUB": "2026-12-21",
    "https://s.shopee.com.br/2LanYIVMdS": "2026-12-21",
    "https://s.shopee.com.br/2LanbhcWdJ": "2026-12-22",
@@ -9060,6 +9061,7 @@
    "https://s.shopee.com.br/30qeGfusrF": "2026-12-26",
    "https://s.shopee.com.br/30qefQm2do": "2026-12-27",
    "https://s.shopee.com.br/30qeu6O6le": "2026-12-27",
+   "https://s.shopee.com.br/30qezZ5tUt": "2026-12-28",
    "https://s.shopee.com.br/30qf92NxbY": "2026-12-28",
    "https://s.shopee.com.br/30qfIpPDW9": "2026-12-27",
    "https://s.shopee.com.br/30qfVPe32v": "2026-12-27",
@@ -13198,27 +13200,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB15754082": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
-    "pagina": {
-     "cupom": null,
-     "de": 1568,
-     "item": "MLB5328306634",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": 844.55,
-     "preco": 889.0,
-     "rotulo": "46% OFF no Pix",
-     "titulo": "Pneu Traseiro Moto Pirelli Diablo 180/55r17 73w",
-     "url": "https://www.mercadolivre.com.br/social/sopromosoriginais",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "casa",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB17913852": {
     "ate": "2026-12-28T21:46-03:00",
     "categoria": "outros",
@@ -13239,27 +13220,6 @@
     "regra": "casa",
     "tipo": "catalogo",
     "vitrine": true
-   },
-   "MLB18271370": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": {
-      "preco": 619.0
-     },
-     "de": 1300,
-     "item": "MLB3638519727",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 649.99,
-     "rotulo": "50% OFF",
-     "titulo": "Óculos de sol Ejector Standard Oakley",
-     "url": "https://meli.la/2vYc6dF"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
    },
    "MLB18393205": {
     "ate": "2026-12-29T15:28-03:00",
@@ -13412,25 +13372,6 @@
     "ate": "2026-12-30T08:32-03:00",
     "categoria": "outros",
     "fonte": "achadosshopebrasil",
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB19506691": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 78.9,
-     "item": "MLB3817089255",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 39.9,
-     "rotulo": "49% OFF",
-     "titulo": "Creatina Dark Lab Premium Pure em pó Sem sabor x 300g",
-     "url": "https://meli.la/2FFrNkC"
-    },
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -13761,6 +13702,27 @@
     "tipo": "catalogo",
     "vitrine": true
    },
+   "MLB2089324260": {
+    "ate": "2026-12-30T11:59-03:00",
+    "categoria": "outros",
+    "fonte": "DopaminaDoLar",
+    "pagina": {
+     "cupom": null,
+     "de": null,
+     "item": "MLB4902185663",
+     "lido": "2026-12-28T11:59-03:00",
+     "pix": null,
+     "preco": 78.99,
+     "rotulo": "",
+     "titulo": "02 Óleo Motor Lubrax Top Auto 5w30 Sq Gf-7a Sintético 1l Kit",
+     "url": "https://www.mercadolivre.com.br/social/infobrpromos",
+     "vitrine": true
+    },
+    "pos": 30,
+    "regra": "casa",
+    "tipo": "catalogo",
+    "vitrine": true
+   },
    "MLB20957581": {
     "ate": "2026-12-29T21:44-03:00",
     "categoria": "outros",
@@ -13937,14 +13899,14 @@
     "tipo": "catalogo"
    },
    "MLB21590464": {
-    "ate": "2026-12-30T08:53-03:00",
+    "ate": "2026-12-30T11:59-03:00",
     "categoria": "outros",
     "fonte": "achadosshopebrasil",
     "pagina": {
      "cupom": null,
      "de": 127.09,
      "item": "MLB4571774956",
-     "lido": "2026-12-28T08:53-03:00",
+     "lido": "2026-12-28T11:59-03:00",
      "pix": null,
      "preco": 59.06,
      "rotulo": "53% OFF",
@@ -14162,6 +14124,27 @@
      "preco": 56.13,
      "rotulo": "60% OFF",
      "titulo": "Pistola de Pintura Gravidade Stels 600ml 3 Bicos 1.2/1.5/1.8mm",
+     "url": "https://www.mercadolivre.com.br/social/infobrpromos",
+     "vitrine": true
+    },
+    "pos": 30,
+    "regra": "casa",
+    "tipo": "catalogo",
+    "vitrine": true
+   },
+   "MLB23682897": {
+    "ate": "2026-12-30T11:59-03:00",
+    "categoria": "outros",
+    "fonte": "DopaminaDoLar",
+    "pagina": {
+     "cupom": null,
+     "de": 69.9,
+     "item": "MLB4752816905",
+     "lido": "2026-12-28T11:59-03:00",
+     "pix": null,
+     "preco": 39.9,
+     "rotulo": "42% OFF",
+     "titulo": "Colágeno Hidrolisado 150g Growth Supplements Laranja",
      "url": "https://www.mercadolivre.com.br/social/infobrpromos",
      "vitrine": true
     },
@@ -14457,27 +14440,6 @@
      "rotulo": "",
      "titulo": "Traumeel Uso Veterinário - 50 Compr.",
      "url": "https://www.mercadolivre.com.br/social/diveira",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "casa",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
-   "MLB25840242": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
-    "pagina": {
-     "cupom": null,
-     "de": 48.96,
-     "item": "MLB3738604887",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 45.04,
-     "rotulo": "8% OFF",
-     "titulo": "Aditivo para Combustível - Bardahl MAX S10 - 500ml",
-     "url": "https://www.mercadolivre.com.br/social/sopromosoriginais",
      "vitrine": true
     },
     "pos": 30,
@@ -14789,29 +14751,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB27461556": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
-    "pagina": {
-     "cupom": {
-      "preco": 90.0
-     },
-     "de": 184.9,
-     "item": "MLB4334305044",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": 120.58,
-     "preco": 126.93,
-     "rotulo": "34% OFF no Pix",
-     "titulo": "Electrolux Kit 2 Potes Herméticos Travessas Refratárias | Tampa de Bambu, Lasanheira, Porta Mantimentos, Massas",
-     "url": "https://www.mercadolivre.com.br/social/sopromosoriginais",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "casa",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB27461918": {
     "ate": "2026-12-29T11:52-03:00",
     "categoria": "outros",
@@ -14964,25 +14903,6 @@
      "rotulo": "49% OFF",
      "titulo": "Kit 3 Cestos Organizador De Bambu Multiuso Com Forro",
      "url": "https://meli.la/1sstPVg"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB28014788": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 82.9,
-     "item": "MLB4918395365",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 38.39,
-     "rotulo": "53% OFF",
-     "titulo": "Barra Fixa De Porta Para Exercícios Ajustável 63 A 96 Cm",
-     "url": "https://meli.la/2PB51uD"
     },
     "pos": 30,
     "regra": "infantil",
@@ -15228,27 +15148,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB29875838": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "promocoesdodiacanal",
-    "pagina": {
-     "cupom": null,
-     "de": 49.97,
-     "item": "MLB5245417673",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 19.2,
-     "rotulo": "61% OFF",
-     "titulo": "Jogo De Chaves Torx T10 A T50 Crv 9 Pçs 123059",
-     "url": "https://www.mercadolivre.com.br/social/sopromosoriginais",
-     "vitrine": true
-    },
-    "pos": 30,
-    "regra": "casa",
-    "tipo": "catalogo",
-    "vitrine": true
-   },
    "MLB30247793": {
     "ate": "2026-12-30T08:32-03:00",
     "categoria": "outros",
@@ -15369,17 +15268,17 @@
     "tipo": "catalogo"
    },
    "MLB32639975": {
-    "ate": "2026-12-30T08:53-03:00",
+    "ate": "2026-12-30T11:59-03:00",
     "categoria": "outros",
     "fonte": "achadosshopebrasil",
     "pagina": {
      "cupom": null,
      "de": 65,
      "item": "MLB6993587736",
-     "lido": "2026-12-28T08:53-03:00",
-     "pix": null,
+     "lido": "2026-12-28T11:59-03:00",
+     "pix": 27.06,
      "preco": 29.1,
-     "rotulo": "55% OFF",
+     "rotulo": "58% OFF no Pix",
      "titulo": "Cabo De Carregamento Ugreen Usb 2.0 Tipo C 5a Macho 1m Preto Preto",
      "url": "https://www.mercadolivre.com.br/social/diveira",
      "vitrine": true
@@ -16038,6 +15937,27 @@
     "tipo": "catalogo",
     "vitrine": true
    },
+   "MLB44005570": {
+    "ate": "2026-12-30T11:59-03:00",
+    "categoria": "outros",
+    "fonte": "DopaminaDoLar",
+    "pagina": {
+     "cupom": null,
+     "de": 749,
+     "item": "MLB4784902303",
+     "lido": "2026-12-28T11:59-03:00",
+     "pix": null,
+     "preco": 259.0,
+     "rotulo": "65% OFF",
+     "titulo": "Fechadura Smart Inteligente De Embutir com Maçaneta Mfv 3000 Preta Intelbras Cor Preto",
+     "url": "https://www.mercadolivre.com.br/social/infobrpromos",
+     "vitrine": true
+    },
+    "pos": 30,
+    "regra": "casa",
+    "tipo": "catalogo",
+    "vitrine": true
+   },
    "MLB44442056": {
     "ate": "2026-12-29T14:54-03:00",
     "categoria": "outros",
@@ -16215,6 +16135,27 @@
      "preco": 78.99,
      "rotulo": "",
      "titulo": "04 Aditivos Água Arrefecimento Radiador Pronto Uso Paraflu Cor Rosa - Bio Orgânico",
+     "url": "https://www.mercadolivre.com.br/social/diveira",
+     "vitrine": true
+    },
+    "pos": 30,
+    "regra": "casa",
+    "tipo": "catalogo",
+    "vitrine": true
+   },
+   "MLB45459252": {
+    "ate": "2026-12-30T11:59-03:00",
+    "categoria": "outros",
+    "fonte": "achadosshopebrasil",
+    "pagina": {
+     "cupom": null,
+     "de": 184.9,
+     "item": "MLB3951703927",
+     "lido": "2026-12-28T11:59-03:00",
+     "pix": null,
+     "preco": 119.99,
+     "rotulo": "35% OFF",
+     "titulo": "Pistola De Pintura Profissional Automotiva Alta Pressão Hvlp 600ml Btpp600 The Black Tools",
      "url": "https://www.mercadolivre.com.br/social/diveira",
      "vitrine": true
     },
@@ -16444,14 +16385,14 @@
     "vitrine": true
    },
    "MLB46920630": {
-    "ate": "2026-12-30T08:53-03:00",
+    "ate": "2026-12-30T11:59-03:00",
     "categoria": "outros",
     "fonte": "achadosshopebrasil",
     "pagina": {
      "cupom": null,
      "de": null,
      "item": "MLB5647164485",
-     "lido": "2026-12-28T08:53-03:00",
+     "lido": "2026-12-28T11:59-03:00",
      "pix": null,
      "preco": 56.23,
      "rotulo": "",
@@ -16623,25 +16564,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB48207453": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 39.9,
-     "item": "MLB7952506462",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 37.9,
-     "rotulo": "5% OFF",
-     "titulo": "Kit Jogo Frescobol Tênis De Praia 2 Raquetes Madeira + Bola",
-     "url": "https://meli.la/23KdBt9"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB49204546": {
     "ate": "2026-12-28T15:01-03:00",
     "categoria": "outros",
@@ -16778,25 +16700,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB50832844": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 139.9,
-     "item": "MLB4415031943",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 46.9,
-     "rotulo": "66% OFF",
-     "titulo": "Kit Organizadores Com 14 Multiuso Gavetas Empilhavel",
-     "url": "https://meli.la/2Fb88xj"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB50997439": {
     "ate": "2026-12-28T21:06-03:00",
     "categoria": "outros",
@@ -16873,14 +16776,14 @@
     "tipo": "catalogo"
    },
    "MLB51907835": {
-    "ate": "2026-12-30T08:53-03:00",
+    "ate": "2026-12-30T11:59-03:00",
     "categoria": "outros",
     "fonte": "shopeepromoecupons",
     "pagina": {
      "cupom": null,
      "de": null,
      "item": "MLB4275548501",
-     "lido": "2026-12-28T08:53-03:00",
+     "lido": "2026-12-28T11:59-03:00",
      "pix": null,
      "preco": 36.41,
      "rotulo": "",
@@ -16993,25 +16896,6 @@
      "rotulo": "39% OFF",
      "titulo": "Abridor De Vinho Potente Saca Rolhas Automático Portátil Removedor De Rolha Kit 4 Em 1 Abridor De Garrafas Prático Frio Resistente Presente Fondue Jan",
      "url": "https://meli.la/1f625xg"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB52429969": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": null,
-     "item": "MLB6079832470",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 799.9,
-     "rotulo": "",
-     "titulo": "Cadeira Escritório Presidente Ergonômica Nr17 Marqs Home Arcanis Preta Com Apoio Lombar E Encosto Mesh Premium Preto Malha",
-     "url": "https://meli.la/2HbGA5K"
     },
     "pos": 30,
     "regra": "infantil",
@@ -17535,25 +17419,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB61373269": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 54.9,
-     "item": "MLB5858740240",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 19.9,
-     "rotulo": "63% OFF",
-     "titulo": "Balança Digital Cozinha 10kg Touch Alta Precisão Portátil Balança de Cozinha Profissional Para Pesar Alimentos Confeitaria Dieta Fitness Nutricional E",
-     "url": "https://meli.la/2UyEdAa"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB61378377": {
     "ate": "2026-12-30T10:33-03:00",
     "categoria": "outros",
@@ -17904,14 +17769,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB63364462": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB63393058": {
     "ate": "2026-12-28T14:04-03:00",
     "categoria": "outros",
@@ -17924,25 +17781,6 @@
     "ate": "2026-12-29T14:03-03:00",
     "categoria": "outros",
     "fonte": "so_promocoesdodia",
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB63705176": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": null,
-     "item": "MLB7758815480",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 44.0,
-     "rotulo": "",
-     "titulo": "Conjunto De 6 Peças De Xícara De Café De Camada Dupla 80ml",
-     "url": "https://meli.la/15W6GFH"
-    },
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -18679,24 +18517,26 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB69628935": {
-    "ate": "2026-12-28T11:56-03:00",
+   "MLB69726451": {
+    "ate": "2026-12-30T11:59-03:00",
     "categoria": "outros",
-    "fonte": "so_promocoesdodia",
+    "fonte": "promocoesdodiacanal",
     "pagina": {
      "cupom": null,
-     "de": 139,
-     "item": "MLB6773319210",
-     "lido": "2026-12-26T11:56-03:00",
+     "de": 999,
+     "item": "MLB7094021988",
+     "lido": "2026-12-28T11:59-03:00",
      "pix": null,
-     "preco": 64.72,
-     "rotulo": "53% OFF",
-     "titulo": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal iPhone Samsung Xiaomi Motorola Audiophile",
-     "url": "https://meli.la/1Go1MRz"
+     "preco": 549.99,
+     "rotulo": "44% OFF",
+     "titulo": "Fritadeira Air Fryer Philco 11L Paf11c Preto Com Acabamento Em Inox 220v",
+     "url": "https://www.mercadolivre.com.br/social/promocoesdodia",
+     "vitrine": true
     },
     "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
+    "regra": "casa",
+    "tipo": "catalogo",
+    "vitrine": true
    },
    "MLB70361105": {
     "ate": "2026-12-29T12:51-03:00",
@@ -19000,14 +18840,14 @@
     "tipo": "catalogo"
    },
    "MLB75988591": {
-    "ate": "2026-12-30T08:53-03:00",
+    "ate": "2026-12-30T11:59-03:00",
     "categoria": "outros",
     "fonte": "promocoesssdodia",
     "pagina": {
      "cupom": null,
      "de": 118.75,
      "item": "MLB7771301428",
-     "lido": "2026-12-28T08:53-03:00",
+     "lido": "2026-12-28T11:59-03:00",
      "pix": null,
      "preco": 103.31,
      "rotulo": "13% OFF",
@@ -19303,25 +19143,6 @@
     "regra": "infantil",
     "tipo": "catalogo"
    },
-   "MLB78711517": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 49.99,
-     "item": "MLB5234838143",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 24.9,
-     "rotulo": "50% OFF",
-     "titulo": "BaIança Smart 180kg Bluetooth IMC App Android Pacotinho Decor",
-     "url": "https://meli.la/1vKM7aP"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB78824906": {
     "ate": "2026-12-29T14:54-03:00",
     "categoria": "outros",
@@ -19487,25 +19308,6 @@
     "ate": "2026-12-29T12:24-03:00",
     "categoria": "outros",
     "fonte": "promocoesdodiacanal",
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB80542368": {
-    "ate": "2026-12-28T11:56-03:00",
-    "categoria": "outros",
-    "fonte": "so_promocoesdodia",
-    "pagina": {
-     "cupom": null,
-     "de": 250,
-     "item": "MLB7961945384",
-     "lido": "2026-12-26T11:56-03:00",
-     "pix": null,
-     "preco": 68.0,
-     "rotulo": "72% OFF",
-     "titulo": "Caminhão Dinossauro Pista Com 6 Carrinhos Maleta Transporte,O Melhor Presente Para Uma Criança",
-     "url": "https://meli.la/2pg1AZW"
-    },
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -20139,17 +19941,9 @@
     "ate": "2026-12-29T09:23-03:00",
     "fonte": "VitrinebyGi"
    },
-   "24 PÇS Azul/Rosa Conjunto de Saco de Confeiteira de Silicone com Bico para Decoração com Creme / Confeitaria / Açúcar": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "3 Andares Fruteira, Bandeja para Lanches, Suporte Decorativo.": {
     "ate": "2026-12-30T09:33-03:00",
     "fonte": "promocoesssdodia"
-   },
-   "3 Limpa Air Fryer Super Dom Kit 3 Unidades Limpador Air Fryer Desengordurante": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "ofertashubcasaecozinha"
    },
    "3PCS Organizador/Enrollador De Fio Flexível Com Cabo De Cozinha/3/6 Pcs Suporte Do Cabo Clipe Universal O Invólucro Cord": {
     "ate": "2026-12-29T17:08-03:00",
@@ -20651,6 +20445,10 @@
     "ate": "2026-12-29T19:09-03:00",
     "fonte": "promocoesssdodia"
    },
+   "Conforto pro dia inteiro": {
+    "ate": "2026-12-30T11:59-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "Conjunto 2 Mesas Lateral Orgânica Vitta 100% MDF e Monopé Off White/Dourado Mesa de Canto -LH Móveis.": {
     "ate": "2026-12-29T16:21-03:00",
     "fonte": "promocoesssdodia"
@@ -20677,10 +20475,6 @@
    },
    "Conjunto Jogo Mesa Cozinha 4 Cadeiras Jantar Para Apartamento Pequeno Tubular Junco Fibra Sintética.": {
     "ate": "2026-12-28T14:17-03:00",
-    "fonte": "promocoesssdodia"
-   },
-   "Conjunto Jogo Taça de Vidro Diamante Diamond Bico de Jaca Cristal 340ml Com 6 Peças Transparente Luxo Bela Flor": {
-    "ate": "2026-12-28T11:56-03:00",
     "fonte": "promocoesssdodia"
    },
    "Conjunto Mesa Alvorada 1,80m com Tampo em MDF e Vidro + 6 Cadeiras Rufato": {
@@ -20811,10 +20605,6 @@
     "ate": "2026-12-29T11:27-03:00",
     "fonte": "promocoesssdodia"
    },
-   "Escorredor de Pratos, Organizador de cozinha, Organizador de Pia, Secador de Louça, Escorredor de Panelas, Escorredor Lo": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "ofertashubcasaecozinha"
-   },
    "Escrivaninha Penteadeira Suspensa Com Gaveta Mesa de Computador Home Office Mesinha Estudo Compacta Para Quarto Parede": {
     "ate": "2026-12-30T08:32-03:00",
     "fonte": "promocoesssdodia"
@@ -20866,10 +20656,6 @@
    "Faca Vermelha 6 Lâminas Para Liquidificador Walita Ri2240 RI2242 RI2244 Faca Liquidificador San": {
     "ate": "2026-12-30T08:32-03:00",
     "fonte": "ofertashubcasaecozinha"
-   },
-   "Fatiador Ralador 16 em 1 Profissional de Cozinha em Aço Inoxidável Multifuncional para Legumes Frutas e Verduras.": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "promocoesssdodia"
    },
    "Ferro fundido não revestido frigideira bife frigideira especial frigideira frigideira frigideira doméstica panqueca pan": {
     "ate": "2026-12-29T21:44-03:00",
@@ -21207,10 +20993,6 @@
     "ate": "2026-12-28T16:27-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
-   "Jogo de Cama 400 Fios Percal Flex Ultra Macio Jogo de Lençol COMPLETO": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "ofertashubcasaecozinha"
-   },
    "Jogo de Cama Casal Lençol Solteiro Lençol Casal Queen King 3 Peças Algodão 400 Fios Jogo de Cama Casal Estilo e Conforto": {
     "ate": "2026-12-28T20:52-03:00",
     "fonte": "ofertashubcasaecozinha"
@@ -21237,6 +21019,10 @@
    },
    "Jogo de Lençol/Jogo de Cama Luva Queen com Elástico 3 Peças Microfibra Macia Toque Suave Cama Box": {
     "ate": "2026-12-29T19:30-03:00",
+    "fonte": "ofertashubcasaecozinha"
+   },
+   "Jogo de Panela Aluminio 5 Peças Colorido jogo de panela, conjunto de panelas, Kit de panelas, jogo panela": {
+    "ate": "2026-12-30T11:59-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
    "Jogo de Panela Antiaderente 10 Pçs Panela de Pressão 2,5L - Panela, frigideira, Caçarola, Caneco e Panela de Pressão.": {
@@ -21607,10 +21393,6 @@
     "ate": "2026-12-29T21:09-03:00",
     "fonte": "promocoesssdodia"
    },
-   "Kit Edredom 5 Peças Lais Algodão Elegância e Sofisticação para o Seu Quarto": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "Kit Elseve Cachos Longos dos Sonhos Shampoo 400 ml + Condicionador 400 ml + Creme de Tratamento 300 ml": {
     "ate": "2026-12-29T16:21-03:00",
     "fonte": "promocoesssdodia"
@@ -21687,10 +21469,6 @@
     "ate": "2026-12-30T09:33-03:00",
     "fonte": "promocoesssdodia"
    },
-   "Kit Panela 3 Em 1 Banho Maria 18cm Forma Alumínio Multiuso Pudim Legumes A Vapor Cozimento": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "Kit Panelas em OFERTA de Alumínio Jogo 5 Peças + Espátulas Panela 18 Caçarola 18 Panela 16 Frigideira 18 + Caneco 12": {
     "ate": "2026-12-29T09:07-03:00",
     "fonte": "ofertashubcasaecozinha"
@@ -21717,10 +21495,6 @@
    },
    "Kit Wella Professionals Invigo Nutri-Enrich Shampoo Condicionador e Válvula 4 produtos": {
     "ate": "2026-12-29T12:24-03:00",
-    "fonte": "promocoesssdodia"
-   },
-   "Kit ate 4 Almofadas 45cm x 45cm de Espuma Extra Macio - Envio Imediato": {
-    "ate": "2026-12-28T11:56-03:00",
     "fonte": "promocoesssdodia"
    },
    "Kit coala Home Chá Branco - 4 Itens.": {
@@ -22347,10 +22121,6 @@
     "ate": "2026-12-29T14:03-03:00",
     "fonte": "promocoesssdodia"
    },
-   "Quadros Decorativos Abstratos Geométricos Boho Neutro Sala": {
-    "ate": "2026-12-28T11:56-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "Quintal claro igual dia": {
     "ate": "2026-12-29T08:40-03:00",
     "fonte": "promocoesssdodia"
@@ -22693,12 +22463,12 @@
    },
    "diveira": {
     "fonte": "achadosshopebrasil",
-    "lido": "2026-12-28T08:53-03:00",
+    "lido": "2026-12-28T11:59-03:00",
     "visto": "2026-12-28"
    },
    "ephone_store": {
     "fonte": "shopeepromoecupons",
-    "lido": "2026-12-28T08:53-03:00",
+    "lido": "2026-12-28T11:59-03:00",
     "visto": "2026-12-28"
    },
    "febr4803155": {
@@ -22708,17 +22478,17 @@
    },
    "infobrpromos": {
     "fonte": "DopaminaDoLar",
-    "lido": "2026-12-28T08:53-03:00",
+    "lido": "2026-12-28T11:59-03:00",
     "visto": "2026-12-28"
    },
    "promocoesdodia": {
     "fonte": "promocoesdodiacanal",
-    "lido": "2026-12-28T08:53-03:00",
+    "lido": "2026-12-28T11:59-03:00",
     "visto": "2026-12-28"
    },
    "rc20260106132719": {
     "fonte": "promocoesssdodia",
-    "lido": "2026-12-28T08:53-03:00",
+    "lido": "2026-12-28T11:59-03:00",
     "visto": "2026-12-16"
    },
    "ricardosutil": {
@@ -22763,8 +22533,8 @@
     "produtos": 65
    },
    "2026-12-28": {
-    "lidas": 13,
-    "produtos": 14
+    "lidas": 18,
+    "produtos": 19
    }
   }
  },
@@ -165441,7 +165211,7 @@
   }
  },
  "resumo_enviado": "2026-12-21",
- "rodada_n": 751,
+ "rodada_n": 752,
  "shopee": {
   "acompanhados": {
    "SHP10220123465": {
