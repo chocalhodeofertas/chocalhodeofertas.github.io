@@ -26488,6 +26488,12 @@
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
   },
+  "MAISOFERTAS35": {
+   "criado": "2026-12-28T14:00-03:00",
+   "post": 4990,
+   "status": "ativo",
+   "validade": "2027-01-02T23:59-03:00"
+  },
   "MATRIXMELI": {
    "criado": "2026-12-18T17:05-03:00",
    "post": 4040,
@@ -26523,6 +26529,12 @@
    "post": 4087,
    "status": "ativo",
    "validade": "2027-01-09T23:59-03:00"
+  },
+  "MELIGARANTE35": {
+   "criado": "2026-12-28T14:00-03:00",
+   "post": 4990,
+   "status": "ativo",
+   "validade": "2027-01-02T23:59-03:00"
   },
   "MELIGE": {
    "criado": "2026-12-24T08:00-03:00",
@@ -26665,7 +26677,7 @@
  },
  "cupons_extra_ultimo:cupombr": 6078,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-12-24",
- "cupons_ml_ultimo": 6737,
+ "cupons_ml_ultimo": 6738,
  "cupons_shopee_enviado": "2026-12-28",
  "descoberta_em": "2026-12-28T08:02-03:00",
  "descobertos": {
@@ -64892,7 +64904,7 @@
   },
   "2026-12-28": {
    "copias": 22,
-   "cupons": 2,
+   "cupons": 4,
    "posts": 45,
    "shopee": 42
   }
@@ -72517,6 +72529,21 @@
     }
    ],
    "criado": "2026-12-28T10:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "4990": {
+   "blocos": [
+    {
+     "codigo": "MELIGARANTE35",
+     "html": "<b>🎟️ MELIGARANTE35</b> 👉 <b>35% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 02/01\n👉 <a href=\"https://bit.ly/3W44lIC\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MAISOFERTAS35",
+     "html": "<b>🎟️ MAISOFERTAS35</b> 👉 <b>35% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 02/01\n👉 <a href=\"https://bit.ly/3WFjQa9\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-28T14:00-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
