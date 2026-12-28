@@ -26588,12 +26588,6 @@
    "status": "encerrado",
    "validade": "2026-12-21T23:59-03:00"
   },
-  "CERAVE15OFF": {
-   "criado": "2026-12-17T17:26-03:00",
-   "post": 3954,
-   "status": "encerrado",
-   "validade": "2026-12-18T23:59-03:00"
-  },
   "CUPOMADICIONAL": {
    "criado": "2026-12-18T10:26-03:00",
    "post": 4000,
@@ -26701,12 +26695,6 @@
    "post": 4259,
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
-  },
-  "LAROCHE15OFF": {
-   "criado": "2026-12-17T17:26-03:00",
-   "post": 3954,
-   "status": "encerrado",
-   "validade": "2026-12-18T23:59-03:00"
   },
   "LEVEAGORA18": {
    "criado": "2026-12-20T10:02-03:00",
@@ -26893,12 +26881,6 @@
    "post": 4921,
    "status": "ativo",
    "validade": "2026-12-28T23:59-03:00"
-  },
-  "VICHY15OFF": {
-   "criado": "2026-12-17T17:26-03:00",
-   "post": 3954,
-   "status": "encerrado",
-   "validade": "2026-12-18T23:59-03:00"
   },
   "ZUMELI": {
    "criado": "2026-12-20T19:02-03:00",
@@ -73141,25 +73123,6 @@
   }
  },
  "posts_cupom": {
-  "3954": {
-   "blocos": [
-    {
-     "codigo": "VICHY15OFF",
-     "html": "<b>🎟️ VICHY15OFF</b> 👉 <b>15% OFF</b>\nCompra mín.: R$199 · Desconto máx.: R$300\n👉 <a href=\"https://bit.ly/4D5GPeQ\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "LAROCHE15OFF",
-     "html": "<b>🎟️ LAROCHE15OFF</b> 👉 <b>15% OFF</b>\nCompra mín.: R$199 · Desconto máx.: R$300\n👉 <a href=\"https://bit.ly/3XNMKoN\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CERAVE15OFF",
-     "html": "<b>🎟️ CERAVE15OFF</b> 👉 <b>15% OFF</b>\nCompra mín.: R$199 · Desconto máx.: R$300\n👉 <a href=\"https://bit.ly/4jL226h\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-17T17:26-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "3990": {
    "blocos": [
     {
