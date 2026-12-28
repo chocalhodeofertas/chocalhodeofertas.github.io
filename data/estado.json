@@ -26150,6 +26150,12 @@
    "status": "ativo",
    "validade": "2027-01-05T23:59-03:00"
   },
+  "CUPOMRELAMPAGO25": {
+   "criado": "2026-12-28T10:01-03:00",
+   "post": 4960,
+   "status": "ativo",
+   "validade": "2027-01-31T23:59-03:00"
+  },
   "DESCONTEI22": {
    "criado": "2026-12-18T10:26-03:00",
    "post": 4000,
@@ -26173,6 +26179,12 @@
    "post": 4493,
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
+  },
+  "ECONOMIACOMMELI30": {
+   "criado": "2026-12-28T10:01-03:00",
+   "post": 4960,
+   "status": "ativo",
+   "validade": "2027-01-31T23:59-03:00"
   },
   "ECONOMIANACOMPRA25": {
    "criado": "2026-12-17T10:23-03:00",
@@ -26441,7 +26453,7 @@
  },
  "cupons_extra_ultimo:cupombr": 6078,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-12-24",
- "cupons_ml_ultimo": 6736,
+ "cupons_ml_ultimo": 6737,
  "cupons_shopee_enviado": "2026-12-28",
  "descoberta_em": "2026-12-28T08:02-03:00",
  "descobertos": {
@@ -63833,6 +63845,7 @@
   },
   "2026-12-28": {
    "copias": 9,
+   "cupons": 2,
    "posts": 17,
    "shopee": 15
   }
@@ -71480,6 +71493,21 @@
     }
    ],
    "criado": "2026-12-27T19:01-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "4960": {
+   "blocos": [
+    {
+     "codigo": "CUPOMRELAMPAGO25",
+     "html": "<b>🎟️ CUPOMRELAMPAGO25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/01\n👉 <a href=\"https://bit.ly/4D5ytEb\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "ECONOMIACOMMELI30",
+     "html": "<b>🎟️ ECONOMIACOMMELI30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/01\n👉 <a href=\"https://bit.ly/4ljk1BX\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-28T10:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
