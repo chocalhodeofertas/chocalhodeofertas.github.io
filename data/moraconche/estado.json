@@ -2927,12 +2927,6 @@
    "status": "ativo",
    "validade": "2027-01-04T23:59-03:00"
   },
-  "CUPOMNAHORA": {
-   "criado": "2026-12-17T10:04-03:00",
-   "post": 1342,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
-  },
   "CUPOMNAHORA25": {
    "criado": "2026-12-21T10:02-03:00",
    "post": 1638,
@@ -2980,12 +2974,6 @@
    "post": 1713,
    "status": "ativo",
    "validade": "2027-01-31T23:59-03:00"
-  },
-  "ECONOMIANACOMPRA25": {
-   "criado": "2026-12-17T10:04-03:00",
-   "post": 1342,
-   "status": "ativo",
-   "validade": "2027-01-30T23:59-03:00"
   },
   "ECONOMIZAMAIS": {
    "criado": "2026-12-18T10:13-03:00",
@@ -3077,12 +3065,6 @@
    "status": "encerrado",
    "validade": "2026-12-25T23:59-03:00"
   },
-  "MELIACHA22": {
-   "criado": "2026-12-17T10:04-03:00",
-   "post": 1342,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
-  },
   "MELIBY": {
    "criado": "2026-12-17T12:31-03:00",
    "post": 1356,
@@ -3167,12 +3149,6 @@
    "status": "ativo",
    "validade": "2027-01-07T23:59-03:00"
   },
-  "OFERTASELECIONADA": {
-   "criado": "2026-12-17T10:04-03:00",
-   "post": 1342,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
-  },
   "OFERTASELECIONADA25": {
    "criado": "2026-12-22T10:34-03:00",
    "post": 1702,
@@ -3226,18 +3202,6 @@
    "post": 1454,
    "status": "encerrado",
    "validade": "2026-12-19T23:59-03:00"
-  },
-  "SOUVIP22": {
-   "criado": "2026-12-17T10:04-03:00",
-   "post": 1342,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
-  },
-  "TECHMELIMAIS": {
-   "criado": "2026-12-17T10:04-03:00",
-   "post": 1342,
-   "status": "encerrado",
-   "validade": "2026-12-17T23:59-03:00"
   },
   "VADSJYE": {
    "criado": "2026-12-27T19:12-03:00",
@@ -29359,37 +29323,6 @@
   }
  },
  "posts_cupom": {
-  "1342": {
-   "blocos": [
-    {
-     "codigo": "TECHMELIMAIS",
-     "html": "<b>🎟️ TECHMELIMAIS</b> 👉 <b>10% OFF</b>\nCompra mín.: R$199 · Desconto máx.: R$100\n⏰ Válido até 17/12\n👉 <a href=\"https://bit.ly/4APNQ1L\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMNAHORA",
-     "html": "<b>🎟️ CUPOMNAHORA</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/4jHWh9q\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "OFERTASELECIONADA",
-     "html": "<b>🎟️ OFERTASELECIONADA</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/4jEIP6m\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MELIACHA22",
-     "html": "<b>🎟️ MELIACHA22</b> 👉 <b>22% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4jTPx7f\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "SOUVIP22",
-     "html": "<b>🎟️ SOUVIP22</b> 👉 <b>22% OFF*</b>\nCompra mín.: Compra mín R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/3VNugUD\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "ECONOMIANACOMPRA25",
-     "html": "<b>🎟️ ECONOMIANACOMPRA25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 30/01\n👉 <a href=\"https://bit.ly/4jNsuLn\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-17T10:04-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1356": {
    "blocos": [
     {
