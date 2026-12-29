@@ -3011,12 +3011,6 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
-  "CUPOMADICIONAL": {
-   "criado": "2026-12-18T10:13-03:00",
-   "post": 1417,
-   "status": "ativo",
-   "validade": "2027-01-03T23:59-03:00"
-  },
   "CUPOMCAMPEAO": {
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
@@ -3040,12 +3034,6 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "CUPOMDISPONIVEL25": {
-   "criado": "2026-12-18T10:13-03:00",
-   "post": 1417,
-   "status": "ativo",
-   "validade": "2027-01-11T23:59-03:00"
   },
   "CUPOMDISPONIVEL30": {
    "criado": "2026-12-29T08:00-03:00",
@@ -3106,12 +3094,6 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "DESCONTEI22": {
-   "criado": "2026-12-18T10:13-03:00",
-   "post": 1417,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
   },
   "DESCONTEI30": {
    "criado": "2026-12-29T08:00-03:00",
@@ -3184,12 +3166,6 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "ECONOMIZAMAIS": {
-   "criado": "2026-12-18T10:13-03:00",
-   "post": 1417,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
   },
   "ECONOMIZAMAIS25": {
    "criado": "2026-12-23T10:03-03:00",
@@ -3598,12 +3574,6 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "QUEROCUPONS22": {
-   "criado": "2026-12-18T10:13-03:00",
-   "post": 1417,
-   "status": "ativo",
-   "validade": "2027-01-31T23:59-03:00"
   },
   "QUEROCUPONS30": {
    "criado": "2026-12-29T08:00-03:00",
@@ -31424,33 +31394,6 @@
   }
  },
  "posts_cupom": {
-  "1417": {
-   "blocos": [
-    {
-     "codigo": "ECONOMIZAMAIS",
-     "html": "<b>🎟️ ECONOMIZAMAIS</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/3XyBWu\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMADICIONAL",
-     "html": "<b>🎟️ CUPOMADICIONAL</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 03/01\n👉 <a href=\"https://bit.ly/4BvMidj\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "DESCONTEI22",
-     "html": "<b>🎟️ DESCONTEI22</b> 👉 <b>22% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/3XCvR0h\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMDISPONIVEL25",
-     "html": "<b>🎟️ CUPOMDISPONIVEL25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 11/01\n👉 <a href=\"https://bit.ly/4grYGmr\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "QUEROCUPONS22",
-     "html": "<b>🎟️ QUEROCUPONS22</b> 👉 <b>22% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/01\n👉 <a href=\"https://bit.ly/4D23b0T\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-18T10:13-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1423": {
    "blocos": [
     {
