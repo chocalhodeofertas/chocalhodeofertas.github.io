@@ -3437,6 +3437,12 @@
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
+  "OFERTACOMDESCONTO25": {
+   "criado": "2026-12-29T10:00-03:00",
+   "post": 1717,
+   "status": "ativo",
+   "validade": "2027-01-30T23:59-03:00"
+  },
   "OFERTACOMDESCONTO30": {
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
@@ -3527,6 +3533,12 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
+  "PRECINHO22": {
+   "criado": "2026-12-29T10:00-03:00",
+   "post": 1717,
+   "status": "ativo",
+   "validade": "2027-01-30T23:59-03:00"
+  },
   "PRECINHO30": {
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
@@ -3538,6 +3550,12 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
+  },
+  "PRECOESPECIAL30": {
+   "criado": "2026-12-29T10:00-03:00",
+   "post": 1717,
+   "status": "ativo",
+   "validade": "2027-01-21T23:59-03:00"
   },
   "PRECOREDUZIDO": {
    "criado": "2026-12-29T08:00-03:00",
@@ -3604,6 +3622,12 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
+  },
+  "QUEROPROMOS20": {
+   "criado": "2026-12-29T10:00-03:00",
+   "post": 1717,
+   "status": "ativo",
+   "validade": "2027-01-30T23:59-03:00"
   },
   "QUEROPROMOS30": {
    "criado": "2026-12-29T08:00-03:00",
@@ -3697,7 +3721,7 @@
   }
  },
  "cupons_extra_ultimo:cupombr": 6079,
- "cupons_ml_ultimo": 6738,
+ "cupons_ml_ultimo": 6739,
  "descoberta_em": "2026-12-29T08:39-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -29566,7 +29590,7 @@
    "cupons": 4
   },
   "2026-12-29": {
-   "cupons": 77
+   "cupons": 81
   }
  },
  "links": {
@@ -31863,6 +31887,29 @@
     }
    ],
    "criado": "2026-12-29T08:00-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "1717": {
+   "blocos": [
+    {
+     "codigo": "PRECINHO22",
+     "html": "<b>🎟️ PRECINHO22</b> 👉 <b>22% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 30/01\n👉 <a href=\"https://bit.ly/4AOUTbc\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "OFERTACOMDESCONTO25",
+     "html": "<b>🎟️ OFERTACOMDESCONTO25</b> 👉 <b>25% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 30/01\n👉 <a href=\"https://bit.ly/49Ee4st\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "QUEROPROMOS20",
+     "html": "<b>🎟️ QUEROPROMOS20</b> 👉 <b>20% OFF*</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 30/01\n👉 <a href=\"https://bit.ly/4ANCvzB\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "PRECOESPECIAL30",
+     "html": "<b>🎟️ PRECOESPECIAL30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 21/01\n👉 <a href=\"https://bit.ly/4fI2G24\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-29T10:00-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
