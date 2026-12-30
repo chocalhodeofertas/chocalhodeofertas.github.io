@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-30",
-  "enviados": 9,
-  "ultimo": "2026-12-30T11:55:33.534Z",
+  "enviados": 11,
+  "ultimo": "2026-12-30T12:05:30.884Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,8 +17,8 @@
     "2026-12-29": 25,
     "2026-12-30": 25
   },
-  "membros_em": "2026-12-30T11:00:17.965Z",
-  "ultima_loja": "shopee",
+  "membros_em": "2026-12-30T12:00:39.184Z",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -98,6 +98,22 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/9fNdjDlBDx",
         "p": 0
+      },
+      {
+        "h": "2026-12-30T12:01:30.816Z",
+        "n": "👕 Pijama short doll infantil menina estampas variadas moda infantil personagens",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/5frUwgPYXg",
+        "p": 0
+      },
+      {
+        "h": "2026-12-30T12:05:30.884Z",
+        "n": "⏰ Válido até 31/12",
+        "l": "ml",
+        "r": "enviado",
+        "k": null,
+        "p": 9
       }
     ]
   },
@@ -411,8 +427,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-30T12:01:23.401Z",
-  "ultima_categoria": "higiene",
+  "proximo_em": "2026-12-30T12:13:02.795Z",
+  "ultima_categoria": "roupa",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
