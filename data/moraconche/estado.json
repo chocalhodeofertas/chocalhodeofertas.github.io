@@ -3557,12 +3557,6 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
-  "MELIGARANTE15": {
-   "criado": "2026-12-19T10:01-03:00",
-   "post": 1490,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
-  },
   "MELIGARANTE22": {
    "criado": "2026-12-30T09:22-03:00",
    "post": 1722,
@@ -3723,7 +3717,7 @@
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
    "status": "ativo",
-   "validade": "2026-12-30T23:59-03:00"
+   "validade": "2027-01-09T23:59-03:00"
   },
   "OFERTAEXCLUSIVAML": {
    "criado": "2026-12-30T09:22-03:00",
@@ -3874,12 +3868,6 @@
    "post": 1722,
    "status": "ativo",
    "validade": "2026-12-31T23:59-03:00"
-  },
-  "POUPAAGORA15": {
-   "criado": "2026-12-19T10:01-03:00",
-   "post": 1490,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
   },
   "POUPAAGORA22": {
    "criado": "2026-12-30T09:22-03:00",
@@ -4071,7 +4059,7 @@
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
    "status": "ativo",
-   "validade": "2026-12-30T23:59-03:00"
+   "validade": "2027-01-09T23:59-03:00"
   },
   "SEUFAVORITO30": {
    "criado": "2026-12-29T08:00-03:00",
@@ -4171,7 +4159,7 @@
   }
  },
  "cupons_extra_ultimo:cupombr": 6080,
- "cupons_ml_ultimo": 6742,
+ "cupons_ml_ultimo": 6743,
  "descoberta_em": "2026-12-30T08:37-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -33742,21 +33730,6 @@
   }
  },
  "posts_cupom": {
-  "1490": {
-   "blocos": [
-    {
-     "codigo": "POUPAAGORA15",
-     "html": "<b>🎟️ POUPAAGORA15</b> 👉 <b>15% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4ByUTMp\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "MELIGARANTE15",
-     "html": "<b>🎟️ MELIGARANTE15</b> 👉 <b>15% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4lP6Fxq\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-19T10:01-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1517": {
    "blocos": [
     {
@@ -34309,7 +34282,7 @@
     },
     {
      "codigo": "OFERTACOMDESCONTO30",
-     "html": "<b>🎟️ OFERTACOMDESCONTO30</b> 👉 <b>30% OFF</b>\n⏰ Válido até 30/12"
+     "html": "<b>🎟️ OFERTACOMDESCONTO30</b> 👉 <b>30% OFF*</b> ⬆️\n⏰ Válido até 09/01"
     },
     {
      "codigo": "OFERTAJA30",
@@ -34377,7 +34350,7 @@
     },
     {
      "codigo": "SELECAONOML30",
-     "html": "<b>🎟️ SELECAONOML30</b> 👉 <b>30% OFF</b>\n⏰ Válido até 30/12"
+     "html": "<b>🎟️ SELECAONOML30</b> 👉 <b>30% OFF*</b> ⬆️\n⏰ Válido até 09/01"
     },
     {
      "codigo": "SEUFAVORITO30",
