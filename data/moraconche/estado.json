@@ -3407,12 +3407,6 @@
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
-  "JSDNFIR": {
-   "criado": "2026-12-19T15:10-03:00",
-   "post": 1517,
-   "status": "encerrado",
-   "validade": "2026-12-20T23:59-03:00"
-  },
   "KITSDEPRESENTE": {
    "criado": "2026-12-21T09:00-03:00",
    "post": 1631,
@@ -3497,12 +3491,6 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
-  "MEL1POK": {
-   "criado": "2026-12-19T15:10-03:00",
-   "post": 1517,
-   "status": "encerrado",
-   "validade": "2026-12-20T23:59-03:00"
-  },
   "MELHORESPROMOS25": {
    "criado": "2026-12-30T09:22-03:00",
    "post": 1722,
@@ -3520,12 +3508,6 @@
    "post": 1716,
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "MELI63N": {
-   "criado": "2026-12-19T15:10-03:00",
-   "post": 1517,
-   "status": "encerrado",
-   "validade": "2026-12-20T23:59-03:00"
   },
   "MELI8J": {
    "criado": "2026-12-24T12:01-03:00",
@@ -33949,25 +33931,6 @@
   }
  },
  "posts_cupom": {
-  "1517": {
-   "blocos": [
-    {
-     "codigo": "JSDNFIR",
-     "html": "<b>🎟️ JSDNFIR</b> 👉 <b>R$100 OFF</b>\nCompra mín.: R$999\n⏰ Válido até 20/12"
-    },
-    {
-     "codigo": "MELI63N",
-     "html": "<b>🎟️ MELI63N</b> 👉 <b>R$20 OFF</b>\nCompra mín.: R$119\n⏰ Válido até 20/12"
-    },
-    {
-     "codigo": "MEL1POK",
-     "html": "<b>🎟️ MEL1POK</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$399\n⏰ Válido até 20/12"
-    }
-   ],
-   "criado": "2026-12-19T15:10-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1556": {
    "blocos": [
     {
