@@ -26813,12 +26813,6 @@
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
-  "JSDNFIR": {
-   "criado": "2026-12-19T15:00-03:00",
-   "post": 4121,
-   "status": "encerrado",
-   "validade": "2026-12-20T23:59-03:00"
-  },
   "KITSDEPRESENTE": {
    "criado": "2026-12-21T09:13-03:00",
    "post": 4259,
@@ -26903,12 +26897,6 @@
    "status": "encerrado",
    "validade": "2026-12-29T23:59-03:00"
   },
-  "MEL1POK": {
-   "criado": "2026-12-19T15:00-03:00",
-   "post": 4121,
-   "status": "encerrado",
-   "validade": "2026-12-20T23:59-03:00"
-  },
   "MELHORESPROMOS25": {
    "criado": "2026-12-30T09:05-03:00",
    "post": 5152,
@@ -26926,12 +26914,6 @@
    "post": 5036,
    "status": "encerrado",
    "validade": "2026-12-29T23:59-03:00"
-  },
-  "MELI63N": {
-   "criado": "2026-12-19T15:00-03:00",
-   "post": 4121,
-   "status": "encerrado",
-   "validade": "2026-12-20T23:59-03:00"
   },
   "MELI8J": {
    "criado": "2026-12-24T12:01-03:00",
@@ -26963,6 +26945,12 @@
    "status": "encerrado",
    "validade": "2026-12-29T23:59-03:00"
   },
+  "MELIELSEVE": {
+   "criado": "2026-12-30T15:01-03:00",
+   "post": 5187,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
+  },
   "MELIGARANTE22": {
    "criado": "2026-12-30T09:05-03:00",
    "post": 5152,
@@ -26987,11 +26975,29 @@
    "status": "ativo",
    "validade": "2027-01-02T23:59-03:00"
   },
+  "MELIGARNIER": {
+   "criado": "2026-12-30T15:01-03:00",
+   "post": 5187,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
+  },
   "MELIGE": {
    "criado": "2026-12-24T08:00-03:00",
    "post": 4566,
    "status": "encerrado",
    "validade": "2026-12-25T23:59-03:00"
+  },
+  "MELILOREAL": {
+   "criado": "2026-12-30T15:01-03:00",
+   "post": 5187,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
+  },
+  "MELIMAYBELLINE": {
+   "criado": "2026-12-30T15:01-03:00",
+   "post": 5187,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
   },
   "MELIN27": {
    "criado": "2026-12-27T19:01-03:00",
@@ -27590,7 +27596,7 @@
  },
  "cupons_extra_ultimo:cupombr": 6080,
  "cupons_extra_ultimo:cupombr:erro_dia": "2026-12-24",
- "cupons_ml_ultimo": 6745,
+ "cupons_ml_ultimo": 6746,
  "cupons_shopee_enviado": "2026-12-30",
  "descoberta_em": "2026-12-30T08:02-03:00",
  "descobertos": {
@@ -68268,7 +68274,7 @@
   },
   "2026-12-30": {
    "copias": 14,
-   "cupons": 86,
+   "cupons": 90,
    "posts": 45,
    "shopee": 38
   }
@@ -75506,25 +75512,6 @@
   }
  },
  "posts_cupom": {
-  "4121": {
-   "blocos": [
-    {
-     "codigo": "JSDNFIR",
-     "html": "<b>🎟️ JSDNFIR</b> 👉 <b>R$100 OFF</b>\nCompra mín.: R$999\n⏰ Válido até 20/12"
-    },
-    {
-     "codigo": "MELI63N",
-     "html": "<b>🎟️ MELI63N</b> 👉 <b>R$20 OFF</b>\nCompra mín.: R$119\n⏰ Válido até 20/12"
-    },
-    {
-     "codigo": "MEL1POK",
-     "html": "<b>🎟️ MEL1POK</b> 👉 <b>R$40 OFF</b>\nCompra mín.: R$399\n⏰ Válido até 20/12"
-    }
-   ],
-   "criado": "2026-12-19T15:00-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "4164": {
    "blocos": [
     {
@@ -76521,6 +76508,29 @@
     }
    ],
    "criado": "2026-12-30T09:05-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "5187": {
+   "blocos": [
+    {
+     "codigo": "MELIGARNIER",
+     "html": "<b>🎟️ MELIGARNIER</b> 👉 <b>15% OFF</b>\nCompra mín.: R$59,90\n👉 <a href=\"https://bit.ly/4Ar0ROn\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MELILOREAL",
+     "html": "<b>🎟️ MELILOREAL</b> 👉 <b>15% OFF</b>\nCompra mín.: R$79,90\n👉 <a href=\"https://bit.ly/4a3CxHx\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MELIMAYBELLINE",
+     "html": "<b>🎟️ MELIMAYBELLINE</b> 👉 <b>15% OFF</b>\nCompra mín.: R$79,90\n👉 <a href=\"https://bit.ly/4Ar0LX1\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MELIELSEVE",
+     "html": "<b>🎟️ MELIELSEVE</b> 👉 <b>15% OFF</b>\nCompra mín.: R$69,90\n👉 <a href=\"https://bit.ly/3Vz9jNp\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-30T15:01-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }

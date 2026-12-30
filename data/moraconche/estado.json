@@ -3557,6 +3557,12 @@
    "status": "ativo",
    "validade": "2026-12-30T23:59-03:00"
   },
+  "MELIELSEVE": {
+   "criado": "2026-12-30T15:02-03:00",
+   "post": 1725,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
+  },
   "MELIGARANTE22": {
    "criado": "2026-12-30T09:22-03:00",
    "post": 1722,
@@ -3581,6 +3587,12 @@
    "status": "ativo",
    "validade": "2027-01-02T23:59-03:00"
   },
+  "MELIGARNIER": {
+   "criado": "2026-12-30T15:02-03:00",
+   "post": 1725,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
+  },
   "MELIGE": {
    "criado": "2026-12-24T08:00-03:00",
    "post": 1708,
@@ -3592,6 +3604,18 @@
    "post": 1577,
    "status": "encerrado",
    "validade": "2026-12-21T23:59-03:00"
+  },
+  "MELILOREAL": {
+   "criado": "2026-12-30T15:02-03:00",
+   "post": 1725,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
+  },
+  "MELIMAYBELLINE": {
+   "criado": "2026-12-30T15:02-03:00",
+   "post": 1725,
+   "status": "ativo",
+   "validade": "2026-12-31T23:59-03:00"
   },
   "MELIN27": {
    "criado": "2026-12-27T19:12-03:00",
@@ -4159,7 +4183,7 @@
   }
  },
  "cupons_extra_ultimo:cupombr": 6080,
- "cupons_ml_ultimo": 6745,
+ "cupons_ml_ultimo": 6746,
  "descoberta_em": "2026-12-30T08:37-03:00",
  "descobertos": {
   "MLB10892513": {
@@ -32536,7 +32560,7 @@
    "cupons": 81
   },
   "2026-12-30": {
-   "cupons": 81
+   "cupons": 85
   }
  },
  "links": {
@@ -35104,6 +35128,29 @@
     }
    ],
    "criado": "2026-12-30T09:22-03:00",
+   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
+   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
+  },
+  "1725": {
+   "blocos": [
+    {
+     "codigo": "MELIGARNIER",
+     "html": "<b>🎟️ MELIGARNIER</b> 👉 <b>15% OFF</b>\nCompra mín.: R$59,90\n👉 <a href=\"https://bit.ly/4Ar0ROn\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MELILOREAL",
+     "html": "<b>🎟️ MELILOREAL</b> 👉 <b>15% OFF</b>\nCompra mín.: R$79,90\n👉 <a href=\"https://bit.ly/4a3CxHx\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MELIMAYBELLINE",
+     "html": "<b>🎟️ MELIMAYBELLINE</b> 👉 <b>15% OFF</b>\nCompra mín.: R$79,90\n👉 <a href=\"https://bit.ly/4Ar0LX1\">Ativar o cupom</a>"
+    },
+    {
+     "codigo": "MELIELSEVE",
+     "html": "<b>🎟️ MELIELSEVE</b> 👉 <b>15% OFF</b>\nCompra mín.: R$69,90\n👉 <a href=\"https://bit.ly/3Vz9jNp\">Ativar o cupom</a>"
+    }
+   ],
+   "criado": "2026-12-30T15:02-03:00",
    "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
    "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
   }
