@@ -3671,18 +3671,6 @@
    "status": "encerrado",
    "validade": "2026-12-30T23:59-03:00"
   },
-  "MELIZN": {
-   "criado": "2026-12-20T19:07-03:00",
-   "post": 1613,
-   "status": "encerrado",
-   "validade": "2026-12-21T23:59-03:00"
-  },
-  "MELIZV": {
-   "criado": "2026-12-20T19:07-03:00",
-   "post": 1613,
-   "status": "encerrado",
-   "validade": "2026-12-21T23:59-03:00"
-  },
   "MEUDESCONTAO": {
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
@@ -4162,12 +4150,6 @@
    "post": 1716,
    "status": "encerrado",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "ZUMELI": {
-   "criado": "2026-12-20T19:07-03:00",
-   "post": 1613,
-   "status": "encerrado",
-   "validade": "2026-12-21T23:59-03:00"
   }
  },
  "cupons_extra_ultimo:cupombr": 6080,
@@ -32794,25 +32776,6 @@
   }
  },
  "posts_cupom": {
-  "1613": {
-   "blocos": [
-    {
-     "codigo": "MELIZV",
-     "html": "<b>🎟️ MELIZV</b> 👉 <b>R$160 OFF</b>\nCompra mín.: R$999\n⏰ Válido até 21/12"
-    },
-    {
-     "codigo": "ZUMELI",
-     "html": "<b>🎟️ ZUMELI</b> 👉 <b>R$60 OFF</b>\nCompra mín.: R$399\n⏰ Válido até 21/12"
-    },
-    {
-     "codigo": "MELIZN",
-     "html": "<b>🎟️ MELIZN</b> 👉 <b>R$20 OFF</b>\nCompra mín.: R$119\n⏰ Válido até 21/12"
-    }
-   ],
-   "criado": "2026-12-20T19:07-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1631": {
    "blocos": [
     {
