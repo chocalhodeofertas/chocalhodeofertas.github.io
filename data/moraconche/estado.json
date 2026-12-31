@@ -5342,12 +5342,12 @@
    "achadosshopebrasil": 13344,
    "acheiproape": 339,
    "anunciosdasho": 75920,
-   "docelar_ofertas_achadinhos": 267140,
+   "docelar_ofertas_achadinhos": 267143,
    "economizandonascompras": 11043,
    "ofertashubcasaecozinha": 11605,
-   "promocoesdodiacanal": 264604,
+   "promocoesdodiacanal": 264607,
    "promocoesecupons_casaemoveis": 713,
-   "promocoesssdodia": 97255,
+   "promocoesssdodia": 97256,
    "shopachadinhos": 16084,
    "shopeepromoecupons": 34397,
    "so_promocoesdodia": 236263
@@ -6630,6 +6630,7 @@
    "https://meli.la/12ivHSn": "2026-12-25",
    "https://meli.la/12kwmsA": "2026-12-26",
    "https://meli.la/12mCtfo": "2026-12-29",
+   "https://meli.la/12pUGHn": "2026-12-31",
    "https://meli.la/12q2hT6": "2026-12-29",
    "https://meli.la/12sShzd": "2026-12-29",
    "https://meli.la/132X5j1": "2026-12-30",
@@ -8800,6 +8801,7 @@
    "https://meli.la/2hJq2CH": "2026-12-26",
    "https://meli.la/2hNYvfw": "2026-12-24",
    "https://meli.la/2hQrXLj": "2026-12-27",
+   "https://meli.la/2hTiNXo": "2026-12-31",
    "https://meli.la/2hUQTyh": "2026-12-28",
    "https://meli.la/2hUwDV3": "2026-12-27",
    "https://meli.la/2hcmAbd": "2026-12-24",
@@ -10925,6 +10927,7 @@
    "https://s.shopee.com.br/4LM9GqCcq3": "2026-12-31",
    "https://s.shopee.com.br/4LM9NhyriU": "2026-12-31",
    "https://s.shopee.com.br/4LM9YQlYow": "2026-12-31",
+   "https://s.shopee.com.br/4LM9coYTsI": "2026-12-31",
    "https://s.shopee.com.br/4Vf0kpkHaN": "2026-12-24",
    "https://s.shopee.com.br/4VfLUi7lkU": "2026-12-24",
    "https://s.shopee.com.br/4VfNI8kJmv": "2026-12-24",
@@ -12453,6 +12456,7 @@
    "https://s.shopee.com.br/80FRULA8tN": "2026-12-31",
    "https://s.shopee.com.br/80FRcEnmhC": "2026-12-31",
    "https://s.shopee.com.br/80FRclS4Ef": "2026-12-31",
+   "https://s.shopee.com.br/80FRzaSNNO": "2026-12-31",
    "https://s.shopee.com.br/8AYffqGvDZ": "2026-12-24",
    "https://s.shopee.com.br/8AYgGvPO6Z": "2026-12-24",
    "https://s.shopee.com.br/8AYgLWT7hw": "2026-12-26",
@@ -12826,6 +12830,7 @@
    "https://s.shopee.com.br/8poYL9rutp": "2026-12-31",
    "https://s.shopee.com.br/8poYOimAbn": "2026-12-31",
    "https://s.shopee.com.br/8poYQkSD0c": "2026-12-31",
+   "https://s.shopee.com.br/8poYz5HLjZ": "2026-12-31",
    "https://s.shopee.com.br/907lsZHVlD": "2026-12-24",
    "https://s.shopee.com.br/907mfN9Q0Q": "2026-12-24",
    "https://s.shopee.com.br/907nL3Px1D": "2026-12-26",
@@ -13847,6 +13852,7 @@
    "https://s.shopee.com.br/qmH89qms6": "2026-12-31",
    "https://s.shopee.com.br/qmHDH3SSo": "2026-12-31",
    "https://s.shopee.com.br/qmHH8CVYp": "2026-12-31",
+   "https://s.shopee.com.br/qmHSNq8X9": "2026-12-31",
    "https://shope.ee/10VqVn1OOf": "2026-12-28",
    "https://shope.ee/10W3KDRM1o": "2026-12-28",
    "https://shope.ee/1ApTZthUKw": "2026-12-27",
@@ -16530,6 +16536,14 @@
    },
    "MLB27835924": {
     "ate": "2027-01-01T11:58-03:00",
+    "categoria": "outros",
+    "fonte": "promocoesdodiacanal",
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
+   "MLB27837141": {
+    "ate": "2027-01-02T18:42-03:00",
     "categoria": "outros",
     "fonte": "promocoesdodiacanal",
     "pos": 30,
@@ -21378,6 +21392,14 @@
     "tipo": "catalogo",
     "vitrine": true
    },
+   "MLB68590571": {
+    "ate": "2027-01-02T18:42-03:00",
+    "categoria": "outros",
+    "fonte": "promocoesdodiacanal",
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
    "MLB68609492": {
     "ate": "2027-01-02T08:32-03:00",
     "categoria": "outros",
@@ -25151,6 +25173,10 @@
     "ate": "2027-01-01T12:23-03:00",
     "fonte": "promocoesssdodia"
    },
+   "Jogo de Toalhas Karsten 100% Algodão 4 Pçs Macia Felpuda Soft Max Alta Absorção Moreto Vivaz": {
+    "ate": "2027-01-02T18:42-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "Jogo de cama casal Teka Diamante, 4 peças, 100% algodão 150 fios": {
     "ate": "2027-01-01T09:36-03:00",
     "fonte": "DopaminaDoLar"
@@ -26016,7 +26042,7 @@
     "fonte": "promocoesssdodia"
    },
    "Preço e estoque podem mudar a qualquer momento. Aproveite AGORA antes que acabe": {
-    "ate": "2027-01-02T18:38-03:00",
+    "ate": "2027-01-02T18:42-03:00",
     "fonte": "docelar_ofertas_achadinhos"
    },
    "Preço e estoque podem mudar.": {
@@ -169685,7 +169711,7 @@
   }
  },
  "resumo_enviado": "2026-12-21",
- "rodada_n": 895,
+ "rodada_n": 896,
  "shopee": {
   "acompanhados": {
    "SHP10220123465": {
