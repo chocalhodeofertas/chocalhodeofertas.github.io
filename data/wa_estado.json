@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-31",
-  "enviados": 55,
-  "ultimo": "2026-12-31T18:27:14.991Z",
+  "enviados": 56,
+  "ultimo": "2026-12-31T18:49:59.160Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-31": 25
   },
   "membros_em": "2026-12-31T18:26:40.403Z",
-  "ultima_loja": "ml",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -466,6 +466,14 @@
         "r": "enviado",
         "k": "https://meli.la/1m6ZhEH",
         "p": 0.1283
+      },
+      {
+        "h": "2026-12-31T18:49:59.160Z",
+        "n": "🧸 15 Caixas Massinha Modelar + 15 Giz de Cera + 15 Colorir/Atividades + 30 Cort",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/8poYnOJlM6",
+        "p": 0
       }
     ]
   },
@@ -779,8 +787,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-31T18:32:47.832Z",
-  "ultima_categoria": "fralda",
+  "proximo_em": "2026-12-31T18:55:53.983Z",
+  "ultima_categoria": "brinquedo",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
