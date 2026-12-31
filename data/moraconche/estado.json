@@ -3437,12 +3437,6 @@
    "status": "encerrado",
    "validade": "2026-12-22T23:59-03:00"
   },
-  "LEVEAGORA18": {
-   "criado": "2026-12-20T10:28-03:00",
-   "post": 1564,
-   "status": "ativo",
-   "validade": "2027-01-31T23:59-03:00"
-  },
   "LEVEAGORA25": {
    "criado": "2026-12-30T09:22-03:00",
    "post": 1722,
@@ -3472,12 +3466,6 @@
    "post": 1716,
    "status": "encerrado",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "MAISOFERTAS15": {
-   "criado": "2026-12-20T10:28-03:00",
-   "post": 1564,
-   "status": "ativo",
-   "validade": "2027-01-09T23:59-03:00"
   },
   "MAISOFERTAS22": {
    "criado": "2026-12-30T09:22-03:00",
@@ -33220,21 +33208,6 @@
   }
  },
  "posts_cupom": {
-  "1564": {
-   "blocos": [
-    {
-     "codigo": "MAISOFERTAS15",
-     "html": "<b>🎟️ MAISOFERTAS15</b> 👉 <b>15% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 09/01\n👉 <a href=\"https://bit.ly/4ARpXY0\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "LEVEAGORA18",
-     "html": "<b>🎟️ LEVEAGORA18</b> 👉 <b>18% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/01\n👉 <a href=\"https://bit.ly/4AFIaaB\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-20T10:28-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1577": {
    "blocos": [
     {
