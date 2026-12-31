@@ -5336,7 +5336,7 @@
    ]
   },
   "fontes": {
-   "DopaminaDoLar": 31320,
+   "DopaminaDoLar": 31321,
    "OfertasDolarz": 75416,
    "VitrinebyGi": 10208,
    "achadosshopebrasil": 13344,
@@ -5344,10 +5344,10 @@
    "anunciosdasho": 75920,
    "docelar_ofertas_achadinhos": 267104,
    "economizandonascompras": 11038,
-   "ofertashubcasaecozinha": 11577,
+   "ofertashubcasaecozinha": 11578,
    "promocoesdodiacanal": 264540,
    "promocoesecupons_casaemoveis": 711,
-   "promocoesssdodia": 97189,
+   "promocoesssdodia": 97191,
    "shopachadinhos": 16084,
    "shopeepromoecupons": 34384,
    "so_promocoesdodia": 236213
@@ -6961,6 +6961,7 @@
    "https://meli.la/1MEfeYy": "2026-12-24",
    "https://meli.la/1MFxBDQ": "2026-12-24",
    "https://meli.la/1MLpj7a": "2026-12-24",
+   "https://meli.la/1MM44Uz": "2026-12-31",
    "https://meli.la/1MNNX1s": "2026-12-30",
    "https://meli.la/1MWbMNz": "2026-12-29",
    "https://meli.la/1MX6W4M": "2026-12-31",
@@ -10961,6 +10962,7 @@
    "https://s.shopee.com.br/4qIOHAy8hO": "2026-12-30",
    "https://s.shopee.com.br/4qIObUlzQa": "2026-12-30",
    "https://s.shopee.com.br/4qIPZJ6XJA": "2026-12-31",
+   "https://s.shopee.com.br/4qIPZo790P": "2026-12-31",
    "https://s.shopee.com.br/4qIPkNJjzw": "2026-12-31",
    "https://s.shopee.com.br/4qIPktOTxM": "2026-12-31",
    "https://s.shopee.com.br/4qIPp0rOm5": "2026-12-31",
@@ -12367,6 +12369,7 @@
    "https://s.shopee.com.br/8KsGrOhOoU": "2026-12-30",
    "https://s.shopee.com.br/8KsGvVx30F": "2026-12-30",
    "https://s.shopee.com.br/8KsHyn31Uz": "2026-12-31",
+   "https://s.shopee.com.br/8KsI5epfuA": "2026-12-31",
    "https://s.shopee.com.br/8VBVxMHTDg": "2026-12-25",
    "https://s.shopee.com.br/8VBWgnN43L": "2026-12-24",
    "https://s.shopee.com.br/8VBWk8Rr22": "2026-12-26",
@@ -12443,6 +12446,7 @@
    "https://s.shopee.com.br/8VBi5ycRy1": "2026-12-31",
    "https://s.shopee.com.br/8VBi906qie": "2026-12-31",
    "https://s.shopee.com.br/8VBiFDViYA": "2026-12-31",
+   "https://s.shopee.com.br/8VBiHgn6la": "2026-12-31",
    "https://s.shopee.com.br/8fUwrqS1LX": "2026-12-24",
    "https://s.shopee.com.br/8fUwutZGls": "2026-12-24",
    "https://s.shopee.com.br/8fUwwRRDh7": "2026-12-24",
@@ -15605,25 +15609,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB24048020": {
-    "ate": "2026-12-31T14:04-03:00",
-    "categoria": "outros",
-    "fonte": "DopaminaDoLar",
-    "pagina": {
-     "cupom": null,
-     "de": 199.9,
-     "item": "MLB4075911605",
-     "lido": "2026-12-29T14:04-03:00",
-     "pix": null,
-     "preco": 115.0,
-     "rotulo": "42% OFF",
-     "titulo": "Panela de Arroz Elétrica Elgin 5 Xícaras 1 Litro 400W",
-     "url": "https://meli.la/1oABjKh"
-    },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB24088579": {
     "ate": "2027-01-01T12:49-03:00",
     "categoria": "outros",
@@ -17234,6 +17219,14 @@
      "titulo": "Secadora de Roupas 12kg Wanke Comfort 12 Programas Branca SWSA120P",
      "url": "https://meli.la/2sonsqZ"
     },
+    "pos": 30,
+    "regra": "infantil",
+    "tipo": "catalogo"
+   },
+   "MLB39042565": {
+    "ate": "2027-01-02T14:11-03:00",
+    "categoria": "outros",
+    "fonte": "DopaminaDoLar",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -19021,14 +19014,6 @@
     "tipo": "catalogo",
     "vitrine": true
    },
-   "MLB53753606": {
-    "ate": "2026-12-31T14:04-03:00",
-    "categoria": "outros",
-    "fonte": "anunciosdasho",
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
    "MLB53860589": {
     "ate": "2026-12-31T14:11-03:00",
     "categoria": "outros",
@@ -20779,14 +20764,6 @@
      "titulo": "Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh",
      "url": "https://meli.la/2J77GXH"
     },
-    "pos": 30,
-    "regra": "infantil",
-    "tipo": "catalogo"
-   },
-   "MLB65817603": {
-    "ate": "2026-12-31T14:04-03:00",
-    "categoria": "outros",
-    "fonte": "DopaminaDoLar",
     "pos": 30,
     "regra": "infantil",
     "tipo": "catalogo"
@@ -23741,10 +23718,6 @@
     "ate": "2026-12-31T16:37-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
-   "24 Pcs LouçA De Aço InoxidáVel Colher De Sobremesa Dourada/ Prateado/ Luxuoso": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "3 Limpa Air Fryer Super Dom Kit 3 Unidades Limpador Air Fryer Desengordurante": {
     "ate": "2026-12-31T18:04-03:00",
     "fonte": "ofertashubcasaecozinha"
@@ -23833,20 +23806,12 @@
     "ate": "2027-01-01T18:39-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
-   "Air Fryer liners,100 PCS Air Fryer Paper Liners Disposable, Parchment Paper,Non-Stick Free of Bleach Baking Paper for 2-": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "ofertashubcasaecozinha"
-   },
    "Air fryer Grill Pan for Instant Pot Vortex Plus 6 in 1 4 Quart Air Fryer Oven, 7.5 7.5 Square Food Grade Air Fryer R": {
     "ate": "2026-12-31T22:02-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
    "Airfryer De Brinquedo com Batata Frita Fritadeira acessório de Bonecas Fritadeira Air Fryer Casinha Utensílios 12 Peças": {
     "ate": "2027-01-01T21:02-03:00",
-    "fonte": "ofertashubcasaecozinha"
-   },
-   "Airfryer Oven Bak 10 Litros, Fritadeira Sem Óleo Tipo Forno, Airfryer Grande 127v, Fritadeira Elétrica 10l, Forno Airfry": {
-    "ate": "2026-12-31T14:04-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
    "Aparador Buffet Industrial Multiuso 2 Portas com Prateleira 70cm para Sala Cozinha Cantinho do Café": {
@@ -24068,10 +24033,6 @@
    "Cadeira Charles Eames Eiffel Wood Colorida Para Escrivaninha Escritório Pés De Madeira": {
     "ate": "2027-01-02T10:43-03:00",
     "fonte": "promocoesssdodia"
-   },
-   "Cadeira Dobrável Grande Portátil 150kg": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesdodiacanal"
    },
    "Cadeira Ergonômica de Escritório Giratória Malha Mesh Respirável Syberflex": {
     "ate": "2027-01-02T08:32-03:00",
@@ -24425,10 +24386,6 @@
     "ate": "2027-01-01T08:37-03:00",
     "fonte": "promocoesssdodia"
    },
-   "Escultura Decorativa Chama Infinita em Metal Dourada com Base Cristal Arte Moderna e Sofisticada": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "Espelho LED Retangular 80x50 cm Jateado Espelho para Banheiro Lavabo Penteadeira": {
     "ate": "2026-12-31T15:58-03:00",
     "fonte": "promocoesssdodia"
@@ -24545,6 +24502,10 @@
     "ate": "2026-12-31T17:13-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
+   "Formas Descartáveis Para Air Fryer Pacote Com 50 Unidades Forros De Papel Para Air Fryer": {
+    "ate": "2027-01-02T14:11-03:00",
+    "fonte": "ofertashubcasaecozinha"
+   },
    "Formas Forro Papel Descartável Para Air Fryer Antiaderente Limpeza Air Fryer Forma Cesto Protetor": {
     "ate": "2027-01-02T09:41-03:00",
     "fonte": "ofertashubcasaecozinha"
@@ -24645,10 +24606,6 @@
     "ate": "2026-12-31T15:09-03:00",
     "fonte": "anunciosdasho"
    },
-   "Geladeira Brastemp Frost Free Duplex 415 Litros Inox - BRM52MK 220v": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesdodiacanal"
-   },
    "Geladeira Electrolux Frost Free 320L Duplex Branca TF38": {
     "ate": "2027-01-01T19:46-03:00",
     "fonte": "promocoesssdodia"
@@ -24729,10 +24686,6 @@
     "ate": "2027-01-01T10:28-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
-   "Jogo 6 Copos Diamond 300ml Vidro Grosso Diamante Luxo Resistente Transparente Elegante Moderno.": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "Jogo 6 Taças de Vidro Canelada 300ml para Vinho Água Suco Kit Taça Luxo Mesa Posta Drinks Bar Festa": {
     "ate": "2026-12-31T17:28-03:00",
     "fonte": "promocoesssdodia"
@@ -24801,20 +24754,12 @@
     "ate": "2027-01-01T09:10-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
-   "Jogo de Cama Casal King e Queen 180 Fios Santista - Unique Jogo de Cama Linha Profissional": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "ofertashubcasaecozinha"
-   },
    "Jogo de Cama Casal Lençol Solteiro Lençol Casal Queen King 3 Peças Algodão 400 Fios Jogo de Cama Casal Estilo e Conforto": {
     "ate": "2027-01-02T08:32-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
    "Jogo de Cama Casal/Solteiro Bordado com Fronhas em Oxford Jogo de Lençol Bordado Colcha sem Babado cama box": {
     "ate": "2027-01-01T09:19-03:00",
-    "fonte": "ofertashubcasaecozinha"
-   },
-   "Jogo de Cama Queen e King 150 Fios Santista - Liso Jogo de Cama": {
-    "ate": "2026-12-31T14:04-03:00",
     "fonte": "ofertashubcasaecozinha"
    },
    "Jogo de Lençol 400 Fios Extra Macio Luxo Premium Casal Queen Solteiro Berço King": {
@@ -25021,10 +24966,6 @@
     "ate": "2027-01-02T10:43-03:00",
     "fonte": "promocoesssdodia"
    },
-   "Kit 16 Organizadores Modulares para Geladeira Gavetas em Cristal, Multiuso e Empilháveis -R3": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesssdodia"
-   },
    "Kit 2 Baby Doll Canelado malha sued conjunto para dormir pijama feminino alça": {
     "ate": "2027-01-01T13:51-03:00",
     "fonte": "promocoesssdodia"
@@ -25079,10 +25020,6 @@
    },
    "Kit 3 Cestos Organizadores de Bambu Multiuso com Forro": {
     "ate": "2026-12-31T14:54-03:00",
-    "fonte": "promocoesssdodia"
-   },
-   "Kit 3 Peças Porta Frios Serve Pão E Pote Redondo Cozinha Mesa Posta Organização": {
-    "ate": "2026-12-31T14:04-03:00",
     "fonte": "promocoesssdodia"
    },
    "Kit 3 Toalha de Banho grandes 70x140cm Sortidas algodão toalha de banho toalhas de banho grande": {
@@ -25289,6 +25226,10 @@
     "ate": "2027-01-02T12:17-03:00",
     "fonte": "promocoesssdodia"
    },
+   "Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicionador Litrão Salon Line": {
+    "ate": "2027-01-02T14:11-03:00",
+    "fonte": "promocoesssdodia"
+   },
    "Kit Utensilio De Cozinha Amassador Batata Alho Martelo De Carne Aço Inox Kit Preto Utensilio Cozinha": {
     "ate": "2027-01-01T08:37-03:00",
     "fonte": "ofertashubcasaecozinha"
@@ -25312,10 +25253,6 @@
    "Kit de Potes Porta Mantimentos Pote Hermético Conjunto de Pote Com Tampa Hermética Guardar Alimentos": {
     "ate": "2026-12-31T14:54-03:00",
     "fonte": "ofertashubcasaecozinha"
-   },
-   "Kit de copos de vidro ambar com 6 unidades e 3 unidades.": {
-    "ate": "2026-12-31T14:04-03:00",
-    "fonte": "promocoesssdodia"
    },
    "Lava Louças 8 Serviços Brastemp Branca - BLF08BB": {
     "ate": "2026-12-31T20:47-03:00",
@@ -25827,10 +25764,6 @@
    },
    "Puff Baú Organizador Estofado Decorativo 85L com Tampa Banco Pé da Cama Tecido Montijo 75x43x47cm Quarto Sala Closet": {
     "ate": "2026-12-31T18:53-03:00",
-    "fonte": "promocoesssdodia"
-   },
-   "Purificador de Água Consul Refrigerado CPB34ASVNA Branco Bivolt": {
-    "ate": "2026-12-31T14:04-03:00",
     "fonte": "promocoesssdodia"
    },
    "Purificador de Água E-Due Equilibrium - IBBL": {
@@ -169487,7 +169420,7 @@
   }
  },
  "resumo_enviado": "2026-12-21",
- "rodada_n": 881,
+ "rodada_n": 882,
  "shopee": {
   "acompanhados": {
    "SHP10220123465": {
