@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2026-12-31",
-  "enviados": 66,
-  "ultimo": "2026-12-31T20:37:43.540Z",
+  "enviados": 67,
+  "ultimo": "2026-12-31T20:47:39.689Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2026-12-31": 25
   },
   "membros_em": "2026-12-31T20:27:18.610Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -554,6 +554,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/5VY6wfaEAh",
         "p": 0
+      },
+      {
+        "h": "2026-12-31T20:47:39.689Z",
+        "n": "✨ Cadeira De Alimentação Infantil Acolchoada 3 Em 1 Portátil Cor Cinza",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://meli.la/2tCbVH2",
+        "p": 0.2115
       }
     ]
   },
@@ -867,8 +875,8 @@
       ]
     }
   },
-  "proximo_em": "2026-12-31T20:42:30.851Z",
-  "ultima_categoria": "brinquedo",
+  "proximo_em": "2026-12-31T20:53:19.857Z",
+  "ultima_categoria": "alimentacao",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
