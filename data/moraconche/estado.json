@@ -3147,12 +3147,6 @@
    "status": "encerrado",
    "validade": "2026-12-31T23:59-03:00"
   },
-  "CUPOMESPECIAL25": {
-   "criado": "2026-12-21T10:02-03:00",
-   "post": 1638,
-   "status": "ativo",
-   "validade": "2027-01-04T23:59-03:00"
-  },
   "CUPOMESPECIAL30": {
    "criado": "2026-12-29T08:00-03:00",
    "post": 1716,
@@ -3162,12 +3156,6 @@
   "CUPOMNAHORA": {
    "criado": "2026-12-30T09:22-03:00",
    "post": 1722,
-   "status": "encerrado",
-   "validade": "2026-12-31T23:59-03:00"
-  },
-  "CUPOMNAHORA25": {
-   "criado": "2026-12-21T10:02-03:00",
-   "post": 1638,
    "status": "encerrado",
    "validade": "2026-12-31T23:59-03:00"
   },
@@ -3260,18 +3248,6 @@
    "post": 1722,
    "status": "encerrado",
    "validade": "2026-12-31T23:59-03:00"
-  },
-  "DESCONTOEXTRA25": {
-   "criado": "2026-12-21T10:02-03:00",
-   "post": 1638,
-   "status": "encerrado",
-   "validade": "2026-12-31T23:59-03:00"
-  },
-  "DESCONTOEXTRA30": {
-   "criado": "2026-12-21T10:02-03:00",
-   "post": 1638,
-   "status": "encerrado",
-   "validade": "2026-12-30T23:59-03:00"
   },
   "DESCONTOMELI30": {
    "criado": "2026-12-29T08:00-03:00",
@@ -30614,29 +30590,6 @@
   }
  },
  "posts_cupom": {
-  "1638": {
-   "blocos": [
-    {
-     "codigo": "CUPOMESPECIAL25",
-     "html": "<b>🎟️ CUPOMESPECIAL25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 04/01\n👉 <a href=\"https://bit.ly/4jQb0xO\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "DESCONTOEXTRA25",
-     "html": "<b>🎟️ DESCONTOEXTRA25</b> 👉 <b>25% OFF</b> ⬆️\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/12\n👉 <a href=\"https://bit.ly/4AlPWW8\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMNAHORA25",
-     "html": "<b>🎟️ CUPOMNAHORA25</b> 👉 <b>25% OFF</b> ⬆️\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 31/12\n👉 <a href=\"https://bit.ly/4AyE9nO\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "DESCONTOEXTRA30",
-     "html": "<b>🎟️ DESCONTOEXTRA30</b> 👉 <b>30% OFF</b> ⬆️\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 30/12\n👉 <a href=\"https://bit.ly/4D5zX1e\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-21T10:02-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1653": {
    "blocos": [
     {
