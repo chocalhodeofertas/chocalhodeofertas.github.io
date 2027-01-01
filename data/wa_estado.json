@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2027-01-01",
-  "enviados": 67,
-  "ultimo": "2027-01-01T22:16:14.455Z",
+  "enviados": 68,
+  "ultimo": "2027-01-01T22:26:56.493Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,7 +17,7 @@
     "2026-12-31": 25,
     "2027-01-01": 25
   },
-  "membros_em": "2027-01-01T21:22:39.515Z",
+  "membros_em": "2027-01-01T22:22:50.140Z",
   "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
@@ -562,6 +562,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/Lq2Ujpp5j",
         "p": 0
+      },
+      {
+        "h": "2027-01-01T22:26:56.493Z",
+        "n": "🧸 Mesa de Pebolim Infantil de Madeira Totó Tamanho Médio Brinquedo",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/2BHggvoi18",
+        "p": 0.0981
       }
     ]
   },
@@ -875,8 +883,8 @@
       ]
     }
   },
-  "proximo_em": "2027-01-01T22:22:04.812Z",
-  "ultima_categoria": "roupa",
+  "proximo_em": "2027-01-01T22:32:16.645Z",
+  "ultima_categoria": "brinquedo",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
