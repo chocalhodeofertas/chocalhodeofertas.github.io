@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2027-01-01",
-  "enviados": 45,
-  "ultimo": "2027-01-01T18:14:15.140Z",
+  "enviados": 46,
+  "ultimo": "2027-01-01T18:18:19.649Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2027-01-01": 25
   },
   "membros_em": "2027-01-01T17:31:29.856Z",
-  "ultima_loja": "ml",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -386,6 +386,14 @@
         "r": "enviado",
         "k": "https://meli.la/2Y6Kuce",
         "p": 0.225
+      },
+      {
+        "h": "2027-01-01T18:18:19.648Z",
+        "n": "✨ Kit Até 12 Calcinhas Boxer Infantil Premium Estampada Respirável Cores Sortida",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/40jKbDHvVm",
+        "p": 0.1553
       }
     ]
   },
@@ -699,8 +707,8 @@
       ]
     }
   },
-  "proximo_em": "2027-01-01T18:18:14.407Z",
-  "ultima_categoria": "alimentacao",
+  "proximo_em": "2027-01-01T18:25:34.225Z",
+  "ultima_categoria": "outros",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
