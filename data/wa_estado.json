@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2027-01-01",
-  "enviados": 42,
-  "ultimo": "2027-01-01T17:46:04.460Z",
+  "enviados": 43,
+  "ultimo": "2027-01-01T17:52:35.604Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -18,7 +18,7 @@
     "2027-01-01": 25
   },
   "membros_em": "2027-01-01T17:31:29.856Z",
-  "ultima_loja": "shopee",
+  "ultima_loja": "ml",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -362,6 +362,14 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/7fccvhuSpu",
         "p": 0
+      },
+      {
+        "h": "2027-01-01T17:52:35.604Z",
+        "n": "✨ Huggies Fralda Descartável Máxima Proteção M - 172 Un Sem Gênero",
+        "l": "ml",
+        "r": "enviado",
+        "k": "https://meli.la/1fr7e3a",
+        "p": 0.1345
       }
     ]
   },
@@ -675,8 +683,8 @@
       ]
     }
   },
-  "proximo_em": "2027-01-01T17:50:55.111Z",
-  "ultima_categoria": "escola",
+  "proximo_em": "2027-01-01T17:58:12.789Z",
+  "ultima_categoria": "fralda",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
