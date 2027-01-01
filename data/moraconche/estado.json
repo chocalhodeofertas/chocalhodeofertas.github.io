@@ -3159,12 +3159,6 @@
    "status": "encerrado",
    "validade": "2026-12-31T23:59-03:00"
   },
-  "CUPOMNAHORA30": {
-   "criado": "2026-12-21T14:25-03:00",
-   "post": 1662,
-   "status": "ativo",
-   "validade": "2027-01-05T23:59-03:00"
-  },
   "CUPOMNOML25": {
    "criado": "2026-12-30T09:22-03:00",
    "post": 1722,
@@ -3854,12 +3848,6 @@
    "post": 1716,
    "status": "encerrado",
    "validade": "2026-12-30T23:59-03:00"
-  },
-  "PRECOSPECIALML": {
-   "criado": "2026-12-21T14:25-03:00",
-   "post": 1662,
-   "status": "ativo",
-   "validade": "2027-01-01T23:59-03:00"
   },
   "PRECOSPECIALML25": {
    "criado": "2026-12-22T14:02-03:00",
@@ -31232,21 +31220,6 @@
   }
  },
  "posts_cupom": {
-  "1662": {
-   "blocos": [
-    {
-     "codigo": "PRECOSPECIALML",
-     "html": "<b>🎟️ PRECOSPECIALML</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 01/01\n👉 <a href=\"https://bit.ly/4Bx2RWj\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "CUPOMNAHORA30",
-     "html": "<b>🎟️ CUPOMNAHORA30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 05/01\n👉 <a href=\"https://bit.ly/3YaoPQx\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-21T14:25-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "1666": {
    "blocos": [
     {
