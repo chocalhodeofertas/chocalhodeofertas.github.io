@@ -25699,12 +25699,6 @@
    "status": "encerrado",
    "validade": "2026-12-29T23:59-03:00"
   },
-  "OFERTAMELI25": {
-   "criado": "2026-12-22T10:00-03:00",
-   "post": 4368,
-   "status": "ativo",
-   "validade": "2027-01-06T23:59-03:00"
-  },
   "OFERTAMELI30": {
    "criado": "2026-12-22T14:02-03:00",
    "post": 4408,
@@ -25758,18 +25752,6 @@
    "post": 5152,
    "status": "encerrado",
    "validade": "2026-12-31T23:59-03:00"
-  },
-  "OFERTASELECIONADA25": {
-   "criado": "2026-12-22T10:00-03:00",
-   "post": 4368,
-   "status": "ativo",
-   "validade": "2027-01-06T23:59-03:00"
-  },
-  "OFERTASELECIONADA30": {
-   "criado": "2026-12-22T10:00-03:00",
-   "post": 4368,
-   "status": "ativo",
-   "validade": "2027-01-06T23:59-03:00"
   },
   "OFERTASML25": {
    "criado": "2026-12-30T09:05-03:00",
@@ -72105,25 +72087,6 @@
   }
  },
  "posts_cupom": {
-  "4368": {
-   "blocos": [
-    {
-     "codigo": "OFERTASELECIONADA30",
-     "html": "<b>🎟️ OFERTASELECIONADA30</b> 👉 <b>30% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 06/01\n👉 <a href=\"https://bit.ly/4AlJO0g\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "OFERTASELECIONADA25",
-     "html": "<b>🎟️ OFERTASELECIONADA25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 06/01\n👉 <a href=\"https://bit.ly/49VCSvQ\">Ativar o cupom</a>"
-    },
-    {
-     "codigo": "OFERTAMELI25",
-     "html": "<b>🎟️ OFERTAMELI25</b> 👉 <b>25% OFF</b>\nCompra mín.: R$1 · Desconto máx.: R$500\n⏰ Válido até 06/01\n👉 <a href=\"https://bit.ly/49RWMrI\">Ativar o cupom</a>"
-    }
-   ],
-   "criado": "2026-12-22T10:00-03:00",
-   "rodape": "Cupons têm quantidade e prazo limitados. Ative no app antes de comprar.",
-   "titulo": "🎟️ <b>Cupons do Mercado Livre</b>"
-  },
   "4408": {
    "blocos": [
     {
