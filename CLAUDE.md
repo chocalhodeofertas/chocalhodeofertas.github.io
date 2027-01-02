@@ -219,6 +219,8 @@ Textos para o dono do projeto sempre em português do Brasil.
 - Bloqueio do ML (desde 23/11/2026): `/products/{id}/items` responde 403 `PA_UNAUTHORIZED_RESULT_FROM_POLICIES` (PolicyAgent),
   com e sem token, e `/products/{id}` passou a vir com `buy_box_winner: null` → a API não dá mais preço de catálogo ao app.
   Funciona: `/products/{id}` (ficha), `/products/search`, `/highlights`, categorias, `/users`. Outros apps viram o mesmo na mesma noite.
+  02/01/2027: `/items` (anúncios avulsos) responde 410 Gone desde ~22/12; a rodada do Moraconchê quebrava em `buscar_infos`
+  antes da Shopee (11 dias sem post). `ml.itens` marca `itens_fora` e devolve vazio; `buscar_infos` não deixa ErroML derrubar a rodada.
   Proteção (`mercadolivre.BLOQUEIO_SEGUIDOS`): 3 recusas seguidas → `items_bloqueado`, o cliente para de chamar até o fim da rodada;
   log vira 1 linha de resumo; `comandos.avisar_ml_bloqueado` avisa o admin 1x/dia.
   Foto: sem a lista de anúncios o post copiado saía sem foto (e o WhatsApp sem a imagem da prévia); 27/11: `ml.ficha` (só /products/{id})

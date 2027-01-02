@@ -95,6 +95,7 @@ class MercadoLivre:
         self.s = session or requests.Session()
         self.recusas_items = 0
         self.items_bloqueado = False
+        self.itens_fora = False  # 02/01: /items passou a responder 410 Gone (desligado pelo ML)
 
     def _get(self, caminho, params=None):
         headers = {"Accept": "application/json", "User-Agent": "chocalho-de-ofertas/1.0"}
@@ -122,8 +123,18 @@ class MercadoLivre:
         resultado = {}
         ids = list(dict.fromkeys(ids))
         for i in range(0, len(ids), 20):
+            if self.itens_fora:
+                break
             lote = ids[i : i + 20]
-            dados = self._get("/items", {"ids": ",".join(lote), "attributes": _ATRIBUTOS})
+            try:
+                dados = self._get("/items", {"ids": ",".join(lote), "attributes": _ATRIBUTOS})
+            except ErroML as e:
+                # 02/01/2027: o ML desligou /items (410 Gone desde ~22/12). A rodada do Moraconchê quebrava aqui, antes
+                # da Shopee, e o nicho ficou 11 dias sem postar. Sem /items, segue sem esses anúncios.
+                if "HTTP 410" in str(e):
+                    self.itens_fora = True
+                    break
+                raise
             for entrada in dados:
                 corpo = entrada.get("body") or {}
                 codigo = entrada.get("code")

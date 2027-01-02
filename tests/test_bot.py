@@ -4250,3 +4250,23 @@ def test_tendencias_do_ml():
     assert tendencias.em_alta(e, "Kit 3 Babadores Bebê Impermeável") == "babador bebe"
     assert tendencias.em_alta(e, "Saco de Dormir Bebê Algodão") == "saco dormir bebe"
     assert tendencias.em_alta(e, "Babador de silicone") is None
+
+
+def test_items_410_nao_derruba_a_rodada():
+    """02/01/2027: /items passou a responder 410 Gone e a rodada do Moraconchê quebrava antes da Shopee."""
+    from bot.mercadolivre import MercadoLivre
+
+    class Resp:
+        status_code = 410
+        text = "410 Gone"
+
+    class Sessao:
+        chamadas = 0
+
+        def get(self, *a, **k):
+            Sessao.chamadas += 1
+            return Resp()
+
+    ml = MercadoLivre(session=Sessao())
+    assert ml.itens(["MLB1", "MLB2"]) == {}
+    assert ml.itens(["MLB3"]) == {} and Sessao.chamadas == 1  # não insiste depois do 410
