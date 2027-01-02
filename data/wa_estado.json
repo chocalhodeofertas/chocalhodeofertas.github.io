@@ -1,8 +1,8 @@
 {
   "inicio": "2026-11-10T14:43:38.586Z",
   "dia": "2027-01-01",
-  "enviados": 78,
-  "ultimo": "2027-01-02T00:16:19.438Z",
+  "enviados": 80,
+  "ultimo": "2027-01-02T00:29:33.186Z",
   "grupo": "120363431175807801@g.us",
   "conectado": true,
   "membros": {
@@ -17,8 +17,8 @@
     "2026-12-31": 25,
     "2027-01-01": 25
   },
-  "membros_em": "2027-01-01T23:22:59.708Z",
-  "ultima_loja": "ml",
+  "membros_em": "2027-01-02T00:23:18.856Z",
+  "ultima_loja": "shopee",
   "max_dia": 150,
   "intervalo_min": 3,
   "intervalo_max": 8,
@@ -650,6 +650,22 @@
         "r": "enviado",
         "k": "https://s.shopee.com.br/A00Xxekza9",
         "p": 9
+      },
+      {
+        "h": "2027-01-02T00:22:13.595Z",
+        "n": "✏️ 25 Itens Para Pintura Kit Escolar Massinha de Modelar Livro de Colorir/Ativid",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/5LEiaGHfl6",
+        "p": 0
+      },
+      {
+        "h": "2027-01-02T00:29:33.186Z",
+        "n": "👕 Kit 4 Peças Infantil Juvenil Menina Camiseta e Legging - Tamanhos 1 a 16 - Co",
+        "l": "shopee",
+        "r": "enviado",
+        "k": "https://s.shopee.com.br/4LMBPFw0OT",
+        "p": 0.1692
       }
     ]
   },
@@ -963,8 +979,8 @@
       ]
     }
   },
-  "proximo_em": "2027-01-02T00:22:09.717Z",
-  "ultima_categoria": "outros",
+  "proximo_em": "2027-01-02T00:33:08.020Z",
+  "ultima_categoria": "roupa",
   "virada_dia": "2026-12-12",
   "virada_enviados": 6
 }
